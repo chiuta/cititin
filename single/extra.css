@@ -179,3 +179,7 @@ img{-webkit-user-drag:none}
 .lb-play{min-width:44px;min-height:44px;background:rgba(0,0,0,.45);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;cursor:pointer;font-size:1rem}
 .lb-nav:focus-visible,.lb-play:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .lb-n{font-variant-numeric:tabular-nums}
+
+/* meniu mai strâns pe ecrane medii, ca să rămână pe un singur rând */
+@media(min-width:761px) and (max-width:1500px){nav#menu{gap:.85rem}nav#menu a{letter-spacing:.07em;font-size:.74rem}}
+@media(min-width:761px) and (max-width:1000px){nav#menu{flex-wrap:wrap;gap:.4rem .8rem;justify-content:flex-end}}

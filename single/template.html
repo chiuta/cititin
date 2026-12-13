@@ -276,7 +276,7 @@ const views = {
 const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')} <a href="#/">${_('Înapoi acasă')}</a>.</p>`);
 
 /* ---------- navigare ---------- */
-const NAV = [['#/', _('Acasă')], ['#/articole', _('Articole')], ['#/etichete', _('Etichete')], ['#/pagina/laborator', _('Laborator')], ['#/pagina/media', _('Media')], ['#/afise', _('Afișe')], ['#/qr', _('Cod QR')], ['#/pagina/contact', _('Contact')]];
+const NAV = [['#/', _('Acasă')], ['#/eticheta/' + (cfg.eventTag || 'eveniment'), _('Evenimente')], ['#/articole', _('Articole')], ['#/etichete', _('Etichete')], ['#/pagina/laborator', _('Laborator')], ['#/pagina/media', _('Media')], ['#/afise', _('Afișe')], ['#/qr', _('Cod QR')], ['#/pagina/contact', _('Contact')]];
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
     (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
@@ -313,7 +313,7 @@ function route() {
   if (stop) { stop(); stop = null; cvs = null; }
   const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound();
   setBg(name, b);
-  chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina') ? '/' + b : ''));
+  chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina' || (name === 'eticheta' && b === (cfg.eventTag || 'eveniment'))) ? '/' + b : ''));
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
   if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : '')); }
   else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — ORB, ' + _('Citit În'), `/pagina/${p.s}/`); }
