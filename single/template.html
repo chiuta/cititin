@@ -30,7 +30,7 @@
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
 <footer class="foot" id="foot" role="contentinfo"></footer>
-<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="Dimensiune inițială">1:1</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><span class="lb-n" aria-live="polite"></span></div></div>
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="Dimensiune inițială">1:1</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><select class="fx" aria-label="Efecte speciale"></select><span class="lb-n" aria-live="polite"></span></div></div>
 
 <script>/*@QR*/</script>
 <script id="data" type="application/json">/*@DATA*/</script>
@@ -83,6 +83,9 @@ const PAL = {
   animata: ['#050816', '#eef0ff', '#7df9ff'], contrast: ['#000000', '#ffffff', '#ffe600'], contrast2: ['#ffffff', '#000000', '#0000cc']
 };
 const DEFC = { bg: '#101820', fg: '#f2f2f2', acc: '#4fd1c5', acc2: '#f6ad55' };
+const FX = [['', 'Fără efect'], ['kenburns', 'Plimbare lentă (Ken Burns)'], ['respiratie', 'Respirație'], ['curcubeu', 'Curcubeu'], ['stralucire', 'Strălucire'], ['vis', 'Vis (neclar pulsatoriu)'], ['foc', 'Căldură (aur și roșu)'], ['gheata', 'Răcoare (albastru)']];
+const fxCur = () => document.documentElement.dataset.fx || '';
+const fxFill = root => $$('select.fx', root || document).forEach(s => { if (s.options.length) return; s.setAttribute('aria-label', _('Efecte speciale')); s.title = _('Efecte speciale'); FX.forEach(([v, l]) => s.add(new Option(_(l), v))); s.value = fxCur(); });
 const LS = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { } return null; };
 const dec = s => { try { return decodeURIComponent(s); } catch { return s; } };
 const J = s => { try { return JSON.parse(s) || {}; } catch { return {}; } };
@@ -104,6 +107,7 @@ function applyCustom(c) {
 }
 function clearCustom() { const s = document.documentElement.style; CUSTOM_VARS.forEach(k => s.removeProperty(k)); }
 const clampN = (v, lo, hi, d) => { v = Number(v); return Number.isFinite(v) ? Math.min(hi, Math.max(lo, v)) : d; };
+document.documentElement.dataset.fx = (FX.find(x => x[0] === LS('orb-fx')) || [''])[0];
 const readPrefs = () => { const s = J(LS('orb-lectura')); return { fs: clampN(s.fs, 85, 170, 100), lh: clampN(s.lh, 130, 220, 165), ff: ['sys', 'serif', 'clar', 'mono'].includes(s.ff) ? s.ff : 'clar', calm: s.calm === true, nobg: s.nobg === true }; };
 const FONTS = { sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,Geneva,"DejaVu Sans","Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
 function applyPrefs() {
@@ -299,7 +303,7 @@ $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(c
   document.documentElement.lang = cfg.lang || 'ro';
   $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Deschide sau închide meniul principal'));
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
-  const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
+  fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
 })();
 const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
 const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
@@ -356,7 +360,7 @@ function slideshows(root) {
       const imgs = run.map(r => r.querySelector('img')), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
       const fig = document.createElement('figure'); fig.className = 'ss'; fig.setAttribute('role', 'group'); fig.setAttribute('aria-roledescription', 'carousel'); fig.setAttribute('aria-label', cap || _('Imagini'));
       fig.innerHTML = `<div class="ss-stage">${imgs.map((im, k) => `<button type="button" class="ss-slide" data-lb="${esc(im.currentSrc || im.src)}" data-fb="${esc(im.dataset.fb || '')}" data-cap="${esc(cap || im.alt || '')}" aria-label="${esc(_('Mărește imaginea: {0}', cap || String(k + 1)))}"${k ? ' hidden' : ''}><img src="${esc(im.src)}" data-fb="${esc(im.dataset.fb || '')}" alt="${esc(im.alt || cap)}" loading="${k ? 'lazy' : 'eager'}" decoding="async"></button>`).join('')}</div>
-        <div class="ss-bar"><button type="button" class="ss-prev" aria-label="${esc(_('Imaginea anterioară'))}">‹</button><button type="button" class="ss-play" aria-pressed="false" aria-label="${esc(_('Pornește prezentarea automată'))}">▶</button><button type="button" class="ss-next" aria-label="${esc(_('Imaginea următoare'))}">›</button><span class="ss-n"></span></div>`;
+        <div class="ss-bar"><button type="button" class="ss-prev" aria-label="${esc(_('Imaginea anterioară'))}">‹</button><button type="button" class="ss-play" aria-pressed="false" aria-label="${esc(_('Pornește prezentarea automată'))}">▶</button><button type="button" class="ss-next" aria-label="${esc(_('Imaginea următoare'))}">›</button><select class="fx" aria-label="${esc(_('Efecte speciale'))}"></select><span class="ss-n"></span></div>`; fxFill(fig);
       run[0].replaceWith(fig); run.slice(1).forEach(r => r.remove());
       let k = 0, timer = 0; const sl = $$('.ss-slide', fig), n = $('.ss-n', fig), play = $('.ss-play', fig);
       const show = d => { sl[k].hidden = true; k = (k + d + sl.length) % sl.length; sl[k].hidden = false; n.textContent = _('{0} din {1}', k + 1, sl.length); const nx = sl[(k + 1) % sl.length].querySelector('img'); if (nx) nx.loading = 'eager'; };
@@ -390,6 +394,7 @@ function qrPage() {
 }
 
 /* ---------- evenimente globale ---------- */
+document.addEventListener('change', e => { const s = e.target; if (!s.matches || !s.matches('select.fx')) return; document.documentElement.dataset.fx = s.value; LS('orb-fx', s.value || null); $$('select.fx').forEach(x => x.value = s.value); });
 document.addEventListener('click', async e => {
   const pi = e.target.closest && e.target.closest('img[data-lb]');
   if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }

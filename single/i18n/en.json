@@ -180,6 +180,15 @@
   "Foarte clar (Verdana, implicit)": "Very clear (Verdana, default)",
   "Micșorează": "Zoom out",
   "Mărește": "Zoom in",
-  "Dimensiune inițială": "Original size"
+  "Dimensiune inițială": "Original size",
+  "Efecte speciale": "Special effects",
+  "Fără efect": "No effect",
+  "Plimbare lentă (Ken Burns)": "Slow drift (Ken Burns)",
+  "Respirație": "Breathing",
+  "Curcubeu": "Rainbow",
+  "Strălucire": "Glow",
+  "Vis (neclar pulsatoriu)": "Dream (pulsing blur)",
+  "Căldură (aur și roșu)": "Warmth (gold and red)",
+  "Răcoare (albastru)": "Coolness (blue)"
  }
 }
