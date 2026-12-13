@@ -82,6 +82,17 @@ for (let offset = 0; ; offset += 100) {
 }
 console.log(`Găsite: ${posts.length} articole`);
 
+const pagesRaw = (await (await fetch(`${API}?type=page&number=100&status=publish&fields=ID,date,title,content,excerpt,URL,slug`)).json()).posts;
+await mkdir(join(ROOT, 'content/pages'), { recursive: true });
+for (const p of pagesRaw) {
+  const title = ent(p.title).trim() || `Pagina ${p.ID}`;
+  const slug = slugify(decodeURIComponent(p.slug)).slice(0, 60) || `pagina-${p.ID}`;
+  const body = html2md(p.content);
+  const summary = body.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/[#*>\[\]]|\([^)]*\)/g, '').replace(/\s+/g, ' ').trim().slice(0, 180);
+  await writeFile(join(ROOT, 'content/pages', slug + '.md'), `---\ntitle: ${title}\nsummary: ${summary}\nsource: ${p.URL}\n---\n${body}\n`);
+  console.log('pagină:', slug);
+}
+
 const used = new Set(); let n = 0;
 await mkdir(join(ROOT, 'content/posts'), { recursive: true });
 for (const p of posts) {

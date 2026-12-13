@@ -68,6 +68,8 @@ export function md(src) {
     }
     const buf = [];
     while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|```|>|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++]);
+    const yt = buf.length === 1 && buf[0].trim().match(/^\[[^\]]*\]\(https?:\/\/(?:www\.)?(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([\w-]{11})[^)]*\)$/);
+    if (yt) { out.push(`<div class="video" data-yt="${yt[1]}"><a href="https://www.youtube.com/watch?v=${yt[1]}" rel="noopener" target="_blank"><img src="https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg" alt="" loading="lazy"><span>▶ Redă videoclipul</span></a></div>`); continue; }
     out.push(`<p>${inline(buf.map(x => x.endsWith('  ') ? x.trimEnd() + '⏎' : x).join(' ')).replace(/⏎ ?/g, '<br>')}</p>`);
   }
   return out.join('\n');
@@ -130,6 +132,7 @@ ${body}
 </main>
 <footer class="foot">
   <p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
+  <p class="muted">${(cfg.footerNav || []).map(n => `<a href="${n.href}">${esc(n.label)}</a>`).join(' · ')}</p>
   <p class="muted">Acest site nu folosește cookie-uri, statistici sau urmărire. Licență Apache-2.0 pentru cod · <a href="/rss.xml">RSS</a> · <a href="${esc(cfg.support)}" rel="noopener">Susține site-ul</a> · <a href="mailto:${esc(cfg.email)}">Contact</a></p>
 </footer>
 <script src="/assets/app.js" defer></script>

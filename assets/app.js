@@ -11,6 +11,12 @@
     try { await navigator.clipboard.writeText(b.dataset.copy); const t = b.textContent; b.textContent = 'Copiat ✓'; setTimeout(() => b.textContent = t, 1800); } catch { }
   }));
 
+  // Videoclipuri YouTube: se încarcă doar la click (fără cookie-uri înainte de consimțământul tău)
+  document.querySelectorAll('.video[data-yt]').forEach(v => v.querySelector('a').addEventListener('click', e => {
+    e.preventDefault();
+    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" title="Videoclip" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  }));
+
   // Căutare locală în /articole/
   const q = document.getElementById('cauta');
   if (q) {

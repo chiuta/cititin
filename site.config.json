@@ -23,8 +23,34 @@
       "href": "/etichete/"
     },
     {
+      "label": "Laborator",
+      "href": "/laborator/"
+    },
+    {
+      "label": "Media",
+      "href": "/media/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "footerNav": [
+    {
       "label": "Despre",
       "href": "/despre/"
+    },
+    {
+      "label": "Artistic",
+      "href": "/artistic/"
+    },
+    {
+      "label": "Educație interdisciplinară",
+      "href": "/educatie-interdisciplinara/"
+    },
+    {
+      "label": "Citim în fiecare zi",
+      "href": "/citim-in-fiecare-zi/"
     }
   ]
 }
