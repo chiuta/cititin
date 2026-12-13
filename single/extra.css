@@ -211,3 +211,4 @@ img{-webkit-user-drag:none}
 .strip .pz,.strip a{display:block;width:100%;margin:0 0 .8rem;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--bg2);overflow:hidden;break-inside:avoid;cursor:zoom-in;min-width:0;min-height:0}
 .strip img{height:auto;width:100%;border:0;border-radius:0;display:block}
 @media(max-width:760px){.strip{columns:2 140px}.strip img{height:auto}}
+.strip .pz{min-height:110px}
