@@ -225,7 +225,7 @@ const views = {
     ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
     ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<button type="button" class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}">${img(p.c, '', p.t)}</button>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
     ${band('etichete', `<h2 class="sect">${_('Explorează după temă')}</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`)}
-    ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('ORB.ro', 'https://orb.ro/')}${qrCard(_('Blogul Citit În'), cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}`;
+    ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('ORB.ro', 'https://orb.ro')}${qrCard(_('Blogul Citit În'), cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}`;
   },
   articole() {
     return wrap(`<h1>${_('Articole')}</h1><form role="search" onsubmit="return false"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
@@ -270,8 +270,8 @@ const views = {
       <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="${esc(_('Imaginea originală pentru {0} (se deschide într-o filă nouă)', p.t))}">${_('Original ↗')}</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
   },
   qr() {
-    return wrap(`<h1>${_('Coduri QR')}</h1><div class="qr-row">${qrCard('ORB.ro', 'https://orb.ro/')}${qrCard(_('Blogul Citit În'), cfg.blog)}</div>
-      <h2 class="sect">${_('Generează alt cod')}</h2><p><label for="qu" class="sr">${_('Adresa')}</label><input id="qu" type="url" placeholder="https://…" value="https://orb.ro/"></p><div id="qout"></div>`);
+    return wrap(`<h1>${_('Coduri QR')}</h1><div class="qr-row">${qrCard('ORB.ro', 'https://orb.ro')}${qrCard(_('Blogul Citit În'), cfg.blog)}</div>
+      <h2 class="sect">${_('Generează alt cod')}</h2><p><label for="qu" class="sr">${_('Adresa')}</label><input id="qu" type="url" placeholder="https://…" value="https://orb.ro"></p><div id="qout"></div>`);
   },
   afis(s) {
     const p = bySlug.get(s); if (!p) return notFound();
