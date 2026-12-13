@@ -13,3 +13,19 @@ Articolele din arhiva veche, publicate pe cititin.wordpress.com, au fost preluat
 Un site static, fără cookie-uri și fără urmărire, găzduit pe GitHub Pages. Articolele noi se scriu într-un panou local de administrare și se publică printr-un singur buton.
 
 Contact: [alexio@trom.tf](mailto:alexio@trom.tf).
+
+## Despre orb.ro
+
+orb.ro este un brand unic pe piața evenimentelor culturale, bazat pe experiența celor peste 15 ani de cercetare și producție de spectacol imersiv ale laboratorului artistic interdisciplinar Citit În. Fie că e vorba de spectacole de teatru, lansări de carte sau cărți de vizită imersive pentru branduri comerciale, orb.ro caută în permanență experiența poeticului în teatru și poezia în acțiune. Marca evenimentelor noastre este concilierea percepțiilor senzoriale ale realului dincolo de măștile realității.
+
+## Omul Invizibil
+
+Omul Invizibil este un serial de teatru imersiv ce profilează oameni și locuri emblematice din cartierele bucureștene. Inspirat de romanele omonime ale lui H.G. Wells și Ralph Ellison, serialul abordează liber fațetele invizibilității, de la discriminare socială la diferite forme de auto-sabotare. Episodul 1 – „Cotrocirea” a fost o aplicație cu public a atelierului „Actorul Invizibil” (noiembrie 2024, Kultur 21, Cotroceni).
+
+## Stația Voyager I
+
+Strada Grigore Alexandrescu 14, București. Rezervări: teatruimersiv@gmail.com sau WhatsApp 0721 831 160.
+
+## Parteneri și colaborări
+
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.

@@ -13,3 +13,19 @@ Les articles de l’ancienne archive, publiés sur cititin.wordpress.com, ont é
 Un site statique, sans cookies et sans suivi, hébergé sur GitHub Pages. Les nouveaux articles s’écrivent dans un panneau d’administration local et se publient d’un seul bouton.
 
 Contact : [alexio@trom.tf](mailto:alexio@trom.tf).
+
+## À propos d’orb.ro
+
+orb.ro est une marque unique sur le marché des événements culturels, fondée sur plus de 15 ans de recherche et de production de spectacle immersif du laboratoire artistique interdisciplinaire Citit În. Qu’il s’agisse de spectacles de théâtre, de lancements de livres ou de cartes de visite immersives pour des marques commerciales, orb.ro cherche en permanence l’expérience du poétique au théâtre et la poésie en action. La marque de nos événements est la conciliation des perceptions sensorielles du réel au-delà des masques de la réalité.
+
+## L’Homme invisible
+
+L’Homme invisible est une série de théâtre immersif qui dresse le portrait de personnes et de lieux emblématiques des quartiers de Bucarest. Inspirée des romans du même nom de H.G. Wells et de Ralph Ellison, la série aborde librement les facettes de l’invisibilité, de la discrimination sociale à diverses formes d’autosabotage. L’épisode 1 – « Cotrocirea » était une restitution publique de l’atelier de théâtre immersif « L’Acteur invisible » (novembre 2024, Kultur 21, Cotroceni).
+
+## La station Voyager I
+
+14 rue Grigore Alexandrescu, Bucarest. Réservations : teatruimersiv@gmail.com ou WhatsApp 0721 831 160.
+
+## Partenaires et collaborations
+
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Musée du paysan roumain, Éditions Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
