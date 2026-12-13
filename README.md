@@ -39,12 +39,14 @@ Text în Markdown…
 
 Licență: Apache-2.0.
 
-## Varianta single-file (`orb-single.html`)
+## Site-ul principal: `index.html` (single-file)
 
-Tot conținutul (146 articole, pagini, 3 teme, coduri QR, afișe, căutare) într-un singur HTML. Imaginile rămân externe, la rezoluție maximă (originalele de pe cititin.wordpress.com), cu copii de rezervă din acest depozit.
+Tot conținutul (articole, pagini, 3 teme, coduri QR, afișe, căutare) este într-un singur fișier, `index.html`, cu câte un fundal fractal pentru fiecare secțiune (teatru imersiv). Imaginile articolelor rămân externe, la rezoluție maximă (originalele de pe cititin.wordpress.com), cu copii de rezervă din acest depozit.
 
 ```bash
-node scripts/build-single.mjs     # regenerează orb-single.html
+node scripts/build-single.mjs      # regenerează index.html din content/
 ```
 
-Codurile QR folosesc `vendor/qrcode.js` (qrcode-generator, MIT, Kazuhiko Arase).
+Fundalurile fractale: `single/fractals/` (randor în C `fractals.c`, `render.sh`, `export.py`). Codurile QR folosesc `vendor/qrcode.js` (qrcode-generator, MIT, Kazuhiko Arase).
+
+Varianta multi-pagină (`node build.mjs` → `dist/`) rămâne disponibilă ca alternativă.

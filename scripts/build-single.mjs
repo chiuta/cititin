@@ -1,13 +1,13 @@
-// Generează orb-single.html: tot conținutul (text, pagini, teme, QR) într-un singur fișier HTML.
+// Generează index.html: tot conținutul (text, pagini, teme, QR) într-un singur fișier HTML.
 // Imaginile rămân EXTERNE, la rezoluție maximă (originalele de pe WordPress), cu copii de rezervă în repo.
 // Folosire: node scripts/build-single.mjs [fișier-ieșire]
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseFront, md, slugify } from '../lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = process.argv[2] || join(ROOT, 'orb-single.html');
+const OUT = process.argv[2] || join(ROOT, 'index.html');
 const site = JSON.parse(await readFile(join(ROOT, 'site.config.json'), 'utf8'));
 const IM = JSON.parse(await readFile(join(ROOT, 'content/media-map.json'), 'utf8'));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -45,8 +45,13 @@ const data = {
   posts, pages, IM: im
 };
 const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
-const css = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8'));
+const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8'));
+const bgNames = ['home', 'articole', 'etichete', 'laborator', 'media', 'afise', 'qr', 'contact', 'articol'];
+let bgCss = '';
+for (const n of bgNames) bgCss += `.bgi-${n}{--bgi:url("data:image/webp;base64,${(await readFile(join(ROOT, 'single/fractals', n + '.webp'))).toString('base64')}")}\n`;
 const qr = (await readFile(join(ROOT, 'vendor/qrcode.js'), 'utf8')).replace(/<\/script/gi, '<\\/script');
+const css = css0 + '\n' + bgCss;
+await mkdir(dirname(OUT), { recursive: true });
 const html = (await readFile(join(ROOT, 'single/template.html'), 'utf8'))
   .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json);
 await writeFile(OUT, html);

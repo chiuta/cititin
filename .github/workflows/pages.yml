@@ -20,7 +20,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: latest
-      - run: node build.mjs
+      - run: |
+          node scripts/build-single.mjs dist/index.html
+          touch dist/.nojekyll
+          [ -f CNAME ] && cp CNAME dist/CNAME || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

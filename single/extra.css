@@ -3,7 +3,8 @@
 [data-theme=eclipsa]{--bg:#050505;--bg2:#13100a;--fg:#f4ecd8;--mut:#b3a88c;--acc:#ffc857;--acc2:#ff8c42;--line:#33290f;--on:#1a1000;--star:#ffe9b0;--cvl:68;--hue:28;--glow:#2b1c00;--head:rgba(5,5,5,.85)}
 [data-theme=hartie]{--bg:#f6f1e7;--bg2:#fffaf0;--fg:#1d1a16;--mut:#6b6256;--acc:#8c2f6b;--acc2:#c4562b;--line:#ddd2bd;--on:#fff;--star:#8c2f6b;--cvl:38;--hue:300;--hero-a:#1d1a16;--glow:#efe3cc;--head:rgba(246,241,231,.88)}
 html{background:var(--bg)}
-body{background:radial-gradient(1200px 600px at 80% -10%,var(--glow) 0,transparent 60%),var(--bg);color:var(--fg)}
+html{background:radial-gradient(1200px 600px at 80% -10%,var(--glow) 0,transparent 60%),var(--bg)}
+body{background:transparent;color:var(--fg)}
 .top{background:var(--head)}
 a:hover{color:var(--fg)}
 .hero h1{background:linear-gradient(120deg,var(--hero-a),var(--acc) 45%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -50,3 +51,18 @@ button.theme:hover{border-color:var(--acc)}
   .poster-img{max-height:150mm}.poster-qr svg{width:60mm;height:60mm}
   @page{size:A4;margin:14mm}
 }
+
+/* ===== Fundaluri fractale pe secțiuni (teatru imersiv) ===== */
+#bg{position:fixed;inset:0;z-index:-1;background:var(--bgi) center/cover no-repeat;opacity:0;transition:opacity .7s ease;pointer-events:none}
+#bg.on{opacity:.62}
+#bg::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--bg) 0,transparent 22%,transparent 62%,var(--bg) 100%)}
+.band{position:relative;isolation:isolate;border-top:1px solid var(--line)}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--bgi) center/cover no-repeat;opacity:.5;
+ -webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent)}
+.band .wrap{padding-top:3.2rem;padding-bottom:3.2rem}
+.band .card,.band .qr-card{background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(6px)}
+.band .sect{text-shadow:0 1px 12px var(--bg)}
+[data-theme=hartie] #bg.on{opacity:.3;filter:invert(1) hue-rotate(180deg)}
+[data-theme=hartie] .band::before{opacity:.22;filter:invert(1) hue-rotate(180deg)}
+.hero{border-bottom:0}
+@media print{#bg,.band::before{display:none}}

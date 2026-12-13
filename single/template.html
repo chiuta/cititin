@@ -12,6 +12,7 @@
 </style>
 </head>
 <body>
+<div id="bg" aria-hidden="true"></div>
 <a class="skip" href="#app">Sari la conținut</a>
 <header class="top">
   <a class="brand" href="#/"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="29" ry="10" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(-24 32 32)" opacity=".8"/><circle cx="32" cy="32" r="13" fill="var(--acc)"/></svg><span>ORB</span></a>
@@ -101,6 +102,7 @@ function share(title, url) {
   <a href="mailto:?subject=${t}&body=${u}">E-mail</a>
   <button type="button" data-copy="${esc(url)}">Copiază linkul</button></div>`;
 }
+const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
 const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</section>`;
 
 /* ---------- vizualizări ---------- */
@@ -114,11 +116,11 @@ const views = {
       <p class="eyebrow">Citit În · Blog</p><h1>ORB<em>.ro</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/articole">Citește articolele</a> <a class="btn ghost" href="#/pagina/laborator">Despre laborator</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> articole</li><li><strong>${tags.size}</strong> etichete</li><li><strong>0</strong> cookie-uri</li></ul></div></section>
-    <section class="wrap"><h2 class="sect">Ultimele articole</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">Toate articolele →</a></p></section>
-    ${ev.length ? `<section class="wrap"><h2 class="sect">Evenimente</h2><div class="grid">${ev.map(card).join('')}</div></section>` : ''}
-    <section class="wrap"><h2 class="sect">Afișe și imagini</h2><div class="strip">${posters.map(p => `<a href="#/articol/${p.s}" title="${esc(p.t)}">${img(p.c)}</a>`).join('')}</div><p class="more"><a href="#/afise">Toate afișele →</a></p></section>
-    <section class="wrap"><h2 class="sect">Explorează după temă</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul></section>
-    <section class="wrap"><h2 class="sect">Cod QR</h2><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard('Blogul Citit În', cfg.blog)}</div><p class="more"><a href="#/qr">Generează alt cod QR →</a></p></section>`;
+    ${band('articole', `<h2 class="sect">Ultimele articole</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">Toate articolele →</a></p>`)}
+    ${ev.length ? band('media', `<h2 class="sect">Evenimente</h2><div class="grid">${ev.map(card).join('')}</div>`) : ''}
+    ${band('afise', `<h2 class="sect">Afișe și imagini</h2><div class="strip">${posters.map(p => `<a href="#/articol/${p.s}" title="${esc(p.t)}">${img(p.c)}</a>`).join('')}</div><p class="more"><a href="#/afise">Toate afișele →</a></p>`)}
+    ${band('etichete', `<h2 class="sect">Explorează după temă</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`)}
+    ${band('qr', `<h2 class="sect">Cod QR</h2><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard('Blogul Citit În', cfg.blog)}</div><p class="more"><a href="#/qr">Generează alt cod QR →</a></p>`)}`;
   },
   articole() {
     return wrap(`<h1>Articole</h1><p><label for="cauta" class="sr">Caută</label><input id="cauta" type="search" placeholder="Caută în articole…" autocomplete="off"></p>
@@ -181,6 +183,13 @@ function chrome(cur) {
 $('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
   <p class="muted">Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău. · <a href="${esc(cfg.support)}" rel="noopener">Susține site-ul</a> · <a href="mailto:${esc(cfg.email)}">Contact</a></p>`;
+const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
+const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
+function setBg(name, b) {
+  const k = name === 'pagina' ? (BGP[decodeURIComponent(b)] || 'laborator') : (BG[name] || 'home'), el = $('#bg');
+  if (el.dataset.k === k) return; el.dataset.k = k; el.classList.remove('on');
+  setTimeout(() => { el.className = 'bgi-' + k; requestAnimationFrame(() => el.classList.add('on')); }, el.dataset.init ? 180 : 0); el.dataset.init = 1;
+}
 let stop = null, cvs = null, paletteChanged = () => { };
 function route() {
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
@@ -188,6 +197,7 @@ function route() {
   if (stop) { stop(); stop = null; cvs = null; }
   document.title = 'ORB — Citit În';
   const v = views[name]; app.innerHTML = v ? v(decodeURIComponent(b)) : notFound();
+  setBg(name, b);
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina') ? '/' + b : ''));
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
   scrollTo(0, 0); app.focus({ preventScroll: true });
