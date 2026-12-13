@@ -13,3 +13,6 @@ Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
 ![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
 
 ![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+
+
+![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)

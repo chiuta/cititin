@@ -13,3 +13,8 @@ event details [https://www.facebook.com/events/152942358207186/](https://www.fac
 ![Atelier de teatru senzorial-labirint şi poezie senzorială la Cluj-Napoca](/media/fb/227.jpg)
 
 ![Atelier de teatru senzorial-labirint şi poezie senzorială la Cluj-Napoca](/media/fb/290.jpg)
+
+
+![Atelier de teatru senzorial-labirint şi poezie senzorială la Cluj-Napoca](/media/fb/221.jpg)
+
+![Atelier de teatru senzorial-labirint şi poezie senzorială la Cluj-Napoca](/media/fb/218.jpg)

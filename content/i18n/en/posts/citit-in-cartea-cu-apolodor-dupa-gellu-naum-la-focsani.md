@@ -13,3 +13,6 @@ Is still Apolodor.
 ![Citit În Cartea cu Apolodor. după Gellu Naum la Focşani](/media/fb/012.jpg)
 
 ![Citit În Cartea cu Apolodor. după Gellu Naum la Focşani](/media/fb/190.jpg)
+
+
+![Citit În Cartea cu Apolodor. după Gellu Naum la Focşani](/media/fb/011.jpg)

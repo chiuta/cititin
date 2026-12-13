@@ -11,3 +11,6 @@ Atelier avec Adrian Bănuță, Science et technique.
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
 
 ![Detectivii Spațiului](/media/fb/022.jpg)
+
+
+![Detectivii Spațiului](/media/fb/023.jpg)

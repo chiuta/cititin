@@ -17,3 +17,6 @@ Merci à [http://cutarica.com/](http://cutarica.com/) et à Vlad Mihai pour le f
 ![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/061.jpg)
 
 ![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/271.jpg)
+
+
+![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/270.jpg)

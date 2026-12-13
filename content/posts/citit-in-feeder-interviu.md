@@ -12,3 +12,6 @@ draft: false
 restul interviului [aici](http://www.feeder.ro/2016/10/06/citit/)
 
 ![citit în feeder interviu](/media/fb/178.jpg)
+
+
+![citit în feeder interviu](/media/fb/177.jpg)

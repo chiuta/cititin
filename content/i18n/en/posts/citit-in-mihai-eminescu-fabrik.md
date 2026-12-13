@@ -13,3 +13,6 @@ summary: “The most romantic place for a date with M. Eminescu”, with all our
 ![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
 
 ![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+
+
+![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)

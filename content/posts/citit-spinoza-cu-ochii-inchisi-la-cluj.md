@@ -16,3 +16,6 @@ Pupat Piaţa Muzeului.
 ![Citit Spinoza cu ochii închişi la Cluj.](/media/fb/110.jpg)
 
 ![Citit Spinoza cu ochii închişi la Cluj.](/media/fb/195.jpg)
+
+
+![Citit Spinoza cu ochii închişi la Cluj.](/media/fb/197.jpg)

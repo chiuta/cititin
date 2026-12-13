@@ -14,3 +14,6 @@ Cu Alexandru Pribeagu și Adrian Ciglenean – intrăm direct în parchet.
 **Unde:** Show-room Louis Blanc nr. 10, în spatele Guvernului
 
 ![Sonet pentru parchet](/media/fb/069.jpg)
+
+
+![Sonet pentru parchet](/media/fb/068.jpg)

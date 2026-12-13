@@ -13,3 +13,12 @@ summary: About Citit În, Citit În Cluj and sensory-labyrinth theatre on Transi
 ![Despre Citit În, Citit În Cluj și teatru senzorial-labirint la televiziunea Transilvania Live din Cluj](/media/fb/280.jpg)
 
 ![Despre Citit În, Citit În Cluj și teatru senzorial-labirint la televiziunea Transilvania Live din Cluj](/media/fb/315.jpg)
+
+
+![Despre Citit În, Citit În Cluj și teatru senzorial-labirint la televiziunea Transilvania Live din Cluj](/media/fb/261.jpg)
+
+![Despre Citit În, Citit În Cluj și teatru senzorial-labirint la televiziunea Transilvania Live din Cluj](/media/fb/268.jpg)
+
+![Despre Citit În, Citit În Cluj și teatru senzorial-labirint la televiziunea Transilvania Live din Cluj](/media/fb/273.jpg)
+
+![Despre Citit În, Citit În Cluj și teatru senzorial-labirint la televiziunea Transilvania Live din Cluj](/media/fb/277.jpg)

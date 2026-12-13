@@ -14,3 +14,6 @@ Spectacol poetic la Curtea Space Gallery, în ajunul Rusaliilor.
 **Unde:** Curtea Space Gallery, București
 
 ![un ison poetic (pentru Rusalii)](/media/fb/042.jpg)
+
+
+![un ison poetic (pentru Rusalii)](/media/fb/041.jpg)

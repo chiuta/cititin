@@ -7,3 +7,6 @@ summary: A precipitation so poetic – just think of snowflakes – but which on
 *A precipitation so poetic – just think of snowflakes – but which on our lips remains rainwater. We bow. Then we roll. Sunday, 19.02, 11:30 am. Texts by L.M. Ursu, Robert Lee Frost, Coșbuc, Esenin, and others. event link, details and reservations: cititin23@gmail.com / 0721.831160 (whatsapp)*
 
 ![te pupăm, zăpadă](/media/fb/139.jpg)
+
+
+![te pupăm, zăpadă](/media/fb/141.jpg)

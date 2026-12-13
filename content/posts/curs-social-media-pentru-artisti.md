@@ -14,3 +14,6 @@ Curs de nivel începător pentru cei care lucrează în teatru sau în domeniul 
 **Unde:** Strada Plantelor 4, București
 
 ![Curs Social Media pentru Artiști](/media/fb/067.jpg)
+
+
+![Curs Social Media pentru Artiști](/media/fb/072.jpg)

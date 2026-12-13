@@ -18,3 +18,8 @@ mai multe fracții poetice aici:
 Forța Eminescu!
 
 ![Citit În acest timp și spațiu (2)](/media/fb/232.jpg)
+
+
+![Citit În acest timp și spațiu (2)](/media/fb/230.jpg)
+
+![Citit În acest timp și spațiu (2)](/media/fb/231.jpg)

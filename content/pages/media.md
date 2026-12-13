@@ -26,3 +26,6 @@ Bună, sunt Omul Invizibil, ăsta e playlistul meu de la birou. Give it a try.
 ### Invitație: Episodul 1
 
 Invitația la Episodul 1 se află în articolul [intrarea în orb](/articol/intrarea-in-orb/).
+
+
+[Galerie Facebook](/pagina/galerie-facebook)

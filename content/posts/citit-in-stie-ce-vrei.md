@@ -20,3 +20,6 @@ detalii eveniment aici:
 ![Citit În știe ce vrei](/media/fb/194.jpg)
 
 ![Citit În știe ce vrei](/media/fb/219.jpg)
+
+
+![Citit În știe ce vrei](/media/fb/217.jpg)

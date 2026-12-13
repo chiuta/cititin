@@ -15,3 +15,16 @@ Pour accueillir le dimanche de l’Aveugle, nous nous préparons le samedi soir 
 ![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
 
 ![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)
+
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/044.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/045.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/046.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/047.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/048.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/050.jpg)

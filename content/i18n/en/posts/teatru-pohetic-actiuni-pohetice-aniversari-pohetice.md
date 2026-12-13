@@ -19,3 +19,6 @@ We celebrated Mr Gellu at unteatru as best we knew how: with Lia the cat, a slig
 ![](/media/2023/08/dsc_0754_original.jpg)
 
 ![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/088.jpg)
+
+
+![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/087.jpg)

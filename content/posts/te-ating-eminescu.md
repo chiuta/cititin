@@ -12,3 +12,6 @@ Eminescu e un paradox pentru că substanța sa poetică este adeseori orbită de
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
 ![te ating eminescu](/media/fb/161.jpg)
+
+
+![te ating eminescu](/media/fb/160.jpg)

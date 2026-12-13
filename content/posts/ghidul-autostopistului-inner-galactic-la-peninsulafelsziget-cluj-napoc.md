@@ -14,3 +14,6 @@ Despre răspunsuri la întrebările ultime ale universului interior, despre drum
 Detalii eveniment: [https://www.facebook.com/events/212963128856468/](https://www.facebook.com/events/212963128856468/)
 
 ![Ghidul Autostopistului Inner-Galactic. La Peninsula/Félsziget Cluj-Napoca.](/media/fb/264.jpg)
+
+
+![Ghidul Autostopistului Inner-Galactic. La Peninsula/Félsziget Cluj-Napoca.](/media/fb/263.jpg)

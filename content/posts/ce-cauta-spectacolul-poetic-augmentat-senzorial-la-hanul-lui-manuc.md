@@ -41,3 +41,10 @@ Ne-am făcut cruce la Nichita și am intrat. Nu în han propriu-zis și nici pe 
 ![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/146.jpg)
 
 ![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/163.jpg)
+
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/102.jpg)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/124.jpg)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/144.jpg)

@@ -9,3 +9,6 @@ About answers to the ultimate questions of the inner universe, about the road of
 Event details: [https://www.facebook.com/events/212963128856468/](https://www.facebook.com/events/212963128856468/)
 
 ![Ghidul Autostopistului Inner-Galactic. La Peninsula/Félsziget Cluj-Napoca.](/media/fb/264.jpg)
+
+
+![Ghidul Autostopistului Inner-Galactic. La Peninsula/Félsziget Cluj-Napoca.](/media/fb/263.jpg)

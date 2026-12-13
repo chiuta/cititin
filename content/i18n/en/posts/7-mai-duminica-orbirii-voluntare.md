@@ -13,3 +13,8 @@ with eyes closed, of course, you see much better.
 ![7 mai, duminica orbirii voluntare](/media/fb/108.jpg)
 
 ![7 mai, duminica orbirii voluntare](/media/fb/111.jpg)
+
+
+![7 mai, duminica orbirii voluntare](/media/fb/112.jpg)
+
+![7 mai, duminica orbirii voluntare](/media/fb/114.jpg)

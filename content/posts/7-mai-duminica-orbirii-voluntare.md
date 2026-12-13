@@ -18,3 +18,8 @@ cu ochii închiși, firește, se vede mult mai bine.
 ![7 mai, duminica orbirii voluntare](/media/fb/108.jpg)
 
 ![7 mai, duminica orbirii voluntare](/media/fb/111.jpg)
+
+
+![7 mai, duminica orbirii voluntare](/media/fb/112.jpg)
+
+![7 mai, duminica orbirii voluntare](/media/fb/114.jpg)

@@ -36,3 +36,10 @@ We crossed ourselves before Nichita and went in. Not into the inn proper, nor on
 ![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/146.jpg)
 
 ![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/163.jpg)
+
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/102.jpg)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/124.jpg)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/144.jpg)

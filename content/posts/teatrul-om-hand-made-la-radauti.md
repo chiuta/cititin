@@ -20,3 +20,12 @@ despre mâna omului şi pasiunea lui pentru hand-made sâmbătă la Rădăuţi, 
 ![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/240.jpg)
 
 ![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/278.jpg)
+
+
+![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/199.jpg)
+
+![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/239.jpg)
+
+![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/241.jpg)
+
+![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/276.jpg)

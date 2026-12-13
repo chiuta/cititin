@@ -19,3 +19,6 @@ event details
 ![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/024.jpg)
 
 ![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/281.jpg)
+
+
+![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/004.jpg)

@@ -13,3 +13,8 @@ An immersive syncretic concert at MINA – Museum of New Immersive Art, Buchares
 ![Ultima piesă – concert sincretic imersiv](/media/fb/006.jpg)
 
 ![Ultima piesă – concert sincretic imersiv](/media/fb/055.jpg)
+
+
+![Ultima piesă – concert sincretic imersiv](/media/fb/007.jpg)
+
+![Ultima piesă – concert sincretic imersiv](/media/fb/017.jpg)

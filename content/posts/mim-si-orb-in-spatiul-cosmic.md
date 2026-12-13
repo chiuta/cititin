@@ -16,3 +16,6 @@ Spectacol de probă spațială pentru copii mari și mici.
 Rezervări și detalii (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
 ![Mim și ORB în spațiul co(s)mic](/media/fb/063.jpg)
+
+
+![Mim și ORB în spațiul co(s)mic](/media/fb/065.jpg)

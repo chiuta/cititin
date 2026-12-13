@@ -25,3 +25,6 @@ Salut, je suis l’Homme invisible, voici ma playlist de bureau. Give it a try.
 ### Invitation : Épisode 1
 
 L’invitation à l’Épisode 1 se trouve dans l’article [l’entrée dans l’orbe](/articol/intrarea-in-orb/).
+
+
+[Galerie Facebook](/pagina/galerie-facebook)

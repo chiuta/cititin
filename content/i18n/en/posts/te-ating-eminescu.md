@@ -7,3 +7,6 @@ Eminescu is a paradox because his poetic substance is often blinded by the contr
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
 ![te ating eminescu](/media/fb/161.jpg)
+
+
+![te ating eminescu](/media/fb/160.jpg)

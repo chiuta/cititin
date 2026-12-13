@@ -13,3 +13,8 @@ détails de l’événement :
 ![Citit În Morrison la Fringe Festival, Iași](/media/fb/267.jpg)
 
 ![Citit În Morrison la Fringe Festival, Iași](/media/fb/272.jpg)
+
+
+![Citit În Morrison la Fringe Festival, Iași](/media/fb/274.jpg)
+
+![Citit În Morrison la Fringe Festival, Iași](/media/fb/275.jpg)

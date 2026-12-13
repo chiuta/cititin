@@ -9,3 +9,6 @@ Spectacle poétique à Curtea Space Gallery, à la veille de la Pentecôte.
 **Où:** Curtea Space Gallery, Bucarest
 
 ![un ison poetic (pentru Rusalii)](/media/fb/042.jpg)
+
+
+![un ison poetic (pentru Rusalii)](/media/fb/041.jpg)

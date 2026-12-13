@@ -14,3 +14,6 @@ draft: false
 ![micro-festival. muzică văzută / teatru nevăzut](/media/fb/180.jpg)
 
 ![micro-festival. muzică văzută / teatru nevăzut](/media/fb/181.jpg)
+
+
+![micro-festival. muzică văzută / teatru nevăzut](/media/fb/179.png)

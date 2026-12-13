@@ -18,3 +18,8 @@ Pentru rezervări, ne puteți contacta la adresa cititin@gmail.com sau la număr
 ![Pictează marea cu apă de mare](/media/fb/331.jpg)
 
 ![Pictează marea cu apă de mare](/media/fb/332.jpg)
+
+
+![Pictează marea cu apă de mare](/media/fb/120.jpg)
+
+![Pictează marea cu apă de mare](/media/fb/122.jpg)

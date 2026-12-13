@@ -28,3 +28,30 @@ link eveniment [aici](https://www.facebook.com/events/1626619507848985).
 ![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/323.jpg)
 
 ![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/330.jpg)
+
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/150.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/149.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/152.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/154.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/155.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/319.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/320.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/321.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/322.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/326.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/327.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/328.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/329.jpg)

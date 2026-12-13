@@ -52,3 +52,27 @@ if apply:
             open(p,'w',encoding='utf8').write(t)
         done+=1;nimg+=len(v)
     print('aplicat',done,'posturi',nimg,'imagini')
+if '--rest' in sys.argv:
+    have=set(re.findall(r'/media/fb/(\d+\.\w+)',' '.join(open(f,encoding='utf8').read() for f in glob.glob('content/posts/*.md'))))
+    pos={keymap[k]:i for i,k in imgs if k in keymap}
+    # asignate (din map) pe linie
+    assigned={}
+    for f,v in res.items():
+        for x in set(v):
+            if x in have: assigned[x]=f
+    rest=[x for x in pos if x not in have]
+    left=[];add=collections.defaultdict(list)
+    for x in rest:
+        near=[(abs(pos[y]-pos[x]),y) for y in assigned if y in pos]
+        d,y=min(near) if near else (999,None)
+        if d<=6: add[assigned[y]].append(x)
+        else: left.append(x)
+    for f,v in add.items():
+        title=posts[f][0].strip('"“”');slug=os.path.basename(f)[:-3]
+        gal='\n\n'+'\n\n'.join(f'![{title}](/media/fb/{x})' for x in v)+'\n'
+        for p in [f]+[f'content/i18n/{l}/posts/{slug}.md' for l in('en','fr')]:
+            if os.path.exists(p):
+                open(p,'a',encoding='utf8').write(gal)
+    alt={r[0].split('/')[1]:r[2] for r in tsv if len(r)>2}
+    json.dump(sorted(left),open('/tmp/left.json','w'))
+    print('adaugate la articole',sum(len(v) for v in add.values()),'; rămase pentru galerie',len(left))

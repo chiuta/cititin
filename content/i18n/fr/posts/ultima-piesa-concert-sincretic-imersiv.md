@@ -13,3 +13,8 @@ Concert syncrétique immersif au MINA – Musée de l’art immersif nouveau, Bu
 ![Ultima piesă – concert sincretic imersiv](/media/fb/006.jpg)
 
 ![Ultima piesă – concert sincretic imersiv](/media/fb/055.jpg)
+
+
+![Ultima piesă – concert sincretic imersiv](/media/fb/007.jpg)
+
+![Ultima piesă – concert sincretic imersiv](/media/fb/017.jpg)
