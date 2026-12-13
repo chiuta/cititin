@@ -28,7 +28,7 @@ Text în Markdown…
 
 ## Publicare
 
-1. Creează depozitul GitHub (`chiuta/orb.ro`), împinge codul pe `main`.
+1. Creează depozitul GitHub (`chiuta/cititin`), împinge codul pe `main`.
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Pentru domeniu: pune domeniul într-un fișier `CNAME` la rădăcină și setează DNS-ul.
 4. Reconstruirea zilnică (workflow) publică automat articolele programate.
