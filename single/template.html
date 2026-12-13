@@ -44,6 +44,7 @@ const T = D.T || {};
 const _ = (s, ...a) => (T[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[+i] ?? '');
 const FB = cfg.fallbackBase; const alt0 = l => IM[l] || FB + l; // copii la 1400px, în repo, dacă originalul nu se încarcă
 const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -212,7 +213,7 @@ const views = {
     const evAll = tags.get(cfg.eventTag || 'eveniment')?.p || [], evSet = new Set(evAll.map(p => p.s));
     const latest = posts.filter(p => !evSet.has(p.s)).slice(0, cfg.postsOnHome); // evenimentele nu se repetă la articole
     const ev = evAll.slice(0, 3);
-    const posters = posts.filter(p => p.c).slice(0, 12);
+    const posters = posts.filter(p => p.c && !p.c.startsWith('/media/cards/')).slice(0, 16);
     const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 18);
     return `<section class="hero"><canvas id="orb" aria-hidden="true"></canvas><div class="hero-text">
       <img class="hero-logo" src="data:image/webp;base64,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" width="88" height="106" alt="ORB">
@@ -221,7 +222,7 @@ const views = {
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul></div></section>
     ${ev.length ? band('media', `<h2 class="sect">${_('Evenimente')}</h2><div class="grid">${ev.map(card).join('')}</div><p class="more"><a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('Toate evenimentele →')}</a></p>`) : ''}
     ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
-    ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<a href="#/articol/${p.s}" title="${esc(p.t)}">${img(p.c)}</a>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
+    ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<button type="button" class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}">${img(p.c, '', p.t)}</button>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
     ${band('etichete', `<h2 class="sect">${_('Explorează după temă')}</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`)}
     ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard(_('Blogul Citit În'), cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}`;
   },
@@ -244,7 +245,7 @@ const views = {
     return `<article class="wrap post"${p.rl ? ' lang="ro"' : ''}><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · <time>${fmt(p.d)}</time> · ${_('{0} min de citit', p.m)}</p>
       <h1>${esc(p.t)}</h1>
       ${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<p><a class="btn" href="#/pagina/rezervari">${_('Rezervă un loc')}</a></p>` : ''}
-      ${p.c && !p.h.includes(p.c) ? img(p.c, 'post-cover') : ''}
+      ${p.c && !p.h.includes(p.c) ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
       ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
       <div class="prose">${fix(p.h)}</div>${chips(p.g)}
       ${share(p.t, postUrl(p))}
@@ -257,7 +258,7 @@ const views = {
     return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div>${s === 'rezervari' ? `<section class="mapbox" aria-label="${esc(_('Harta stației Voyager I'))}"><h2>${_('Harta stației Voyager I')}</h2><div class="map" id="map"><button type="button" class="btn" data-map="1">${_('Încarcă harta')}</button><p class="muted">${_('Harta se încarcă de pe openstreetmap.org doar la click; până atunci nu se trimite nimic.')}</p></div><p><a href="https://maps.app.goo.gl/LP9DrL561wJSvMaz6" rel="noopener" target="_blank">${_('Deschide în Google Maps')}</a> · <a href="https://www.openstreetmap.org/?mlat=44.450867&mlon=26.0899579#map=17/44.450867/26.0899579" rel="noopener" target="_blank">${_('Deschide în OpenStreetMap')}</a></p></section>` : ''}</article>`;
   },
   afise() {
-    const items = posts.filter(p => p.c);
+    const items = posts.filter(p => p.c && !p.c.startsWith('/media/cards/'));
     return wrap(`<h1>${_('Afișe și imagini')}</h1><p class="muted">${_('{0} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.', items.length)}</p>
       <div class="posters">${items.map(p => `<figure><button class="pz" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
       <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="${esc(_('Imaginea originală pentru {0} (se deschide într-o filă nouă)', p.t))}">${_('Original ↗')}</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
@@ -284,7 +285,7 @@ function chrome(cur) {
     (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
 }
-$('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
+$('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
   <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a> · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
 (() => {
@@ -323,9 +324,35 @@ function route() {
   scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
   if (name === 'home') hero();
   if (name === 'articole') list();
+  if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
+}
+function slideshows(root) {
+  if (!root) return;
+  const kids = [...root.children], isImg = el => el.tagName === 'P' && el.querySelector('img') && !el.textContent.trim();
+  for (let i = 0; i < kids.length;) {
+    if (!isImg(kids[i])) { i++; continue; }
+    let j = i; while (j < kids.length && isImg(kids[j])) j++;
+    const run = kids.slice(i, j), prev = kids[i - 1], cap = prev && prev.tagName === 'P' && !prev.querySelector('img') ? prev.textContent.trim() : '';
+    if (run.length > 1) {
+      const imgs = run.map(r => r.querySelector('img')), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const fig = document.createElement('figure'); fig.className = 'ss'; fig.setAttribute('role', 'group'); fig.setAttribute('aria-roledescription', 'carousel'); fig.setAttribute('aria-label', cap || _('Imagini'));
+      fig.innerHTML = `<div class="ss-stage">${imgs.map((im, k) => `<button type="button" class="ss-slide" data-lb="${esc(im.currentSrc || im.src)}" data-fb="${esc(im.dataset.fb || '')}" data-cap="${esc(cap || im.alt || '')}" aria-label="${esc(_('Mărește imaginea: {0}', cap || String(k + 1)))}"${k ? ' hidden' : ''}><img src="${esc(im.src)}" data-fb="${esc(im.dataset.fb || '')}" alt="${esc(im.alt || cap)}" loading="${k ? 'lazy' : 'eager'}" decoding="async"></button>`).join('')}</div>
+        <div class="ss-bar"><button type="button" class="ss-prev" aria-label="${esc(_('Imaginea anterioară'))}">‹</button><button type="button" class="ss-play" aria-pressed="false" aria-label="${esc(_('Pornește prezentarea automată'))}">▶</button><button type="button" class="ss-next" aria-label="${esc(_('Imaginea următoare'))}">›</button><span class="ss-n"></span></div>`;
+      run[0].replaceWith(fig); run.slice(1).forEach(r => r.remove());
+      let k = 0, timer = 0; const sl = $$('.ss-slide', fig), n = $('.ss-n', fig), play = $('.ss-play', fig);
+      const show = d => { sl[k].hidden = true; k = (k + d + sl.length) % sl.length; sl[k].hidden = false; n.textContent = _('{0} din {1}', k + 1, sl.length); const nx = sl[(k + 1) % sl.length].querySelector('img'); if (nx) nx.loading = 'eager'; };
+      const go = on => { clearInterval(timer); timer = 0; play.setAttribute('aria-pressed', on); play.textContent = on ? '❚❚' : '▶'; play.setAttribute('aria-label', on ? _('Oprește prezentarea automată') : _('Pornește prezentarea automată')); if (on) timer = setInterval(() => { if (!document.body.contains(fig)) { clearInterval(timer); return; } show(1); }, 4500); };
+      $('.ss-prev', fig).onclick = () => show(-1); $('.ss-next', fig).onclick = () => show(1); play.onclick = () => go(!timer);
+      fig.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(1); if (e.key === 'ArrowLeft') show(-1); });
+      let x0 = null; fig.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true }); fig.addEventListener('touchend', e => { if (x0 == null) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 50) show(d < 0 ? 1 : -1); }, { passive: true });
+      n.textContent = _('{0} din {1}', 1, sl.length); if (!reduce) go(true);
+      fig.addEventListener('mouseenter', () => { if (timer) { go(false); fig.dataset.resume = 1; } }); fig.addEventListener('mouseleave', () => { if (fig.dataset.resume) { delete fig.dataset.resume; go(true); } });
+    }
+    i = j;
+  }
 }
 let infObs = null;
 function infinite(out, more, items, step = 12) {
