@@ -1,0 +1,52 @@
+/* ===== Teme (ca la curs.asfan.online: variante de design alese de vizitator) ===== */
+:root{--on:#08081a;--star:#ffffff;--cvl:75;--hue:190;--hero-a:#fff;--glow:#1a1048;--head:rgba(6,6,15,.82)}
+[data-theme=eclipsa]{--bg:#050505;--bg2:#13100a;--fg:#f4ecd8;--mut:#b3a88c;--acc:#ffc857;--acc2:#ff8c42;--line:#33290f;--on:#1a1000;--star:#ffe9b0;--cvl:68;--hue:28;--glow:#2b1c00;--head:rgba(5,5,5,.85)}
+[data-theme=hartie]{--bg:#f6f1e7;--bg2:#fffaf0;--fg:#1d1a16;--mut:#6b6256;--acc:#8c2f6b;--acc2:#c4562b;--line:#ddd2bd;--on:#fff;--star:#8c2f6b;--cvl:38;--hue:300;--hero-a:#1d1a16;--glow:#efe3cc;--head:rgba(246,241,231,.88)}
+html{background:var(--bg)}
+body{background:radial-gradient(1200px 600px at 80% -10%,var(--glow) 0,transparent 60%),var(--bg);color:var(--fg)}
+.top{background:var(--head)}
+a:hover{color:var(--fg)}
+.hero h1{background:linear-gradient(120deg,var(--hero-a),var(--acc) 45%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{color:var(--on)}.btn.ghost{color:var(--fg)}
+.card{background:linear-gradient(160deg,var(--bg2),var(--bg))}
+nav#menu a:hover,nav#menu a[aria-current]{color:var(--fg)}
+.prose h2,.facts strong{color:var(--fg)}
+.prose pre{background:var(--bg2)}
+.skip:focus{color:#000}
+button.theme{background:none;border:1px solid var(--line);color:var(--fg);border-radius:999px;padding:.25rem .8rem;font:inherit;font-size:.78rem;cursor:pointer}
+button.theme:hover{border-color:var(--acc)}
+.top nav#menu{flex-wrap:wrap;justify-content:flex-end}
+/* ===== Elemente noi ===== */
+.wide{max-width:1300px}
+.strip{display:flex;gap:.6rem;overflow-x:auto;padding:.4rem 0 1rem;scroll-snap-type:x proximity}
+.strip a{flex:0 0 auto;scroll-snap-align:start}.strip img{height:190px;width:auto;border-radius:10px;border:1px solid var(--line);display:block}
+.qr-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,320px));gap:1.4rem;margin-top:1.4rem}
+.qr-row.one{grid-template-columns:minmax(240px,320px) 1fr;align-items:start}
+.qr-card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:1.2rem;text-align:center}
+.qr-card h3{margin:.1em 0 .6em;font-size:1.05rem}
+.qr-img{background:#fff;border-radius:12px;padding:.4rem;display:inline-block;width:min(100%,260px)}
+.qr-img svg{width:100%;height:auto;display:block}
+.qr-card .url{word-break:break-all;font-size:.8rem}
+.acts{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}
+.acts button,.qr-side .btn{padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;background:none;color:var(--fg);font:inherit;font-size:.85rem;cursor:pointer}
+.acts button:hover{border-color:var(--acc)}
+.posters{columns:4 220px;column-gap:1rem;margin-top:1.4rem}
+.posters figure{margin:0 0 1rem;break-inside:avoid;background:var(--bg2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.posters .pz{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.posters img{width:100%;display:block;border-radius:0}
+.posters figcaption{padding:.6rem .8rem;font-size:.85rem}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:grid;place-items:center;padding:1rem;text-align:center}
+.lb[hidden]{display:none}.lb img{max-width:96vw;max-height:84vh;object-fit:contain;border-radius:8px}.lb p{color:#fff;margin:.6rem}
+.lb-x{position:absolute;top:.6rem;right:1rem;font-size:2rem;background:none;border:0;color:#fff;cursor:pointer}
+.poster-sheet{max-width:820px;margin:1rem auto;padding:2rem;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);text-align:center}
+.poster-sheet h1{font-size:clamp(2rem,6vw,3.4rem)}.poster-img{max-height:55vh;width:auto;border-radius:12px;margin:1rem auto}
+.poster-qr svg{width:220px;height:220px;background:#fff;padding:.3rem;border-radius:10px}.poster-qr p{font-size:.85rem;word-break:break-all}
+.pn a,.pn span{min-width:0}
+@media(max-width:760px){.qr-row.one{grid-template-columns:1fr}.strip img{height:140px}}
+@media print{
+  body{background:#fff!important;color:#000!important}
+  .top,.foot,.noprint,.skip{display:none!important}
+  .poster-sheet{border:0;background:#fff;color:#000;max-width:none;padding:0}
+  .poster-sheet *{color:#000!important}
+  .poster-img{max-height:150mm}.poster-qr svg{width:60mm;height:60mm}
+  @page{size:A4;margin:14mm}
+}

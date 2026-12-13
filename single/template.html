@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ro" data-theme="orbita">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORB — Citit În</title>
+<meta name="description" content="ORB — poezie de acțiune, laborator transdisciplinar, teatru pe întuneric. Arhiva Citit În, fără cookie-uri și fără urmărire.">
+<meta name="theme-color" content="#06060f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='32' rx='29' ry='10' fill='none' stroke='%23c18bff' stroke-width='3' transform='rotate(-24 32 32)'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%239be7ff'/%3E%3C/svg%3E">
+<style>
+/*@STYLE*/
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Sari la conținut</a>
+<header class="top">
+  <a class="brand" href="#/"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="29" ry="10" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(-24 32 32)" opacity=".8"/><circle cx="32" cy="32" r="13" fill="var(--acc)"/></svg><span>ORB</span></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Meniu</button>
+  <nav id="menu" aria-label="Principal"></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot" id="foot"></footer>
+<div id="lb" class="lb" hidden><button class="lb-x" aria-label="Închide">×</button><img alt=""><p></p></div>
+
+<script>/*@QR*/</script>
+<script id="data" type="application/json">/*@DATA*/</script>
+<script>
+(() => {
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const { cfg, posts, pages, IM } = D;
+const FB = cfg.fallbackBase; // copii la 1400px, în repo, dacă originalul nu se încarcă
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const fmt = d => new Date(d).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const pageSlugs = new Set(pages.map(p => p.s));
+const bySlug = new Map(posts.map(p => [p.s, p]));
+const tags = new Map();
+for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: t, p: [] }); tags.get(k).p.push(p); }
+
+/* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
+const orig = l => IM[l] || FB + l;
+const img = (l, cls = '', alt = '') => `<img ${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}" data-fb="${esc(FB + l)}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+addEventListener('error', e => {
+  const t = e.target;
+  if (t && t.tagName === 'IMG' && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
+}, true);
+const fix = h => h
+  .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(FB + p)}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
+  .replace(/href="\/articol\/([^"\/]+)\/"/g, 'href="#/articol/$1"')
+  .replace(/href="\/eticheta\/([^"\/]+)\/"/g, 'href="#/eticheta/$1"')
+  .replace(/href="\/([a-z0-9-]+)\/"/g, (m, s) => pageSlugs.has(s) ? `href="#/pagina/${s}"` : m);
+
+/* ---------- teme ---------- */
+const THEMES = [['orbita', 'Orbită'], ['eclipsa', 'Eclipsă'], ['hartie', 'Hârtie']];
+const getTheme = () => { try { return localStorage.getItem('orb-tema'); } catch { return null; } };
+const setTheme = t => {
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem('orb-tema', t); } catch { }
+  const meta = $('meta[name=theme-color]'); if (meta) meta.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+};
+setTheme(THEMES.some(x => x[0] === getTheme()) ? getTheme() : (matchMedia('(prefers-color-scheme: light)').matches ? 'hartie' : 'orbita'));
+
+/* ---------- QR ---------- */
+function qrMake(text) {
+  for (const lvl of ['M', 'L']) { try { const q = qrcode(0, lvl); q.addData(text); q.make(); return q; } catch { } }
+  return null;
+}
+const qrSvg = (text, cell = 8, margin = 3) => { const q = qrMake(text); return q ? q.createSvgTag({ cellSize: cell, margin, scalable: true }) : '<p class="muted">Adresa e prea lungă pentru un cod QR.</p>'; };
+function qrCanvas(text, px = 1024) {
+  const q = qrMake(text); if (!q) return null;
+  const n = q.getModuleCount(), m = 3, c = document.createElement('canvas'), s = Math.floor(px / (n + 2 * m));
+  c.width = c.height = s * (n + 2 * m);
+  const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.fillStyle = '#000';
+  for (let r = 0; r < n; r++) for (let k = 0; k < n; k++) if (q.isDark(r, k)) x.fillRect((k + m) * s, (r + m) * s, s, s);
+  return c;
+}
+const qrCard = (title, url) => `<div class="qr-card" data-url="${esc(url)}">
+  <h3>${esc(title)}</h3><div class="qr-img">${qrSvg(url)}</div>
+  <p class="muted url">${esc(url)}</p>
+  <p class="acts"><button data-qr="png">PNG</button><button data-qr="svg">SVG</button><button data-copy="${esc(url)}">Copiază linkul</button></p></div>`;
+function download(name, blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+
+/* ---------- componente ---------- */
+const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(t)}</a></li>`).join('')}</ul>` : '';
+const card = p => `<article class="card">
+  ${p.c ? `<a class="cover" href="#/articol/${p.s}">${img(p.c)}</a>` : ''}
+  <div class="card-body"><p class="meta"><time>${fmt(p.d)}</time> · ${p.m} min</p>
+  <h3><a href="#/articol/${p.s}">${esc(p.t)}</a></h3><p>${esc(p.u)}</p>${chips(p.g)}</div></article>`;
+const postUrl = p => `${cfg.url}#/articol/${p.s}`;
+function share(title, url) {
+  const u = encodeURIComponent(url), t = encodeURIComponent(title);
+  return `<div class="share" aria-label="Distribuie">
+  <a rel="noopener" target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a>
+  <a rel="noopener" target="_blank" href="https://twitter.com/intent/tweet?url=${u}&text=${t}">X</a>
+  <a rel="noopener" target="_blank" href="https://www.linkedin.com/sharing/share-offsite/?url=${u}">LinkedIn</a>
+  <a rel="noopener" target="_blank" href="https://wa.me/?text=${t}%20${u}">WhatsApp</a>
+  <a rel="noopener" target="_blank" href="https://t.me/share/url?url=${u}&text=${t}">Telegram</a>
+  <a href="mailto:?subject=${t}&body=${u}">E-mail</a>
+  <button type="button" data-copy="${esc(url)}">Copiază linkul</button></div>`;
+}
+const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</section>`;
+
+/* ---------- vizualizări ---------- */
+const views = {
+  home() {
+    const latest = posts.slice(0, cfg.postsOnHome);
+    const ev = (tags.get('eveniment')?.p || []).slice(0, 3);
+    const posters = posts.filter(p => p.c).slice(0, 12);
+    const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 18);
+    return `<section class="hero"><canvas id="orb" aria-hidden="true"></canvas><div class="hero-text">
+      <p class="eyebrow">Citit În · Blog</p><h1>ORB<em>.ro</em></h1><p class="lead">${esc(cfg.tagline)}</p>
+      <p><a class="btn" href="#/articole">Citește articolele</a> <a class="btn ghost" href="#/pagina/laborator">Despre laborator</a></p>
+      <ul class="facts"><li><strong>${posts.length}</strong> articole</li><li><strong>${tags.size}</strong> etichete</li><li><strong>0</strong> cookie-uri</li></ul></div></section>
+    <section class="wrap"><h2 class="sect">Ultimele articole</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">Toate articolele →</a></p></section>
+    ${ev.length ? `<section class="wrap"><h2 class="sect">Evenimente</h2><div class="grid">${ev.map(card).join('')}</div></section>` : ''}
+    <section class="wrap"><h2 class="sect">Afișe și imagini</h2><div class="strip">${posters.map(p => `<a href="#/articol/${p.s}" title="${esc(p.t)}">${img(p.c)}</a>`).join('')}</div><p class="more"><a href="#/afise">Toate afișele →</a></p></section>
+    <section class="wrap"><h2 class="sect">Explorează după temă</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul></section>
+    <section class="wrap"><h2 class="sect">Cod QR</h2><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard('Blogul Citit În', cfg.blog)}</div><p class="more"><a href="#/qr">Generează alt cod QR →</a></p></section>`;
+  },
+  articole() {
+    return wrap(`<h1>Articole</h1><p><label for="cauta" class="sr">Caută</label><input id="cauta" type="search" placeholder="Caută în articole…" autocomplete="off"></p>
+      <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">Arată mai multe</button></p>`);
+  },
+  etichete() {
+    return wrap(`<h1>Etichete</h1><ul class="chips big">${[...tags].sort((a, b) => a[1].n.localeCompare(b[1].n, 'ro')).map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`);
+  },
+  eticheta(s) {
+    const t = tags.get(s); if (!t) return notFound();
+    return wrap(`<p class="meta"><a href="#/etichete">← Etichete</a></p><h1>#${esc(t.n)}</h1><div class="grid">${t.p.map(card).join('')}</div>`);
+  },
+  articol(s) {
+    const p = bySlug.get(s); if (!p) return notFound();
+    const i = posts.indexOf(p), prev = posts[i + 1], next = posts[i - 1];
+    const toc = [...p.h.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)];
+    document.title = `${p.t} · ORB`;
+    return `<article class="wrap post"><p class="meta"><a href="#/articole">← Articole</a> · <time>${fmt(p.d)}</time> · ${p.m} min de citit</p>
+      <h1>${esc(p.t)}</h1>
+      ${p.c && !p.h.includes(p.c) ? img(p.c, 'post-cover') : ''}
+      ${toc.length > 2 ? `<details class="toc" open><summary>Cuprins</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
+      <div class="prose">${fix(p.h)}</div>${chips(p.g)}
+      ${share(p.t, postUrl(p))}
+      <div class="qr-row one">${qrCard('Cod QR al articolului', postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">Afiș cu cod QR (tipărire)</a></p>${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">Adresa originală</a></p>` : ''}</div></div>
+      <nav class="pn" aria-label="Articole vecine">${prev ? `<a href="#/articol/${prev.s}"><small>Mai vechi</small>${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class="r" href="#/articol/${next.s}"><small>Mai nou</small>${esc(next.t)}</a>` : '<span></span>'}</nav></article>`;
+  },
+  pagina(s) {
+    const p = pages.find(x => x.s === s); if (!p) return notFound();
+    document.title = `${p.t} · ORB`;
+    return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div></article>`;
+  },
+  afise() {
+    const items = posts.filter(p => p.c);
+    return wrap(`<h1>Afișe și imagini</h1><p class="muted">${items.length} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.</p>
+      <div class="posters">${items.map(p => `<figure><button class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(FB + p.c)}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
+      <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank">Original ↗</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
+  },
+  qr() {
+    return wrap(`<h1>Coduri QR</h1><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard('Blogul Citit În', cfg.blog)}</div>
+      <h2 class="sect">Generează alt cod</h2><p><label for="qu" class="sr">Adresa</label><input id="qu" type="url" placeholder="https://…" value="${esc(cfg.url)}"></p><div id="qout"></div>`);
+  },
+  afis(s) {
+    const p = bySlug.get(s); if (!p) return notFound();
+    document.title = `Afiș — ${p.t}`;
+    return `<section class="wrap"><p class="noprint"><a href="#/articol/${p.s}">← Articolul</a> · <button class="btn" id="print">Tipărește / salvează PDF</button></p>
+      <div class="poster-sheet"><p class="eyebrow">Citit În · ORB</p><h1>${esc(p.t)}</h1><p class="meta">${fmt(p.d)}</p>
+      ${p.c ? img(p.c, 'poster-img') : ''}<p class="poster-sum">${esc(p.u)}</p>
+      <div class="poster-qr">${qrSvg(postUrl(p), 10, 2)}<p>${esc(postUrl(p))}</p></div></div></section>`;
+  }
+};
+const notFound = () => wrap('<h1>404</h1><p>Pagina căutată nu există. <a href="#/">Înapoi acasă</a>.</p>');
+
+/* ---------- navigare ---------- */
+const NAV = [['#/', 'Acasă'], ['#/articole', 'Articole'], ['#/etichete', 'Etichete'], ['#/pagina/laborator', 'Laborator'], ['#/pagina/media', 'Media'], ['#/afise', 'Afișe'], ['#/qr', 'Cod QR'], ['#/pagina/contact', 'Contact']];
+function chrome(cur) {
+  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
+    `<button class="theme" id="tema" title="Schimbă tema">Temă: ${THEMES.find(t => t[0] === document.documentElement.dataset.theme)[1]}</button>`;
+  $('#tema').onclick = () => { const i = THEMES.findIndex(t => t[0] === document.documentElement.dataset.theme); setTheme(THEMES[(i + 1) % THEMES.length][0]); chrome(location.hash || '#/'); if (cvs) paletteChanged(); };
+}
+$('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
+  <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
+  <p class="muted">Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău. · <a href="${esc(cfg.support)}" rel="noopener">Susține site-ul</a> · <a href="mailto:${esc(cfg.email)}">Contact</a></p>`;
+let stop = null, cvs = null, paletteChanged = () => { };
+function route() {
+  const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
+  const name = a || 'home', app = $('#app');
+  if (stop) { stop(); stop = null; cvs = null; }
+  document.title = 'ORB — Citit În';
+  const v = views[name]; app.innerHTML = v ? v(decodeURIComponent(b)) : notFound();
+  chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina') ? '/' + b : ''));
+  $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
+  scrollTo(0, 0); app.focus({ preventScroll: true });
+  if (name === 'home') hero();
+  if (name === 'articole') list();
+  if (name === 'qr') qrPage();
+  if (name === 'afis') $('#print').onclick = () => print();
+}
+function list() {
+  const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); let n = 24, cur = posts;
+  const draw = () => { out.innerHTML = cur.slice(0, n).map(card).join(''); more.hidden = n >= cur.length; };
+  q.oninput = () => { const v = norm(q.value.trim()); n = 24; cur = v ? posts.filter(p => p.x.includes(v)) : posts; rez.textContent = v ? `${cur.length} ${cur.length === 1 ? 'rezultat' : 'rezultate'}` : ''; draw(); };
+  more.onclick = () => { n += 24; draw(); };
+  draw();
+}
+function qrPage() {
+  const u = $('#qu'), o = $('#qout'); const run = () => { o.innerHTML = u.value.trim() ? `<div class="qr-row one">${qrCard('Codul tău', u.value.trim())}</div>` : ''; };
+  u.oninput = run; run();
+}
+
+/* ---------- evenimente globale ---------- */
+document.addEventListener('click', async e => {
+  const t = e.target.closest('button,a'); if (!t) return;
+  if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = 'Copiat ✓'; setTimeout(() => t.textContent = x, 1600); } catch { } }
+  if (t.dataset.qr) {
+    const url = t.closest('.qr-card').dataset.url, slug = slugify(url.replace(/^https?:\/\//, '')).slice(0, 40) || 'qr';
+    if (t.dataset.qr === 'svg') download(`qr-${slug}.svg`, new Blob([qrSvg(url, 10, 3)], { type: 'image/svg+xml' }));
+    else qrCanvas(url).toBlob(b => download(`qr-${slug}.png`, b));
+  }
+  if (t.dataset.goto) { e.preventDefault(); document.getElementById(t.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); }
+  if (t.dataset.lb) { const lb = $('#lb'), im = $('img', lb); im.src = t.dataset.lb; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap; lb.hidden = false; }
+  if (t.classList.contains('lb-x')) $('#lb').hidden = true;
+  const yt = e.target.closest('.video[data-yt] a');
+  if (yt) { e.preventDefault(); const v = yt.parentElement; v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" title="Videoclip" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
+  if (t.classList.contains('burger')) { const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
+});
+$('#lb').addEventListener('click', e => { if (e.target.id === 'lb') e.currentTarget.hidden = true; });
+addEventListener('keydown', e => { if (e.key === 'Escape') $('#lb').hidden = true; });
+addEventListener('hashchange', route);
+
+/* ---------- hero: orbite animate ---------- */
+function hero() {
+  const c = cvs = $('#orb'); if (!c) return;
+  const ctx = c.getContext('2d'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, t = 0, raf, star, light;
+  paletteChanged = () => { const s = getComputedStyle(document.documentElement); star = s.getPropertyValue('--star').trim() || '#fff'; light = +s.getPropertyValue('--cvl') || 75; };
+  paletteChanged();
+  const rings = Array.from({ length: 9 }, (_, i) => ({ r: .18 + i * .085, tilt: .35 + (i % 4) * .12, rot: (i * .7) % 6.28, speed: (.18 + i * .03) * (i % 2 ? 1 : -1), n: 3 + (i % 4), hue: +(getComputedStyle(document.documentElement).getPropertyValue('--hue')) + i * 14 }));
+  const stars = Array.from({ length: 120 }, () => ({ x: Math.random(), y: Math.random(), s: Math.random() * 1.4 + .3, p: Math.random() * 6.28 }));
+  const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = c.clientWidth; H = c.clientHeight; c.width = W * d; c.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  function frame() {
+    ctx.clearRect(0, 0, W, H);
+    for (const s of stars) { ctx.globalAlpha = .3 + .3 * Math.sin(t * .8 + s.p); ctx.fillStyle = star; ctx.fillRect(s.x * W, s.y * H, s.s, s.s); }
+    ctx.globalAlpha = 1;
+    const cx = W * (W > 800 ? .72 : .5), cy = H * (W > 800 ? .5 : .28), R = Math.min(W, H) * (W > 800 ? .8 : .55);
+    const hue0 = rings[0].hue, g = ctx.createRadialGradient(cx, cy, 2, cx, cy, R * .09);
+    g.addColorStop(0, light > 60 ? '#fff' : `hsl(${hue0},70%,30%)`); g.addColorStop(.4, `hsl(${hue0},90%,${light}%)`); g.addColorStop(1, `hsla(${hue0 + 80},90%,${light}%,0)`);
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * .09, 0, 6.283); ctx.fill();
+    for (const o of rings) {
+      const a = R * o.r, b = a * o.tilt;
+      ctx.save(); ctx.translate(cx, cy); ctx.rotate(o.rot + t * .05);
+      ctx.strokeStyle = `hsla(${o.hue},80%,${light - 5}%,.28)`; ctx.lineWidth = 1; ctx.beginPath(); ctx.ellipse(0, 0, a, b, 0, 0, 6.283); ctx.stroke();
+      for (let k = 0; k < o.n; k++) {
+        const p = t * o.speed + k * 6.283 / o.n;
+        for (let j = 1; j < 14; j++) { const pp = p - j * .035 * Math.sign(o.speed); ctx.fillStyle = `hsla(${o.hue},90%,${light}%,${.5 * (1 - j / 14)})`; ctx.beginPath(); ctx.arc(Math.cos(pp) * a, Math.sin(pp) * b, 3.2 * (1 - j / 16), 0, 6.283); ctx.fill(); }
+        ctx.fillStyle = `hsl(${o.hue},90%,${Math.min(light + 8, 90)}%)`; ctx.beginPath(); ctx.arc(Math.cos(p) * a, Math.sin(p) * b, 3.4, 0, 6.283); ctx.fill();
+      }
+      ctx.restore();
+    }
+  }
+  const loop = ms => { t = ms / 1000; frame(); raf = requestAnimationFrame(loop); };
+  const vis = () => { if (document.hidden) cancelAnimationFrame(raf); else raf = requestAnimationFrame(loop); };
+  size(); addEventListener('resize', size);
+  if (reduce) { t = 4; frame(); } else { raf = requestAnimationFrame(loop); document.addEventListener('visibilitychange', vis); }
+  stop = () => { cancelAnimationFrame(raf); removeEventListener('resize', size); document.removeEventListener('visibilitychange', vis); };
+}
+route();
+})();
+</script>
+</body>
+</html>

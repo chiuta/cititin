@@ -38,3 +38,13 @@ Text în Markdown…
 `build.mjs` generatorul · `assets/` stil, script, hero animat · `content/posts` articole · `content/pages` pagini · `content/media` imagini · `admin/` panoul local.
 
 Licență: Apache-2.0.
+
+## Varianta single-file (`orb-single.html`)
+
+Tot conținutul (146 articole, pagini, 3 teme, coduri QR, afișe, căutare) într-un singur HTML. Imaginile rămân externe, la rezoluție maximă (originalele de pe cititin.wordpress.com), cu copii de rezervă din acest depozit.
+
+```bash
+node scripts/build-single.mjs     # regenerează orb-single.html
+```
+
+Codurile QR folosesc `vendor/qrcode.js` (qrcode-generator, MIT, Kazuhiko Arase).
