@@ -160,6 +160,11 @@
   "{0} rezultate": "{0} résultats",
   "Codul tău": "Votre code",
   "Copiat ✓": "Copié ✓",
-  "Videoclip": "Vidéo"
+  "Videoclip": "Vidéo",
+  "Imaginea anterioară": "Image précédente",
+  "Imaginea următoare": "Image suivante",
+  "Pornește prezentarea automată": "Lancer le diaporama",
+  "Oprește prezentarea automată": "Arrêter le diaporama",
+  "{0} din {1}": "{0} sur {1}"
  }
 }

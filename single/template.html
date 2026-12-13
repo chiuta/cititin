@@ -30,7 +30,7 @@
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
 <footer class="foot" id="foot" role="contentinfo"></footer>
-<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><img alt=""><p></p></div>
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><span class="lb-n" aria-live="polite"></span></div></div>
 
 <script>/*@QR*/</script>
 <script id="data" type="application/json">/*@DATA*/</script>
@@ -42,7 +42,7 @@ const OGS = new Set(D.OG || []);
 const { cfg, posts, pages, IM } = D;
 const T = D.T || {};
 const _ = (s, ...a) => (T[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[+i] ?? '');
-const FB = cfg.fallbackBase; // copii la 1400px, în repo, dacă originalul nu se încarcă
+const FB = cfg.fallbackBase; const alt0 = l => IM[l] || FB + l; // copii la 1400px, în repo, dacă originalul nu se încarcă
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -54,14 +54,14 @@ const tags = new Map();
 for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: t, p: [] }); tags.get(k).p.push(p); }
 
 /* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
-const orig = l => IM[l] || FB + l;
-const img = (l, cls = '', alt = '') => `<img ${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}" data-fb="${esc(FB + l)}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu), apoi copia din repo
+const img = (l, cls = '', alt = '') => `<img ${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}" data-fb="${esc(alt0(l))}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
 addEventListener('error', e => {
   const t = e.target;
   if (t && t.tagName === 'IMG' && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
 }, true);
 const fix = h => h
-  .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(FB + p)}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
+  .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
   .replace(/href="\/articol\/([^"\/]+)\/"/g, 'href="#/articol/$1"')
   .replace(/href="\/eticheta\/([^"\/]+)\/"/g, 'href="#/eticheta/$1"')
   .replace(/href="\/([a-z0-9-]+)\/"/g, (m, s) => pageSlugs.has(s) ? `href="#/pagina/${s}"` : m);
@@ -256,7 +256,7 @@ const views = {
   afise() {
     const items = posts.filter(p => p.c);
     return wrap(`<h1>${_('Afișe și imagini')}</h1><p class="muted">${_('{0} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.', items.length)}</p>
-      <div class="posters">${items.map(p => `<figure><button class="pz" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}" data-lb="${esc(orig(p.c))}" data-fb="${esc(FB + p.c)}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
+      <div class="posters">${items.map(p => `<figure><button class="pz" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
       <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="${esc(_('Imaginea originală pentru {0} (se deschide într-o filă nouă)', p.t))}">${_('Original ↗')}</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
   },
   qr() {
@@ -288,7 +288,7 @@ $('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
   document.documentElement.lang = cfg.lang || 'ro';
   $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Deschide sau închide meniul principal'));
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
-  const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea'));
+  const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată'));
 })();
 const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
 const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
@@ -345,7 +345,10 @@ document.addEventListener('click', async e => {
     else qrCanvas(url).toBlob(b => download(`qr-${slug}.png`, b));
   }
   if (t.dataset.goto) { e.preventDefault(); document.getElementById(t.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); }
-  if (t.dataset.lb) { const lb = $('#lb'), im = $('img', lb); lbFrom = t; im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap; lb.hidden = false; $('.lb-x', lb).focus(); }
+  if (t.dataset.lb) { lbFrom = t; lbShow(t); $('#lb').hidden = false; $('.lb-x').focus(); }
+  if (t.classList.contains('lb-prev')) lbGo(-1);
+  if (t.classList.contains('lb-next')) lbGo(1);
+  if (t.classList.contains('lb-play')) lbPlay(!lbTimer);
   if (t.classList.contains('lb-x')) closeLb();
   if (t.dataset.native) { try { await navigator.share({ title: t.dataset.title, url: t.dataset.native }); } catch { } }
   const yt = e.target.closest('.video[data-yt] a');
@@ -353,9 +356,25 @@ document.addEventListener('click', async e => {
   if (t.classList.contains('burger')) { const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
 });
 let lbFrom = null;
-function closeLb() { const lb = $('#lb'); if (lb.hidden) return; lb.hidden = true; if (lbFrom) lbFrom.focus(); }
+let lbTimer = 0, lbIdx = -1, lbList = [];
+function lbShow(t) {
+  const lb = $('#lb'), im = $('img', lb); lbList = [...document.querySelectorAll('[data-lb]')]; lbIdx = lbList.indexOf(t);
+  im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap;
+  $('.lb-n', lb).textContent = lbList.length > 1 ? _('{0} din {1}', lbIdx + 1, lbList.length) : '';
+  lb.classList.toggle('single', lbList.length < 2); lbFrom = t;
+  const nx = lbList[(lbIdx + 1) % lbList.length]; if (nx && nx !== t) new Image().src = nx.dataset.lb;
+}
+function lbGo(d) { if (lbList.length < 2) return; lbShow(lbList[(lbIdx + d + lbList.length) % lbList.length]); }
+function lbPlay(on) {
+  clearInterval(lbTimer); lbTimer = 0; const b = $('.lb-play'); b.setAttribute('aria-pressed', on); b.textContent = on ? '❚❚' : '▶';
+  b.setAttribute('aria-label', on ? _('Oprește prezentarea automată') : _('Pornește prezentarea automată'));
+  if (on) lbTimer = setInterval(() => lbGo(1), 4000);
+}
+let lbX = null; $('#lb').addEventListener('touchstart', e => { lbX = e.touches[0].clientX; }, { passive: true });
+$('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
+function closeLb() { const lb = $('#lb'); if (lb.hidden) return; lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
-addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); $('.lb-x').focus(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
 addEventListener('hashchange', route);
 
 /* ---------- hero: orbite animate ---------- */

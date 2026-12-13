@@ -94,6 +94,7 @@ for (const lang of LANGS) {
       title: site.title, tagline: I ? I.tagline : site.tagline, description: I ? I.description : site.description, url: URL_, blog: 'https://cititin.wordpress.com',
       email: site.email, support: site.support, postsOnHome: site.postsOnHome,
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
+      localBase: SITE_DIR ? '' : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag)
     },
@@ -145,7 +146,7 @@ ${extra}`;
   /* ---------- varianta de site: pagini-ghid pentru partajare (OG/Twitter), SEO și fără JavaScript ---------- */
   const pageSlugs = new Set(pages.map(p => p.s));
   const fixHtml = h => h
-    .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${e(IM[p] || data.cfg.fallbackBase + p)}" onerror="this.onerror=null;this.src='${e(data.cfg.fallbackBase + p)}'"${r}>`)
+    .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${e(p)}" onerror="this.onerror=null;this.src='${e(IM[p] || data.cfg.fallbackBase + p)}'"${r}>`)
     .replace(/href="\/articol\/([^"\/]+)\/"/g, `href="${URL_}${base}/articol/$1/"`)
     .replace(/href="\/eticheta\/([^"\/]+)\/"/g, `href="${URL_}${base}/#/eticheta/$1"`)
     .replace(/href="\/([a-z0-9-]+)\/"/g, (m, sl) => pageSlugs.has(sl) ? `href="${URL_}${base}/pagina/${sl}/"` : m);
