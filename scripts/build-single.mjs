@@ -2,13 +2,16 @@
 // Imaginile rămân EXTERNE, la rezoluție maximă (originalele de pe WordPress), cu copii de rezervă în repo.
 // Folosire: node scripts/build-single.mjs [fișier-ieșire]
 import { readdir, readFile, writeFile, mkdir, cp, stat } from 'node:fs/promises';
-import { join, dirname } from 'node:path';
+import { existsSync } from 'node:fs';
+import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseFront, md, slugify } from '../lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SITE_DIR = process.argv[2] === '--site' ? join(process.cwd(), process.argv[3] || 'dist') : null;
-const OUT = SITE_DIR ? join(SITE_DIR, 'index.html') : (process.argv[2] || join(ROOT, 'index.html'));
+const DRAFTS = process.argv.includes('--drafts');
+const ARGS = process.argv.slice(2).filter(a => a !== '--drafts');
+const SITE_DIR = ARGS[0] === '--site' ? resolve(process.cwd(), ARGS[1] || 'dist') : null;
+const OUT = SITE_DIR ? join(SITE_DIR, 'index.html') : (ARGS[0] ? resolve(process.cwd(), ARGS[0]) : join(ROOT, 'index.html'));
 const site = JSON.parse(await readFile(join(ROOT, 'site.config.json'), 'utf8'));
 try { const cn = (await readFile(join(ROOT, 'CNAME'), 'utf8')).trim().split(/\s+/)[0]; if (cn) site.singleUrl = 'https://' + cn; } catch { }
 const IM = JSON.parse(await readFile(join(ROOT, 'content/media-map.json'), 'utf8'));
@@ -24,7 +27,7 @@ async function load(dir) {
   return out;
 }
 const now = new Date();
-const posts = (await load('content/posts')).filter(p => !p.meta.draft && new Date(p.meta.date || now) <= now)
+const posts = (await load('content/posts')).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
   .map(({ meta, body, slug }) => ({
     s: slug, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
     u: meta.summary || '', c: meta.cover || '', h: md(body), m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
@@ -44,7 +47,7 @@ const data = {
     footerPages: (site.footerNav || []).map(n => [n.href.replace(/\//g, ''), n.label]),
     fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`
   },
-  posts, pages, IM: im
+  posts, pages, IM: im, OG: posts.filter(p => existsSync(join(ROOT, 'content/og', p.s + '.jpg'))).map(p => p.s)
 };
 const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
 const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8'));
@@ -112,6 +115,7 @@ function stub({ kind, slug, title, desc, image, date, tags, body }) {
       : { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, url, inLanguage: 'ro' });
   return `<!doctype html>
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>${e(title)} · ORB</title>
 <link rel="icon" href="../../icon-512.png" type="image/png"><link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra })}
@@ -124,7 +128,7 @@ ${fixHtml(body)}</article>
 <footer class="m">${e(SITE_NAME)} — fără cookie-uri, fără urmărire.</footer></body></html>`;
 }
 const put = async (rel, txt) => { const f = join(SITE_DIR, rel); await mkdir(dirname(f), { recursive: true }); await writeFile(f, txt); };
-for (const p of posts) await put(`articol/${p.s}/index.html`, stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: `${URL_}/og/${p.s}.jpg`, date: p.d, tags: p.g, body: p.h }));
+for (const p of posts) await put(`articol/${p.s}/index.html`, stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: existsSync(join(ROOT, 'content/og', p.s + '.jpg')) ? `${URL_}/og/${p.s}.jpg` : DEFAULT_IMG, date: p.d, tags: p.g, body: p.h }));
 for (const p of pages) await put(`pagina/${p.s}/index.html`, stub({ kind: 'pagina', slug: p.s, title: p.t, desc: `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
 const urls = [URL_ + '/', ...pages.map(p => `${URL_}/pagina/${p.s}/`), ...posts.map(p => `${URL_}/articol/${p.s}/`)];
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u, i) => `<url><loc>${e(u)}</loc>${i > pages.length ? `<lastmod>${posts[i - pages.length - 1].d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);

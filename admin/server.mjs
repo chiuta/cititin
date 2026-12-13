@@ -62,9 +62,11 @@ const server = http.createServer(async (req, res) => {
       await mkdir(MEDIA, { recursive: true }); await writeFile(join(MEDIA, name), await body(req));
       return json(res, 200, { url: '/media/' + name });
     }
-    if (url.pathname === '/api/build' && req.method === 'POST') return json(res, 200, { log: await sh(process.execPath, ['build.mjs', '--drafts']) });
+    if (url.pathname === '/api/build' && req.method === 'POST') return json(res, 200, { log: await sh(process.execPath, ['scripts/build-single.mjs', '--site', 'dist', '--drafts']) });
     if (url.pathname === '/api/publish' && req.method === 'POST') {
-      const log = [await sh(process.execPath, ['build.mjs'])];
+      const log = [];
+      try { log.push(await sh('python3', ['single/make-cards.py'])); } catch { log.push('(carduri de partajare: sar peste — lipsește Python/Pillow)'); }
+      log.push(await sh(process.execPath, ['scripts/build-single.mjs']));
       await sh('git', ['add', '-A']);
       const st = await sh('git', ['status', '--porcelain']);
       if (!st) return json(res, 200, { log: log.join('\n') + '\nNimic nou de publicat.' });

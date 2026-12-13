@@ -7,7 +7,8 @@
   "private": true,
   "engines": { "node": ">=24" },
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node scripts/build-single.mjs --site dist",
+    "build:single": "node scripts/build-single.mjs",
     "admin": "node admin/server.mjs",
     "new": "node scripts/new-post.mjs"
   }

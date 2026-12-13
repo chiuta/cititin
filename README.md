@@ -35,7 +35,7 @@ Text în Markdown…
 
 ## Structură
 
-`build.mjs` generatorul · `assets/` stil, script, hero animat · `content/posts` articole · `content/pages` pagini · `content/media` imagini · `admin/` panoul local.
+`scripts/build-single.mjs` generatorul (`index.html` + pagini-ghid) · `assets/` stil, script, hero animat · `content/posts` articole · `content/pages` pagini · `content/media` imagini · `admin/` panoul local.
 
 Licență: Apache-2.0.
 
@@ -49,4 +49,4 @@ node scripts/build-single.mjs      # regenerează index.html din content/
 
 Fundalurile fractale: `single/fractals/` (randor în C `fractals.c`, `render.sh`, `export.py`). Codurile QR folosesc `vendor/qrcode.js` (qrcode-generator, MIT, Kazuhiko Arase).
 
-Varianta multi-pagină (`node build.mjs` → `dist/`) rămâne disponibilă ca alternativă.
+Varianta multi-pagină veche (`node build.mjs` → `dist/`) rămâne doar ca alternativă; publicarea folosește `node scripts/build-single.mjs --site dist`.

@@ -8,6 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="ORB">
 <meta name="format-detection" content="telephone=no">
 <title>ORB — Citit În</title>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#06060f">
 <!--@META-->
@@ -36,6 +37,7 @@
 (() => {
 'use strict';
 const D = JSON.parse(document.getElementById('data').textContent);
+const OGS = new Set(D.OG || []);
 const { cfg, posts, pages, IM } = D;
 const FB = cfg.fallbackBase; // copii la 1400px, în repo, dacă originalul nu se încarcă
 const $ = (s, r = document) => r.querySelector(s);
@@ -78,6 +80,7 @@ const PAL = {
 };
 const DEFC = { bg: '#101820', fg: '#f2f2f2', acc: '#4fd1c5', acc2: '#f6ad55' };
 const LS = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { } return null; };
+const dec = s => { try { return decodeURIComponent(s); } catch { return s; } };
 const J = s => { try { return JSON.parse(s) || {}; } catch { return {}; } };
 const hx = h => { h = h.replace('#', ''); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16)); };
 const toHx = a => '#' + a.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
@@ -86,7 +89,8 @@ const lumi = h => { const [r, g, b] = hx(h).map(v => { v /= 255; return v <= .03
 const ratio = (a, b) => { const x = lumi(a), y = lumi(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
 const hueOf = h => { const [r, g, b] = hx(h).map(v => v / 255), M = Math.max(r, g, b), m = Math.min(r, g, b), d = M - m; if (!d) return 200; let H = M === r ? ((g - b) / d) % 6 : M === g ? (b - r) / d + 2 : (r - g) / d + 4; return Math.round((H * 60 + 360) % 360); };
 const CUSTOM_VARS = ['--bg', '--bg2', '--fg', '--mut', '--acc', '--acc2', '--line', '--on', '--star', '--cvl', '--hue', '--hero-a', '--glow', '--head'];
-const readCustom = () => ({ ...DEFC, ...J(LS('orb-custom')) });
+const HEX = /^#[0-9a-fA-F]{6}$/;
+const readCustom = () => { const s = J(LS('orb-custom')), o = { ...DEFC }; for (const k in DEFC) if (typeof s[k] === 'string' && HEX.test(s[k])) o[k] = s[k]; return o; };
 function applyCustom(c) {
   const s = document.documentElement.style, light = lumi(c.bg) > .4;
   const v = { '--bg': c.bg, '--bg2': mixC(c.bg, c.fg, .07), '--fg': c.fg, '--mut': mixC(c.bg, c.fg, .72), '--acc': c.acc, '--acc2': c.acc2, '--line': mixC(c.bg, c.fg, .24),
@@ -95,7 +99,8 @@ function applyCustom(c) {
   document.documentElement.dataset.lum = light ? 'light' : 'dark';
 }
 function clearCustom() { const s = document.documentElement.style; CUSTOM_VARS.forEach(k => s.removeProperty(k)); }
-const readPrefs = () => ({ fs: 100, lh: 165, ff: 'sys', calm: false, nobg: false, ...J(LS('orb-lectura')) });
+const clampN = (v, lo, hi, d) => { v = Number(v); return Number.isFinite(v) ? Math.min(hi, Math.max(lo, v)) : d; };
+const readPrefs = () => { const s = J(LS('orb-lectura')); return { fs: clampN(s.fs, 85, 170, 100), lh: clampN(s.lh, 130, 220, 165), ff: ['sys', 'serif', 'clar', 'mono'].includes(s.ff) ? s.ff : 'sys', calm: s.calm === true, nobg: s.nobg === true }; };
 const FONTS = { sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,"Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
 function applyPrefs() {
   const p = readPrefs(), d = document.documentElement, s = d.style;
@@ -279,7 +284,7 @@ $('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
 const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
 const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
 function setBg(name, b) {
-  const k = name === 'pagina' ? (BGP[decodeURIComponent(b)] || 'laborator') : (BG[name] || 'home'), el = $('#bg');
+  const k = name === 'pagina' ? (BGP[dec(b)] || 'laborator') : (BG[name] || 'home'), el = $('#bg');
   if (el.dataset.k === k) return; el.dataset.k = k; el.classList.remove('on');
   setTimeout(() => { el.className = 'bgi-' + k; requestAnimationFrame(() => el.classList.add('on')); }, el.dataset.init ? 180 : 0); el.dataset.init = 1;
 }
@@ -296,18 +301,18 @@ function route() {
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
   const name = a || 'home', app = $('#app');
   if (stop) { stop(); stop = null; cvs = null; }
-  const v = views[name]; app.innerHTML = v ? v(decodeURIComponent(b)) : notFound();
+  const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound();
   setBg(name, b);
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina') ? '/' + b : ''));
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
-  if (name === 'articol' && bySlug.get(decodeURIComponent(b))) { const p = bySlug.get(decodeURIComponent(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, cfg.url + '/og/' + p.s + '.jpg'); }
-  else if (name === 'pagina' && pages.find(x => x.s === decodeURIComponent(b))) { const p = pages.find(x => x.s === decodeURIComponent(b)); setMeta(p.t, p.t + ' — ORB, Citit În', `/pagina/${p.s}/`); }
+  if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + p.s + '.jpg' : '')); }
+  else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — ORB, Citit În', `/pagina/${p.s}/`); }
   else setMeta(({ home: 'ORB — Citit În', articole: 'Articole', etichete: 'Etichete', afise: 'Afișe și imagini', qr: 'Coduri QR', eticheta: 'Etichetă', afis: 'Afiș' })[name] || 'Pagina nu a fost găsită', cfg.description, name === 'home' ? '/' : '/#/' + name);
   scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'qr') qrPage();
-  if (name === 'afis') $('#print').onclick = () => print();
+  if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }
 function list() {
   const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); let n = 24, cur = posts;
