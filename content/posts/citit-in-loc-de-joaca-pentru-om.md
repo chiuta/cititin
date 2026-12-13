@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Sesiune deschisă de laborator.
 source: http://orb.ro/
 draft: false
+cover: /media/cards/citit-in-loc-de-joaca-pentru-om.jpg
 ---
 Sesiune deschisă de laborator.
 

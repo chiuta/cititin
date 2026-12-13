@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Matineu pentru copii mici și mari, cu Luiza Ghindă și Olga Berar (14 noiembrie), și pentru copii mari și mici (24 octombrie).
 source: http://orb.ro/
 draft: false
+cover: /media/cards/singuri-pe-spatiu.jpg
 ---
 Matineu pentru copii mici și mari, cu Luiza Ghindă și Olga Berar (14 noiembrie), și pentru copii mari și mici (24 octombrie).
 

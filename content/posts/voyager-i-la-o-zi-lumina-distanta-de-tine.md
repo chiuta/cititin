@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Porți Deschise Voyager I pentru toți cei care nu vor să sărbătorească singuri atingerea de către sonda spațială Voyager 1 a distanței de o zi-lumină de Terra. Evenimente-surpriză, întâlniri, pauze muz
 source: http://orb.ro/
 draft: false
+cover: /media/cards/voyager-i-la-o-zi-lumina-distanta-de-tine.jpg
 ---
 Porți Deschise Voyager I pentru toți cei care nu vor să sărbătorească singuri atingerea de către sonda spațială Voyager 1 a distanței de o zi-lumină de Terra. Evenimente-surpriză, întâlniri, pauze muzicale, live painting, mini-conferințe tematice.
 

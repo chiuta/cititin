@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Spectacol dadaist pentru copii mari și mici.
 source: http://orb.ro/
 draft: false
+cover: /media/cards/le-grand-livre-cartea-cu-apolo-da-da.jpg
 ---
 Spectacol dadaist pentru copii mari și mici.
 

@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Spectacol poetic non-vizual al laboratorului Citit În.
 source: http://orb.ro/
 draft: false
+cover: /media/cards/bine-v-am-gasit-gellu-naum.jpg
 ---
 Spectacol poetic non-vizual al laboratorului Citit În.
 

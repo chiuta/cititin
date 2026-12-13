@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Duminică 19 octombrie 2025, 17:30, Facultatea de Filosofie — trei poeți, trei pictori, cincizeci de spații interioare.
 draft: false
 source: http://orb.ro/index
+cover: /media/cards/camera-obscura.jpg
 ---
 **Duminică 19 octombrie 2025 · 17:30 · 1h 30**
 Facultatea de Filosofie, Splaiul Independenței nr. 204, București
