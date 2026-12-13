@@ -1,0 +1,14 @@
+{
+  "name": "orb-ro",
+  "version": "1.0.0",
+  "description": "ORB.ro — blog static, fără cookies și fără urmărire, găzduit pe GitHub Pages",
+  "type": "module",
+  "license": "Apache-2.0",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node build.mjs",
+    "admin": "node admin/server.mjs",
+    "new": "node scripts/new-post.mjs"
+  }
+}

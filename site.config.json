@@ -1,0 +1,18 @@
+{
+  "title": "ORB",
+  "tagline": "Un loc de întâlnire cu ceea ce orbitează în jurul nostru",
+  "description": "Blogul ORB — articole, observații și idei, publicate de administratorul site-ului.",
+  "url": "https://orb.ro",
+  "lang": "ro",
+  "author": "Alexio",
+  "email": "alexio@trom.tf",
+  "support": "https://buymeacoffee.com/echo.of.the.strings",
+  "repo": "https://github.com/chiuta/orb.ro",
+  "postsOnHome": 6,
+  "nav": [
+    { "label": "Acasă", "href": "/" },
+    { "label": "Articole", "href": "/articole/" },
+    { "label": "Etichete", "href": "/etichete/" },
+    { "label": "Despre", "href": "/despre/" }
+  ]
+}

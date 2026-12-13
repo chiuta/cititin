@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORB — Administrare</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#06060f;color:#e9e8f7;display:grid;grid-template-columns:280px 1fr;min-height:100vh}
+aside{border-right:1px solid #24244a;padding:1rem;overflow:auto}main{padding:1rem 1.5rem}
+button,input,textarea{font:inherit;color:inherit;background:#0d0d22;border:1px solid #24244a;border-radius:8px;padding:.5rem .8rem}
+button{cursor:pointer}button.p{background:linear-gradient(120deg,#9be7ff,#c18bff);color:#08081a;border:0;font-weight:700}
+textarea{width:100%;min-height:52vh;font-family:ui-monospace,monospace;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:.6rem}.row label{display:block;font-size:.8rem;color:#9a98b8}.row input{width:100%}
+li{list-style:none;padding:.4rem .5rem;border-radius:8px;cursor:pointer}li:hover,li.on{background:#14143a}ul{padding:0}small{color:#9a98b8}
+pre{background:#02020a;padding:.7rem;border-radius:8px;white-space:pre-wrap;max-height:30vh;overflow:auto}
+.bar{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}
+@media(max-width:800px){body{grid-template-columns:1fr}}
+</style></head><body>
+<aside><button class="p" id="nou">+ Articol nou</button><ul id="lista"></ul></aside>
+<main>
+<h2>Administrare ORB <small>(local, 127.0.0.1)</small></h2>
+<div class="row">
+ <div><label>Titlu</label><input id="titlu"></div><div><label>Adresă (slug)</label><input id="slug" placeholder="ex: primul-articol"></div>
+ <div><label>Data (AAAA-LL-ZZ; în viitor = programat)</label><input id="data" type="date"></div><div><label>Etichete (separate prin virgulă)</label><input id="tags"></div>
+ <div><label>Rezumat</label><input id="sum"></div><div><label>Imagine de copertă (ex. /media/poza.jpg)</label><input id="cover"></div>
+</div>
+<label><input type="checkbox" id="draft"> Ciornă (nu apare pe site)</label>
+<textarea id="corp" placeholder="Scrie aici în Markdown: ## Titlu, **aldin**, *cursiv*, [link](https://…), ![alt](/media/poza.jpg), liste cu -, citate cu >"></textarea>
+<div class="bar">
+ <button class="p" id="salveaza">Salvează</button>
+ <button id="previz">Construiește (cu ciorne)</button>
+ <input type="file" id="fisier" accept="image/*,.pdf,audio/*,video/mp4">
+ <button id="sterge">Șterge</button>
+ <input id="msg" placeholder="Mesaj publicare" style="flex:1;min-width:160px">
+ <button class="p" id="publica">Publică pe GitHub</button>
+</div>
+<pre id="log"></pre>
+</main>
+<script>
+const T='__TOKEN__';const $=i=>document.getElementById(i);
+const api=async(p,o={})=>{const r=await fetch(p,{...o,headers:{'x-token':T,...(o.headers||{})}});const j=await r.json();if(!r.ok)throw new Error(j.error);return j};
+const log=t=>$('log').textContent=t;let cur='';
+async function lista(){const l=await api('/api/posts');$('lista').innerHTML=l.map(p=>`<li data-s="${p.slug}" class="${p.slug===cur?'on':''}">${p.title||p.slug}<br><small>${p.date}${p.draft?' · ciornă':''}</small></li>`).join('');
+ document.querySelectorAll('li').forEach(li=>li.onclick=()=>deschide(li.dataset.s));}
+function gol(){cur='';['titlu','slug','tags','sum','cover','corp'].forEach(i=>$(i).value='');$('data').value=new Date().toISOString().slice(0,10);$('draft').checked=true;}
+async function deschide(s){const {raw}=await api('/api/post?slug='+s);cur=s;
+ const m=raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);const g=k=>((m?m[1]:'').match(new RegExp('^'+k+':\\s*(.*)$','m'))||[])[1]||'';
+ $('titlu').value=g('title');$('slug').value=s;$('data').value=g('date');$('tags').value=g('tags');$('sum').value=g('summary');$('cover').value=g('cover');$('draft').checked=g('draft')==='true';$('corp').value=m?m[2]:raw;lista();}
+const slugify=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+$('titlu').oninput=()=>{if(!cur)$('slug').value=slugify($('titlu').value)};
+$('nou').onclick=()=>{gol();lista()};
+$('salveaza').onclick=async()=>{try{const s=$('slug').value||slugify($('titlu').value);
+ const raw=`---\ntitle: ${$('titlu').value}\ndate: ${$('data').value}\ntags: ${$('tags').value}\nsummary: ${$('sum').value}\ncover: ${$('cover').value}\ndraft: ${$('draft').checked}\n---\n${$('corp').value}\n`;
+ await api('/api/post',{method:'POST',body:JSON.stringify({slug:s,raw})});cur=s;$('slug').value=s;log('Salvat: '+s);lista()}catch(e){log('Eroare: '+e.message)}};
+$('sterge').onclick=async()=>{if(cur&&confirm('Ștergi definitiv „'+cur+'”?')){await api('/api/post?slug='+cur,{method:'DELETE'});gol();log('Șters.');lista()}};
+$('previz').onclick=async()=>{try{log((await api('/api/build',{method:'POST'})).log+'\nGata: deschide dist/index.html')}catch(e){log('Eroare: '+e.message)}};
+$('publica').onclick=async()=>{if(!confirm('Construiesc și public pe GitHub?'))return;log('Se publică…');try{log((await api('/api/publish',{method:'POST',body:JSON.stringify({message:$('msg').value||undefined})})).log)}catch(e){log('Eroare: '+e.message)}};
+$('fisier').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const j=await api('/api/upload?name='+encodeURIComponent(f.name),{method:'POST',body:f});
+ $('corp').value+=(/\.(jpe?g|png|gif|webp|svg|avif)$/i.test(f.name)?`\n![descriere](${j.url})\n`:`\n[${f.name}](${j.url})\n`);log('Încărcat: '+j.url)}catch(er){log('Eroare: '+er.message)}e.target.value=''};
+gol();lista();
+</script></body></html>
