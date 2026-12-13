@@ -16,3 +16,6 @@ event details
 
 [https://www.facebook.com/events/187410098078491/](https://www.facebook.com/events/187410098078491/)
 
+![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/024.jpg)
+
+![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/281.jpg)

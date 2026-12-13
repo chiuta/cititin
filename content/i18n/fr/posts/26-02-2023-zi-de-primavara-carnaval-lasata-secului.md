@@ -7,3 +7,7 @@ summary: un jour, une heure, un lieu. poésie. nous lisons mieux.
 un jour, une heure, un lieu. poésie. nous lisons mieux.
 
 [lien de l’événement](https://fb.me/e/5uaTArqwi), réservations et détails à cititin23@gmail.com
+
+![26.02.2023 – zi de primăvară, carnaval, lăsata secului](/media/fb/140.jpg)
+
+![26.02.2023 – zi de primăvară, carnaval, lăsata secului](/media/fb/137.jpg)

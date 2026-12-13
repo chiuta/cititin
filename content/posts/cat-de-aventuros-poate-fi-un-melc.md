@@ -14,3 +14,5 @@ Greu de crezut că există vreun melc mai plăcut aventuros decât melcul Costel
 Sunați la 0721.831.160 pentru a vă programa la aventură 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
+
+![cât de aventuros poate fi un melc?](/media/fb/188.jpg)

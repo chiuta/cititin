@@ -6,3 +6,4 @@ At the invitation of the Romanian Cultural Institute in Berlin, our exercises in
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
+![Citit În Gellu Naum la Literaturhaus, Berlin](/media/fb/171.jpg)

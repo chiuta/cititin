@@ -10,3 +10,6 @@ event details:
 
 [http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iunie/62487/](http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iunie/62487/)
 
+![Citit În Morrison la Fringe Festival, Iași](/media/fb/267.jpg)
+
+![Citit În Morrison la Fringe Festival, Iași](/media/fb/272.jpg)

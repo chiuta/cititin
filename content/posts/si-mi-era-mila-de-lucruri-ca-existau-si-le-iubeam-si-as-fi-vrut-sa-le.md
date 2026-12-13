@@ -12,3 +12,5 @@ draft: false
 Citit În Nichita Stănescu, portret performativ, augmentat senzorial – teatru poetic
 
 [link eveniment](https://fb.me/e/xPwRvKJ9)
+
+![și mi-era milă de lucruri că existau, și le iubeam, și aș fi vrut să le apăr](/media/fb/127.jpg)

@@ -7,3 +7,5 @@ A beginner-level course for people working in theatre or the arts: how Instagram
 **When:** 2, 4, 9 and 11 April 2025
 
 **Where:** 4 Plantelor Street, Bucharest
+
+![Curs Social Media pentru Artiști](/media/fb/067.jpg)

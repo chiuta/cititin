@@ -9,3 +9,7 @@ Une performance de théâtre po(h)étique immersif dont vous parlerez sans qu’
 **Où:** 14 rue Grigore Alexandrescu, Bucarest
 
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
+
+![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/032.jpg)
+
+![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/034.jpg)

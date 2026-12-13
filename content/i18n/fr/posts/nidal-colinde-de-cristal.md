@@ -9,3 +9,7 @@ Concert de Nidal Ștefan Hamad Al-Essa à la station Voyager I, avec billets dis
 **Où:** 14 rue Grigore Alexandrescu, Bucarest
 
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
+
+![NIDAL „Colinde de Cristal” la Voyager I](/media/fb/013.jpg)
+
+![NIDAL „Colinde de Cristal” la Voyager I](/media/fb/014.jpg)

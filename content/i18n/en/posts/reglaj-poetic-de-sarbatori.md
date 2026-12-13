@@ -9,3 +9,5 @@ A non-visual theatre performance with Adina Iftime, Olga Berar and Adrian Ciglen
 **Where:** 14 Grigore Alexandrescu Street, Bucharest
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
+
+![Bine. V-am găsit Reglaj Poetic de Sărbători](/media/fb/010.jpg)

@@ -21,3 +21,5 @@ Pretending to be cross somehow:
 The Express has just gone by…”
 
 G. Topârceanu – The Express
+
+![Citit În George Topârceanu (balade mai degrabă vesele pentru cei mari și cei mici)](/media/fb/107.jpg)

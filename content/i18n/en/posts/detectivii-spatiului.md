@@ -9,3 +9,5 @@ A workshop with Adrian Bănuță, Science & Technology.
 **Where:** 14 Grigore Alexandrescu Street, Bucharest
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
+
+![Detectivii Spațiului](/media/fb/022.jpg)

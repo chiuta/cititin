@@ -8,3 +8,4 @@ summary: (re)told after 10 years by an eternal adolescent. Stay on the line, the
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
+![cum a fost cu teatrul labirint](/media/fb/215.jpg)

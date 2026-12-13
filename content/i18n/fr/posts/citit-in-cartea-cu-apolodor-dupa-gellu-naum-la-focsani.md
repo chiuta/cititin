@@ -10,3 +10,6 @@ C’est toujours Apolodor.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
+![Citit În Cartea cu Apolodor. după Gellu Naum la Focşani](/media/fb/012.jpg)
+
+![Citit În Cartea cu Apolodor. după Gellu Naum la Focşani](/media/fb/190.jpg)

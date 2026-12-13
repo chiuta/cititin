@@ -10,3 +10,4 @@ event details here:
 
 [https://www.facebook.com/events/439389709483253/](https://www.facebook.com/events/439389709483253/)
 
+![Citit În Miezul Nopții undeva pe la amiază cătră sară.](/media/fb/283.jpg)

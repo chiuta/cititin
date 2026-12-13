@@ -9,3 +9,7 @@ A non-visual theatre performance based on the anthology of Romanian science-fict
 **Where:** 14 Grigore Alexandrescu Street, Bucharest
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
+
+![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+
+![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)

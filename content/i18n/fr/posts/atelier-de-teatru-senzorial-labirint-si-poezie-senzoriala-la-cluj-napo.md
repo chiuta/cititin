@@ -7,3 +7,9 @@ summary: l’une des occasions d’explorer le théâtre sensoriel-labyrinthe et
 l’une des occasions d’explorer le théâtre sensoriel-labyrinthe et la poétique sensorielle. L’une des chances de faire partie de Citit În 🙂
 
 détails de l’événement [https://www.facebook.com/events/152942358207186/](https://www.facebook.com/events/152942358207186/)
+
+![Atelier de teatru senzorial-labirint şi poezie senzorială la Cluj-Napoca](/media/fb/220.jpg)
+
+![Atelier de teatru senzorial-labirint şi poezie senzorială la Cluj-Napoca](/media/fb/227.jpg)
+
+![Atelier de teatru senzorial-labirint şi poezie senzorială la Cluj-Napoca](/media/fb/290.jpg)

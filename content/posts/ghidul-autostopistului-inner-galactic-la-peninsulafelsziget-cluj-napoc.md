@@ -12,3 +12,5 @@ draft: false
 Despre răspunsuri la întrebările ultime ale universului interior, despre drumul vieții prin noi și despre regăsire. Totul este teatru. Senzorial. Labirint.
 
 Detalii eveniment: [https://www.facebook.com/events/212963128856468/](https://www.facebook.com/events/212963128856468/)
+
+![Ghidul Autostopistului Inner-Galactic. La Peninsula/Félsziget Cluj-Napoca.](/media/fb/264.jpg)

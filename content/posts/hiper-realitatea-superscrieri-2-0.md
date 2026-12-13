@@ -16,3 +16,5 @@ Fundatia Friends for Friends, mulțumim!
 Detalii și rezervări în link:
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
+
+![hiper-realitatea superscrieri 2.0](/media/fb/162.jpg)

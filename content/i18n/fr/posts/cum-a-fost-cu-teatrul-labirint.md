@@ -8,3 +8,4 @@ summary: (re)raconté après 10 ans par un éternel adolescent. Restez en ligne,
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
+![cum a fost cu teatrul labirint](/media/fb/215.jpg)

@@ -21,3 +21,5 @@ Faisant mine d’être chagrin :
 L’Express vient de passer… »
 
 G. Topârceanu – L’Express
+
+![Citit În George Topârceanu (balade mai degrabă vesele pentru cei mari și cei mici)](/media/fb/107.jpg)

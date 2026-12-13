@@ -12,3 +12,7 @@ draft: false
 o zi, o oră, un loc. poezie. citim mai bine.
 
 [link eveniment](https://fb.me/e/5uaTArqwi), rezervări și detalii la cititin23@gmail.com
+
+![26.02.2023 – zi de primăvară, carnaval, lăsata secului](/media/fb/140.jpg)
+
+![26.02.2023 – zi de primăvară, carnaval, lăsata secului](/media/fb/137.jpg)

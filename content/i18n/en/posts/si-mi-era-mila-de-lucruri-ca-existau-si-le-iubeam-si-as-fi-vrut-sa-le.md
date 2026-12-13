@@ -7,3 +7,5 @@ summary: Citit În Nichita Stănescu, a performative portrait, sensory-augmented
 Citit În Nichita Stănescu, a performative portrait, sensory-augmented – poetic theatre
 
 [event link](https://fb.me/e/xPwRvKJ9)
+
+![și mi-era milă de lucruri că existau, și le iubeam, și aș fi vrut să le apăr](/media/fb/127.jpg)

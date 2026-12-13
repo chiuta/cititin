@@ -12,3 +12,5 @@ draft: false
 spectacol de teatru senzorial-labirint la Cluj-Napoca. Sâmbătă Muzeul Satului, duminică Parcul Central/ Cazinou.
 
 detalii eveniment: https://www.facebook.com/events/111453235729745/
+
+![Se ia piatra, se întoarce pe toate fețele și se lasă să vorbească](/media/fb/279.jpg)

@@ -18,3 +18,7 @@ Spectacolul este realizat din contribuția personală a artiștilor, de aceea av
 Bineînețeles că acceptăm donații !  
 
 🙂
+
+![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/019.jpg)
+
+![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/324.jpg)

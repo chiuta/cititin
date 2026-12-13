@@ -11,3 +11,5 @@ more poetic fractions here:
 [https://www.facebook.com/events/1646234722269547/](https://www.facebook.com/events/1646234722269547/)  
 
 The power of Eminescu!
+
+![Citit În acest timp și spațiu (2)](/media/fb/232.jpg)

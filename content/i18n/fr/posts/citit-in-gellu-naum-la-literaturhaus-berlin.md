@@ -6,3 +6,4 @@ summary: À l’invitation de l’ICR Berlin, nos exercices de cécité volontai
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
+![Citit În Gellu Naum la Literaturhaus, Berlin](/media/fb/171.jpg)

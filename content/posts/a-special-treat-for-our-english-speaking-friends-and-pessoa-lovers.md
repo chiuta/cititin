@@ -12,3 +12,5 @@ draft: false
   
 
 [https://www.facebook.com/events/976443689065064/](https://www.facebook.com/events/976443689065064/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
+
+![A special treat for our English speaking friends and Pessoa lovers](/media/fb/206.jpg)

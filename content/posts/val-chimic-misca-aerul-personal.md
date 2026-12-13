@@ -14,3 +14,5 @@ draft: false
 val chimic e un univers poetic rar. un pustiu de bine pentru dumneavoastră
 
 [link eveniment](https://fb.me/e/4muvJeCJc)
+
+![val chimic mișcă aerul personal](/media/fb/085.jpg)

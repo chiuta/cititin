@@ -7,3 +7,11 @@ Ahead of the Sunday of the Blind Man we prepare on Saturday evening and celebrat
 **When:** 16 May 2026, 19:30 and 17 May 2026, 17:30
 
 **Where:** Curtea Space Gallery, Bucharest
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/043.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/049.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)

@@ -12,3 +12,5 @@ draft: false
 “Etica” lui Spinoza stă la baza acestui concept de spectacol senzorial care işi propune să aducă texte filosofice acolo unde pot fi simţite: în ambianţa Seneca Anticafe, cu picioarele pe pământ şi urechea pe vibraţie.
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
+
+![30 octombrie la Seneca Anticafe – bufet filosofic (pe bază de Spinoza)](/media/fb/193.jpg)

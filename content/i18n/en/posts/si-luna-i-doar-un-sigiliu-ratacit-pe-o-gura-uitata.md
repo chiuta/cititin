@@ -7,3 +7,5 @@ summary: Nu te mira Spre deosebire de mâna mea inima mea nu are riduri și cont
 *Nu te mira Spre deosebire de mâna mea inima mea nu are riduri și continuă să fie o fereastră prin care pot privi, oricând, marea, caprifoiul, porumbeii, pe cei dragi și cele nouă cete de îngeri*
 
 [Event link](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
+
+![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)

@@ -10,3 +10,5 @@ draft: false
 orf**eu și eu**ridice, un performance senzorial despre fuga după imagine și dorul de conținut. La Teatrul Apropo.
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
+
+![orf eu și eu ridice](/media/fb/172.jpg)

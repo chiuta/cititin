@@ -8,3 +8,4 @@ de 14 h à 17 h au Musée ethnographique de Cluj. Inscriptions et détails au 07
 
 ![12656226_1103495189681313_1795830022_o](/media/2016/02/12656226_1103495189681313_1795830022_o.jpg)
 
+![Eliberează Harap-Albul din tine!](/media/fb/192.jpg)

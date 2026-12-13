@@ -11,3 +11,9 @@ on 1 June we were children as much as we could, because we opened the door at Ar
 [Topîrceanu 1 event link](https://www.facebook.com/events/1310989612841999)
 
 [Topîrceanu 2 event link](https://www.facebook.com/events/520864873442754)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/025.jpg)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/028.jpg)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/105.jpg)

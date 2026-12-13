@@ -22,3 +22,5 @@ L-am sărbătorit pe domnul Gellu la unteatru cum ne-am priceput: cu pisica Lia,
 ![](/media/2023/08/dsc_0450_original.jpg)
 
 ![](/media/2023/08/dsc_0754_original.jpg)
+
+![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/088.jpg)

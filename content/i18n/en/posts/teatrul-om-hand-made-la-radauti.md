@@ -10,3 +10,8 @@ about the human hand and its passion for hand-made, on Saturday in Rădăuți, f
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
+![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/200.jpg)
+
+![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/240.jpg)
+
+![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/278.jpg)

@@ -16,3 +16,7 @@ Ne găsiți online cu un podcast live cu și despre Calea Șearpelui de Gellu Na
 Așadar, Calea Șearpelui I (work in progress) de la 8:30 la 9:30 aici:  
 
 aici [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/182.jpg)
+
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/186.jpg)

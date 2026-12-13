@@ -10,3 +10,5 @@ draft: false
 [Teona likes Morrison.](http://www.sub25.ro/arte/teona-likes-morrison-pe-intuneric-1741.html)
 
 Teona ne iubește 🙂 și ne recenzează.
+
+![Teona likes Morrison.](/media/fb/297.jpg)

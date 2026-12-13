@@ -16,3 +16,9 @@ de 1 iunie am copilărit cât s-a putut fiindcă am deschis ușa la Arthub pe 28
 [link eveniment Topîrceanu 1](https://www.facebook.com/events/1310989612841999)
 
 [link eveniment Topîrceanu 2](https://www.facebook.com/events/520864873442754)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/025.jpg)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/028.jpg)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/105.jpg)

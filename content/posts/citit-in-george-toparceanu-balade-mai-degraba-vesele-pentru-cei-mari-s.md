@@ -26,3 +26,5 @@ Si, facand pe suparatul:
 A trecut Acceleratul… ”
 
 G.Topârceanu – Acceleratul
+
+![Citit În George Topârceanu (balade mai degrabă vesele pentru cei mari și cei mici)](/media/fb/107.jpg)

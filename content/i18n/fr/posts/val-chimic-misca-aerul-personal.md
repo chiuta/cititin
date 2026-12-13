@@ -9,3 +9,5 @@ summary: sortir en ville active la chimie, le spectacle déplace le point de vue
 val chimic est un univers poétique rare. un désert de bien pour vous
 
 [lien de l’événement](https://fb.me/e/4muvJeCJc)
+
+![val chimic mișcă aerul personal](/media/fb/085.jpg)

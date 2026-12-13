@@ -42,3 +42,6 @@ să umblu mut printre voi,
 
 să vă ies în cale cu ochii închişi.
 
+![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/060.jpg)
+
+![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/075.jpg)

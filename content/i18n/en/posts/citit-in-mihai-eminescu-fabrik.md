@@ -7,3 +7,9 @@ summary: “The most romantic place for a date with M. Eminescu”, with all our
 **When:** 18 January 2025, 18:30
 
 **Where:** Fabrik, 3 Ceremușului Street, Bucharest
+
+![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+
+![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+
+![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)

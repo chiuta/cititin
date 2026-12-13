@@ -9,3 +9,5 @@ A space-trial performance for big and small children.
 **Where:** 14 Grigore Alexandrescu Street, Bucharest
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
+
+![Mim și ORB în spațiul co(s)mic](/media/fb/063.jpg)

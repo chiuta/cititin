@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Vernisaj imersiv (2 octombrie, Noaptea Albă a Galeriilor; curator: Cristian Cojanu; invitați: Radu Carp, Alexandru Ranga), baluri contemporane „JE SUIS BenTereZ & Friends” și finisaj imersiv.
 source: http://orb.ro/
 draft: false
+cover: /media/fb/026.jpg
 ---
 Vernisaj imersiv (2 octombrie, Noaptea Albă a Galeriilor; curator: Cristian Cojanu; invitați: Radu Carp, Alexandru Ranga), baluri contemporane „JE SUIS BenTereZ & Friends” și finisaj imersiv.
 
@@ -13,3 +14,9 @@ Vernisaj imersiv (2 octombrie, Noaptea Albă a Galeriilor; curator: Cristian Coj
 **Unde:** Strada Grigore Alexandrescu 14, București
 
 Rezervări și detalii (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
+
+![Je Suis BenTereZ](/media/fb/026.jpg)
+
+![Je Suis BenTereZ](/media/fb/029.jpg)
+
+![Je Suis BenTereZ](/media/fb/036.jpg)

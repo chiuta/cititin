@@ -7,3 +7,9 @@ The continuation of the series “camera obscura: new parts of blindness” at t
 **When:** 16 November (Descartes), 23 November (Spinoza) and 30 November 2025 (Nietzsche)
 
 **Where:** Faculty of Philosophy, University of Bucharest
+
+![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+
+![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+
+![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)

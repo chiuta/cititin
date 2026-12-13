@@ -8,3 +8,4 @@ Spinoza’s “Ethics” is the foundation of this concept of a sensory performa
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
+![30 octombrie la Seneca Anticafe – bufet filosofic (pe bază de Spinoza)](/media/fb/193.jpg)

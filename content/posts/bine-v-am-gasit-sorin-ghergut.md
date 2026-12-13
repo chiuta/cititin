@@ -5,6 +5,7 @@ tags: eveniment, orb.ro
 summary: Spectacol de teatru poetic non-vizual.
 source: http://orb.ro/
 draft: false
+cover: /media/fb/021.jpg
 ---
 Spectacol de teatru poetic non-vizual.
 
@@ -13,3 +14,5 @@ Spectacol de teatru poetic non-vizual.
 **Unde:** Strada Grigore Alexandrescu 14, București
 
 Rezervări și detalii (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
+
+![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)

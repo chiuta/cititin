@@ -12,3 +12,5 @@ draft: false
 [https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
 
 ![](/media/2018/11/labirint-portugalia.jpg)
+
+![cum a fost cu teatrul labirint](/media/fb/215.jpg)

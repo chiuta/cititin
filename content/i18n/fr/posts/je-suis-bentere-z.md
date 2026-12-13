@@ -9,3 +9,9 @@ Vernissage immersif (2 octobre, Nuit blanche des galeries ; commissaire : Cristi
 **Où:** 14 rue Grigore Alexandrescu, Bucarest
 
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
+
+![Je Suis BenTereZ](/media/fb/026.jpg)
+
+![Je Suis BenTereZ](/media/fb/029.jpg)
+
+![Je Suis BenTereZ](/media/fb/036.jpg)

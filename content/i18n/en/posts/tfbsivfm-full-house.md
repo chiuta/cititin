@@ -10,3 +10,4 @@ TFBandVFM is a series of immersive performances about emblematic places and peop
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
+![TFBșiVFM full house](/media/fb/176.jpg)

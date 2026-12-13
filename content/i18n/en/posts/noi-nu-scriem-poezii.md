@@ -8,3 +8,6 @@ At every moment, somewhere in the Universe, someone is not writing a poem. The s
 
 [https://www.facebook.com/events/1670342719909620/](https://www.facebook.com/events/1670342719909620/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
 
+![noi nu scriem poezii, citim poezii de acțiune (✨mircea cărtărescu)](/media/fb/128.jpg)
+
+![noi nu scriem poezii, citim poezii de acțiune (✨mircea cărtărescu)](/media/fb/187.jpg)

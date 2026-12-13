@@ -13,3 +13,7 @@ Event details:
 Reservations: 0722.648.969
 
 Thanks to [http://cutarica.com/](http://cutarica.com/) and Vlad Mihai for the graphic backdrop and support
+
+![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/061.jpg)
+
+![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/271.jpg)

@@ -9,3 +9,5 @@ Spectacle de théâtre poétique non visuel.
 **Où:** 14 rue Grigore Alexandrescu, Bucarest
 
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
+
+![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)

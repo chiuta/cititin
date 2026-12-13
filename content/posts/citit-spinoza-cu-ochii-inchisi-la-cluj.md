@@ -12,3 +12,7 @@ draft: false
 Pupat Piaţa Muzeului.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
+
+![Citit Spinoza cu ochii închişi la Cluj.](/media/fb/110.jpg)
+
+![Citit Spinoza cu ochii închişi la Cluj.](/media/fb/195.jpg)

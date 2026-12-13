@@ -8,4 +8,4 @@ With Alexandru Pribeagu and Adrian Ciglenean – we step straight into the parqu
 
 **Where:** Louis Blanc Show-room no. 10, behind the Government building
 
-
+![Sonet pentru parchet](/media/fb/069.jpg)

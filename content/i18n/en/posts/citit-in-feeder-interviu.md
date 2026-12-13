@@ -5,3 +5,5 @@ summary: “For me, space is a kind of reality check. The better you know it, th
 **“For me, space is a kind of reality check. The better you know it, the more cooperative it is. What ends up defining a space most objectively is the air it contains and how that air can be shaped. I have worked in many uncomfortable spaces that I now like.” Olga Berar**
 
 the rest of the interview [here](http://www.feeder.ro/2016/10/06/citit/)
+
+![citit în feeder interviu](/media/fb/178.jpg)

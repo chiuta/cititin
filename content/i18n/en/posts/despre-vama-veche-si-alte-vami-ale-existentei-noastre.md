@@ -12,3 +12,8 @@ Event details:
 
 [https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
 
+![Despre Vama Veche și alte vămi ale existenței noastre](/media/fb/256.jpg)
+
+![Despre Vama Veche și alte vămi ale existenței noastre](/media/fb/258.jpg)
+
+![Despre Vama Veche și alte vămi ale existenței noastre](/media/fb/259.jpg)

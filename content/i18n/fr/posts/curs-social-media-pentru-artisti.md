@@ -7,3 +7,5 @@ Cours de niveau débutant pour celles et ceux qui travaillent dans le théâtre 
 **Quand:** 2, 4, 9 et 11 avril 2025
 
 **Où:** 4 rue Plantelor, Bucarest
+
+![Curs Social Media pentru Artiști](/media/fb/067.jpg)

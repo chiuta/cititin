@@ -5,6 +5,7 @@ tags: eveniment
 summary: Matineu dadaist pentru copii mari și mici.
 source: https://www.facebook.com/voyageri.cititin.orb
 draft: false
+cover: /media/fb/015.jpg
 ---
 Matineu dadaist pentru copii mari și mici.
 
@@ -13,3 +14,5 @@ Matineu dadaist pentru copii mari și mici.
 **Unde:** Strada Grigore Alexandrescu 14, București
 
 Rezervări și detalii (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
+
+![MAREA CARTE CU APOLODA!DA!](/media/fb/015.jpg)

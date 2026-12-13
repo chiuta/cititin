@@ -12,3 +12,4 @@ détails de l’événement :
 
 [http://www.facebook.com/events/139643936210273/](http://www.facebook.com/events/139643936210273/)
 
+![Citit în Nichita. La Centrul Cultural Eugen Ionescu din Slatina](/media/fb/284.jpg)

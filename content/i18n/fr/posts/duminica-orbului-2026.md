@@ -7,3 +7,11 @@ Pour accueillir le dimanche de l’Aveugle, nous nous préparons le samedi soir 
 **Quand:** 16 mai 2026, 19 h 30 et 17 mai 2026, 17 h 30
 
 **Où:** Curtea Space Gallery, Bucarest
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/043.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/049.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
+
+![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)

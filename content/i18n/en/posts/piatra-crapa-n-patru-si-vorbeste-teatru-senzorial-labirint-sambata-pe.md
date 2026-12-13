@@ -10,3 +10,6 @@ Details and reservations here:
 
 [http://www.facebook.com/events/408145999279990/](http://www.facebook.com/events/408145999279990/)
 
+![Piatra crapă-n patru și vorbește. Teatru senzorial-labirint sâmbătă, pe 16](/media/fb/201.jpg)
+
+![Piatra crapă-n patru și vorbește. Teatru senzorial-labirint sâmbătă, pe 16](/media/fb/311.jpg)

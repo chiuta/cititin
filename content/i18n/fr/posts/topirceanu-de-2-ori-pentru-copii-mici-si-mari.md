@@ -11,3 +11,9 @@ le 1er juin nous avons été enfants autant que possible, car nous avons ouvert 
 [lien de l’événement Topîrceanu 1](https://www.facebook.com/events/1310989612841999)
 
 [lien de l’événement Topîrceanu 2](https://www.facebook.com/events/520864873442754)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/025.jpg)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/028.jpg)
+
+![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/105.jpg)

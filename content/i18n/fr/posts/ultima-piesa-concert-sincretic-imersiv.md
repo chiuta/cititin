@@ -8,4 +8,8 @@ Concert syncrétique immersif au MINA – Musée de l’art immersif nouveau, Bu
 
 **Où:** MINA – Musée de l’art immersif nouveau, Bucarest
 
+![Ultima piesă – concert sincretic imersiv](/media/fb/001.png)
 
+![Ultima piesă – concert sincretic imersiv](/media/fb/006.jpg)
+
+![Ultima piesă – concert sincretic imersiv](/media/fb/055.jpg)

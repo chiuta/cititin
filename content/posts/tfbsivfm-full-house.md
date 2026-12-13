@@ -14,3 +14,5 @@ Mulțumim ARCUB pentru includerea spectacolului în programul pilot #BucurestiRe
 TFBșiVFM este un serial de spectacole imersive despre locuri și oameni emblematici din urban. Primul episod, Victoriei/Pipera, este produs de Citit În pentru Teatrul Apropo.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
+
+![TFBșiVFM full house](/media/fb/176.jpg)

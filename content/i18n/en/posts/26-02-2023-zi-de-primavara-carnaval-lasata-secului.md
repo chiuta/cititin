@@ -7,3 +7,7 @@ summary: one day, one hour, one place. poetry. we read better.
 one day, one hour, one place. poetry. we read better.
 
 [event link](https://fb.me/e/5uaTArqwi), reservations and details at cititin23@gmail.com
+
+![26.02.2023 – zi de primăvară, carnaval, lăsata secului](/media/fb/140.jpg)
+
+![26.02.2023 – zi de primăvară, carnaval, lăsata secului](/media/fb/137.jpg)

@@ -11,3 +11,7 @@ Retrouvez-nous en ligne avec un podcast en direct avec et sur Calea Șearpelui d
 Donc, Calea Șearpelui I (work in progress) de 20 h 30 à 21 h 30 ici :
 
 ici [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/182.jpg)
+
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/186.jpg)

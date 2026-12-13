@@ -32,3 +32,9 @@ Irina Macedonski
 P.S. Mergeţi şi la alte spectacole marca laboratorului de teatru ´Citit În´. Aflaţi mai multe de aici: [https://cititin.wordpress.com/](https://cititin.wordpress.com/)si aici: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)”
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
+
+![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/196.jpg)
+
+![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/223.jpg)
+
+![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/229.jpg)

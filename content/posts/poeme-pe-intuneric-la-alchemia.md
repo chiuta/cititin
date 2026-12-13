@@ -10,3 +10,7 @@ draft: false
 ![Poeme pe întuneric la Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 
 Detaliile evenimentului: [http://www.facebook.com/events/156236027863394/](http://www.facebook.com/events/156236027863394/)
+
+![Poeme pe întuneric la Alchemia](/media/fb/309.jpg)
+
+![Poeme pe întuneric la Alchemia](/media/fb/314.jpg)

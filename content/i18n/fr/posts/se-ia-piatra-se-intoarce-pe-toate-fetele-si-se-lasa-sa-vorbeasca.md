@@ -7,3 +7,5 @@ summary: spectacle de théâtre sensoriel-labyrinthe à Cluj-Napoca. Samedi au M
 spectacle de théâtre sensoriel-labyrinthe à Cluj-Napoca. Samedi au Musée du village, dimanche au Parc central / Casino.
 
 détails de l’événement : https://www.facebook.com/events/111453235729745/
+
+![Se ia piatra, se întoarce pe toate fețele și se lasă să vorbească](/media/fb/279.jpg)

@@ -10,3 +10,5 @@ draft: false
 Eminescu e un paradox pentru că substanța sa poetică este adeseori orbită de controversa imaginii sale. Poet național, romantic întârziat, imens pentru limba română și nesemnificativ pentru globalitate, Eminescu e numai și numai al nostru. E și bine, e și rău. Timp de aproximativ 60 de minute “ochiu-nchis afară înăuntru se deșteaptă” și vedem care dintre noi îl atinge primul pe Eminescu.
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
+
+![te ating eminescu](/media/fb/161.jpg)

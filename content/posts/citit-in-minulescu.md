@@ -22,3 +22,5 @@ Iar munţilor din zare, aspecte de gorile,
 Detalii:  
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
+
+![Citit În Minulescu](/media/fb/282.jpg)

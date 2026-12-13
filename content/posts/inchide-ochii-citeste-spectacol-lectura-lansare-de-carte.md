@@ -14,3 +14,17 @@ La invitația editurii [Humanitas](https://humanitas.ro/) și a prietenului nost
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean și DJ Nirolf – Florin Piersic Jr.
 
 link eveniment [aici](https://www.facebook.com/events/1626619507848985).
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/109.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/148.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/153.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/164.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/292.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/323.jpg)
+
+![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/330.jpg)

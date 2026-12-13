@@ -28,3 +28,11 @@ We crossed ourselves before Nichita and went in. Not into the inn proper, nor on
 > şi am adus cu mine tot ceea ce puteam să aduc.”
 
 [event link](https://www.facebook.com/events/6009887935803396)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/100.jpg)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/125.jpg)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/146.jpg)
+
+![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/163.jpg)

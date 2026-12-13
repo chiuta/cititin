@@ -7,3 +7,9 @@ Suite de la série « camera obscura : nouvelles parts de cécité » à la Facu
 **Quand:** 16 novembre (Descartes), 23 novembre (Spinoza) et 30 novembre 2025 (Nietzsche)
 
 **Où:** Faculté de philosophie, Université de Bucarest
+
+![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+
+![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+
+![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)

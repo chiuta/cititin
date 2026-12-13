@@ -12,3 +12,5 @@ e ca apa la duș. Presiunea nu e niciodată cea dorită și deși “vrei să o 
 Mâine de la 7:30 aici
 
 [https://www.facebook.com/events/498053424426309/](https://www.facebook.com/events/498053424426309/)
+
+![Puterea Dragostei](/media/fb/003.png)
