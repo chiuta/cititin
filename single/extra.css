@@ -90,7 +90,7 @@ a{text-decoration-thickness:.08em}
 figcaption a{display:inline-block;min-height:24px;line-height:24px}
 
 /* ---- teme noi, citire, dialog Aspect ---- */
-body{font-size:calc(18px*var(--fs,1));line-height:var(--lh,1.65);font-family:var(--ff,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif)}
+body{font-size:calc(18px*var(--fs,1));line-height:var(--lh,1.65);font-family:var(--ff,Verdana,Geneva,"DejaVu Sans","Trebuchet MS",Tahoma,sans-serif)}
 [data-theme=animata]{--bg:#050816;--bg2:#0b1030;--fg:#eef0ff;--mut:#b2b9de;--acc:#7df9ff;--acc2:#ff7ad9;--line:#2b3677;--on:#04101a;--star:#bffcff;--cvl:80;--hue:200;--glow:#1b0a4d;--head:rgba(5,8,22,.8)}
 html[data-theme=animata]::before{content:"";position:fixed;inset:-25%;z-index:-2;pointer-events:none;background:conic-gradient(from 0deg at 35% 40%,#3b1d8f66,#00d4ff40,#ff4fd860,#22c55e30,#3b1d8f66);filter:blur(90px);animation:aur 46s linear infinite}
 @keyframes aur{to{transform:rotate(360deg)}}

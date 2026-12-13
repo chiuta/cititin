@@ -104,11 +104,11 @@ function applyCustom(c) {
 }
 function clearCustom() { const s = document.documentElement.style; CUSTOM_VARS.forEach(k => s.removeProperty(k)); }
 const clampN = (v, lo, hi, d) => { v = Number(v); return Number.isFinite(v) ? Math.min(hi, Math.max(lo, v)) : d; };
-const readPrefs = () => { const s = J(LS('orb-lectura')); return { fs: clampN(s.fs, 85, 170, 100), lh: clampN(s.lh, 130, 220, 165), ff: ['sys', 'serif', 'clar', 'mono'].includes(s.ff) ? s.ff : 'sys', calm: s.calm === true, nobg: s.nobg === true }; };
-const FONTS = { sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,"Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
+const readPrefs = () => { const s = J(LS('orb-lectura')); return { fs: clampN(s.fs, 85, 170, 100), lh: clampN(s.lh, 130, 220, 165), ff: ['sys', 'serif', 'clar', 'mono'].includes(s.ff) ? s.ff : 'clar', calm: s.calm === true, nobg: s.nobg === true }; };
+const FONTS = { sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,Geneva,"DejaVu Sans","Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
 function applyPrefs() {
   const p = readPrefs(), d = document.documentElement, s = d.style;
-  s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.sys);
+  s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.clar);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
 const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'hartie' : 'animata'; // implicit: animată (luminoasă dacă se cere mișcare redusă)
@@ -139,7 +139,7 @@ function aspect() {
   <fieldset class="read"><legend>${_('Citire')}</legend>
     <label>${_('Mărimea textului:')} <output id="o-fs">${p.fs}%</output><input type="range" id="p-fs" min="85" max="170" step="5" value="${p.fs}"></label>
     <label>${_('Spațiul dintre rânduri:')} <output id="o-lh">${(p.lh / 100).toFixed(2)}</output><input type="range" id="p-lh" min="130" max="220" step="5" value="${p.lh}"></label>
-    <label>${_('Font')} <select id="p-ff"><option value="sys">${_('Implicit (sistem)')}</option><option value="serif">${_('Cu serife')}</option><option value="clar">${_('Foarte clar (Verdana)')}</option><option value="mono">${_('Monospațiat')}</option></select></label>
+    <label>${_('Font')} <select id="p-ff"><option value="sys">${_('Fontul sistemului')}</option><option value="serif">${_('Cu serife')}</option><option value="clar">${_('Foarte clar (Verdana, implicit)')}</option><option value="mono">${_('Monospațiat')}</option></select></label>
     <label class="chk"><input type="checkbox" id="p-calm"${p.calm ? ' checked' : ''}> ${_('Fără animații și mișcare')}</label>
     <label class="chk"><input type="checkbox" id="p-nobg"${p.nobg ? ' checked' : ''}> ${_('Fără imagini de fundal (fractali)')}</label></fieldset>
   <div class="acts"><button type="button" id="asp-reset">${_('Resetează tot')}</button><button value="ok" class="btn">${_('Gata')}</button></div></form>`;
