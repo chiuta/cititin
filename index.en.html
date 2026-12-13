@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="hartie" data-lum="light">
+<html lang="en" data-theme="animata">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -10,7 +10,7 @@
 <title>ORB — Citit În</title>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#f6f1e7">
+<meta name="theme-color" content="#050816">
 <link rel="icon" href="icon-512.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="ORB — Citit În: action poetry, a transdisciplinary laboratory, immersive theatre and poetic events with eyes closed. An archive of articles, posters and QR codes, without cookies.">
@@ -2441,7 +2441,8 @@ function applyPrefs() {
   s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.sys);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
-const chosen = () => { const t = LS('orb-tema'); return THEMES.some(x => x[0] === t) ? t : 'hartie'; };
+const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'hartie' : 'animata'; // implicit: animată (luminoasă dacă se cere mișcare redusă)
+const chosen = () => { const t = LS('orb-tema'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
 const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'hartie' : 'orbita';
 const setTheme = (t, save = true) => {
   const d = document.documentElement, r = resolve(t);
@@ -2490,7 +2491,7 @@ function aspect() {
   };
   dlg.onclick = e => {
     if (e.target.id === 'cr0') { LS('orb-custom', null); dlg.querySelectorAll('[data-c]').forEach(i => i.value = DEFC[i.dataset.c]); live(); }
-    if (e.target.id === 'asp-reset') { LS('orb-custom', null); LS('orb-lectura', null); LS('orb-tema', null); applyPrefs(); setTheme('hartie', false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
+    if (e.target.id === 'asp-reset') { LS('orb-custom', null); LS('orb-lectura', null); LS('orb-tema', null); applyPrefs(); setTheme(DEF(), false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
     if (e.target === dlg) dlg.close();
   };
   dlg.onclose = () => { chrome(location.hash || '#/'); $('#tema')?.focus(); };
