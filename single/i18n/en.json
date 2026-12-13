@@ -177,6 +177,9 @@
   "Rezervări": "Reservations",
   "Imagini": "Images",
   "Fontul sistemului": "System font",
-  "Foarte clar (Verdana, implicit)": "Very clear (Verdana, default)"
+  "Foarte clar (Verdana, implicit)": "Very clear (Verdana, default)",
+  "Micșorează": "Zoom out",
+  "Mărește": "Zoom in",
+  "Dimensiune inițială": "Original size"
  }
 }

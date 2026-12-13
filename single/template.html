@@ -30,7 +30,7 @@
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
 <footer class="foot" id="foot" role="contentinfo"></footer>
-<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><span class="lb-n" aria-live="polite"></span></div></div>
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="Dimensiune inițială">1:1</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><span class="lb-n" aria-live="polite"></span></div></div>
 
 <script>/*@QR*/</script>
 <script id="data" type="application/json">/*@DATA*/</script>
@@ -298,7 +298,7 @@ $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(c
   document.documentElement.lang = cfg.lang || 'ro';
   $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Deschide sau închide meniul principal'));
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
-  const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată'));
+  const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
 })();
 const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
 const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
@@ -404,7 +404,7 @@ let lbFrom = null;
 let lbTimer = 0, lbIdx = -1, lbList = [];
 function lbShow(t) {
   const lb = $('#lb'), im = $('img', lb); lbList = [...document.querySelectorAll('[data-lb]')]; lbIdx = lbList.indexOf(t);
-  im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap;
+  if (typeof zReset === 'function') zReset(); im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap;
   $('.lb-n', lb).textContent = lbList.length > 1 ? _('{0} din {1}', lbIdx + 1, lbList.length) : '';
   lb.classList.toggle('single', lbList.length < 2); lbFrom = t;
   const nx = lbList[(lbIdx + 1) % lbList.length]; if (nx && nx !== t) new Image().src = nx.dataset.lb;
@@ -415,11 +415,35 @@ function lbPlay(on) {
   b.setAttribute('aria-label', on ? _('Oprește prezentarea automată') : _('Pornește prezentarea automată'));
   if (on) lbTimer = setInterval(() => lbGo(1), 4000);
 }
+
+/* zoom în fereastra cu imaginea: butoane, rotiță, dublu-clic, pinch, tragere */
+const Z = { s: 1, x: 0, y: 0 }, zimg = () => $('#lb img');
+function zApply() { const im = zimg(); im.style.transform = Z.s === 1 ? '' : `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; $('#lb').classList.toggle('zoomed', Z.s > 1); }
+function zReset() { Z.s = 1; Z.x = Z.y = 0; zApply(); }
+function zBy(f, cx, cy) {
+  const im = zimg(), r = im.getBoundingClientRect(), ns = Math.min(6, Math.max(1, Z.s * f)); if (ns === Z.s) return;
+  const ox = (cx ?? r.left + r.width / 2) - (r.left + r.width / 2), oy = (cy ?? r.top + r.height / 2) - (r.top + r.height / 2), k = ns / Z.s;
+  Z.x -= ox * (k - 1) / Z.s * 1; Z.y -= oy * (k - 1) / Z.s * 1; Z.s = ns; if (ns === 1) { Z.x = Z.y = 0; } zApply();
+}
+(() => {
+  const lb = $('#lb'), im = zimg(), P = new Map(); let d0 = 0, mv = null;
+  $('.lb-zin').onclick = () => zBy(1.5); $('.lb-zout').onclick = () => zBy(1 / 1.5); $('.lb-zreset').onclick = zReset;
+  lb.addEventListener('wheel', e => { if (lb.hidden) return; e.preventDefault(); zBy(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX, e.clientY); }, { passive: false });
+  im.addEventListener('dblclick', e => { Z.s > 1 ? zReset() : zBy(2.5, e.clientX, e.clientY); });
+  im.addEventListener('pointerdown', e => { P.set(e.pointerId, e); im.setPointerCapture(e.pointerId); mv = { x: e.clientX - Z.x, y: e.clientY - Z.y }; if (P.size === 2) { const [a, b] = [...P.values()]; d0 = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); } });
+  im.addEventListener('pointermove', e => {
+    if (!P.has(e.pointerId)) return; P.set(e.pointerId, e);
+    if (P.size === 2) { const [a, b] = [...P.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); if (d0) { zBy(d / d0, (a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2); d0 = d; } }
+    else if (Z.s > 1 && mv) { Z.x = e.clientX - mv.x; Z.y = e.clientY - mv.y; zApply(); }
+  });
+  const up = e => { P.delete(e.pointerId); d0 = 0; mv = null; }; im.addEventListener('pointerup', up); im.addEventListener('pointercancel', up);
+  addEventListener('keydown', e => { if (lb.hidden) return; if (e.key === '+' || e.key === '=') zBy(1.5); if (e.key === '-') zBy(1 / 1.5); if (e.key === '0') zReset(); });
+})();
 let lbX = null; $('#lb').addEventListener('touchstart', e => { lbX = e.touches[0].clientX; }, { passive: true });
-$('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
+$('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Z.s === 1 && e.changedTouches.length === 1 && e.touches.length === 0 && Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
 function closeLb() { const lb = $('#lb'); if (lb.hidden) return; lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
-addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
 addEventListener('hashchange', route);
 
 /* ---------- hero: orbite animate ---------- */
