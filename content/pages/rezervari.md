@@ -1,20 +1,18 @@
 ---
 title: Rezervări
-summary: Rezervă un loc la spectacolele Stației Voyager I: WhatsApp, e-mail, adresă și hartă.
+summary: Rezervă un loc la Stația Voyager I: program, adresă și hartă.
 source: http://orb.ro/
 ---
-Spectacolele Stației **Voyager I** au locuri puține. Rezervă din timp.
+![Program de Întâmpinare al Stației Voyager I](/media/orb/voyager11nov26.jpg)
 
-**WhatsApp:** [+40 721 831 160](https://wa.me/40721831160)
+## Program de Întâmpinare al Stației Voyager I
 
-**E-mail:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
+> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+>
+> Pentru rezervări puteți trimite un mesaj la [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) sau [WhatsApp](https://wa.me/40721831160).
 
-**Telefon / SMS:** 0721 831 160
+[Rezervă un loc](https://wa.me/40721831160)
 
-**Adresa:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622
+Abonare la newsletter, donații și alte date de contact: [Contact](#/pagina/contact).
 
-**Newsletter:** pentru abonare la newsletterul stației și la actualizările programului, trimite un mesaj cu textul „mă abonez”.
-
-**Susține stația:** poți încărca stația cu donații sau te poți auto-invita la o cafea ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
-
-Programul curent îl găsești la [Evenimente](#/eticheta/eveniment).
+Programul complet îl găsești la [Evenimente](#/eticheta/eveniment).

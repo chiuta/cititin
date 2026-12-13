@@ -1,20 +1,18 @@
 ---
 title: Réservations
-summary: Réservez une place aux spectacles de la Station Voyager I : WhatsApp, e-mail, adresse et plan.
+summary: Réservez une place à la Station Voyager I : programme, adresse et plan.
 source: http://orb.ro/
 ---
-Les spectacles de la Station **Voyager I** ont peu de places. Réservez à l’avance.
+![Programme d’accueil de la Station Voyager I](/media/orb/voyager11nov26.jpg)
 
-**WhatsApp :** [+40 721 831 160](https://wa.me/40721831160)
+## Programme d’accueil de la Station Voyager I
 
-**E-mail :** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
+> **[Strada Grigore Alexandrescu 14, Bucarest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+>
+> Pour réserver, envoyez un message à [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) ou sur [WhatsApp](https://wa.me/40721831160).
 
-**Téléphone / SMS :** 0721 831 160
+[Réserver une place](https://wa.me/40721831160)
 
-**Adresse :** Strada Grigore Alexandrescu 14, Bucarest, secteur 1, 010622
+Newsletter, dons et autres coordonnées : [Contact](#/pagina/contact).
 
-**Newsletter :** pour vous abonner à la newsletter de la station et aux mises à jour du programme, envoyez un message avec le texte « mă abonez » (« je m’abonne »).
-
-**Soutenir la station :** vous pouvez recharger la station par des dons ou vous inviter à un café ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
-
-Le programme en cours est sous [Événements](#/eticheta/evenement).
+Le programme complet se trouve sous [Événements](#/eticheta/evenement).

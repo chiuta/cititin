@@ -1,20 +1,18 @@
 ---
 title: Reservations
-summary: Book a seat at the Voyager I Station shows: WhatsApp, email, address and map.
+summary: Book a seat at Voyager I Station: programme, address and map.
 source: http://orb.ro/
 ---
-Shows at **Voyager I** Station have few seats. Please book ahead.
+![Welcome Programme of Voyager I Station](/media/orb/voyager11nov26.jpg)
 
-**WhatsApp:** [+40 721 831 160](https://wa.me/40721831160)
+## Welcome Programme of Voyager I Station
 
-**Email:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
+> **[Strada Grigore Alexandrescu 14, Bucharest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+>
+> To book, send a message to [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) or on [WhatsApp](https://wa.me/40721831160).
 
-**Phone / SMS:** 0721 831 160
+[Book a seat](https://wa.me/40721831160)
 
-**Address:** Strada Grigore Alexandrescu 14, Bucharest, Sector 1, 010622
+Newsletter, donations and other contact details: [Contact](#/pagina/contact).
 
-**Newsletter:** to subscribe to the station's newsletter and programme updates, send a message with the text “mă abonez” (“I subscribe”).
-
-**Support the station:** you can charge the station with donations or invite yourself to a coffee ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
-
-The current programme is under [Events](#/eticheta/event).
+The full programme is under [Events](#/eticheta/event).

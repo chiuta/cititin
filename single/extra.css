@@ -212,3 +212,13 @@ img{-webkit-user-drag:none}
 .strip img{height:auto;width:100%;border:0;border-radius:0;display:block}
 @media(max-width:760px){.strip{columns:2 140px}.strip img{height:auto}}
 .strip .pz{min-height:110px}
+
+/* buton „Rezervă un loc” (link către WhatsApp, ca pe orb.ro) */
+.prose p > a[href^="https://wa.me/"]:only-child{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600}
+.prose p > a[href^="https://wa.me/"]:only-child:hover{opacity:.85}
+
+/* Rezervări, ca pe orb.ro: text și hartă în stânga, afiș în dreapta */
+.rez{max-width:1000px}.rez-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.rez-r img{width:100%;height:auto;border-radius:10px;display:block}
+.rez .mapbox{margin:0 0 1rem}.rez .map{aspect-ratio:4/3}
+@media(max-width:760px){.rez-grid{grid-template-columns:1fr}.rez-r{order:-1}}

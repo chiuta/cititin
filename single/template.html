@@ -255,7 +255,12 @@ const views = {
   pagina(s) {
     const p = pages.find(x => x.s === s); if (!p) return notFound();
     document.title = `${p.t} · ORB`;
-    return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div>${s === 'rezervari' ? `<section class="mapbox" aria-label="${esc(_('Harta stației Voyager I'))}"><h2>${_('Harta stației Voyager I')}</h2><div class="map" id="map"><button type="button" class="btn" data-map="1">${_('Încarcă harta')}</button><p class="muted">${_('Harta se încarcă de pe openstreetmap.org doar la click; până atunci nu se trimite nimic.')}</p></div><p><a href="https://maps.app.goo.gl/LP9DrL561wJSvMaz6" rel="noopener" target="_blank">${_('Deschide în Google Maps')}</a> · <a href="https://www.openstreetmap.org/?mlat=44.450867&mlon=26.0899579#map=17/44.450867/26.0899579" rel="noopener" target="_blank">${_('Deschide în OpenStreetMap')}</a></p></section>` : ''}</article>`;
+    if (s === 'rezervari') {
+      let h = fix(p.h), poster = ''; h = h.replace(/<p>\s*(<img[^>]*>)\s*<\/p>/, (m, im) => { poster = im; return ''; });
+      const map = `<section class="mapbox" aria-label="${esc(_('Harta stației Voyager I'))}"><div class="map" id="map"><button type="button" class="btn" data-map="1">${_('Încarcă harta')}</button><p class="muted">${_('Harta se încarcă de pe openstreetmap.org doar la click; până atunci nu se trimite nimic.')}</p></div><p><a href="https://maps.app.goo.gl/LP9DrL561wJSvMaz6" rel="noopener" target="_blank">${_('Deschide în Google Maps')}</a> · <a href="https://www.openstreetmap.org/?mlat=44.450867&mlon=26.0899579#map=17/44.450867/26.0899579" rel="noopener" target="_blank">${_('Deschide în OpenStreetMap')}</a></p></section>`;
+      return `<article class="wrap post rez"><h1>${esc(p.t)}</h1><div class="rez-grid"><div class="rez-l">${map}<div class="prose">${h}</div></div><div class="rez-r">${poster}</div></div></article>`;
+    }
+    return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div></article>`;
   },
   afise() {
     const items = posts.filter(p => p.c && !p.c.startsWith('/media/cards/'));
