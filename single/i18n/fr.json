@@ -167,6 +167,13 @@
   "Oprește prezentarea automată": "Arrêter le diaporama",
   "{0} din {1}": "{0} sur {1}",
   "Toate evenimentele →": "Tous les événements →",
-  "← Evenimente": "← Événements"
+  "← Evenimente": "← Événements",
+  "Încarcă harta": "Charger le plan",
+  "Harta se încarcă de pe openstreetmap.org doar la click; până atunci nu se trimite nimic.": "Le plan se charge depuis openstreetmap.org uniquement au clic ; rien n’est envoyé avant.",
+  "Deschide în Google Maps": "Ouvrir dans Google Maps",
+  "Deschide în OpenStreetMap": "Ouvrir dans OpenStreetMap",
+  "Rezervă un loc": "Réserver une place",
+  "Harta stației Voyager I": "Plan de la Station Voyager I",
+  "Rezervări": "Réservations"
  }
 }
