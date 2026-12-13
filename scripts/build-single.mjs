@@ -10,6 +10,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE_DIR = process.argv[2] === '--site' ? join(process.cwd(), process.argv[3] || 'dist') : null;
 const OUT = SITE_DIR ? join(SITE_DIR, 'index.html') : (process.argv[2] || join(ROOT, 'index.html'));
 const site = JSON.parse(await readFile(join(ROOT, 'site.config.json'), 'utf8'));
+try { const cn = (await readFile(join(ROOT, 'CNAME'), 'utf8')).trim().split(/\s+/)[0]; if (cn) site.singleUrl = 'https://' + cn; } catch { }
 const IM = JSON.parse(await readFile(join(ROOT, 'content/media-map.json'), 'utf8'));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const repoPath = site.repo.replace('https://github.com/', '');
@@ -49,9 +50,10 @@ const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u202
 const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8'));
 const bgNames = ['home', 'articole', 'etichete', 'laborator', 'media', 'afise', 'qr', 'contact', 'articol'];
 let bgCss = '';
-for (const n of bgNames) bgCss += `.bgi-${n}{--bgi:url("data:image/webp;base64,${(await readFile(join(ROOT, 'single/fractals', n + '.webp'))).toString('base64')}")}\n`;
+for (const n of bgNames) bgCss += SITE_DIR ? `.bgi-${n}{--bgi:url("bg/${n}.webp")}\n` : `.bgi-${n}{--bgi:url("data:image/webp;base64,${(await readFile(join(ROOT, 'single/fractals', n + '.webp'))).toString('base64')}")}\n`;
 const qr = (await readFile(join(ROOT, 'vendor/qrcode.js'), 'utf8')).replace(/<\/script/gi, '<\\/script');
-const css = css0 + '\n' + bgCss;
+const minCss = x => x.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replace(/\s{2,}/g, ' ').replace(/;}/g, '}').trim();
+const css = minCss(css0) + '\n' + bgCss;
 await mkdir(dirname(OUT), { recursive: true });
 const URL_ = data.cfg.url;
 const e = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -78,7 +80,7 @@ const metaTags = ({ title, desc, url, image, type = 'website', extra = '' }) => 
 ${extra}`;
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 const DEFAULT_IMG = `${URL_}/og-default.jpg`;
-const indexMeta = metaTags({
+const indexMeta = (SITE_DIR ? '<link rel="preload" as="image" href="bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://cititin.wordpress.com">\n' : '') + '<link rel="icon" href="icon-512.png" type="image/png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n' + metaTags({
   title: SITE_NAME, desc: site.description, url: URL_ + '/', image: DEFAULT_IMG,
   extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + '/', inLanguage: 'ro', description: site.description, publisher: { '@type': 'Organization', name: 'Citit În', url: 'https://cititin.wordpress.com' } })
 });
@@ -111,6 +113,7 @@ function stub({ kind, slug, title, desc, image, date, tags, body }) {
   return `<!doctype html>
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · ORB</title>
+<link rel="icon" href="../../icon-512.png" type="image/png"><link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra })}
 <script>location.replace('../../#/${kind}/${slug}')</script>
 <style>${STUB_CSS}</style></head><body>
@@ -129,6 +132,10 @@ await put('rss.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"
 await put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${URL_}/sitemap.xml\n`);
 await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pagina nu a fost găsită · ORB</title><style>${STUB_CSS}</style><main><h1>404</h1><p>Pagina căutată nu există. <a href="/">Înapoi la ${e(SITE_NAME)}</a>.</p></main>`);
 await put('.nojekyll', '');
+await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
+for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
+await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
+await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
 await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }

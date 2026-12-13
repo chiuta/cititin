@@ -60,7 +60,7 @@ button.theme:hover{border-color:var(--acc)}
 .band::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--bgi) center/cover no-repeat;opacity:.5;
  -webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent)}
 .band .wrap{padding-top:3.2rem;padding-bottom:3.2rem}
-.band .card,.band .qr-card{background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(6px)}
+.band .card,.band .qr-card{background:color-mix(in srgb,var(--bg2) 88%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .band .sect{text-shadow:0 1px 12px var(--bg)}
 [data-theme=hartie] #bg.on,[data-lum=light] #bg.on{opacity:.3;filter:invert(1) hue-rotate(180deg)}
 [data-theme=hartie] .band::before,[data-lum=light] .band::before{opacity:.22;filter:invert(1) hue-rotate(180deg)}
@@ -73,7 +73,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
 .lb-x:focus-visible{outline-color:#fff}
 .band::before{background:linear-gradient(color-mix(in srgb,var(--bg) 52%,transparent),color-mix(in srgb,var(--bg) 52%,transparent)),var(--bgi) center/cover no-repeat}
-.wrap.post,.wrap.page{background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(4px);border-radius:var(--r)}
+.wrap.post,.wrap.page{background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border-radius:var(--r)}
 .wrap.page.wide{background:transparent}
 #bg.on{opacity:.5}
 .qr-img svg{forced-color-adjust:none}
@@ -130,3 +130,27 @@ html[data-theme=animata]::before{content:"";position:fixed;inset:-25%;z-index:-2
 #aspect .acts{display:flex;gap:.6rem;justify-content:space-between;flex-wrap:wrap}
 #aspect .read{display:grid;gap:.7rem}#aspect #cr{margin:0;font-size:.9rem}
 [tabindex="-1"]:focus,[data-theme^=contrast] [tabindex="-1"]:focus-visible{outline:none!important}
+
+/* ---- Safari / iOS / viteză ---- */
+.band .card,.band .qr-card{background:var(--bg2)}
+@supports (background:color-mix(in srgb,red,blue)){.band .card,.band .qr-card{background:color-mix(in srgb,var(--bg2) 88%,transparent)}.wrap.post,.wrap.page{background:color-mix(in srgb,var(--bg) 80%,transparent)}}
+.wrap.post,.wrap.page{background:var(--bg)}
+@supports (background:color-mix(in srgb,red,blue)){.wrap.post,.wrap.page{background:color-mix(in srgb,var(--bg) 80%,transparent)}}
+.top{padding-left:max(clamp(1rem,4vw,2rem),env(safe-area-inset-left));padding-right:max(clamp(1rem,4vw,2rem),env(safe-area-inset-right));padding-top:max(.7rem,env(safe-area-inset-top))}
+.foot{padding-bottom:max(1.5rem,env(safe-area-inset-bottom))}
+#aspect{max-height:calc(100dvh - 2rem)}
+@supports not (height:100dvh){#aspect{max-height:90vh}}
+html{-webkit-tap-highlight-color:transparent}a,button,summary,label{touch-action:manipulation}
+input,select,textarea{font-size:16px}
+img{-webkit-user-drag:none}
+#bg,.hero canvas{-webkit-transform:translateZ(0);transform:translateZ(0)}
+.band,.card{content-visibility:auto;contain-intrinsic-size:auto 420px}
+.hero,.band:first-of-type{content-visibility:visible}
+@media(max-width:760px),(pointer:coarse){
+  .band .card,.band .qr-card,.wrap.post,.wrap.page{-webkit-backdrop-filter:none;backdrop-filter:none}
+  html[data-theme=animata]::before{filter:blur(40px);animation:none}
+  [data-theme=animata] #bg.on,[data-theme=animata] .band::before{animation:none}
+  .band::before{will-change:auto}
+}
+@media(hover:none){.card:hover{transform:none!important}}
+@media(max-width:760px){.hero canvas{opacity:.5}}
