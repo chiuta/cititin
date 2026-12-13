@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ro" data-theme="orbita">
+<html lang="ro" data-theme="hartie" data-lum="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -10,7 +10,7 @@
 <title>ORB — Citit În</title>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#06060f">
+<meta name="theme-color" content="#f6f1e7">
 <!--@META-->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='32' rx='29' ry='10' fill='none' stroke='%23c18bff' stroke-width='3' transform='rotate(-24 32 32)'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%239be7ff'/%3E%3C/svg%3E">
 <style>
@@ -25,6 +25,7 @@
   <a class="brand" href="#/"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="29" ry="10" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(-24 32 32)" opacity=".8"/><circle cx="32" cy="32" r="13" fill="var(--acc)"/></svg><span>ORB</span></a>
   <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
+  <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button>
 </header>
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
@@ -107,7 +108,7 @@ function applyPrefs() {
   s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.sys);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
-const chosen = () => { const t = LS('orb-tema'); return THEMES.some(x => x[0] === t) ? t : 'auto'; };
+const chosen = () => { const t = LS('orb-tema'); return THEMES.some(x => x[0] === t) ? t : 'hartie'; };
 const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'hartie' : 'orbita';
 const setTheme = (t, save = true) => {
   const d = document.documentElement, r = resolve(t);
@@ -156,7 +157,7 @@ function aspect() {
   };
   dlg.onclick = e => {
     if (e.target.id === 'cr0') { LS('orb-custom', null); dlg.querySelectorAll('[data-c]').forEach(i => i.value = DEFC[i.dataset.c]); live(); }
-    if (e.target.id === 'asp-reset') { LS('orb-custom', null); LS('orb-lectura', null); LS('orb-tema', null); applyPrefs(); setTheme('auto', false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
+    if (e.target.id === 'asp-reset') { LS('orb-custom', null); LS('orb-lectura', null); LS('orb-tema', null); applyPrefs(); setTheme('hartie', false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
     if (e.target === dlg) dlg.close();
   };
   dlg.onclose = () => { chrome(location.hash || '#/'); $('#tema')?.focus(); };
@@ -274,9 +275,8 @@ const notFound = () => wrap('<h1>404</h1><p>Pagina căutată nu există. <a href
 /* ---------- navigare ---------- */
 const NAV = [['#/', 'Acasă'], ['#/articole', 'Articole'], ['#/etichete', 'Etichete'], ['#/pagina/laborator', 'Laborator'], ['#/pagina/media', 'Media'], ['#/afise', 'Afișe'], ['#/qr', 'Cod QR'], ['#/pagina/contact', 'Contact']];
 function chrome(cur) {
-  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
-    `<button class="theme" id="tema" aria-haspopup="dialog" aria-label="Aspect și lizibilitate: temă, culori, mărimea textului (acum: ${THEMES.find(x => x[0] === chosen())[1]})">Aspect</button>`;
-  $('#tema').onclick = aspect;
+  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('');
+  const tb = $('#tema'); tb.setAttribute('aria-label', `Aspect și lizibilitate: temă, culori, mărimea textului (acum: ${THEMES.find(x => x[0] === chosen())[1]})`); tb.onclick = aspect;
 }
 $('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>

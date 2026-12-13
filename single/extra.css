@@ -157,3 +157,6 @@ img{-webkit-user-drag:none}
 .prose,.wrap,.card-body,figcaption{overflow-wrap:break-word}.prose a,.wrap a{overflow-wrap:anywhere;word-break:break-word}
 .prose pre,.prose table{display:block;max-width:100%;overflow-x:auto}.prose img,.prose video,.prose iframe{max-width:100%;height:auto}
 .strip a{min-width:64px;min-height:64px;display:block;background:var(--bg2);border-radius:10px}
+
+.top #tema{margin-left:.6rem;flex:0 0 auto}@media(max-width:760px){.top #tema{margin-left:auto;margin-right:.5rem}.top .brand{margin-right:0}}
+@media(max-width:760px){.top #tema{order:2}.top .burger{order:3}}
