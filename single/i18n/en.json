@@ -197,6 +197,12 @@
   "Clopoței": "Little bells",
   "Puls (inimă)": "Pulse (heartbeat)",
   "Vibrații": "Vibration",
-  "Sunet orbital": "Orbital sound"
+  "Sunet orbital": "Orbital sound",
+  "Timp rămas până la următorul eveniment": "Time left until the next event",
+  "Următorul eveniment": "Next event",
+  "zile": "days",
+  "ore": "hours",
+  "minute": "minutes",
+  "secunde": "seconds"
  }
 }

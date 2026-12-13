@@ -197,6 +197,12 @@
   "Clopoței": "Clochettes",
   "Puls (inimă)": "Pouls (battement de cœur)",
   "Vibrații": "Vibrations",
-  "Sunet orbital": "Son orbital"
+  "Sunet orbital": "Son orbital",
+  "Timp rămas până la următorul eveniment": "Temps restant avant le prochain événement",
+  "Următorul eveniment": "Prochain événement",
+  "zile": "jours",
+  "ore": "heures",
+  "minute": "minutes",
+  "secunde": "secondes"
  }
 }
