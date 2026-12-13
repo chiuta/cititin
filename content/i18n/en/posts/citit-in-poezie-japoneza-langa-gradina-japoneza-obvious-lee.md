@@ -1,0 +1,18 @@
+---
+title: Citit În Japanese Poetry. Next to the Japanese Garden (obvious-lee:)
+summary: Citit În Japanese Poetry. 9 May. 7:30 pm. Herăstrău Park
+---
+![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/2013/05/poezie-japonezc483.jpg)
+
+Nests being built
+
+warblers singing
+
+in the bushes
+
+Citit În Japanese Poetry. 9 May. 7:30 pm. Herăstrău Park
+
+event details
+
+[https://www.facebook.com/events/187410098078491/](https://www.facebook.com/events/187410098078491/)
+

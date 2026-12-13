@@ -1,0 +1,85 @@
+=== G artistic
+T: artistic
+0: - a journal from the labyrinth of immersive theatre, sensory-augmented
+1: “In 2007 I took part as an actor in a performance directed by [Antonella Cirigliano](http://www.lislab.eu/chi-siamo/membri/antonella-cirigliano/) for ARCUB ([Se-ducere Bucarest](http://www.9am.ro/stiri-revista-presei/Social/72243/Se-Ducere-cu-intarziere.html)), my first experience of labyrinth theatre and one of my first immersive performances. I liked that the spectator lives the performance in motion – as an immediate reality, not as an exercise in projection. Between 1996 and 2000 Antonella Cirigliano was Enrique Vargas’s assistant and an actress in the production “[Oracoli](https://www.youtube.com/watch?v=dpilv5NqqcY)”, directed by him. Enrique Vargas, a Colombian anthropologist and director, is the founder of sensory theatre and the director of [Teatro de Los Sentidos](http://teatrodelossentidos.com).
+2: A few months later, together with [Lucian Branea](http://brinzoaicecugem.blogspot.com/p/cine.html) and his association, I set up a partnership with Cynefin Theatre of Cardiff, led by [Iwan Brioc](http://www.iwanbrioc.com), within a joint project. Iwan Brioc presents himself as an *applied theatre consultant* and met Vargas after a period of training in Augusto Boal’s techniques for the *theatre of the oppressed*. In his conception, sensory-labyrinth theatre is a useful tool for communication in the community.
+3: In November 2008 I coordinated the first sensory-labyrinth theatre performance in Romania, “[The Lost Child](https://www.youtube.com/watch?v=r9_Y0T4YLUs)”, at the Romanian Peasant Museum, together with a young team of students of acting, directing and geography (Răzvan Ropotan, Bogdan Nechifor, Ștefana Popa, Lavinia Cârcu, Mihai Băcăran, Eliza Donescu).
+4: Between 2009 and 2012, through a series of projects funded by the European Commission and local administrations, I created within the Epsilon III association the context needed to train trainers and practitioners of sensory-labyrinth theatre in Bucharest, Focșani, Cluj, Bîrlad, Slatina and Brașov. In Romania sensory-labyrinth theatre began as a tool of non-formal education for high-school pupils, then extended to professional communities (museum curators, geographers), communities of affinity (social causes) and artistic ones. I coordinated over 25 workshops in this period, following the *artistic coaching* principles of the [Moving Academy for Performing Arts](https://www.mapa.nl) – whose curriculum I completed between 2003 and 2006. Sensory-labyrinth theatre became a replicable method, adapted to different contexts and taken up by trainers and practitioners in different directions of exploration. In this period Romania became an effervescent nursery within the international community of labyrinthists.
+5: In 2012, within the Labyrintheme project (applications of sensory-labyrinth theatre in museum spaces and higher-education institutions), I published a *handbook* for trainers and one for SLT practitioners (download links [here](https://issuu.com/lucianbranea/docs/labyrintheme_handbook_for_trainers_56f1b56ccb557d) and [here](https://issuu.com/lucianbranea/docs/labyrintheme_handbook_for_trainees_58aa0908800d17))
+6: In parallel, in 2011 I founded in Bucharest the artistic laboratory for informal research into sensory poetics and sensory theatre (Citit În), then in 2012 Citit În Cluj and in 2013 Quadro Negro in Porto. The laboratory’s weekly presentations led towards a poetic performance. The performances are radically improvised, in the sense of an automatic transcription of verse into action.  A significant source of inspiration for integrating the poetic into theatre and for proposing the concept of **sensory poetry** was the collaboration with Ursula Mawson-Raffalt and Anthony J. Faulder-Mawson on the performance “[Tryptich_It Is Time That Prints on Wax](http://www.convexplusconcave.net/pages/slideshows/22_Triptych/02_sibiu/index.htm)” in 2009.
+7: In 2016 the laboratory proposed the concept of **inner theatre**, formulated together with Olga Berar and presented in 2017 in a workshop and 2 performances at Stanford University, mediated by our colleague and friend, the composer Constantin Basica, and funded by the Romanian Cultural Institute in New York.  The emblematic performances of this period are “Bei Gellu Naum Gelessen” at the Literaturhaus Berlin, at the invitation of the Romanian Cultural Institute in Berlin, and “Pessoa”
+8: In 2020–2022, starting from a series of collaborations with Teatrul Apropo and Radu Popescu, the laboratory completed its team with the performers Luiza Ghindă, Valentina Chiriță, Alis Nină, Mara Țibuleac, Sabina Lisievici, Mihai Dulea, Ruxandra Rădulescu, Sidonia Doica, George Niculaide and Costin Zamfir. In 2023 a new series of weekly presentations began: “Citit În …”
+9: *Adrian Ciglenean, founder of Citit În*
+
+=== G citim-in-fiecare-zi
+T: 👀
+0: photographed by [Nicolae Burcă](http://www.ginphoto.ro) at ArtYourself Gallery 2016
+5: sensory poems 2011 at Carol 53
+11: Wednesday, 08.08.2012 – you didn’t see me for a while
+13: Tuesday, 07.08.2012 – the anatomy of self
+15: Monday, 06.08.2012 – “improbable distances”, Cristina Ivan (Bucharest) and Răzvan Ropotan (Paris)
+19: Sunday, 05.08.2012 –  “improbable distances”, Cristina Ivan (Bucharest) and Răzvan Ropotan (Paris)
+23: Saturday, 4.08.2012 – “improbable distances”, Cristina Ivan (Bucharest) and Răzvan Ropotan (Paris)
+27: Friday, 03.08.2012 – “improbable distances”, Cristina Ivan (Bucharest) and Răzvan Ropotan (Paris)
+31: Thursday, 02.08.2012 -“improbable distances”, Cristina Ivan (Bucharest) and Răzvan Ropotan (Paris)
+35: Wednesday, 01.08.2012 – “improbable distances”, Cristina Ivan (Bucharest) and Răzvan Ropotan (Paris)
+39: Tuesday, 31.07.2012 – “improbable distances”, Cristina Ivan (Bucharest) and Răzvan Ropotan (Paris)
+43: Monday, 30.07.2012
+45: Sunday, 29.07.2012
+47: Saturday, 28.07.2012
+49: Friday, 27.07.2012
+
+=== G contact
+T: contact
+0: phone / text: 0721.831.160
+1: email **Citit În**: cititin23@gmail.com
+
+=== G despre
+T: About ORB
+0: **ORB** gathers in one place the articles of the **Citit În** blog — a transdisciplinary laboratory of action poetry, with immersive poetic events in which the audience reads and listens with eyes closed.
+1: ## The archive
+2: The articles in the old archive, published on cititin.wordpress.com, have been taken over in full, with their images. Each article keeps its original address in its source file.
+3: ## How this site is made
+4: A static site, without cookies and without tracking, hosted on GitHub Pages. New articles are written in a local administration panel and published with a single button.
+5: Contact: [alexio@trom.tf](mailto:alexio@trom.tf).
+
+=== G educatie-interdisciplinara
+T: interdisciplinary education
+1: *Our friend, Costel the snail, cannot be found. Worried, his friends ask for the help of all the children who can offer clues. He was last seen in his own house. First, everyone who wants to investigate the case will be given a short briefing on the snail community. Then they will be shrunk so that they can enter the snail’s shell directly. From here on follows a series of unseen surprises. A sensory-labyrinth theatre performance for children and parents.*
+3: *Everyone has heard of Apolodor, the little tenor from Labrador. But few have actually travelled with him on the ship, towards the Mississippi or the Sahara Desert. This performance is a unique chance for children to feel on their skin the salty air of the ocean, to hear an African elephant at one metre’s distance and to smell lovage from the Danube. The only condition: close your eyes and open your nostrils and ears wide. Washed hands are an advantage.*
+5: *We read in anything: poets, women poets, science-fiction stories and children’s books. But above all we read in Topârceanu, because “just a little tit, on a dwarf beech’s highest bough, sits with feathers ruffled and, pretending to be cross: What’s the matter? Nothing’s wrong. The Express has just gone by…”*
+7: *You may have thought we were joking when we said we read in ANYTHING. Yes, including the Romanian lesson, the French lesson, chemistry, drawing… We read in EVERYTHING.*
+9: *sensory education for children. whoever knows, smiles 🙂 contact: text/phone at 0721.831.160 or cititinjr@gmail.com*
+11: *we step into the story*
+
+=== G laborator
+T: laboratory
+0: **Citit În** is a transdisciplinary artistic laboratory founded in 2011 by [Adrian Ciglenean](https://cititin.wordpress.com/wp-content/uploads/2012/07/adrian-ciglenean-resume-2016.pdf) (actor / artistic coach) and Răzvan Ropotan (actor, teacher). The laboratory’s activity, both as *workshop* and as *presentation*, is dedicated to the study of sensory poetics. The concepts of performance and event **Citit În** have an immersive character, aiming at personal experiences in which image and content happily make each other whole again.
+1: At present the laboratory is active in Bucharest, coordinated by Adrian Ciglenean and [Olga Berar](https://www.youtube.com/watch?v=SDiRhAu6PC4). The branches founded in 2012 in Cluj (Citit În Cluj) and in 2013 in Porto ([Quadro Negro](https://www.facebook.com/Quadro-negro-548877868519704/)) are in a temporary hiatus.
+2: By **sensory poetics** we understand *the expression, intensified in the performative act, of emotions and ideas through the use of sensory impulses in a particular style and rhythm*.
+3: **inner theatre – ***a mixed performance concept (modular structure + radical improvisation) developed by Olga Berar and Adrian Ciglenean. (e.g. “[Reading Lee Todd Lacks”](https://www.youtube.com/watch?v=d-KyPdmI5g4&t=156s) – 2017, CCRMA The Knot, Stanford University, USA; “Bei Gellu Naum Gelessen” – 2017, Literaturhaus, Berlin; “[Pessoa/Person](http://www.feeder.ro/2015/09/18/pessoaperson/)” – 2016, Casa Tranzit Cluj, “Calea Șearpelui” tba)*
+4: **[se8tembr10](https://arcub.ro/se8tembr10-microfestival-interdisciplinar-la-arcub/)** – an interdisciplinary micro-festival founded by Olga Berar, [Constantin Basica](http://www.constantinbasica.com) and Adrian Ciglenean under the motto *seen music / unseen theatre*, hosted by ARCUB Bucharest.*(**2016** – [Alex Chechile](http://alexchechile.com), [Neil O’Loghlen](https://fracturedair.com/tag/neil-ologhlen/) / Jonahan Orland, Constantin Basica, [Valentina Chiriță](http://dilemaveche.ro/autor/val-chimic), Bianca Oana, [Vasile Mihalache](http://posthum.ro); **2017** – [Fu Xiao](http://www.fuxiao.de), [Nava Spațială](https://navaspatiala.bandcamp.com), [Abstraum](https://micleusanu.bandcamp.com/album/abstraum-2), Cristina Stancu, Robert G. Elekes, [Florin Iaru](http://adevarul.ro/blogs/florin.iaru), [Chris Chafe](http://chrischafe.net))*
+5: **sensory-labyrinth theatre***– an immersive performance concept proposed and adapted to the Romanian socio-cultural context by the founders of Citit În and the Epsilon III Association. (e.g. “[The Lost Child](https://www.youtube.com/watch?v=r9_Y0T4YLUs&t=1s)” – 2008, Romanian Peasant Museum, Bucharest; “[Who’s Afraid of the Minotaur](http://minotaurdefocsani.blogspot.ro/search?updated-max=2009-03-07T15:49:00%2B02:00&max-results=12&start=96&by-date=false)” – 2009, Focșani Municipal Theatre; “Volunteer” – 2011, Trade Unions’ Cultural House, Bârlad; **“Paint the Sea with Seawater” – 2012, Herăstrău Park, Bucharest;** “Portal” – 2011, Hoia Forest, Cluj; “[The Poetry of the Present Tense](https://crc-cluj.org/index.php/poezia-timpului-prezent-•-spectacol-de-teatru-senzorial-labirint/)” – 2013, Village Museum Cluj; The Inner-Galactic Hitchhiker’s Guide – 2013, Felsziget; “Labyrinth, Sea” – 2013, Vama Veche, “Youth Without Youth” – 2013, E. Ionescu Cultural Centre, Slatina)*
+6: **sensory poetry***– Citit În’s concept of sensory performance. Radical improvisation on a given theme for 35 blindfolded spectators. The laboratory’s emblematic concept, founded in collaboration with Olga Berar, Mihai Băcăran and Răzvan Ropotan and crystallised in collaboration with Cesar Estrella. (e.g. Citit În Gellu Naum, Nichita, Pessoa, Rabindranath Tagore, Sappho, Sorescu, Time and Space, Spinoza, What’s Wrong, etc.)*
+7: **theatre man** – *Citit În’s concept of an immersive-documentary event.  The event is created by a mixed team of artists and professionals on a given theme, aiming to provide specialist information directly within an itinerant experience. (e.g. “[The Passer-by from Stone](https://crc-cluj.org/index.php/990/)”, 2013 – Village Museum, Cluj; “The Hand” – 2015, BAFI Rădăuți)*
+8: **immersive performances for children** – “*Citit În Class of …” (Romanian, physics, geography, etc.), “Citit În The Book of Apolodor” – 2015, Focșani Municipal Theatre; “Citit În George Topârceanu” – 2015, ArtYourself Gallery, Bucharest; “*
+9: the permanent collaborators and supporters of Citit În are:
+10: [Olga Berar](https://vimeo.com/matrioski),[Răzvan Ropotan](https://www.scoalalibera.ro/prezentare-razvan-ropotan-invatator-clasa-pregatitoare-din-2014/), [Ruxandra Coman](http://www.hoinaru.ro/2012/01/26/acasa-un-show-de-ruxandra-coman/), [Nicolae (Gin) Burcă](http://www.ginphoto.ro/), Alexandra Mocanu, Constantin Basica.
+11: *sensory-labyrinth theatre* would not have existed in its present form in Romania without the initiative and logistical support of Lucian Branea and the friendship / inspiration offered by the director of Cynefin Theatre Wales, Iwan Brioc. Bogdan Nechifor, Ștefana Popa, Lavinia Cârcu, Mihai Băcăran, Alexandra Mocanu, Carla Fotea, Emma Cârnu, Valentina Bucur, Roxana Mancaș, Anca Tudorache, Ștefan Huluba, Vlad Mihu, Loredana Dobrin, Laura Alicu and Ștefan Florian contributed decisively to popularising and crystallising the concept.
+12: Thanks to Nica (Tic) Constantin, Nicoleta Radu and [Fabrik](http://www.fabrik.ro/) for continuous and unconditional support
+
+=== G media
+T: Media
+0: ## The Invisible Man
+1: ### Playlist
+2: Hi, I’m the Invisible Man, this is my playlist from the office. Give it a try.
+3: [Listen to the playlist on Spotify](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
+4: ### The participants’ route — Episode 1: Cotrocirea
+5: [The Invisible Man – Episode 1: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+6: ### Testimonials
+7: [Invisible Man testimonials](https://www.youtube.com/watch?v=n5Rn8MejCTc)
+8: ### Invisible Man testimonials 2
+9: [Invisible Man testimonials 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
+10: ### Invitation: Episode 1
+11: The invitation to Episode 1 is in the article [entering the orb](/articol/intrarea-in-orb/).
+

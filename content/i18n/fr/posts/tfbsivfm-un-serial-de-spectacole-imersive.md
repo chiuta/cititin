@@ -1,0 +1,6 @@
+---
+title: TFBetVFM, série de spectacles immersifs
+summary: « JEUNESSE SANS VIEILLESSE ET VIE SANS MORT » est une série de spectacles immersifs sur des lieux et des personnes emblématiques de l’urbain. Le premier épisode immersif, « VICTORIEI/PIPERA » –
+---
+« JEUNESSE SANS VIEILLESSE ET VIE SANS MORT » est une série de spectacles immersifs sur des lieux et des personnes emblématiques de l’urbain. Le premier épisode immersif, « VICTORIEI/PIPERA » – produit par Citit În pour le Teatrul Apropo – est financé par l’Administration du Fonds culturel national. Les partenaires et soutiens de l’épisode sont Autonom Drive, le Musée du paysan roumain, Entertix, Danube Escapes, La Mama, Feper S.A., Pipera Business Tower et la Mairie du secteur 2. Les thèmes de prédilection du projet sont la vie et la mort, la nostalgie de la maison/de la ville, la nostalgie de la vie et de la jeunesse dans notre monde pandémique.  
+Nous précisons que, dans ce contexte et en raison de l’état d’alerte actuel, les informations relatives au projet peuvent être mises à jour jusqu’à la veille de la représentation. Les mises à jour seront communiquées individuellement, en temps utile, à toutes les personnes ayant réservé une place et reçu la confirmation de leur réservation.

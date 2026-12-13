@@ -1,0 +1,29 @@
+---
+title: laboratoire
+summary: Citit În est un laboratoire artistique transdisciplinaire fondé en 2011 par Adrian Ciglenean (acteur / artistic coach) et Răzvan Ropotan (acteur, instituteur). L’activité du laboratoire, tant sous
+---
+**Citit În** est un laboratoire artistique transdisciplinaire fondé en 2011 par [Adrian Ciglenean](https://cititin.wordpress.com/wp-content/uploads/2012/07/adrian-ciglenean-resume-2016.pdf) (acteur / artistic coach) et Răzvan Ropotan (acteur, instituteur). L’activité du laboratoire, tant sous forme d’*atelier* que de *présentation*, est consacrée à l’étude de la poétique sensorielle. Les concepts de spectacle et d’événement **Citit În** ont un caractère immersif et visent des expériences personnelles où l’image et le contenu se recomposent heureusement.
+
+Actuellement, le laboratoire est actif à Bucarest, coordonné par Adrian Ciglenean et [Olga Berar](https://www.youtube.com/watch?v=SDiRhAu6PC4). Les répliques fondées en 2012 à Cluj (Citit În Cluj) et en 2013 à Porto ([Quadro Negro](https://www.facebook.com/Quadro-negro-548877868519704/)) sont en pause temporaire.
+
+Par **poétique sensorielle**, nous entendons *l’expression, intensifiée dans l’acte performatif, des émotions et des idées par l’usage d’impulsions sensorielles dans un certain style et rythme*.
+
+**théâtre intérieur – ***concept mixte de **spectacle (structure modulaire + improvisation radicale) développé par Olga Berar et Adrian Ciglenean. (ex. : « [Reading Lee Todd Lacks](https://www.youtube.com/watch?v=d-KyPdmI5g4&t=156s) » – 2017, CCRMA The Knot, Stanford University, États-Unis ; « Bei Gellu Naum Gelessen » – 2017, Literaturhaus, Berlin ; « [Pessoa/Person](http://www.feeder.ro/2015/09/18/pessoaperson/) » – 2016, Casa Tranzit Cluj, « Calea Șearpelui » tba)*
+
+**[se8tembr10](https://arcub.ro/se8tembr10-microfestival-interdisciplinar-la-arcub/)** – micro-festival interdisciplinaire fondé par Olga Berar, [Constantin Basica](http://www.constantinbasica.com) et Adrian Ciglenean sous la devise *musique vue / théâtre invisible*, accueilli par l’ARCUB Bucarest.*(**2016** – [Alex Chechile](http://alexchechile.com), [Neil O’Loghlen](https://fracturedair.com/tag/neil-ologhlen/) / Jonahan Orland, Constantin Basica, [Valentina Chiriță](http://dilemaveche.ro/autor/val-chimic), Bianca Oana, [Vasile Mihalache](http://posthum.ro) ; **2017** – [Fu Xiao](http://www.fuxiao.de), [Nava Spațială](https://navaspatiala.bandcamp.com), [Abstraum](https://micleusanu.bandcamp.com/album/abstraum-2), Cristina Stancu, Robert G. Elekes, [Florin Iaru](http://adevarul.ro/blogs/florin.iaru), [Chris Chafe](http://chrischafe.net))*
+
+**théâtre sensoriel labyrinthe***– concept de spectacle immersif proposé et adapté au contexte socioculturel roumain par les fondateurs de Citit În et l’Association Epsilon III. (ex. : « [The Lost Child](https://www.youtube.com/watch?v=r9_Y0T4YLUs&t=1s) » – 2008, Musée du paysan roumain, Bucarest ; « [Qui a peur du Minotaure](http://minotaurdefocsani.blogspot.ro/search?updated-max=2009-03-07T15:49:00%2B02:00&max-results=12&start=96&by-date=false) » – 2009, Théâtre municipal de Focșani ; « Volontaire » – 2011, Maison de la culture des syndicats, Bârlad ; **« Peins la mer avec de l’eau de mer » – 2012, parc Herăstrău, Bucarest ;** « Portail » – 2011, forêt de Hoia, Cluj ; « [La poésie du temps présent](https://crc-cluj.org/index.php/poezia-timpului-prezent-•-spectacol-de-teatru-senzorial-labirint/) » – 2013, Musée du village de Cluj ; Le Guide du voyageur inner-galactique – 2013, Felsziget ; « Labyrinthe, Mer » – 2013, Vama Veche, « Jeunesse sans jeunesse » – 2013, Centre culturel E. Ionescu, Slatina)*
+
+**poésie sensorielle***– concept Citit În de performance sensorielle. Improvisation radicale sur un thème donné pour 35 spectateurs aux yeux bandés. Le concept emblématique du laboratoire, fondé en collaboration avec Olga Berar, Mihai Băcăran et Răzvan Ropotan et cristallisé en collaboration avec Cesar Estrella. (ex. : Citit În Gellu Naum, Nichita, Pessoa, Rabindranath Tagore, Sappho, Sorescu, Temps et Espace, Spinoza, Qu’as-tu, etc.)*
+
+**théâtre homme** – *concept Citit În d’événement immersif-documentaire.  L’événement est créé par une équipe mixte d’artistes et de professionnels sur un thème donné, visant à offrir directement des informations spécialisées dans le cadre d’une expérience itinérante. (ex. « [Le Passant de pierre](https://crc-cluj.org/index.php/990/) », 2013 – Musée du village, Cluj ; « La Main » – 2015, BAFI Rădăuți)*
+
+**spectacles immersifs pour enfants** – « *Citit În L’heure de … » (roumain, physique, géographie, etc.), « Citit În Le Livre d’Apolodor » – 2015, Théâtre municipal de Focșani ; « Citit În George Topârceanu » – 2015, ArtYourself Gallery, Bucarest ; « *
+
+les collaborateurs et soutiens permanents de Citit În sont :
+
+[Olga Berar](https://vimeo.com/matrioski),[Răzvan Ropotan](https://www.scoalalibera.ro/prezentare-razvan-ropotan-invatator-clasa-pregatitoare-din-2014/), [Ruxandra Coman](http://www.hoinaru.ro/2012/01/26/acasa-un-show-de-ruxandra-coman/), [Nicolae (Gin) Burcă](http://www.ginphoto.ro/), Alexandra Mocanu, Constantin Basica.
+
+*le théâtre sensoriel labyrinthe* n’aurait pas existé sous sa forme actuelle en Roumanie sans l’initiative et le soutien logistique de Lucian Branea et l’amitié / l’inspiration offertes par le directeur du Cynefin Theatre Wales, Iwan Brioc. Bogdan Nechifor, Ștefana Popa, Lavinia Cârcu, Mihai Băcăran, Alexandra Mocanu, Carla Fotea, Emma Cârnu, Valentina Bucur, Roxana Mancaș, Anca Tudorache, Ștefan Huluba, Vlad Mihu, Loredana Dobrin, Laura Alicu et Ștefan Florian ont contribué de façon décisive à la popularisation et à la cristallisation du concept.
+
+Remerciements à Nica (Tic) Constantin, Nicoleta Radu et [Fabrik](http://www.fabrik.ro/) pour leur soutien continu et inconditionnel

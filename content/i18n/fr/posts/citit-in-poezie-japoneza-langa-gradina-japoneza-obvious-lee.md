@@ -1,0 +1,18 @@
+---
+title: Citit În Poésie japonaise. Près du Jardin japonais (obvious-lee:)
+summary: des fauvettes qui chantent
+---
+![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/2013/05/poezie-japonezc483.jpg)
+
+Des nids construits
+
+des fauvettes qui chantent
+
+dans les buissons
+
+Citit În Poésie japonaise. 9 mai. 19 h 30. Parc Herăstrău
+
+détails de l’événement
+
+[https://www.facebook.com/events/187410098078491/](https://www.facebook.com/events/187410098078491/)
+

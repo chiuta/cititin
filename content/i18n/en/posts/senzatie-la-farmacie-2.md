@@ -1,0 +1,19 @@
+---
+title: Sensation at the Pharmacy!
+summary: Cluj-Napoca! Citit În and the Community Resource Centre are organising, from 10 to 18 November at the Pharmacy Museum, with the support of the National Museum of Transylvanian History, an
+---
+![Imagine](/media/2012/11/pharmacy-mic1.jpg)
+
+Cluj-Napoca! Citit În and the Community Resource Centre are organising, from 10 to 18 November at the Pharmacy Museum, with the support of the National Museum of Transylvanian History, an **introductory workshop in sensory-labyrinth theatre.**
+
+participation fee: 80 RON Registration and details from Laura 0744.185.949 and email: lauraalicu@yahoo.com
+
+The workshop takes place daily between 6:00 and 9:00 pm, and on Saturdays and Sundays the schedule will be extended by agreement with the participants.
+
+The workshop includes theoretical and practical elements, exercises and methodology. In particular, it will explore the possibility of reinterpreting a given context (in this case the Pharmacy Museum exhibition – [http://muzeulfarmaciei.ro/](http://muzeulfarmaciei.ro/)) in a personal, non-formal, interactive and at the same time spectacular manner.
+
+**Details and registration:**
+
+phone 0744.185.949 – Laura / email [mailto:lauraalicu@yahoo.com](mailto:lauraalicu@yahoo.com)
+
+see below, in the comments, details about the trainer and the method.

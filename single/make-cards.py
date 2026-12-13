@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Carduri de partajare 1200x630 pentru fiecare articol -> content/og/<slug>.jpg (se comit în repo)."""
-import os, re, sys, glob, textwrap
+import os, re, sys, glob, textwrap, json
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.makedirs(f'{R}/content/og', exist_ok=True)
 B = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'; L = '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
 F = lambda p, s: ImageFont.truetype(p, s)
 fr = Image.open(f'{R}/single/fractals/articol.webp').convert('RGB').resize((1200, 675)).crop((0, 22, 1200, 652))
@@ -17,11 +16,19 @@ def cover_img(c):
         if os.path.exists(p):
             try: return Image.open(p).convert('RGB')
             except Exception: pass
+FOOT = {'ro': 'Citit În · poezie de acțiune · teatru imersiv'}
+for l in ('en', 'fr'): FOOT[l] = json.load(open(f'{R}/single/i18n/{l}.json', encoding='utf8'))['stub']['cardfoot']
+only = sys.argv[1:] or ['ro', 'en', 'fr']
 n = 0
-for f in sorted(glob.glob(f'{R}/content/posts/*.md')):
+for lang in only:
+  os.makedirs(f'{R}/content/og' + ('' if lang == 'ro' else '/' + lang), exist_ok=True)
+  for f in sorted(glob.glob(f'{R}/content/posts/*.md')):
     t = open(f, encoding='utf8').read(); d = front(t)
     if d.get('draft') == 'true': continue
     slug = os.path.basename(f)[:-3]; title = d.get('title', slug)
+    if lang != 'ro':
+        tf = f'{R}/content/i18n/{lang}/posts/{slug}.md'
+        if os.path.exists(tf): title = front(open(tf, encoding='utf8').read()).get('title', title)
     bg = fr.copy(); ci = cover_img(d.get('cover', '')) if d.get('cover') else None
     if ci:
         w, h = ci.size; s = max(1200 / w, 630 / h); ci = ci.resize((int(w * s) + 1, int(h * s) + 1), Image.LANCZOS)
@@ -40,7 +47,7 @@ for f in sorted(glob.glob(f'{R}/content/posts/*.md')):
     for ln in lines:
         dr.text((60, y), ln, font=F(B, size), fill=(255, 255, 255)); y += int(size * 1.18)
     dr.text((60, 40), 'ORB', font=F(B, 40), fill=(255, 255, 255)); dr.text((142, 47), '.ro', font=F(L, 32), fill=(155, 231, 255))
-    dr.text((60, 566), 'Citit În · poezie de acțiune · teatru imersiv', font=F(L, 26), fill=(215, 212, 235))
+    dr.text((60, 566), FOOT[lang], font=F(L, 26), fill=(215, 212, 235))
     dr.rectangle([0, 622, 1200, 630], fill=(255, 200, 87))
-    bg.save(f'{R}/content/og/{slug}.jpg', quality=82, optimize=True); n += 1
+    bg.save(f'{R}/content/og/{"" if lang == "ro" else lang + "/"}{slug}.jpg', quality=82, optimize=True); n += 1
 print(n, 'carduri')

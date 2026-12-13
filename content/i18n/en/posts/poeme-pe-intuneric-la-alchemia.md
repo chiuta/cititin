@@ -1,0 +1,7 @@
+---
+title: Poems in the dark at Alchemia
+summary: Event details: http://www.facebook.com/events/156236027863394/
+---
+![Poeme pe întuneric la Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
+
+Event details: [http://www.facebook.com/events/156236027863394/](http://www.facebook.com/events/156236027863394/)
