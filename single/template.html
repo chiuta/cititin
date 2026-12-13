@@ -332,9 +332,18 @@ function route() {
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
+  if (name === 'pagina' || name === 'articol') proseLb($('.prose'));
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
+}
+function proseLb(root) {
+  if (!root) return;
+  [...root.querySelectorAll('img')].forEach(im => {
+    if (im.closest('.ss,.video,[data-lb]')) return;
+    const a = im.closest('a'), href = a && a.getAttribute('href'), src = (href && /\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(href)) ? a.href : (im.currentSrc || im.src);
+    im.dataset.lb = src; im.dataset.cap = im.alt || document.title.replace(/ · ORB$/, ''); im.tabIndex = 0; im.setAttribute('role', 'button'); im.setAttribute('aria-label', _('Mărește imaginea: {0}', im.alt || im.dataset.cap)); im.classList.add('zoomable');
+  });
 }
 function slideshows(root) {
   if (!root) return;
@@ -382,6 +391,8 @@ function qrPage() {
 
 /* ---------- evenimente globale ---------- */
 document.addEventListener('click', async e => {
+  const pi = e.target.closest && e.target.closest('img[data-lb]');
+  if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
   const t = e.target.closest('button,a'); if (!t) return;
   if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = _('Copiat ✓'); setTimeout(() => t.textContent = x, 1600); } catch { } }
   if (t.dataset.qr) {
@@ -444,7 +455,7 @@ let lbX = null; $('#lb').addEventListener('touchstart', e => { lbX = e.touches[0
 $('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Z.s === 1 && e.changedTouches.length === 1 && e.touches.length === 0 && Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
 function closeLb() { const lb = $('#lb'); if (lb.hidden) return; lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
-addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
+addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
 addEventListener('hashchange', route);
 
 /* ---------- hero: orbite animate ---------- */

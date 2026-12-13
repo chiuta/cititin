@@ -229,3 +229,4 @@ img{-webkit-user-drag:none}
 .lb img{touch-action:none;transform-origin:center;cursor:zoom-in;user-select:none;-webkit-user-drag:none}.lb.zoomed img{cursor:grab}
 .lb-z{min-width:44px;min-height:44px;background:rgba(0,0,0,.45);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;cursor:pointer;font-size:1.1rem}
 .lb-z:focus-visible{outline:3px solid #fff;outline-offset:2px}.lb{overflow:hidden}
+.prose img.zoomable{cursor:zoom-in}.prose img.zoomable:focus-visible{outline:3px solid currentColor;outline-offset:2px}
