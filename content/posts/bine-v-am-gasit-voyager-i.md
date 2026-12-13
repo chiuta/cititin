@@ -5,7 +5,7 @@ tags: eveniment, orb.ro
 summary: Salut, om, hello, bienvenue! Te răpim poetic o oră duminică pe stația Voyager I. Pentru abonare la newsletterul stației și actualizări ale programului, trimiteți un mesaj cu textul „mă abonez”. Pentru
 source: http://orb.ro/
 draft: false
-cover: /media/fb/033.jpg
+cover: /media/orb/voyager11nov26.jpg
 ---
 Salut, om, hello, bienvenue! Te răpim poetic o oră duminică pe stația Voyager I. Pentru abonare la newsletterul stației și actualizări ale programului, trimiteți un mesaj cu textul „mă abonez”. Pentru o funcționare optimă poți încărca stația cu donații sau te poți auto-invita la o cafea.
 

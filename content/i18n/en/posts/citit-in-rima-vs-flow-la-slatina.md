@@ -14,3 +14,8 @@ Event details:
 
 [https://www.facebook.com/events/530106697047538/](https://www.facebook.com/events/530106697047538/)
 
+## Comments
+
+> **adiciglenean** · 2013-06-13
+>
+> copyright photo: Cojocar Vitalie

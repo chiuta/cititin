@@ -9,3 +9,9 @@ summary: “colour:missing” “stomach:present”
 “nothing but colour”
 
 “colour:missing” “stomach:present”
+
+## Comments
+
+> **adiciglenean** · 2012-07-30
+>
+> stabilizatori&fixatori

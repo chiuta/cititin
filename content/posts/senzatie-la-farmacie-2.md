@@ -22,3 +22,29 @@ Atelierul include elemente teoretice și practice, exerciții și metodologie. �
 telefon 0744.185.949 – Laura/ email [mailto:lauraalicu@yahoo.com](mailto:lauraalicu@yahoo.com)
 
 vezi mai jos, în comentarii, detalii despre trainer si metodă.
+
+## Comentarii
+
+> **adiciglenean** · 2012-11-06
+>
+> Despre Teatrul Senzorial-Labirint:
+> 
+> metodologie de teatru participativ cu o puternică tentă senzorială. Spre deosebire de discursul psihologic sau etic, dramaturgia teatrului senzorial-labirint se desfășoară mai mult la nivel de imagini arhetipale și poetică senzorială.
+> 
+> Jocuri care re-activează emoțiile și creativitatea dezinhibată a copilului interior în tandem cu o teorie inovatoare privind rolul teatrului participativ în contextul societății actuale.
+
+> **adiciglenean** · 2012-11-06
+>
+> Despre Context-Oriented Theatre:
+> 
+> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+
+> **adiciglenean** · 2012-11-06
+>
+> Despre trainer:
+> 
+> Adrian Ciglenean face parte din compania de teatru-senzorial labirint Citit În (https://cititin.wordpress.com/)
+> 
+> și este inițiatorul mișcării de teatru senzorial-labirint în România.
+> 
+> http://www.fishingtonpost.ro/invitatul-saptamanii/14551-viata-intre-flash-mob-artist-si-teatru-pentru-sanatatea-comunitatilor-cu-adrian-ciglenean-teatrul-labirint/#.UJKRfo5Rq2w

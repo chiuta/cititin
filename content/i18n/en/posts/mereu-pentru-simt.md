@@ -8,3 +8,9 @@ summary:
 
 
 ![Mereu pentru simț](/media/fb/296.jpg)
+
+## Comments
+
+> **adiciglenean** · 2012-10-17
+>
+> în fine, cât se va putea

@@ -14,3 +14,9 @@ draft: false
 “decât culoare”
 
 “culoare:lipsă” “stomac:prezent”
+
+## Comentarii
+
+> **adiciglenean** · 2012-07-30
+>
+> stabilizatori&fixatori

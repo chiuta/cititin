@@ -183,3 +183,5 @@ img{-webkit-user-drag:none}
 /* meniu mai strâns pe ecrane medii, ca să rămână pe un singur rând */
 @media(min-width:761px) and (max-width:1500px){nav#menu{gap:.85rem}nav#menu a{letter-spacing:.07em;font-size:.74rem}}
 @media(min-width:761px) and (max-width:1000px){nav#menu{flex-wrap:wrap;gap:.4rem .8rem;justify-content:flex-end}}
+
+.brand .logo{display:block;height:28px;width:auto;border-radius:4px}

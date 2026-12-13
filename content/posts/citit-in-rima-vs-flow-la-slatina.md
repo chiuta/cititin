@@ -18,3 +18,9 @@ Interpretați senzorial de Citit În cu participarea extraordinară a elevilor s
 Detalii eveniment:  
 
 [https://www.facebook.com/events/530106697047538/](https://www.facebook.com/events/530106697047538/)
+
+## Comentarii
+
+> **adiciglenean** · 2013-06-13
+>
+> copyright photo: Cojocar Vitalie
