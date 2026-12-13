@@ -30,7 +30,7 @@
 <main id="app" tabindex="-1"></main>
 <!--@NOSCRIPT-->
 <footer class="foot" id="foot" role="contentinfo"></footer>
-<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="Dimensiune inițială">1:1</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><select class="fx" aria-label="Efecte speciale"></select><span class="lb-n" aria-live="polite"></span></div></div>
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><button class="lb-nav lb-prev" aria-label="Imaginea anterioară">‹</button><button class="lb-nav lb-next" aria-label="Imaginea următoare">›</button><img alt=""><p></p><div class="lb-bar"><button class="lb-z lb-zout" aria-label="Micșorează">−</button><button class="lb-z lb-zin" aria-label="Mărește">+</button><button class="lb-z lb-zreset" aria-label="Dimensiune inițială">1:1</button><button class="lb-play" aria-label="Pornește prezentarea automată" aria-pressed="false">▶</button><select class="fx" aria-label="Efecte speciale"></select><select class="snd" aria-label="Sunet ambiental"></select><button class="vib" aria-pressed="false" hidden>≋</button><span class="lb-n" aria-live="polite"></span></div></div>
 
 <script>/*@QR*/</script>
 <script id="data" type="application/json">/*@DATA*/</script>
@@ -85,7 +85,44 @@ const PAL = {
 const DEFC = { bg: '#101820', fg: '#f2f2f2', acc: '#4fd1c5', acc2: '#f6ad55' };
 const FX = [['', 'Fără efect'], ['kenburns', 'Plimbare lentă (Ken Burns)'], ['respiratie', 'Respirație'], ['curcubeu', 'Curcubeu'], ['stralucire', 'Strălucire'], ['vis', 'Vis (neclar pulsatoriu)'], ['foc', 'Căldură (aur și roșu)'], ['gheata', 'Răcoare (albastru)']];
 const fxCur = () => document.documentElement.dataset.fx || '';
-const fxFill = root => $$('select.fx', root || document).forEach(s => { if (s.options.length) return; s.setAttribute('aria-label', _('Efecte speciale')); s.title = _('Efecte speciale'); FX.forEach(([v, l]) => s.add(new Option(_(l), v))); s.value = fxCur(); });
+const fxFill0 = root => $$('select.fx', root || document).forEach(s => { if (s.options.length) return; s.setAttribute('aria-label', _('Efecte speciale')); s.title = _('Efecte speciale'); FX.forEach(([v, l]) => s.add(new Option(_(l), v))); s.value = fxCur(); });
+const SND = [['', 'Fără sunet'], ['valuri', 'Valuri'], ['drone', 'Rezonanță caldă'], ['clopotei', 'Clopoței'], ['puls', 'Puls (inimă)']];
+let sndCtx = null, sndNodes = [], sndTimer = 0, sndMode = '', sndVib = LS0('orb-vib') === '1', sndFrom = '';
+function LS0(k) { try { return localStorage.getItem(k); } catch { return null; } }
+const sndFill = root => {
+  $$('select.snd', root || document).forEach(s => { if (!s.options.length) { s.title = _('Sunet ambiental'); s.setAttribute('aria-label', _('Sunet ambiental')); SND.forEach(([v, l]) => s.add(new Option(_(l), v))); s.value = sndMode; } });
+  $$('button.vib', root || document).forEach(b => { if (!navigator.vibrate) return; b.hidden = false; b.title = _('Vibrații'); b.setAttribute('aria-label', _('Vibrații')); b.setAttribute('aria-pressed', sndVib); });
+};
+window.orbSnd = () => [sndMode, sndNodes.length, !!sndTimer, sndCtx && sndCtx.state].join('/');
+function sndStop() { sndNodes.forEach(n => { try { n.stop ? n.stop() : n.disconnect(); } catch { } }); sndNodes = []; clearInterval(sndTimer); sndTimer = 0; try { navigator.vibrate && navigator.vibrate(0); } catch { } }
+const vib = p => { if (sndVib) try { navigator.vibrate && navigator.vibrate(p); } catch { } };
+function bell() {
+  const c = sndCtx, f = [261.6, 293.7, 329.6, 392, 440, 523.3][Math.random() * 6 | 0], t0 = c.currentTime, g = c.createGain();
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.5, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 2.6); g.connect(c.destination);
+  [1, 2.01, 3.5].forEach((m, i) => { const o = c.createOscillator(); o.type = 'sine'; o.frequency.value = f * m; const h = c.createGain(); h.gain.value = [0.5, 0.2, 0.08][i]; o.connect(h); h.connect(g); o.start(t0); o.stop(t0 + 2.7); });
+}
+function sndStep() { vib(25); if (sndMode === 'clopotei' && sndCtx) bell(); }
+function sndSet(mode, from) {
+  sndStop(); sndMode = mode; sndFrom = from || sndFrom; $$('select.snd').forEach(s => s.value = mode); if (!mode) return;
+  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+  sndCtx = sndCtx || new AC(); const c = sndCtx; c.resume && c.resume();
+  const out = c.createGain(); out.gain.value = 0.2; out.connect(c.destination); sndNodes.push(out);
+  const osc = (type, fr, g) => { const o = c.createOscillator(), a = c.createGain(); o.type = type; o.frequency.value = fr; a.gain.value = g; o.connect(a); a.connect(out); o.start(); sndNodes.push(o, a); return o; };
+  if (mode === 'valuri') {
+    const len = c.sampleRate * 3, buf = c.createBuffer(1, len, c.sampleRate), d = buf.getChannelData(0); for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    const s = c.createBufferSource(); s.buffer = buf; s.loop = true; const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 500; const a = c.createGain(); a.gain.value = 0.5;
+    const l = c.createOscillator(), lg = c.createGain(); l.frequency.value = 0.11; lg.gain.value = 0.4; l.connect(lg); lg.connect(a.gain); s.connect(lp); lp.connect(a); a.connect(out); s.start(); l.start(); sndNodes.push(s, l, lg, lp, a);
+  } else if (mode === 'drone') {
+    [[110, 0.5], [165, 0.35], [220.4, 0.3], [277.2, 0.15]].forEach(([fr, g]) => osc('sine', fr, g));
+    const l = c.createOscillator(), lg = c.createGain(); l.frequency.value = 0.15; lg.gain.value = 0.12; l.connect(lg); lg.connect(out.gain); l.start(); sndNodes.push(l, lg);
+  } else if (mode === 'clopotei') { bell(); }
+  else if (mode === 'puls') {
+    const beat = () => { [0, 0.28].forEach((dt, i) => { const t0 = c.currentTime + dt, o = c.createOscillator(), g = c.createGain(); o.frequency.setValueAtTime(i ? 55 : 70, t0); o.frequency.exponentialRampToValueAtTime(38, t0 + 0.18); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(i ? 0.6 : 0.9, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.28); o.connect(g); g.connect(c.destination); o.start(t0); o.stop(t0 + 0.3); }); vib([40, 190, 30]); };
+    beat(); sndTimer = setInterval(beat, 1000);
+  }
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden && sndMode) sndSet('', ''); });
+const fxFill = root => { fxFill0(root); sndFill(root); };
 const LS = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { } return null; };
 const dec = s => { try { return decodeURIComponent(s); } catch { return s; } };
 const J = s => { try { return JSON.parse(s) || {}; } catch { return {}; } };
@@ -224,7 +261,8 @@ const views = {
       <img class="hero-logo" src="data:image/webp;base64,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" width="88" height="106" alt="ORB">
       <p class="eyebrow">${_('Citit În · Blog')}</p><h1>ORB<em>.ro</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/articole">${_('Citește articolele')}</a> <a class="btn ghost" href="#/pagina/laborator">${_('Despre laborator')}</a> <a class="btn ghost" href="#/pagina/rezervari">${_('Rezervă un loc')}</a></p>
-      <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul></div></section>
+      <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
+      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet orbital')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>
     ${ev.length ? band('media', `<h2 class="sect">${_('Evenimente')}</h2><div class="grid">${ev.map(card).join('')}</div><p class="more"><a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('Toate evenimentele →')}</a></p>`) : ''}
     ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
     ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<button type="button" class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}">${img(p.c, '', p.t)}</button>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
@@ -360,10 +398,10 @@ function slideshows(root) {
       const imgs = run.map(r => r.querySelector('img')), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
       const fig = document.createElement('figure'); fig.className = 'ss'; fig.setAttribute('role', 'group'); fig.setAttribute('aria-roledescription', 'carousel'); fig.setAttribute('aria-label', cap || _('Imagini'));
       fig.innerHTML = `<div class="ss-stage">${imgs.map((im, k) => `<button type="button" class="ss-slide" data-lb="${esc(im.currentSrc || im.src)}" data-fb="${esc(im.dataset.fb || '')}" data-cap="${esc(cap || im.alt || '')}" aria-label="${esc(_('Mărește imaginea: {0}', cap || String(k + 1)))}"${k ? ' hidden' : ''}><img src="${esc(im.src)}" data-fb="${esc(im.dataset.fb || '')}" alt="${esc(im.alt || cap)}" loading="${k ? 'lazy' : 'eager'}" decoding="async"></button>`).join('')}</div>
-        <div class="ss-bar"><button type="button" class="ss-prev" aria-label="${esc(_('Imaginea anterioară'))}">‹</button><button type="button" class="ss-play" aria-pressed="false" aria-label="${esc(_('Pornește prezentarea automată'))}">▶</button><button type="button" class="ss-next" aria-label="${esc(_('Imaginea următoare'))}">›</button><select class="fx" aria-label="${esc(_('Efecte speciale'))}"></select><span class="ss-n"></span></div>`; fxFill(fig);
+        <div class="ss-bar"><button type="button" class="ss-prev" aria-label="${esc(_('Imaginea anterioară'))}">‹</button><button type="button" class="ss-play" aria-pressed="false" aria-label="${esc(_('Pornește prezentarea automată'))}">▶</button><button type="button" class="ss-next" aria-label="${esc(_('Imaginea următoare'))}">›</button><select class="fx" aria-label="${esc(_('Efecte speciale'))}"></select><select class="snd" aria-label="${esc(_('Sunet ambiental'))}"></select><button type="button" class="vib" aria-pressed="false" hidden>≋</button><span class="ss-n"></span></div>`; fxFill(fig);
       run[0].replaceWith(fig); run.slice(1).forEach(r => r.remove());
       let k = 0, timer = 0; const sl = $$('.ss-slide', fig), n = $('.ss-n', fig), play = $('.ss-play', fig);
-      const show = d => { sl[k].hidden = true; k = (k + d + sl.length) % sl.length; sl[k].hidden = false; n.textContent = _('{0} din {1}', k + 1, sl.length); const nx = sl[(k + 1) % sl.length].querySelector('img'); if (nx) nx.loading = 'eager'; };
+      const show = d => { sl[k].hidden = true; k = (k + d + sl.length) % sl.length; sl[k].hidden = false; n.textContent = _('{0} din {1}', k + 1, sl.length); sndStep(); const nx = sl[(k + 1) % sl.length].querySelector('img'); if (nx) nx.loading = 'eager'; };
       const go = on => { clearInterval(timer); timer = 0; play.setAttribute('aria-pressed', on); play.textContent = on ? '❚❚' : '▶'; play.setAttribute('aria-label', on ? _('Oprește prezentarea automată') : _('Pornește prezentarea automată')); if (on) timer = setInterval(() => { if (!document.body.contains(fig)) { clearInterval(timer); return; } show(1); }, 4500); };
       $('.ss-prev', fig).onclick = () => show(-1); $('.ss-next', fig).onclick = () => show(1); play.onclick = () => go(!timer);
       fig.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(1); if (e.key === 'ArrowLeft') show(-1); });
@@ -394,11 +432,12 @@ function qrPage() {
 }
 
 /* ---------- evenimente globale ---------- */
-document.addEventListener('change', e => { const s = e.target; if (!s.matches || !s.matches('select.fx')) return; document.documentElement.dataset.fx = s.value; LS('orb-fx', s.value || null); $$('select.fx').forEach(x => x.value = s.value); });
+document.addEventListener('change', e => { if (e.target.matches && e.target.matches('select.snd')) { sndSet(e.target.value, e.target.closest('#lb') ? 'lb' : 'ss'); return; } const s = e.target; if (!s.matches || !s.matches('select.fx')) return; document.documentElement.dataset.fx = s.value; LS('orb-fx', s.value || null); $$('select.fx').forEach(x => x.value = s.value); });
 document.addEventListener('click', async e => {
   const pi = e.target.closest && e.target.closest('img[data-lb]');
   if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
   const t = e.target.closest('button,a'); if (!t) return;
+  if (t.classList.contains('vib')) { sndVib = !sndVib; try { localStorage.setItem('orb-vib', sndVib ? '1' : '0'); } catch { } $$('button.vib').forEach(b => b.setAttribute('aria-pressed', sndVib)); if (sndVib) vib(60); return; }
   if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = _('Copiat ✓'); setTimeout(() => t.textContent = x, 1600); } catch { } }
   if (t.dataset.qr) {
     const url = t.closest('.qr-card').dataset.url, slug = slugify(url.replace(/^https?:\/\//, '')).slice(0, 40) || 'qr';
@@ -421,7 +460,7 @@ let lbFrom = null;
 let lbTimer = 0, lbIdx = -1, lbList = [];
 function lbShow(t) {
   const lb = $('#lb'), im = $('img', lb); lbList = [...document.querySelectorAll('[data-lb]')]; lbIdx = lbList.indexOf(t);
-  if (typeof zReset === 'function') zReset(); im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap;
+  sndStep(); if (typeof zReset === 'function') zReset(); im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap;
   $('.lb-n', lb).textContent = lbList.length > 1 ? _('{0} din {1}', lbIdx + 1, lbList.length) : '';
   lb.classList.toggle('single', lbList.length < 2); lbFrom = t;
   const nx = lbList[(lbIdx + 1) % lbList.length]; if (nx && nx !== t) new Image().src = nx.dataset.lb;
@@ -458,10 +497,10 @@ function zBy(f, cx, cy) {
 })();
 let lbX = null; $('#lb').addEventListener('touchstart', e => { lbX = e.touches[0].clientX; }, { passive: true });
 $('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Z.s === 1 && e.changedTouches.length === 1 && e.touches.length === 0 && Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
-function closeLb() { const lb = $('#lb'); if (lb.hidden) return; lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
+function closeLb() { const lb = $('#lb'); if (lb.hidden) return; if (sndFrom === 'lb') sndSet('', ''); lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
 addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
-addEventListener('hashchange', route);
+addEventListener('hashchange', () => { sndSet('', ''); route(); });
 
 /* ---------- hero: orbite animate ---------- */
 function hero() {
@@ -473,6 +512,22 @@ function hero() {
   const rings = Array.from({ length: 9 }, (_, i) => ({ r: .18 + i * .085, tilt: .35 + (i % 4) * .12, rot: (i * .7) % 6.28, speed: (.18 + i * .03) * (i % 2 ? 1 : -1), n: 3 + (i % 4), hue: +(getComputedStyle(document.documentElement).getPropertyValue('--hue')) + i * 14 }));
   const stars = Array.from({ length: 120 }, () => ({ x: Math.random(), y: Math.random(), s: Math.random() * 1.4 + .3, p: Math.random() * 6.28 }));
   const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = c.clientWidth; H = c.clientHeight; c.width = W * d; c.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  sndFill($('.hero-fx')); let heroSnd = false; const NOTE = [783.99, 659.26, 587.33, 523.25, 440, 392, 329.63, 293.66, 220], sb = $('.orb-snd');
+  const pluck = (i, pan) => {
+    const c2 = sndCtx; if (!c2 || c2.state !== 'running') return; const t0 = c2.currentTime, o = c2.createOscillator(), h = c2.createOscillator(), g = c2.createGain(), hg = c2.createGain();
+    o.type = 'sine'; o.frequency.value = NOTE[i % 9]; h.type = 'sine'; h.frequency.value = NOTE[i % 9] * 2; hg.gain.value = .25; h.connect(hg); hg.connect(g); o.connect(g);
+    g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.11, t0 + .015); g.gain.exponentialRampToValueAtTime(.0001, t0 + 1.8);
+    let last = g; if (c2.createStereoPanner) { const p = c2.createStereoPanner(); p.pan.value = Math.max(-1, Math.min(1, pan)); g.connect(p); last = p; } last.connect(c2.destination);
+    o.start(t0); h.start(t0); o.stop(t0 + 1.9); h.stop(t0 + 1.9); if (i < 2) vib(18);
+  };
+  const heroOff = () => { heroSnd = false; if (sb) sb.setAttribute('aria-pressed', 'false'); };
+  if (sb && !reduce) {
+    sb.hidden = false; sb.onclick = () => {
+      if (heroSnd) { heroOff(); return; }
+      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; sndCtx = sndCtx || new AC(); sndCtx.resume && sndCtx.resume();
+      sndSet('', ''); heroSnd = true; sb.setAttribute('aria-pressed', 'true'); vib(30);
+    };
+  }
   function frame() {
     ctx.clearRect(0, 0, W, H);
     for (const s of stars) { ctx.globalAlpha = .3 + .3 * Math.sin(t * .8 + s.p); ctx.fillStyle = star; ctx.fillRect(s.x * W, s.y * H, s.s, s.s); }
@@ -487,6 +542,7 @@ function hero() {
       ctx.strokeStyle = `hsla(${o.hue},80%,${light - 5}%,.28)`; ctx.lineWidth = 1; ctx.beginPath(); ctx.ellipse(0, 0, a, b, 0, 0, 6.283); ctx.stroke();
       for (let k = 0; k < o.n; k++) {
         const p = t * o.speed + k * 6.283 / o.n;
+        if (heroSnd) { const cyc = Math.floor(p / 6.283); if (o.lc && o.lc[k] !== undefined && o.lc[k] !== cyc) pluck(rings.indexOf(o), Math.cos(p + o.rot) * a / (R * .8)); (o.lc = o.lc || [])[k] = cyc; }
         for (let j = 1; j < 14; j++) { const pp = p - j * .035 * Math.sign(o.speed); ctx.fillStyle = `hsla(${o.hue},90%,${light}%,${.5 * (1 - j / 14)})`; ctx.beginPath(); ctx.arc(Math.cos(pp) * a, Math.sin(pp) * b, 3.2 * (1 - j / 16), 0, 6.283); ctx.fill(); }
         ctx.fillStyle = `hsl(${o.hue},90%,${Math.min(light + 8, 90)}%)`; ctx.beginPath(); ctx.arc(Math.cos(p) * a, Math.sin(p) * b, 3.4, 0, 6.283); ctx.fill();
       }
@@ -494,10 +550,10 @@ function hero() {
     }
   }
   const loop = ms => { t = ms / 1000; frame(); raf = requestAnimationFrame(loop); };
-  const vis = () => { if (document.hidden) cancelAnimationFrame(raf); else raf = requestAnimationFrame(loop); };
+  const vis = () => { if (document.hidden) { heroOff(); cancelAnimationFrame(raf); } else raf = requestAnimationFrame(loop); };
   size(); addEventListener('resize', size);
   if (reduce) { t = 4; frame(); } else { raf = requestAnimationFrame(loop); document.addEventListener('visibilitychange', vis); }
-  stop = () => { cancelAnimationFrame(raf); removeEventListener('resize', size); document.removeEventListener('visibilitychange', vis); };
+  stop = () => { heroOff(); cancelAnimationFrame(raf); removeEventListener('resize', size); document.removeEventListener('visibilitychange', vis); };
 }
 route();
 })();
