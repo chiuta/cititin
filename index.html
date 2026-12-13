@@ -2539,23 +2539,26 @@ const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</se
 /* ---------- vizualizări ---------- */
 const views = {
   home() {
-    const latest = posts.slice(0, cfg.postsOnHome);
-    const ev = (tags.get(cfg.eventTag || 'eveniment')?.p || []).slice(0, 3);
+    const evAll = tags.get(cfg.eventTag || 'eveniment')?.p || [], evSet = new Set(evAll.map(p => p.s));
+    const latest = posts.filter(p => !evSet.has(p.s)).slice(0, cfg.postsOnHome); // evenimentele nu se repetă la articole
+    const ev = evAll.slice(0, 3);
     const posters = posts.filter(p => p.c).slice(0, 12);
     const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 18);
     return `<section class="hero"><canvas id="orb" aria-hidden="true"></canvas><div class="hero-text">
       <p class="eyebrow">${_('Citit În · Blog')}</p><h1>ORB<em>.ro</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/articole">${_('Citește articolele')}</a> <a class="btn ghost" href="#/pagina/laborator">${_('Despre laborator')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul></div></section>
-    ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
     ${ev.length ? band('media', `<h2 class="sect">${_('Evenimente')}</h2><div class="grid">${ev.map(card).join('')}</div>`) : ''}
+    ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
     ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<a href="#/articol/${p.s}" title="${esc(p.t)}">${img(p.c)}</a>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
     ${band('etichete', `<h2 class="sect">${_('Explorează după temă')}</h2><ul class="chips big">${top.map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`)}
     ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard(_('Blogul Citit În'), cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}`;
   },
   articole() {
-    return wrap(`<h1>${_('Articole')}</h1><form role="search" onsubmit="return false"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
-      <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
+    const evA = tags.get(cfg.eventTag || 'eveniment');
+    const evBlock = evA?.p.length ? `<div id="evsec"><h2 class="sect">${_('Evenimente')}</h2><div class="grid">${evA.p.slice(0, 6).map(card).join('')}</div><p class="more"><a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('Toate evenimentele →')}</a></p><h2 class="sect">${_('Articole')}</h2></div>` : '';
+    return wrap(`<h1>${_('Articole')}</h1>${''}<form role="search" onsubmit="return false"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
+      <p id="rez" class="muted" aria-live="polite"></p>${evBlock}<div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
   etichete() {
     return wrap(`<h1>${_('Etichete')}</h1><ul class="chips big">${[...tags].sort((a, b) => a[1].n.localeCompare(b[1].n, cfg.lang || 'ro')).map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`);
@@ -2654,9 +2657,9 @@ function route() {
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }
 function list() {
-  const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); let n = 24, cur = posts;
+  const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); let n = 24; const evSet = new Set((tags.get(cfg.eventTag || 'eveniment')?.p || []).map(p => p.s)); const base = posts.filter(p => !evSet.has(p.s)); let cur = base;
   const draw = () => { out.innerHTML = cur.slice(0, n).map(card).join(''); more.hidden = n >= cur.length; };
-  q.oninput = () => { const v = norm(q.value.trim()); n = 24; cur = v ? posts.filter(p => p.x.includes(v)) : posts; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; draw(); };
+  q.oninput = () => { const v = norm(q.value.trim()); n = 24; cur = v ? posts.filter(p => p.x.includes(v)) : base; const es = $('#evsec'); if (es) es.hidden = !!v; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; draw(); };
   more.onclick = () => { n += 24; draw(); };
   draw();
 }
