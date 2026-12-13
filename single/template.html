@@ -422,7 +422,7 @@ const Z = { s: 1, x: 0, y: 0 }, zimg = () => $('#lb img');
 function zApply() { const im = zimg(); im.style.transform = Z.s === 1 ? '' : `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; $('#lb').classList.toggle('zoomed', Z.s !== 1); const zr = $('.lb-zreset'); if (zr) zr.textContent = Math.round(Z.s * 100) + '%'; }
 function zReset() { Z.s = 1; Z.x = Z.y = 0; zApply(); }
 function zBy(f, cx, cy) {
-  const im = zimg(), r = im.getBoundingClientRect(); let ns = Math.min(3, Math.max(0.1, Z.s * f)); if (Math.abs(ns - 1) < 0.02) ns = 1; if (f > 1 && Z.s < 1 && ns > 1) ns = 1; if (ns === Z.s) return;
+  const im = zimg(), r = im.getBoundingClientRect(); let ns = Math.min(3, Math.max(0.5, Z.s * f)); if (Math.abs(ns - 1) < 0.02) ns = 1; if (f > 1 && Z.s < 1 && ns > 1) ns = 1; if (ns === Z.s) return;
   const ox = (cx ?? r.left + r.width / 2) - (r.left + r.width / 2), oy = (cy ?? r.top + r.height / 2) - (r.top + r.height / 2), k = ns / Z.s;
   Z.x -= ox * (k - 1) / Z.s * 1; Z.y -= oy * (k - 1) / Z.s * 1; Z.s = ns; if (ns === 1) { Z.x = Z.y = 0; } zApply();
 }
