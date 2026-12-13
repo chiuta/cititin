@@ -271,7 +271,7 @@ const views = {
   },
   qr() {
     return wrap(`<h1>${_('Coduri QR')}</h1><div class="qr-row">${qrCard('ORB.ro', 'https://orb.ro')}${qrCard(_('Blogul Citit În'), cfg.blog)}</div>
-      <h2 class="sect">${_('Generează alt cod')}</h2><p><label for="qu" class="sr">${_('Adresa')}</label><input id="qu" type="url" placeholder="https://…" value="https://orb.ro"></p><div id="qout"></div>`);
+      <h2 class="sect">${_('Generează alt cod')}</h2><p><label for="qu" class="sr">${_('Adresa')}</label><input id="qu" type="url" placeholder="https://…" value="${esc(cfg.url)}"></p><div id="qout"></div>`);
   },
   afis(s) {
     const p = bySlug.get(s); if (!p) return notFound();
