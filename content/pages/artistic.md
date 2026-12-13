@@ -1,5 +1,5 @@
 ---
-title: artistic
+title: Artistic
 summary: - jurnal din labirintul teatrului imersiv, augmentat senzorial “În 2007 am participat în calitate de actor la un spectacol regizat de Antonella Cirigliano pentru ARCUB ), prima mea
 source: https://cititin.wordpress.com/p/
 ---

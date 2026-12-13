@@ -1,5 +1,5 @@
 ---
-title: interdisciplinary education
+title: Interdisciplinary education
 summary: Our friend, Costel the snail, cannot be found. Worried, his friends ask for the help of all the children who can offer clues. He was last seen in his own house. First, everyone who wants to
 ---
 ![](/media/2016/04/afis-costel.jpg)

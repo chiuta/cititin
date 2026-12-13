@@ -1,5 +1,5 @@
 ---
-title: artistic
+title: Artistic
 summary: - a journal from the labyrinth of immersive theatre, sensory-augmented
 ---
 - a journal from the labyrinth of immersive theatre, sensory-augmented

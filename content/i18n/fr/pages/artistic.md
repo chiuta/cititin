@@ -1,5 +1,5 @@
 ---
-title: artistique
+title: Artistique
 summary: - journal du labyrinthe du théâtre immersif, augmenté sensoriellement
 ---
 - journal du labyrinthe du théâtre immersif, augmenté sensoriellement

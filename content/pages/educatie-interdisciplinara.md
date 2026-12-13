@@ -1,5 +1,5 @@
 ---
-title: educație interdisciplinară
+title: Educație interdisciplinară
 summary: Prietenul nostru, melcul Costel nu e de găsit. Îngrijorați, prietenii cer ajutorul tuturor copiilor care pot oferi indicii. Ultima oară a fost zărit în propria casă. Mai întâi tutu
 source: https://cititin.wordpress.com/citit-in-jr/
 ---

@@ -1,5 +1,5 @@
 ---
-title: éducation interdisciplinaire
+title: Éducation interdisciplinaire
 summary: Notre ami, l’escargot Costel, est introuvable. Inquiets, ses amis demandent l’aide de tous les enfants qui peuvent fournir des indices. On l’a aperçu pour la dernière fois chez lui. D’abord, tous
 ---
 ![](/media/2016/04/afis-costel.jpg)
