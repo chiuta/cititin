@@ -22,4 +22,3 @@ bloc de cod
 
 ---
 
-![descriere imagine](/media/exemplu.jpg)

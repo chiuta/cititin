@@ -1,0 +1,16 @@
+---
+title: închide ochii. citește. spectacol-lectură. lansare de carte.
+date: 2023-05-24
+tags: 
+summary: La invitația editurii Humanitas și a prietenului nostru nevăzut, Ivcel Naiv, am lansat sâmbătă, 20 mai, noul său Roman: Eu te-am făcut, eu te omor. A fost un fel de “dacă n-ați văzut spectacolul citeș
+cover: /media/2023/05/cover-fb-lansare-var.png
+source: https://cititin.wordpress.com/2023/05/24/inchide-ochii-citeste-spectacol-lectura-lansare-de-carte/
+draft: false
+---
+![](/media/2023/05/cover-fb-lansare-var.png)
+
+La invitația editurii [Humanitas](https://humanitas.ro/) și a prietenului nostru nevăzut, [Ivcel Naiv](https://ivcelnaiv.ro/), am lansat sâmbătă, 20 mai, noul său Roman: Eu te-am făcut, eu te omor. A fost un fel de “dacă n-ați văzut spectacolul citește cartea” dar, posibil, dacă veți citi cartea veți dori să nu vedeți spectacolul. Fiincă cu ochii închiși se vede mult mai bine.
+
+Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean și DJ Nirolf – Florin Piersic Jr.
+
+link eveniment [aici](https://www.facebook.com/events/1626619507848985).

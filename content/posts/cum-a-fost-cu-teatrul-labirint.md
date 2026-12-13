@@ -1,0 +1,14 @@
+---
+title: cum a fost cu teatrul labirint
+date: 2018-11-09
+tags: Administrative
+summary: (re)povestit după 10 ani de un etern adolescent. Stați pe fir, urmează muzeul țăranului și apoi minotaur! De Focșani. https://goo.gl/S1vkUf
+cover: /media/2018/11/labirint-portugalia.jpg
+source: https://cititin.wordpress.com/2018/11/09/cum-a-fost-cu-teatrul-labirint/
+draft: false
+---
+(re)povestit după 10 ani de un etern adolescent. Stați pe fir, urmează muzeul țăranului și apoi minotaur! De Focșani.
+
+[https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
+
+![](/media/2018/11/labirint-portugalia.jpg)

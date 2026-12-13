@@ -1,7 +1,7 @@
 {
   "title": "ORB",
-  "tagline": "Un loc de întâlnire cu ceea ce orbitează în jurul nostru",
-  "description": "Blogul ORB — articole, observații și idei, publicate de administratorul site-ului.",
+  "tagline": "Poezie de acțiune · laborator transdisciplinar · teatru pe întuneric",
+  "description": "ORB — Citit În: poezie de acțiune, laborator transdisciplinar și evenimente poetice cu ochii închiși.",
   "url": "https://orb.ro",
   "lang": "ro",
   "author": "Alexio",
@@ -10,9 +10,21 @@
   "repo": "https://github.com/chiuta/orb.ro",
   "postsOnHome": 6,
   "nav": [
-    { "label": "Acasă", "href": "/" },
-    { "label": "Articole", "href": "/articole/" },
-    { "label": "Etichete", "href": "/etichete/" },
-    { "label": "Despre", "href": "/despre/" }
+    {
+      "label": "Acasă",
+      "href": "/"
+    },
+    {
+      "label": "Articole",
+      "href": "/articole/"
+    },
+    {
+      "label": "Etichete",
+      "href": "/etichete/"
+    },
+    {
+      "label": "Despre",
+      "href": "/despre/"
+    }
   ]
 }

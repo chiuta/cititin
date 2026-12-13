@@ -68,7 +68,7 @@ export function md(src) {
     }
     const buf = [];
     while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|```|>|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++]);
-    out.push(`<p>${inline(buf.join(' '))}</p>`);
+    out.push(`<p>${inline(buf.map(x => x.endsWith('  ') ? x.trimEnd() + '⏎' : x).join(' ')).replace(/⏎ ?/g, '<br>')}</p>`);
   }
   return out.join('\n');
 }
@@ -216,7 +216,7 @@ for (const [i, p] of posts.entries()) {
 <article class="wrap post">
   <p class="meta"><a href="/articole/">← Articole</a> · <time datetime="${isoDate(p.date)}">${fmtDate(p.date)}</time> · ${p.minutes} min de citit${p.draft ? ' · <strong>CIORNĂ</strong>' : ''}</p>
   <h1>${esc(p.title)}</h1>
-  ${p.cover ? `<img class="post-cover" src="${esc(p.cover)}" alt="">` : ''}
+  ${p.cover && !p.body.includes(p.cover) ? `<img class="post-cover" src="${esc(p.cover)}" alt="">` : ''}
   ${toc.length > 2 ? `<details class="toc" open><summary>Cuprins</summary><ol>${toc.map(t => `<li><a href="#${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
   <div class="prose">${p.html}</div>
   ${tagChips(p.tags)}

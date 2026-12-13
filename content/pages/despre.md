@@ -1,13 +1,15 @@
 ---
 title: Despre ORB
-summary: Despre site, administrator și modul în care este construit.
+summary: Despre Citit În, laboratorul de poezie de acțiune, și despre acest site.
 ---
-**ORB** este un blog găzduit pe GitHub Pages, construit după principiile *trade-free*: fără cookie-uri, fără reclame, fără statistici de urmărire.
+**ORB** adună în același loc articolele blogului **Citit În** — un laborator transdisciplinar de poezie de acțiune, cu evenimente poetice imersive, în care publicul citește și ascultă cu ochii închiși.
 
-## Administrator
+## Arhiva
 
-Site-ul este actualizat de Alexio. Pentru contact: [alexio@trom.tf](mailto:alexio@trom.tf).
+Articolele din arhiva veche, publicate pe cititin.wordpress.com, au fost preluate integral, cu imaginile lor. Fiecare articol păstrează în fișierul sursă adresa originală.
 
-## Cum este făcut
+## Cum este făcut acest site
 
-Articolele sunt fișiere Markdown într-un depozit GitHub. Un generator static, fără dependențe, le transformă în pagini rapide, cu RSS, hartă de site și căutare locală.
+Un site static, fără cookie-uri și fără urmărire, găzduit pe GitHub Pages. Articolele noi se scriu într-un panou local de administrare și se publică printr-un singur buton.
+
+Contact: [alexio@trom.tf](mailto:alexio@trom.tf).
