@@ -21,9 +21,7 @@ jobs:
         with:
           node-version: latest
       - run: |
-          node scripts/build-single.mjs dist/index.html
-          touch dist/.nojekyll
-          [ -f CNAME ] && cp CNAME dist/CNAME || true
+          node scripts/build-single.mjs --site dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

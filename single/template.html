@@ -4,24 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ORB — Citit În</title>
-<meta name="description" content="ORB — poezie de acțiune, laborator transdisciplinar, teatru pe întuneric. Arhiva Citit În, fără cookie-uri și fără urmărire.">
+<meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#06060f">
+<!--@META-->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='32' rx='29' ry='10' fill='none' stroke='%23c18bff' stroke-width='3' transform='rotate(-24 32 32)'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%239be7ff'/%3E%3C/svg%3E">
 <style>
 /*@STYLE*/
 </style>
 </head>
 <body>
+<div id="live" class="sr" role="status" aria-live="polite" aria-atomic="true"></div>
 <div id="bg" aria-hidden="true"></div>
 <a class="skip" href="#app">Sari la conținut</a>
-<header class="top">
+<header class="top" role="banner">
   <a class="brand" href="#/"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="29" ry="10" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(-24 32 32)" opacity=".8"/><circle cx="32" cy="32" r="13" fill="var(--acc)"/></svg><span>ORB</span></a>
-  <button class="burger" aria-expanded="false" aria-controls="menu">Meniu</button>
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
 </header>
 <main id="app" tabindex="-1"></main>
-<footer class="foot" id="foot"></footer>
-<div id="lb" class="lb" hidden><button class="lb-x" aria-label="Închide">×</button><img alt=""><p></p></div>
+<!--@NOSCRIPT-->
+<footer class="foot" id="foot" role="contentinfo"></footer>
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Imagine mărită" hidden><button class="lb-x" aria-label="Închide imaginea">×</button><img alt=""><p></p></div>
 
 <script>/*@QR*/</script>
 <script id="data" type="application/json">/*@DATA*/</script>
@@ -69,7 +72,7 @@ function qrMake(text) {
   for (const lvl of ['M', 'L']) { try { const q = qrcode(0, lvl); q.addData(text); q.make(); return q; } catch { } }
   return null;
 }
-const qrSvg = (text, cell = 8, margin = 3) => { const q = qrMake(text); return q ? q.createSvgTag({ cellSize: cell, margin, scalable: true }) : '<p class="muted">Adresa e prea lungă pentru un cod QR.</p>'; };
+const qrSvg = (text, cell = 8, margin = 3) => { const q = qrMake(text); return q ? q.createSvgTag({ cellSize: cell, margin, scalable: true, alt: { text: 'Cod QR pentru ' + text, id: 'qa' + (qrSvg.n = (qrSvg.n || 0) + 1) } }) : '<p class="muted">Adresa e prea lungă pentru un cod QR.</p>'; };
 function qrCanvas(text, px = 1024) {
   const q = qrMake(text); if (!q) return null;
   const n = q.getModuleCount(), m = 3, c = document.createElement('canvas'), s = Math.floor(px / (n + 2 * m));
@@ -79,7 +82,7 @@ function qrCanvas(text, px = 1024) {
   return c;
 }
 const qrCard = (title, url) => `<div class="qr-card" data-url="${esc(url)}">
-  <h3>${esc(title)}</h3><div class="qr-img">${qrSvg(url)}</div>
+  <h2 class="qt">${esc(title)}</h2><div class="qr-img">${qrSvg(url)}</div>
   <p class="muted url">${esc(url)}</p>
   <p class="acts"><button data-qr="png">PNG</button><button data-qr="svg">SVG</button><button data-copy="${esc(url)}">Copiază linkul</button></p></div>`;
 function download(name, blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
@@ -87,22 +90,21 @@ function download(name, blob) { const a = document.createElement('a'); a.href = 
 /* ---------- componente ---------- */
 const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(t)}</a></li>`).join('')}</ul>` : '';
 const card = p => `<article class="card">
-  ${p.c ? `<a class="cover" href="#/articol/${p.s}">${img(p.c)}</a>` : ''}
+  ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}</a>` : ''}
   <div class="card-body"><p class="meta"><time>${fmt(p.d)}</time> · ${p.m} min</p>
-  <h3><a href="#/articol/${p.s}">${esc(p.t)}</a></h3><p>${esc(p.u)}</p>${chips(p.g)}</div></article>`;
-const postUrl = p => `${cfg.url}#/articol/${p.s}`;
+  <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}</div></article>`;
+const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
+const postUrl = p => `${cfg.url}/articol/${p.s}/`;
 function share(title, url) {
   const u = encodeURIComponent(url), t = encodeURIComponent(title);
-  return `<div class="share" aria-label="Distribuie">
-  <a rel="noopener" target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a>
-  <a rel="noopener" target="_blank" href="https://twitter.com/intent/tweet?url=${u}&text=${t}">X</a>
-  <a rel="noopener" target="_blank" href="https://www.linkedin.com/sharing/share-offsite/?url=${u}">LinkedIn</a>
-  <a rel="noopener" target="_blank" href="https://wa.me/?text=${t}%20${u}">WhatsApp</a>
-  <a rel="noopener" target="_blank" href="https://t.me/share/url?url=${u}&text=${t}">Telegram</a>
-  <a href="mailto:?subject=${t}&body=${u}">E-mail</a>
+  const L = [['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['X', `https://twitter.com/intent/tweet?url=${u}&text=${t}`], ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+    ['WhatsApp', `https://wa.me/?text=${t}%20${u}`], ['Telegram', `https://t.me/share/url?url=${u}&text=${t}`], ['Bluesky', `https://bsky.app/intent/compose?text=${t}%20${u}`], ['Reddit', `https://www.reddit.com/submit?url=${u}&title=${t}`]];
+  return `<div class="share" role="group" aria-label="Distribuie articolul">
+  ${navigator.share ? `<button type="button" data-native="${esc(url)}" data-title="${esc(title)}">Distribuie…</button>` : ''}
+  ${L.map(([n, h]) => `<a rel="noopener" target="_blank" href="${h}" aria-label="Distribuie pe ${n} (se deschide într-o filă nouă)">${n}</a>`).join('')}
+  <a href="mailto:?subject=${t}&body=${u}" aria-label="Trimite prin e-mail">E-mail</a>
   <button type="button" data-copy="${esc(url)}">Copiază linkul</button></div>`;
 }
-const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
 const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</section>`;
 
 /* ---------- vizualizări ---------- */
@@ -123,7 +125,7 @@ const views = {
     ${band('qr', `<h2 class="sect">Cod QR</h2><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard('Blogul Citit În', cfg.blog)}</div><p class="more"><a href="#/qr">Generează alt cod QR →</a></p>`)}`;
   },
   articole() {
-    return wrap(`<h1>Articole</h1><p><label for="cauta" class="sr">Caută</label><input id="cauta" type="search" placeholder="Caută în articole…" autocomplete="off"></p>
+    return wrap(`<h1>Articole</h1><form role="search" onsubmit="return false"><label for="cauta" class="sr">Caută în articole</label><input id="cauta" type="search" placeholder="Caută în articole…" autocomplete="off" aria-controls="lista"></form>
       <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">Arată mai multe</button></p>`);
   },
   etichete() {
@@ -155,8 +157,8 @@ const views = {
   afise() {
     const items = posts.filter(p => p.c);
     return wrap(`<h1>Afișe și imagini</h1><p class="muted">${items.length} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.</p>
-      <div class="posters">${items.map(p => `<figure><button class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(FB + p.c)}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
-      <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank">Original ↗</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
+      <div class="posters">${items.map(p => `<figure><button class="pz" aria-label="Mărește imaginea: ${esc(p.t)}" data-lb="${esc(orig(p.c))}" data-fb="${esc(FB + p.c)}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
+      <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="Imaginea originală pentru ${esc(p.t)} (se deschide într-o filă nouă)">Original ↗</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
   },
   qr() {
     return wrap(`<h1>Coduri QR</h1><div class="qr-row">${qrCard('ORB.ro', cfg.url)}${qrCard('Blogul Citit În', cfg.blog)}</div>
@@ -177,7 +179,7 @@ const notFound = () => wrap('<h1>404</h1><p>Pagina căutată nu există. <a href
 const NAV = [['#/', 'Acasă'], ['#/articole', 'Articole'], ['#/etichete', 'Etichete'], ['#/pagina/laborator', 'Laborator'], ['#/pagina/media', 'Media'], ['#/afise', 'Afișe'], ['#/qr', 'Cod QR'], ['#/pagina/contact', 'Contact']];
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
-    `<button class="theme" id="tema" title="Schimbă tema">Temă: ${THEMES.find(t => t[0] === document.documentElement.dataset.theme)[1]}</button>`;
+    `<button class="theme" id="tema" aria-label="Schimbă tema vizuală (acum: ${THEMES.find(t => t[0] === document.documentElement.dataset.theme)[1]})">Temă: ${THEMES.find(t => t[0] === document.documentElement.dataset.theme)[1]}</button>`;
   $('#tema').onclick = () => { const i = THEMES.findIndex(t => t[0] === document.documentElement.dataset.theme); setTheme(THEMES[(i + 1) % THEMES.length][0]); chrome(location.hash || '#/'); if (cvs) paletteChanged(); };
 }
 $('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
@@ -191,16 +193,26 @@ function setBg(name, b) {
   setTimeout(() => { el.className = 'bgi-' + k; requestAnimationFrame(() => el.classList.add('on')); }, el.dataset.init ? 180 : 0); el.dataset.init = 1;
 }
 let stop = null, cvs = null, paletteChanged = () => { };
+function setMeta(title, desc, path, image) {
+  const full = title === 'ORB — Citit În' ? title : `${title} · ORB`, url = cfg.url + path, img = image || cfg.url + '/og-default.jpg';
+  document.title = full; $('#live').textContent = full;
+  const set = (sel, v) => { const e = $(sel); if (e) e.setAttribute(sel.includes('link') ? 'href' : 'content', v); };
+  set('meta[name=description]', desc); set('link[rel=canonical]', url);
+  set('meta[property="og:title"]', title); set('meta[property="og:description"]', desc); set('meta[property="og:url"]', url); set('meta[property="og:image"]', img);
+  set('meta[name="twitter:title"]', title); set('meta[name="twitter:description"]', desc); set('meta[name="twitter:image"]', img);
+}
 function route() {
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
   const name = a || 'home', app = $('#app');
   if (stop) { stop(); stop = null; cvs = null; }
-  document.title = 'ORB — Citit În';
   const v = views[name]; app.innerHTML = v ? v(decodeURIComponent(b)) : notFound();
   setBg(name, b);
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina') ? '/' + b : ''));
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
-  scrollTo(0, 0); app.focus({ preventScroll: true });
+  if (name === 'articol' && bySlug.get(decodeURIComponent(b))) { const p = bySlug.get(decodeURIComponent(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, cfg.url + '/og/' + p.s + '.jpg'); }
+  else if (name === 'pagina' && pages.find(x => x.s === decodeURIComponent(b))) { const p = pages.find(x => x.s === decodeURIComponent(b)); setMeta(p.t, p.t + ' — ORB, Citit În', `/pagina/${p.s}/`); }
+  else setMeta(({ home: 'ORB — Citit În', articole: 'Articole', etichete: 'Etichete', afise: 'Afișe și imagini', qr: 'Coduri QR', eticheta: 'Etichetă', afis: 'Afiș' })[name] || 'Pagina nu a fost găsită', cfg.description, name === 'home' ? '/' : '/#/' + name);
+  scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'qr') qrPage();
@@ -228,14 +240,17 @@ document.addEventListener('click', async e => {
     else qrCanvas(url).toBlob(b => download(`qr-${slug}.png`, b));
   }
   if (t.dataset.goto) { e.preventDefault(); document.getElementById(t.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); }
-  if (t.dataset.lb) { const lb = $('#lb'), im = $('img', lb); im.src = t.dataset.lb; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap; lb.hidden = false; }
-  if (t.classList.contains('lb-x')) $('#lb').hidden = true;
+  if (t.dataset.lb) { const lb = $('#lb'), im = $('img', lb); lbFrom = t; im.src = t.dataset.lb; im.alt = t.dataset.cap; im.dataset.fb = t.dataset.fb; $('p', lb).textContent = t.dataset.cap; lb.hidden = false; $('.lb-x', lb).focus(); }
+  if (t.classList.contains('lb-x')) closeLb();
+  if (t.dataset.native) { try { await navigator.share({ title: t.dataset.title, url: t.dataset.native }); } catch { } }
   const yt = e.target.closest('.video[data-yt] a');
   if (yt) { e.preventDefault(); const v = yt.parentElement; v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" title="Videoclip" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
   if (t.classList.contains('burger')) { const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
 });
-$('#lb').addEventListener('click', e => { if (e.target.id === 'lb') e.currentTarget.hidden = true; });
-addEventListener('keydown', e => { if (e.key === 'Escape') $('#lb').hidden = true; });
+let lbFrom = null;
+function closeLb() { const lb = $('#lb'); if (lb.hidden) return; lb.hidden = true; if (lbFrom) lbFrom.focus(); }
+$('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
+addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); $('.lb-x').focus(); } });
 addEventListener('hashchange', route);
 
 /* ---------- hero: orbite animate ---------- */
