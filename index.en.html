@@ -2749,10 +2749,10 @@ function lbPlay(on) {
 
 /* zoom în fereastra cu imaginea: butoane, rotiță, dublu-clic, pinch, tragere */
 const Z = { s: 1, x: 0, y: 0 }, zimg = () => $('#lb img');
-function zApply() { const im = zimg(); im.style.transform = Z.s === 1 ? '' : `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; $('#lb').classList.toggle('zoomed', Z.s > 1); }
+function zApply() { const im = zimg(); im.style.transform = Z.s === 1 ? '' : `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; $('#lb').classList.toggle('zoomed', Z.s !== 1); const zr = $('.lb-zreset'); if (zr) zr.textContent = Math.round(Z.s * 100) + '%'; }
 function zReset() { Z.s = 1; Z.x = Z.y = 0; zApply(); }
 function zBy(f, cx, cy) {
-  const im = zimg(), r = im.getBoundingClientRect(), ns = Math.min(6, Math.max(1, Z.s * f)); if (ns === Z.s) return;
+  const im = zimg(), r = im.getBoundingClientRect(); let ns = Math.min(3, Math.max(0.1, Z.s * f)); if (Math.abs(ns - 1) < 0.02) ns = 1; if (f > 1 && Z.s < 1 && ns > 1) ns = 1; if (ns === Z.s) return;
   const ox = (cx ?? r.left + r.width / 2) - (r.left + r.width / 2), oy = (cy ?? r.top + r.height / 2) - (r.top + r.height / 2), k = ns / Z.s;
   Z.x -= ox * (k - 1) / Z.s * 1; Z.y -= oy * (k - 1) / Z.s * 1; Z.s = ns; if (ns === 1) { Z.x = Z.y = 0; } zApply();
 }
@@ -2760,12 +2760,12 @@ function zBy(f, cx, cy) {
   const lb = $('#lb'), im = zimg(), P = new Map(); let d0 = 0, mv = null;
   $('.lb-zin').onclick = () => zBy(1.5); $('.lb-zout').onclick = () => zBy(1 / 1.5); $('.lb-zreset').onclick = zReset;
   lb.addEventListener('wheel', e => { if (lb.hidden) return; e.preventDefault(); zBy(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX, e.clientY); }, { passive: false });
-  im.addEventListener('dblclick', e => { Z.s > 1 ? zReset() : zBy(2.5, e.clientX, e.clientY); });
+  im.addEventListener('dblclick', e => { Z.s !== 1 ? zReset() : zBy(2.5, e.clientX, e.clientY); });
   im.addEventListener('pointerdown', e => { P.set(e.pointerId, e); im.setPointerCapture(e.pointerId); mv = { x: e.clientX - Z.x, y: e.clientY - Z.y }; if (P.size === 2) { const [a, b] = [...P.values()]; d0 = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); } });
   im.addEventListener('pointermove', e => {
     if (!P.has(e.pointerId)) return; P.set(e.pointerId, e);
     if (P.size === 2) { const [a, b] = [...P.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); if (d0) { zBy(d / d0, (a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2); d0 = d; } }
-    else if (Z.s > 1 && mv) { Z.x = e.clientX - mv.x; Z.y = e.clientY - mv.y; zApply(); }
+    else if (Z.s !== 1 && mv) { Z.x = e.clientX - mv.x; Z.y = e.clientY - mv.y; zApply(); }
   });
   const up = e => { P.delete(e.pointerId); d0 = 0; mv = null; }; im.addEventListener('pointerup', up); im.addEventListener('pointercancel', up);
   addEventListener('keydown', e => { if (lb.hidden) return; if (e.key === '+' || e.key === '=') zBy(1.5); if (e.key === '-') zBy(1 / 1.5); if (e.key === '0') zReset(); });
