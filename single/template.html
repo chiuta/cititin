@@ -58,14 +58,101 @@ const fix = h => h
   .replace(/href="\/([a-z0-9-]+)\/"/g, (m, s) => pageSlugs.has(s) ? `href="#/pagina/${s}"` : m);
 
 /* ---------- teme ---------- */
-const THEMES = [['orbita', 'Orbită'], ['eclipsa', 'Eclipsă'], ['hartie', 'Hârtie']];
-const getTheme = () => { try { return localStorage.getItem('orb-tema'); } catch { return null; } };
-const setTheme = t => {
-  document.documentElement.dataset.theme = t;
-  try { localStorage.setItem('orb-tema', t); } catch { }
-  const meta = $('meta[name=theme-color]'); if (meta) meta.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+const THEMES = [
+  ['auto', 'Automată', 'Urmează setările dispozitivului (luminos/întunecat, contrast)'],
+  ['hartie', 'Luminoasă', 'Fundal cald, text închis'],
+  ['orbita', 'Întunecată', 'Albastru-noapte, accente cyan și violet'],
+  ['eclipsa', 'Eclipsă', 'Negru cu accente aurii'],
+  ['animata', 'Animată', 'Aurore în mișcare și fundaluri care plutesc'],
+  ['contrast', 'Contrast ridicat · galben pe negru', 'Negru, alb și galben, linii groase'],
+  ['contrast2', 'Contrast ridicat · negru pe alb', 'Alb curat, text negru, linii groase'],
+  ['custom', 'Personalizată', 'Alegi tu culorile']
+];
+const PAL = {
+  hartie: ['#f6f1e7', '#1d1a16', '#8c2f6b'], orbita: ['#06060f', '#e9e8f7', '#9be7ff'], eclipsa: ['#050505', '#f4ecd8', '#ffc857'],
+  animata: ['#050816', '#eef0ff', '#7df9ff'], contrast: ['#000000', '#ffffff', '#ffe600'], contrast2: ['#ffffff', '#000000', '#0000cc']
 };
-setTheme(THEMES.some(x => x[0] === getTheme()) ? getTheme() : (matchMedia('(prefers-color-scheme: light)').matches ? 'hartie' : 'orbita'));
+const DEFC = { bg: '#101820', fg: '#f2f2f2', acc: '#4fd1c5', acc2: '#f6ad55' };
+const LS = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { } return null; };
+const J = s => { try { return JSON.parse(s) || {}; } catch { return {}; } };
+const hx = h => { h = h.replace('#', ''); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16)); };
+const toHx = a => '#' + a.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+const mixC = (a, b, t) => { const A = hx(a), B = hx(b); return toHx(A.map((v, i) => v + (B[i] - v) * t)); };
+const lumi = h => { const [r, g, b] = hx(h).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+const ratio = (a, b) => { const x = lumi(a), y = lumi(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+const hueOf = h => { const [r, g, b] = hx(h).map(v => v / 255), M = Math.max(r, g, b), m = Math.min(r, g, b), d = M - m; if (!d) return 200; let H = M === r ? ((g - b) / d) % 6 : M === g ? (b - r) / d + 2 : (r - g) / d + 4; return Math.round((H * 60 + 360) % 360); };
+const CUSTOM_VARS = ['--bg', '--bg2', '--fg', '--mut', '--acc', '--acc2', '--line', '--on', '--star', '--cvl', '--hue', '--hero-a', '--glow', '--head'];
+const readCustom = () => ({ ...DEFC, ...J(LS('orb-custom')) });
+function applyCustom(c) {
+  const s = document.documentElement.style, light = lumi(c.bg) > .4;
+  const v = { '--bg': c.bg, '--bg2': mixC(c.bg, c.fg, .07), '--fg': c.fg, '--mut': mixC(c.bg, c.fg, .72), '--acc': c.acc, '--acc2': c.acc2, '--line': mixC(c.bg, c.fg, .24),
+    '--on': lumi(c.acc) > .4 ? '#000000' : '#ffffff', '--star': light ? c.acc : '#ffffff', '--cvl': light ? 38 : 75, '--hue': hueOf(c.acc), '--hero-a': light ? c.fg : '#ffffff', '--glow': mixC(c.bg, c.acc, .16), '--head': mixC(c.bg, c.bg, 0) + 'e0' };
+  for (const k in v) s.setProperty(k, v[k]);
+  document.documentElement.dataset.lum = light ? 'light' : 'dark';
+}
+function clearCustom() { const s = document.documentElement.style; CUSTOM_VARS.forEach(k => s.removeProperty(k)); }
+const readPrefs = () => ({ fs: 100, lh: 165, ff: 'sys', calm: false, nobg: false, ...J(LS('orb-lectura')) });
+const FONTS = { sys: 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif', serif: 'Georgia,"Times New Roman",serif', clar: 'Verdana,"Trebuchet MS",Tahoma,sans-serif', mono: 'ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace' };
+function applyPrefs() {
+  const p = readPrefs(), d = document.documentElement, s = d.style;
+  s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.sys);
+  d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
+}
+const chosen = () => { const t = LS('orb-tema'); return THEMES.some(x => x[0] === t) ? t : 'auto'; };
+const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'hartie' : 'orbita';
+const setTheme = (t, save = true) => {
+  const d = document.documentElement, r = resolve(t);
+  if (save) LS('orb-tema', t);
+  clearCustom(); d.dataset.lum = '';
+  d.dataset.theme = r;
+  if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'contrast2') d.dataset.lum = 'light';
+  const m = $('meta[name=color-scheme]'); if (m) m.content = d.dataset.lum === 'light' ? 'light' : 'dark';
+  const tc = $('meta[name=theme-color]'); if (tc) tc.content = getComputedStyle(d).getPropertyValue('--bg').trim();
+};
+applyPrefs(); setTheme(chosen(), false);
+for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) matchMedia(q).addEventListener('change', () => { if (chosen() === 'auto') { setTheme('auto', false); if (cvs) paletteChanged(); } });
+
+function aspect() {
+  let dlg = $('#aspect'); if (!dlg) { dlg = document.createElement('dialog'); dlg.id = 'aspect'; dlg.setAttribute('aria-labelledby', 'asp-t'); document.body.append(dlg); }
+  const cur = chosen(), c = readCustom(), p = readPrefs();
+  const sw = id => { const q = id === 'custom' ? [c.bg, c.fg, c.acc] : id === 'auto' ? [PAL.hartie[0], PAL.orbita[0], PAL.orbita[2]] : PAL[id]; return `<span class="sw${id === 'animata' ? ' an' : ''}" aria-hidden="true" style="--a:${q[0]};--b:${q[1]};--c:${q[2]}"></span>`; };
+  dlg.innerHTML = `<form method="dialog"><h2 id="asp-t">Aspect și lizibilitate</h2>
+  <fieldset class="opts"><legend>Temă</legend>${THEMES.map(([id, n, d]) => `<label class="opt"><input type="radio" name="tema" value="${id}"${id === cur ? ' checked' : ''}>${sw(id)}<span><strong>${n}</strong><small>${d}</small></span></label>`).join('')}</fieldset>
+  <fieldset id="cust" class="cust"${cur === 'custom' ? '' : ' hidden'}><legend>Culori personalizate</legend>
+    <label>Fundal <input type="color" data-c="bg" value="${c.bg}"></label><label>Text <input type="color" data-c="fg" value="${c.fg}"></label>
+    <label>Accent <input type="color" data-c="acc" value="${c.acc}"></label><label>Accent secundar <input type="color" data-c="acc2" value="${c.acc2}"></label>
+    <p id="cr" role="status" aria-live="polite"></p><button type="button" id="cr0">Revino la culorile implicite</button></fieldset>
+  <fieldset class="read"><legend>Citire</legend>
+    <label>Mărimea textului: <output id="o-fs">${p.fs}%</output><input type="range" id="p-fs" min="85" max="170" step="5" value="${p.fs}"></label>
+    <label>Spațiul dintre rânduri: <output id="o-lh">${(p.lh / 100).toFixed(2)}</output><input type="range" id="p-lh" min="130" max="220" step="5" value="${p.lh}"></label>
+    <label>Font <select id="p-ff"><option value="sys">Implicit (sistem)</option><option value="serif">Cu serife</option><option value="clar">Foarte clar (Verdana)</option><option value="mono">Monospațiat</option></select></label>
+    <label class="chk"><input type="checkbox" id="p-calm"${p.calm ? ' checked' : ''}> Fără animații și mișcare</label>
+    <label class="chk"><input type="checkbox" id="p-nobg"${p.nobg ? ' checked' : ''}> Fără imagini de fundal (fractali)</label></fieldset>
+  <div class="acts"><button type="button" id="asp-reset">Resetează tot</button><button value="ok" class="btn">Gata</button></div></form>`;
+  $('#p-ff', dlg).value = p.ff;
+  const cr = () => { const k = readCustom(), r1 = ratio(k.bg, k.fg), r2 = ratio(k.bg, k.acc), f = r => r >= 7 ? 'AAA ✓' : r >= 4.5 ? 'AA ✓' : 'sub 4,5 — greu de citit ✗'; $('#cr', dlg).textContent = `Text/fundal ${r1.toFixed(1)}:1 (${f(r1)}) · accent/fundal ${r2.toFixed(1)}:1 (${f(r2)})`; };
+  const live = () => { if (chosen() === 'custom') applyCustom(readCustom()); cr(); if (cvs) paletteChanged(); };
+  dlg.onchange = e => {
+    const t = e.target;
+    if (t.name === 'tema') { setTheme(t.value); $('#cust', dlg).hidden = t.value !== 'custom'; cr(); chrome(location.hash || '#/'); if (cvs) paletteChanged(); }
+  };
+  dlg.oninput = e => {
+    const t = e.target, pr = readPrefs();
+    if (t.dataset.c) { LS('orb-custom', JSON.stringify({ ...readCustom(), [t.dataset.c]: t.value })); live(); }
+    else if (t.id === 'p-fs') { pr.fs = +t.value; $('#o-fs', dlg).textContent = pr.fs + '%'; LS('orb-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-lh') { pr.lh = +t.value; $('#o-lh', dlg).textContent = (pr.lh / 100).toFixed(2); LS('orb-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-ff') { pr.ff = t.value; LS('orb-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-calm') { pr.calm = t.checked; LS('orb-lectura', JSON.stringify(pr)); applyPrefs(); }
+    else if (t.id === 'p-nobg') { pr.nobg = t.checked; LS('orb-lectura', JSON.stringify(pr)); applyPrefs(); }
+  };
+  dlg.onclick = e => {
+    if (e.target.id === 'cr0') { LS('orb-custom', null); dlg.querySelectorAll('[data-c]').forEach(i => i.value = DEFC[i.dataset.c]); live(); }
+    if (e.target.id === 'asp-reset') { LS('orb-custom', null); LS('orb-lectura', null); LS('orb-tema', null); applyPrefs(); setTheme('auto', false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
+    if (e.target === dlg) dlg.close();
+  };
+  dlg.onclose = () => { chrome(location.hash || '#/'); $('#tema')?.focus(); };
+  cr(); dlg.showModal();
+}
 
 /* ---------- QR ---------- */
 function qrMake(text) {
@@ -179,8 +266,8 @@ const notFound = () => wrap('<h1>404</h1><p>Pagina căutată nu există. <a href
 const NAV = [['#/', 'Acasă'], ['#/articole', 'Articole'], ['#/etichete', 'Etichete'], ['#/pagina/laborator', 'Laborator'], ['#/pagina/media', 'Media'], ['#/afise', 'Afișe'], ['#/qr', 'Cod QR'], ['#/pagina/contact', 'Contact']];
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
-    `<button class="theme" id="tema" aria-label="Schimbă tema vizuală (acum: ${THEMES.find(t => t[0] === document.documentElement.dataset.theme)[1]})">Temă: ${THEMES.find(t => t[0] === document.documentElement.dataset.theme)[1]}</button>`;
-  $('#tema').onclick = () => { const i = THEMES.findIndex(t => t[0] === document.documentElement.dataset.theme); setTheme(THEMES[(i + 1) % THEMES.length][0]); chrome(location.hash || '#/'); if (cvs) paletteChanged(); };
+    `<button class="theme" id="tema" aria-haspopup="dialog" aria-label="Aspect și lizibilitate: temă, culori, mărimea textului (acum: ${THEMES.find(x => x[0] === chosen())[1]})">Aspect</button>`;
+  $('#tema').onclick = aspect;
 }
 $('#foot').innerHTML = `<p>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>

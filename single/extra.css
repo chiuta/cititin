@@ -62,8 +62,8 @@ button.theme:hover{border-color:var(--acc)}
 .band .wrap{padding-top:3.2rem;padding-bottom:3.2rem}
 .band .card,.band .qr-card{background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(6px)}
 .band .sect{text-shadow:0 1px 12px var(--bg)}
-[data-theme=hartie] #bg.on{opacity:.3;filter:invert(1) hue-rotate(180deg)}
-[data-theme=hartie] .band::before{opacity:.22;filter:invert(1) hue-rotate(180deg)}
+[data-theme=hartie] #bg.on,[data-lum=light] #bg.on{opacity:.3;filter:invert(1) hue-rotate(180deg)}
+[data-theme=hartie] .band::before,[data-lum=light] .band::before{opacity:.22;filter:invert(1) hue-rotate(180deg)}
 .hero{border-bottom:0}
 @media print{#bg,.band::before{display:none}}
 
@@ -88,3 +88,45 @@ a{text-decoration-thickness:.08em}
 .qr-card .qt{margin:.1em 0 .6em;font-size:1.05rem}.card h2.ct{margin:.2em 0 .4em;font-size:1.25rem;line-height:1.3}.card h2.ct a{color:var(--fg);text-decoration:none}
 .chips a{display:inline-block;min-height:24px;line-height:24px;padding-block:2px}
 figcaption a{display:inline-block;min-height:24px;line-height:24px}
+
+/* ---- teme noi, citire, dialog Aspect ---- */
+body{font-size:calc(18px*var(--fs,1));line-height:var(--lh,1.65);font-family:var(--ff,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif)}
+[data-theme=animata]{--bg:#050816;--bg2:#0b1030;--fg:#eef0ff;--mut:#b2b9de;--acc:#7df9ff;--acc2:#ff7ad9;--line:#2b3677;--on:#04101a;--star:#bffcff;--cvl:80;--hue:200;--glow:#1b0a4d;--head:rgba(5,8,22,.8)}
+html[data-theme=animata]::before{content:"";position:fixed;inset:-25%;z-index:-2;pointer-events:none;background:conic-gradient(from 0deg at 35% 40%,#3b1d8f66,#00d4ff40,#ff4fd860,#22c55e30,#3b1d8f66);filter:blur(90px);animation:aur 46s linear infinite}
+@keyframes aur{to{transform:rotate(360deg)}}
+@keyframes drift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.16) translate(-2.5%,-2%)}}
+@keyframes shine{to{background-position:200% center}}
+[data-theme=animata] #bg.on{animation:drift 70s ease-in-out infinite alternate}
+[data-theme=animata] .hero h1{background-image:linear-gradient(90deg,#fff,#7df9ff,#ff7ad9,#fff);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 9s linear infinite}
+[data-theme=animata] .card{transition:transform .35s,box-shadow .35s}[data-theme=animata] .card:hover{transform:translateY(-6px);box-shadow:0 14px 40px #7df9ff26}
+[data-theme=animata] .band::before{animation:drift 90s ease-in-out infinite alternate}
+[data-theme=contrast]{--bg:#000;--bg2:#000;--fg:#fff;--mut:#fff;--acc:#ffe600;--acc2:#00e5ff;--line:#fff;--on:#000;--star:#fff;--cvl:100;--hue:60;--glow:#000;--head:#000}
+[data-theme=contrast2]{--bg:#fff;--bg2:#fff;--fg:#000;--mut:#000;--acc:#0000cc;--acc2:#7a0000;--line:#000;--on:#fff;--star:#000;--cvl:20;--hue:240;--glow:#fff;--head:#fff}
+[data-theme^=contrast] #bg,[data-theme^=contrast] .band::before,html[data-theme^=contrast]::before{display:none!important}
+[data-theme^=contrast] a{text-decoration:underline;text-underline-offset:3px}
+[data-theme^=contrast] .card,[data-theme^=contrast] .qr-card,[data-theme^=contrast] .btn,[data-theme^=contrast] .chips a,[data-theme^=contrast] .share a,[data-theme^=contrast] button,[data-theme^=contrast] input,[data-theme^=contrast] select{border:2px solid var(--fg)!important}
+[data-theme^=contrast] :focus-visible{outline:4px solid var(--acc)!important;outline-offset:3px}
+[data-theme^=contrast] .hero h1{background:none;-webkit-text-fill-color:var(--fg);color:var(--fg)}
+[data-nobg="1"] #bg,[data-nobg="1"] .band::before{display:none!important}
+[data-calm="1"] *,[data-calm="1"] *::before,[data-calm="1"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+[data-calm="1"] #orb{display:none}
+@media(prefers-reduced-motion:reduce){[data-theme=animata] *,html[data-theme=animata]::before{animation:none!important}}
+#aspect{max-width:min(620px,94vw);max-height:90vh;overflow:auto;background:var(--bg);color:var(--fg);border:2px solid var(--acc);border-radius:var(--r);padding:1.2rem 1.4rem}
+#aspect::backdrop{background:rgba(0,0,0,.6)}
+#aspect h2{margin:.1em 0 .6em}#aspect fieldset{border:1px solid var(--line);border-radius:12px;margin:0 0 1rem;padding:.7rem .9rem}
+#aspect legend{padding:0 .4rem;font-weight:700;color:var(--acc)}
+#aspect .opts{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.opt{display:flex;gap:.7rem;align-items:center;border:1px solid var(--line);border-radius:12px;padding:.5rem .7rem;cursor:pointer;min-height:44px}
+.opt:has(input:checked){border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.opt input{accent-color:var(--acc);width:1.1rem;height:1.1rem}.opt small{display:block;color:var(--mut);font-size:.78rem;line-height:1.3}
+.sw{flex:0 0 38px;height:38px;border-radius:50%;border:2px solid var(--line);background:linear-gradient(135deg,var(--a) 0 50%,var(--b) 50% 72%,var(--c) 72%)}
+.sw.an{background:conic-gradient(#3b1d8f,#00d4ff,#ff4fd8,#3b1d8f);animation:aur 8s linear infinite}
+#aspect .cust{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}#aspect .cust p,#aspect .cust button{grid-column:1/-1}
+#aspect label{display:flex;flex-direction:column;gap:.25rem;font-size:.92rem}#aspect label.chk,#aspect .opt{flex-direction:row}
+#aspect input[type=color]{width:100%;height:44px;border:1px solid var(--line);background:none;padding:2px;border-radius:8px}
+#aspect input[type=range]{width:100%;accent-color:var(--acc);min-height:32px}
+#aspect select,#aspect button{font:inherit;background:var(--bg2);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;min-height:44px}
+#aspect .btn{background:var(--acc);color:var(--on);border-color:var(--acc);font-weight:700}
+#aspect .acts{display:flex;gap:.6rem;justify-content:space-between;flex-wrap:wrap}
+#aspect .read{display:grid;gap:.7rem}#aspect #cr{margin:0;font-size:.9rem}
+[tabindex="-1"]:focus,[data-theme^=contrast] [tabindex="-1"]:focus-visible{outline:none!important}
