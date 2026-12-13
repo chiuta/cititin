@@ -1,5 +1,5 @@
 ---
-title: laboratory
+title: Laboratory
 summary: Citit În is a transdisciplinary artistic laboratory founded in 2011 by Adrian Ciglenean (actor / artistic coach) and Răzvan Ropotan (actor, teacher). The laboratory’s activity, both as workshop and
 ---
 **Citit În** is a transdisciplinary artistic laboratory founded in 2011 by [Adrian Ciglenean](https://cititin.wordpress.com/wp-content/uploads/2012/07/adrian-ciglenean-resume-2016.pdf) (actor / artistic coach) and Răzvan Ropotan (actor, teacher). The laboratory’s activity, both as *workshop* and as *presentation*, is dedicated to the study of sensory poetics. The concepts of performance and event **Citit În** have an immersive character, aiming at personal experiences in which image and content happily make each other whole again.

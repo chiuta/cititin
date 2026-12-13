@@ -1,5 +1,5 @@
 ---
-title: laborator
+title: Laborator
 summary: Citit În este un laborator artistic trans-disciplinar înființat în anul 2011 de Adrian Ciglenean și Răzvan Ropotan . Activitatea laboratorului, atât sub formă de atelier cât și de 
 source: https://cititin.wordpress.com/about/
 ---

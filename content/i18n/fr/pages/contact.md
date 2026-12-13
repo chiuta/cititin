@@ -1,5 +1,5 @@
 ---
-title: contact
+title: Contact
 summary: téléphone / SMS, e-mail, WhatsApp, adresse, newsletter et dons.
 ---
 **Téléphone / SMS / WhatsApp :** [+40 721 831 160](https://wa.me/40721831160)

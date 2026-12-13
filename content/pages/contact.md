@@ -1,5 +1,5 @@
 ---
-title: contact
+title: Contact
 summary: telefon / sms, e-mail, WhatsApp, adresă, newsletter și donații.
 source: https://cititin.wordpress.com/cum-ne-gasesti/
 ---
