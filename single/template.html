@@ -63,6 +63,7 @@ addEventListener('error', e => {
   if (t && t.tagName === 'IMG' && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
 }, true);
 const fix = h => h
+  .replace(/https:\/\/i\.ytimg\.com\/vi\/(Y6VTuGdy8O0|n5Rn8MejCTc|g93ZPRqWT2Q)\/hqdefault\.jpg/g, (m, id) => '/media/orb/yt-' + id + '.jpg')
   .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
   .replace(/href="\/articol\/([^"\/]+)\/"/g, 'href="#/articol/$1"')
   .replace(/href="\/eticheta\/([^"\/]+)\/"/g, 'href="#/eticheta/$1"')
@@ -236,6 +237,7 @@ const card = p => `<article class="card">
   ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}</a>` : ''}
   <div class="card-body"><p class="meta"><time>${fmt(p.d)}</time> · ${_('{0} min', p.m)}</p>
   <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}</div></article>`;
+const TESTI = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
 const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
 const postUrl = p => `${cfg.url}${cfg.base || ''}/articol/${p.s}/`;
 function share(title, url) {
@@ -264,6 +266,7 @@ const views = {
       <p><a class="btn" href="#/articole">${_('Citește articolele')}</a> <a class="btn ghost" href="#/pagina/laborator">${_('Despre laborator')}</a> <a class="btn ghost" href="#/pagina/rezervari">${_('Rezervă un loc')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
       <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet orbital')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>
+    ${band('media', `<h2 class="sect">${_('Testimoniale')}</h2><div class="pt-row">${TESTI.map(([id, cap]) => `<div class="pt">${vidCard('yt', id, cap, 'https://www.youtube.com/watch?v=' + id)}</div>`).join('')}</div><p class="more"><a href="#/pagina/testimoniale">${_('Toate testimonialele →')}</a></p>`)}
     ${ev.length ? band('media', `<h2 class="sect">${_('Evenimente')}</h2><div class="grid">${ev.map(card).join('')}</div><p class="more"><a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('Toate evenimentele →')}</a></p>`) : ''}
     ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
     ${band('afise', `<h2 class="sect">${_('Afișe și imagini')}</h2><div class="strip">${posters.map(p => `<button type="button" class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}">${img(p.c, '', p.t)}</button>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate afișele →')}</a></p>`)}
@@ -329,7 +332,7 @@ const mapBox = () => `<section class="mapbox" aria-label="${esc(_('Harta stație
 const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')} <a href="#/">${_('Înapoi acasă')}</a>.</p>`);
 
 /* ---------- navigare ---------- */
-const NAV = [['#/', _('Acasă')], ['#/eticheta/' + (cfg.eventTag || 'eveniment'), _('Evenimente')], ['#/articole', _('Articole')], ['#/etichete', _('Etichete')], ['#/pagina/laborator', _('Laborator')], ['#/pagina/media', _('Media')], ['#/afise', _('Afișe')], ['#/pagina/rezervari', _('Rezervări')], ['#/qr', _('Cod QR')], ['#/pagina/contact', _('Contact')]];
+const NAV = [['#/', _('Acasă')], ['#/eticheta/' + (cfg.eventTag || 'eveniment'), _('Evenimente')], ['#/pagina/testimoniale', _('Testimoniale')], ['#/articole', _('Articole')], ['#/etichete', _('Etichete')], ['#/pagina/laborator', _('Laborator')], ['#/pagina/media', _('Media')], ['#/afise', _('Afișe')], ['#/pagina/rezervari', _('Rezervări')], ['#/qr', _('Cod QR')], ['#/pagina/contact', _('Contact')]];
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
     (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
@@ -435,11 +438,16 @@ function ttsInit(prose) {
   ttsStop = () => { playing = false; halt(); if (syn.removeEventListener) syn.removeEventListener('voiceschanged', loadVoices); prose.parentElement?.querySelectorAll('.tts-now').forEach(x => x.classList.remove('tts-now')); };
 }
 addEventListener('pagehide', () => ttsStop());
+const vidCard = (kind, id, cap, url) => {
+  const embed = kind === 'yt' ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0` : `https://videos.trom.tf/videos/embed/${encodeURIComponent(id)}?autoplay=1&title=0&warningTitle=0`,
+    host = kind === 'yt' ? 'youtube.com' : 'videos.trom.tf', poster = kind === 'yt' ? `orb/yt-${id}.jpg` : 'orb/voyager-video.jpg';
+  return `<button type="button" class="pt-play" data-embed="${esc(embed)}" aria-label="${esc(_('Redă videoclipul: {0}', cap))}"><img src="${(cfg.localBase ? cfg.localBase + '/media' : '/media')}/${poster}" alt="" width="480" height="360" loading="lazy"><span aria-hidden="true">▶</span></button><p class="pt-cap">${esc(cap)} · <a href="${esc(url)}" rel="noopener" target="_blank">${_('Deschide pe {0}', host)}</a><br><small class="muted">${_('Videoclipul se încarcă de pe {0} doar la click.', host)}</small></p>`;
+};
 function ptEmbeds(root) {
   if (!root) return;
-  const isPt = p => p && p.tagName === 'P' && p.children.length === 1 && p.children[0].matches('a[href^="https://videos.trom.tf/w/"]') && p.textContent.trim() === p.children[0].textContent.trim();
-  const mk = a => { const id = a.href.match(/\/w\/([\w-]+)/)[1], cap = a.textContent.replace(/^▶\s*/, ''), fig = document.createElement('div'); fig.className = 'pt';
-    fig.innerHTML = `<button type="button" class="pt-play" data-pt="${esc(id)}" aria-label="${esc(_('Redă videoclipul: {0}', cap))}"><img src="${(cfg.localBase ? cfg.localBase + '/media' : '/media')}/orb/voyager-video.jpg" alt="" width="850" height="480"><span aria-hidden="true">▶</span></button><p class="pt-cap">${esc(cap)} · <a href="${esc(a.href)}" rel="noopener" target="_blank">${_('Deschide pe videos.trom.tf')}</a><br><small class="muted">${_('Videoclipul se încarcă de pe videos.trom.tf doar la click.')}</small></p>`; fig._h = fig.innerHTML; return fig; };
+  const isPt = p => p && p.tagName === 'P' && p.children.length === 1 && p.children[0].matches('a[href^="https://videos.trom.tf/w/"],a[href*="youtube.com/watch?v="]') && p.textContent.trim() === p.children[0].textContent.trim();
+  const mk = a => { const yt = /youtube\.com\/watch\?v=([\w-]+)/.exec(a.href), pt = /\/w\/([\w-]+)/.exec(a.href), cap = a.textContent.replace(/^▶\s*/, ''), fig = document.createElement('div'); fig.className = 'pt';
+    fig.innerHTML = yt ? vidCard('yt', yt[1], cap, a.href) : vidCard('pt', pt[1], cap, a.href); fig._h = fig.innerHTML; return fig; };
   [...root.children].forEach(p => {
     if (!p.isConnected || !isPt(p)) return;
     const grp = [p]; let n = p.nextElementSibling; while (isPt(n)) { grp.push(n); n = n.nextElementSibling; }
@@ -514,7 +522,7 @@ document.addEventListener('click', async e => {
   const pi = e.target.closest && e.target.closest('img[data-lb]');
   if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
   const t = e.target.closest('button,a'); if (!t) return;
-  if (t.dataset.pt) { const f = t.closest('.pt'); f.querySelector('.pt-play').outerHTML = `<div class="pt-frame"><iframe src="https://videos.trom.tf/videos/embed/${encodeURIComponent(t.dataset.pt)}?autoplay=1&title=0&warningTitle=0" title="${esc(f.querySelector('.pt-cap').textContent.split(' · ')[0])}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-presentation" referrerpolicy="no-referrer"></iframe></div>`; return; }
+  if (t.dataset.embed) { const f = t.closest('.pt'); f.querySelector('.pt-play').outerHTML = `<div class="pt-frame"><iframe src="${esc(t.dataset.embed)}" title="${esc(f.querySelector('.pt-cap').textContent.split(' · ')[0])}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-presentation" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`; return; }
   if (t.classList.contains('vib')) { sndVib = !sndVib; try { localStorage.setItem('orb-vib', sndVib ? '1' : '0'); } catch { } $$('button.vib').forEach(b => b.setAttribute('aria-pressed', sndVib)); if (sndVib) vib(60); return; }
   if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = _('Copiat ✓'); setTimeout(() => t.textContent = x, 1600); } catch { } }
   if (t.dataset.qr) {
@@ -581,42 +589,46 @@ addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e
 addEventListener('hashchange', () => { sndSet('', ''); ttsStop(); route(); });
 
 /* ---------- hero: orbite animate ---------- */
-/* Sunet orbital: pad cald de tip drone (sol–la–do–re–mi–fa), inspirat din coloana sonoră a documentarului Voyager:
-   energie mai ales sub 1 kHz, acorduri care alunecă lent, unde de ~3 s, reverb lung și note blânde. */
-function heroAudio(c) {
-  const T = () => c.currentTime, nodes = [], keep = n => (nodes.push(n), n);
-  const master = keep(c.createGain()); master.gain.value = 0.0001; master.gain.setTargetAtTime(.17, T(), 2.2);
+/* Sunet orbital: reproduce caracterul coloanei sonore a documentarului Voyager (analizată spectral):
+   mono, energie aproape exclusiv între 76 Hz și ~1,2 kHz, partiale fixe pe sol–la–do–re–mi–fa, acorduri diatonice de 20 s într-o buclă de 14 acorduri (280 s),
+   unde de volum foarte lente (~14 s și ~7 s), note moi răzlețe (~20 pe minut) și reverb discret. */
+const VCH = [[110, 164.81, 220, 261.63], [130.81, 174.61, 196, 220], [98, 146.83, 196, 246.94], [110, 164.81, 174.61, 261.63], [98, 130.81, 174.61, 220], [98, 146.83, 164.81, 220], [87.31, 130.81, 164.81, 220], [98, 130.81, 146.83, 174.61], [98, 110, 146.83, 164.81], [87.31, 130.81, 164.81, 220], [98, 130.81, 146.83, 246.94], [110, 146.83, 164.81, 196], [87.31, 130.81, 196, 220], [98, 146.83, 196, 246.94]];
+function heroAudio(c, o = {}) {
+  const T = () => c.currentTime, nodes = [], keep = n => (nodes.push(n), n), t0 = T(), STEP = 20, gain = o.gain ?? .09;
+  const master = keep(c.createGain()); master.gain.value = 0.0001; master.gain.setTargetAtTime(gain, T(), 3);
   const comp = keep(c.createDynamicsCompressor ? c.createDynamicsCompressor() : c.createGain()); master.connect(comp); comp.connect(c.destination);
-  const dry = keep(c.createGain()); dry.gain.value = .7; dry.connect(master);
+  const dry = keep(c.createGain()); dry.gain.value = .85; dry.connect(master);
   let wet = null;
   if (c.createConvolver) {
-    const len = c.sampleRate * 4.2, ir = c.createBuffer(2, len, c.sampleRate);
-    for (let ch = 0; ch < 2; ch++) { const d = ir.getChannelData(ch); let lp = 0; for (let i = 0; i < len; i++) { lp += (Math.random() * 2 - 1 - lp) * .25; d[i] = lp * Math.pow(1 - i / len, 2.6); } }
-    const cv = keep(c.createConvolver()); cv.buffer = ir; wet = keep(c.createGain()); wet.gain.value = .55; wet.connect(cv); cv.connect(master);
+    const len = c.sampleRate * 3.2, ir = c.createBuffer(1, len, c.sampleRate), d = ir.getChannelData(0); let lp = 0;
+    for (let i = 0; i < len; i++) { lp += (Math.random() * 2 - 1 - lp) * .2; d[i] = lp * Math.pow(1 - i / len, 2.8); }
+    const cv = keep(c.createConvolver()); cv.buffer = ir; wet = keep(c.createGain()); wet.gain.value = .3; wet.connect(cv); cv.connect(master);
   }
   const send = (n, w) => { n.connect(dry); if (wet) { const s = c.createGain(); s.gain.value = w; n.connect(s); s.connect(wet); keep(s); } };
-  const lp = keep(c.createBiquadFilter()); lp.type = 'lowpass'; lp.frequency.value = 780; lp.Q.value = .4; send(lp, .8);
-  const swell = keep(c.createGain()); swell.gain.value = .8; swell.connect(lp);
-  const lfo = keep(c.createOscillator()), lg = keep(c.createGain()); lfo.frequency.value = .34; lg.gain.value = .2; lfo.connect(lg); lg.connect(swell.gain); lfo.start();
-  const CH = [[98, 146.83, 196, 220], [87.31, 130.81, 164.81, 220], [130.81, 196, 246.94, 293.66], [110, 164.81, 196, 293.66]];
+  const lp1 = keep(c.createBiquadFilter()), lp2 = keep(c.createBiquadFilter()), hp = keep(c.createBiquadFilter());
+  lp1.type = lp2.type = 'lowpass'; lp1.frequency.value = lp2.frequency.value = 1250; lp1.Q.value = lp2.Q.value = .5; hp.type = 'highpass'; hp.frequency.value = 70; hp.Q.value = .7;
+  lp1.connect(lp2); lp2.connect(hp); send(hp, .9);
+  const swell = keep(c.createGain()); swell.gain.value = .8; swell.connect(lp1);
+  [[.072, .2], [.141, .1]].forEach(([fr, dp]) => { const l = keep(c.createOscillator()), g = keep(c.createGain()); l.frequency.value = fr; g.gain.value = dp; l.connect(g); g.connect(swell.gain); l.start(); });
   const voices = [0, 1, 2, 3].map(v => {
-    const g = keep(c.createGain()); g.gain.value = .2; g.connect(swell);
-    const os = [[-6, 'sine'], [5, 'triangle'], [0, 'sine']].map(([cents, type]) => { const o = keep(c.createOscillator()); o.type = type; o.frequency.value = CH[0][v]; o.detune.value = cents; const og = keep(c.createGain()); og.gain.value = type === 'triangle' ? .25 : .5; o.connect(og); og.connect(g); o.start(); return o; });
-    return os;
+    const g = keep(c.createGain()); g.gain.value = .22; g.connect(swell);
+    return [[-5, 'sine', .5], [4, 'sawtooth', .17], [0, 'sine', .5]].map(([cents, type, lv]) => { const os = keep(c.createOscillator()); os.type = type; os.frequency.value = VCH[0][v]; os.detune.value = cents; const og = keep(c.createGain()); og.gain.value = lv; os.connect(og); og.connect(g); os.start(); return os; });
   });
-  const sub = keep(c.createOscillator()), sg = keep(c.createGain()); sub.frequency.value = 49; sg.gain.value = .22; sub.connect(sg); sg.connect(master); sub.start();
-  const hi = keep(c.createOscillator()), hg = keep(c.createGain()); hi.frequency.value = 392; hg.gain.value = .03; hi.connect(hg); send(hg, 1); hi.start();
-  let ci = 0; const move = () => { ci = (ci + 1) % CH.length; voices.forEach((os, v) => os.forEach(o => o.frequency.setTargetAtTime(CH[ci][v], T(), 3.2))); sub.frequency.setTargetAtTime(CH[ci][0] / 2, T(), 3.2); }, timer = setInterval(move, 13000);
+  [[87.31, .14], [392, .16], [659.26, .05]].forEach(([fr, gv]) => { const os = keep(c.createOscillator()), g = keep(c.createGain()); os.frequency.value = fr; g.gain.value = gv; os.connect(g); g.connect(swell); os.start(); });
+  let planned = 0;
+  const plan = upTo => { while (planned * STEP <= upTo - t0 + 1e-6) { const k = planned++, ch = VCH[k % VCH.length], at = Math.max(T(), t0 + k * STEP - 1); voices.forEach((os, v) => os.forEach(o2 => o2.frequency.setTargetAtTime(ch[v], at, 2.6))); } };
+  plan(t0 + 90); const timer = o.offline ? 0 : setInterval(() => plan(T() + 90), 10000);
+  const chord = () => VCH[Math.floor((T() - t0) / STEP) % VCH.length];
   return {
-    note(f, pan) {
-      const t0 = T(), o = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain(), f1 = c.createBiquadFilter(), og = c.createGain();
-      o.type = 'sine'; o.frequency.value = f; o2.type = 'triangle'; o2.frequency.value = f * 2; og.gain.value = .12; o2.connect(og); og.connect(g); o.connect(g);
-      f1.type = 'lowpass'; f1.frequency.value = 1400; g.connect(f1);
-      g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.16, t0 + .05); g.gain.exponentialRampToValueAtTime(.0001, t0 + 3.4);
-      let out = f1; if (c.createStereoPanner) { const p = c.createStereoPanner(); p.pan.value = Math.max(-.8, Math.min(.8, pan)); f1.connect(p); out = p; }
-      send(out, 1.1); o.start(t0); o2.start(t0); o.stop(t0 + 3.5); o2.stop(t0 + 3.5);
+    plan,
+    note(i) {
+      const ch = chord(), pool = [...ch.map(x => x * 2), 392, 392, ...ch.map(x => x * 4 > 1000 ? 659.26 : x * 4)], f = pool[(i | 0) % pool.length], t1 = T(), os = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain(), f1 = c.createBiquadFilter(), og = c.createGain();
+      os.type = 'sine'; os.frequency.value = f; o2.type = 'triangle'; o2.frequency.value = f; o2.detune.value = 6; og.gain.value = .25; o2.connect(og); og.connect(g); os.connect(g);
+      f1.type = 'lowpass'; f1.frequency.value = 1000; g.connect(f1);
+      g.gain.setValueAtTime(.0001, t1); g.gain.exponentialRampToValueAtTime(.32, t1 + .12); g.gain.exponentialRampToValueAtTime(.0001, t1 + 4);
+      send(f1, .9); os.start(t1); o2.start(t1); os.stop(t1 + 4.1); o2.stop(t1 + 4.1);
     },
-    stop() { clearInterval(timer); master.gain.cancelScheduledValues(T()); master.gain.setTargetAtTime(.0001, T(), .25); setTimeout(() => nodes.forEach(n => { try { n.stop && n.stop(); } catch { } try { n.disconnect(); } catch { } }), 1500); }
+    stop() { clearInterval(timer); master.gain.cancelScheduledValues(T()); master.gain.setTargetAtTime(.0001, T(), .3); setTimeout(() => nodes.forEach(n => { try { n.stop && n.stop(); } catch { } try { n.disconnect(); } catch { } }), 1800); }
   };
 }
 window.heroAudio = heroAudio;
@@ -633,7 +645,7 @@ function hero() {
   const NOTE = [523.25, 440, 392, 329.63, 293.66, 261.63, 220, 196, 196];
   let ha = null, lastP = 0;
   const heroOff = () => { heroSnd = false; if (sb) sb.setAttribute('aria-pressed', 'false'); if (ha) { ha.stop(); ha = null; } };
-  const pluck = (i, pan) => { const now = performance.now(); if (!ha || now - lastP < 900 || Math.random() < .35) return; lastP = now; ha.note(NOTE[i % 9], pan); if (i < 2) vib(18); };
+  const pluck = (i, pan) => { const now = performance.now(); if (!ha || now - lastP < 1500 || Math.random() < .3) return; lastP = now; ha.note(i); if (i < 2) vib(18); };
   if (sb && !reduce) {
     sb.hidden = false; sb.onclick = () => {
       if (heroSnd) { heroOff(); return; }
@@ -670,8 +682,7 @@ function hero() {
 }
 /* ---------- bară permanentă: cronometru invers până la următorul eveniment ---------- */
 function cdBar() {
-  let closed = false; try { closed = sessionStorage.getItem('orb-cd') === String(NEXT_EVENT); } catch { }
-  if (closed || Date.now() >= NEXT_EVENT) return;
+  if (Date.now() >= NEXT_EVENT) return; // închiderea ține doar până la reîncărcarea paginii (nu se salvează nimic)
   const bar = document.createElement('div'); bar.id = 'cdbar'; bar.className = 'cdbar noprint'; bar.setAttribute('role', 'timer'); bar.setAttribute('aria-label', _('Timp rămas până la următorul eveniment'));
   const when = new Date(NEXT_EVENT).toLocaleString(cfg.loc || 'ro-RO', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Bucharest' });
   bar.innerHTML = `<p class="cdb-t">${_('Următorul eveniment')} · <a href="#/pagina/rezervari">${esc(when)}</a></p><p class="cdb-n"><span><b data-u="d">0</b> ${_('zile')}</span><span><b data-u="h">0</b> ${_('ore')}</span><span><b data-u="m">0</b> ${_('minute')}</span><span><b data-u="s">0</b> ${_('secunde')}</span></p><button type="button" class="cdb-x" aria-label="${esc(_('Închide cronometrul'))}">×</button>`;
@@ -680,7 +691,7 @@ function cdBar() {
   const tick = () => { const s = Math.max(0, Math.floor((NEXT_EVENT - Date.now()) / 1000)), v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
     for (const k in v) { const b = $(`[data-u=${k}]`, bar); if (b) b.textContent = k === 'd' ? v[k] : String(v[k]).padStart(2, '0'); } if (!s) off(); };
   tick(); iv = setInterval(tick, 1000);
-  $('.cdb-x', bar).onclick = () => { try { sessionStorage.setItem('orb-cd', String(NEXT_EVENT)); } catch { } off(); (document.querySelector('main a, h1') || document.body).focus?.(); };
+  $('.cdb-x', bar).onclick = () => { off(); (document.querySelector('main a, h1') || document.body).focus?.(); };
 }
 cdBar();
 route();

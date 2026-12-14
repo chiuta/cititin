@@ -219,6 +219,10 @@
   "Viteză": "Speed",
   "Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).": "No voice for {0} is available on this device. Install one in the system settings (e.g. “Natural”, “Premium” or “Enhanced” voices).",
   "Voce online (☁): textul poate fi trimis furnizorului vocii.": "Online voice (☁): the text may be sent to the voice provider.",
-  "Lectura nu a putut porni. Încearcă altă voce.": "Reading could not start. Try another voice."
+  "Lectura nu a putut porni. Încearcă altă voce.": "Reading could not start. Try another voice.",
+  "Deschide pe {0}": "Open on {0}",
+  "Videoclipul se încarcă de pe {0} doar la click.": "The video loads from {0} only on click.",
+  "Testimoniale": "Testimonials",
+  "Toate testimonialele →": "All testimonials →"
  }
 }

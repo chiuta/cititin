@@ -297,3 +297,5 @@ body.has-cd{padding-bottom:5.2rem}
 .tts-now{outline:2px solid currentColor}
 .tts-now{background:color-mix(in srgb,var(--acc,#c18bff) 22%,transparent);outline:2px solid color-mix(in srgb,var(--acc,#c18bff) 55%,transparent);outline-offset:4px;border-radius:6px}
 @media print{.tts{display:none}}
+.pt-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.2rem}.pt-row .pt{margin:0}
+.pt-play img{aspect-ratio:16/9}
