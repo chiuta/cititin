@@ -223,6 +223,7 @@
   "Deschide pe {0}": "Ouvrir sur {0}",
   "Videoclipul se încarcă de pe {0} doar la click.": "La vidéo se charge depuis {0} uniquement au clic.",
   "Testimoniale": "Témoignages",
-  "Toate testimonialele →": "Tous les témoignages →"
+  "Toate testimonialele →": "Tous les témoignages →",
+  "Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.": "Aucune voix pour {0} n’est disponible sur cet appareil ; utilisation de la plus proche : {1}."
  }
 }

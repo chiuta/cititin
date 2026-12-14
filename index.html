@@ -2721,6 +2721,7 @@ function ttsScore(v, lang) {
   if (/\b(ioana|alina|emil|andrei|samantha|serena|daniel|aria|jenny|guy|sonia|ryan|denise|henri|eloise|vivienne|remy|amelie|amélie|thomas|audrey|marie|nicolas|lea|léa)\b/i.test(n)) s += 12;
   if (['ro-ro', 'en-gb', 'en-us', 'fr-fr'].includes(lg)) s += 8; if (v.localService) s += 3; if (v.default) s += 1; if (/espeak|robot|festival/i.test(n)) s -= 30; return s;
 }
+const TTS_FB = { ro: ['ro', 'mo', 'it', 'es', 'ca', 'fr', 'pt', 'en'], fr: ['fr', 'ca', 'it', 'es', 'pt', 'en'], en: ['en', 'nl', 'de', 'fr', 'es', 'it'] };
 function ttsInit(prose) {
   ttsStop(); if (!prose || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
   const lang = cfg.lang || 'ro', syn = speechSynthesis, h1 = prose.closest('article, section')?.querySelector('h1');
@@ -2734,17 +2735,20 @@ function ttsInit(prose) {
   const $w = s => $(s, wrap), vsel = $w('.tts-voice'), rsel = $w('.tts-rate'), st = $w('.tts-st'), play = $w('.tts-play');
   let pref = {}; try { pref = JSON.parse(LS('orb-tts') || '{}'); } catch { }
   const save = () => LS('orb-tts', JSON.stringify(pref)); if (pref.rate) rsel.value = pref.rate;
-  let voices = [], bi = 0, ci = 0, playing = false, token = 0, chunks = [];
+  let used = lang, fbMsg = '', voices = [], bi = 0, ci = 0, playing = false, token = 0, chunks = [];
   const loadVoices = () => {
-    voices = syn.getVoices().map(v => [v, ttsScore(v, lang)]).filter(x => x[1] >= 0).sort((a, b) => b[1] - a[1]).map(x => x[0]);
-    const keep = vsel.value; vsel.innerHTML = voices.map((v, i) => `<option value="${esc(v.voiceURI)}">${i === 0 ? '★ ' : ''}${esc(v.name)}${v.localService ? '' : ' ☁'}</option>`).join('');
+    const all = syn.getVoices(); used = lang; voices = [];
+    for (const lg of (TTS_FB[lang] || [lang])) { const l2 = all.map(v => [v, ttsScore(v, lg)]).filter(x => x[1] >= 0).sort((a, b) => b[1] - a[1]).map(x => x[0]); if (l2.length) { voices = l2; used = lg; break; } }
+    const dn = c2 => { try { return new Intl.DisplayNames([lang], { type: 'language' }).of(c2); } catch { return c2; } };
+    const keep = vsel.value; vsel.innerHTML = voices.map((v, i) => `<option value="${esc(v.voiceURI)}">${i === 0 ? '★ ' : ''}${esc(v.name)}${used !== lang ? ' (' + esc(v.lang) + ')' : ''}${v.localService ? '' : ' ☁'}</option>`).join('');
+    fbMsg = voices.length && used !== lang ? _('Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.', dn(lang), dn(used)) : '';
     const want = keep || pref[lang]; if (want && voices.some(v => v.voiceURI === want)) vsel.value = want;
     const none = !voices.length; wrap.classList.toggle('none', none); vsel.hidden = none; play.disabled = none;
     note();
     if (none) st.textContent = _('Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).', (new Intl.DisplayNames([lang], { type: 'language' }).of(lang)));
   };
   const cur = () => voices.find(v => v.voiceURI === vsel.value) || voices[0];
-  const note = () => { const v = cur(); if (v && !playing) st.textContent = v.localService ? '' : _('Voce online (☁): textul poate fi trimis furnizorului vocii.'); };
+  const note = () => { const v = cur(); if (v && !playing) st.textContent = [fbMsg, v.localService ? '' : _('Voce online (☁): textul poate fi trimis furnizorului vocii.')].filter(Boolean).join(' '); };
   const split = txt => { const out = []; (txt.replace(/\s+/g, ' ').match(/[^.!?…;]+[.!?…;]*\s*/g) || [txt]).forEach(s => { s = s.trim(); while (s.length > 220) { let k = s.lastIndexOf(',', 220); if (k < 60) k = s.lastIndexOf(' ', 220); if (k < 20) k = 220; out.push(s.slice(0, k + 1).trim()); s = s.slice(k + 1).trim(); } if (s) out.push(s); }); return out; };
   const textOf = el => el.matches('ul,ol') ? [...el.querySelectorAll('li')].map(li => li.textContent.trim().replace(/[.;:]*$/, '') + '.').join(' ') : el.textContent;
   const mark = () => { prose.parentElement.querySelectorAll('.tts-now').forEach(x => x.classList.remove('tts-now')); if (playing && blocks[bi]) { const el = blocks[bi]; el.classList.add('tts-now'); const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 90) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } };

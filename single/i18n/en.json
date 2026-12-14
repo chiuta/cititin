@@ -223,6 +223,7 @@
   "Deschide pe {0}": "Open on {0}",
   "Videoclipul se încarcă de pe {0} doar la click.": "The video loads from {0} only on click.",
   "Testimoniale": "Testimonials",
-  "Toate testimonialele →": "All testimonials →"
+  "Toate testimonialele →": "All testimonials →",
+  "Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.": "No voice for {0} is available on this device; using the closest one: {1}."
  }
 }
