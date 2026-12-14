@@ -376,15 +376,24 @@ function route() {
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
-  if (name === 'pagina' || name === 'articol') proseLb($('.prose'));
+  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); }
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }
+function ptEmbeds(root) {
+  if (!root) return;
+  $$('a[href^="https://videos.trom.tf/w/"]', root).forEach(a => {
+    const p = a.parentElement, m = a.href.match(/\/w\/([\w-]+)/); if (!m || p.tagName !== 'P' || p.textContent.trim() !== a.textContent.trim()) return;
+    const fig = document.createElement('figure'); fig.className = 'pt';
+    fig.innerHTML = `<button type="button" class="pt-play" data-pt="${esc(m[1])}" aria-label="${esc(_('Redă videoclipul: {0}', a.textContent.replace(/^▶\s*/, '')))}"><img src="${cfg.localBase ? cfg.localBase + '/media' : '/media'}/orb/voyager-video.jpg" alt="" width="850" height="480"><span aria-hidden="true">▶</span></button><figcaption>${esc(a.textContent.replace(/^▶\s*/, ''))} · <a href="${esc(a.href)}" rel="noopener" target="_blank">${_('Deschide pe videos.trom.tf')}</a><br><small class="muted">${_('Videoclipul se încarcă de pe videos.trom.tf doar la click.')}</small></figcaption>`;
+    p.replaceWith(fig);
+  });
+}
 function proseLb(root) {
   if (!root) return;
   [...root.querySelectorAll('img')].forEach(im => {
-    if (im.closest('.ss,.video,[data-lb]')) return;
+    if (im.closest('.ss,.video,.pt,[data-lb]')) return;
     const a = im.closest('a'), href = a && a.getAttribute('href'), src = (href && /\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(href)) ? a.href : (im.currentSrc || im.src);
     im.dataset.lb = src; im.dataset.cap = im.alt || document.title.replace(/ · ORB$/, ''); im.tabIndex = 0; im.setAttribute('role', 'button'); im.setAttribute('aria-label', _('Mărește imaginea: {0}', im.alt || im.dataset.cap)); im.classList.add('zoomable');
   });
@@ -439,6 +448,7 @@ document.addEventListener('click', async e => {
   const pi = e.target.closest && e.target.closest('img[data-lb]');
   if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
   const t = e.target.closest('button,a'); if (!t) return;
+  if (t.dataset.pt) { const f = t.closest('.pt'); f.querySelector('button').outerHTML = `<div class="pt-frame"><iframe src="https://videos.trom.tf/videos/embed/${encodeURIComponent(t.dataset.pt)}?autoplay=1&title=0&warningTitle=0" title="${esc(f.querySelector('figcaption').textContent.split(' · ')[0])}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-presentation" referrerpolicy="no-referrer"></iframe></div>`; return; }
   if (t.classList.contains('vib')) { sndVib = !sndVib; try { localStorage.setItem('orb-vib', sndVib ? '1' : '0'); } catch { } $$('button.vib').forEach(b => b.setAttribute('aria-pressed', sndVib)); if (sndVib) vib(60); return; }
   if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = _('Copiat ✓'); setTimeout(() => t.textContent = x, 1600); } catch { } }
   if (t.dataset.qr) {
@@ -505,6 +515,45 @@ addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e
 addEventListener('hashchange', () => { sndSet('', ''); route(); });
 
 /* ---------- hero: orbite animate ---------- */
+/* Sunet orbital: pad cald de tip drone (sol–la–do–re–mi–fa), inspirat din coloana sonoră a documentarului Voyager:
+   energie mai ales sub 1 kHz, acorduri care alunecă lent, unde de ~3 s, reverb lung și note blânde. */
+function heroAudio(c) {
+  const T = () => c.currentTime, nodes = [], keep = n => (nodes.push(n), n);
+  const master = keep(c.createGain()); master.gain.value = 0.0001; master.gain.setTargetAtTime(.17, T(), 2.2);
+  const comp = keep(c.createDynamicsCompressor ? c.createDynamicsCompressor() : c.createGain()); master.connect(comp); comp.connect(c.destination);
+  const dry = keep(c.createGain()); dry.gain.value = .7; dry.connect(master);
+  let wet = null;
+  if (c.createConvolver) {
+    const len = c.sampleRate * 4.2, ir = c.createBuffer(2, len, c.sampleRate);
+    for (let ch = 0; ch < 2; ch++) { const d = ir.getChannelData(ch); let lp = 0; for (let i = 0; i < len; i++) { lp += (Math.random() * 2 - 1 - lp) * .25; d[i] = lp * Math.pow(1 - i / len, 2.6); } }
+    const cv = keep(c.createConvolver()); cv.buffer = ir; wet = keep(c.createGain()); wet.gain.value = .55; wet.connect(cv); cv.connect(master);
+  }
+  const send = (n, w) => { n.connect(dry); if (wet) { const s = c.createGain(); s.gain.value = w; n.connect(s); s.connect(wet); keep(s); } };
+  const lp = keep(c.createBiquadFilter()); lp.type = 'lowpass'; lp.frequency.value = 780; lp.Q.value = .4; send(lp, .8);
+  const swell = keep(c.createGain()); swell.gain.value = .8; swell.connect(lp);
+  const lfo = keep(c.createOscillator()), lg = keep(c.createGain()); lfo.frequency.value = .34; lg.gain.value = .2; lfo.connect(lg); lg.connect(swell.gain); lfo.start();
+  const CH = [[98, 146.83, 196, 220], [87.31, 130.81, 164.81, 220], [130.81, 196, 246.94, 293.66], [110, 164.81, 196, 293.66]];
+  const voices = [0, 1, 2, 3].map(v => {
+    const g = keep(c.createGain()); g.gain.value = .2; g.connect(swell);
+    const os = [[-6, 'sine'], [5, 'triangle'], [0, 'sine']].map(([cents, type]) => { const o = keep(c.createOscillator()); o.type = type; o.frequency.value = CH[0][v]; o.detune.value = cents; const og = keep(c.createGain()); og.gain.value = type === 'triangle' ? .25 : .5; o.connect(og); og.connect(g); o.start(); return o; });
+    return os;
+  });
+  const sub = keep(c.createOscillator()), sg = keep(c.createGain()); sub.frequency.value = 49; sg.gain.value = .22; sub.connect(sg); sg.connect(master); sub.start();
+  const hi = keep(c.createOscillator()), hg = keep(c.createGain()); hi.frequency.value = 392; hg.gain.value = .03; hi.connect(hg); send(hg, 1); hi.start();
+  let ci = 0; const move = () => { ci = (ci + 1) % CH.length; voices.forEach((os, v) => os.forEach(o => o.frequency.setTargetAtTime(CH[ci][v], T(), 3.2))); sub.frequency.setTargetAtTime(CH[ci][0] / 2, T(), 3.2); }, timer = setInterval(move, 13000);
+  return {
+    note(f, pan) {
+      const t0 = T(), o = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain(), f1 = c.createBiquadFilter(), og = c.createGain();
+      o.type = 'sine'; o.frequency.value = f; o2.type = 'triangle'; o2.frequency.value = f * 2; og.gain.value = .12; o2.connect(og); og.connect(g); o.connect(g);
+      f1.type = 'lowpass'; f1.frequency.value = 1400; g.connect(f1);
+      g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.16, t0 + .05); g.gain.exponentialRampToValueAtTime(.0001, t0 + 3.4);
+      let out = f1; if (c.createStereoPanner) { const p = c.createStereoPanner(); p.pan.value = Math.max(-.8, Math.min(.8, pan)); f1.connect(p); out = p; }
+      send(out, 1.1); o.start(t0); o2.start(t0); o.stop(t0 + 3.5); o2.stop(t0 + 3.5);
+    },
+    stop() { clearInterval(timer); master.gain.cancelScheduledValues(T()); master.gain.setTargetAtTime(.0001, T(), .25); setTimeout(() => nodes.forEach(n => { try { n.stop && n.stop(); } catch { } try { n.disconnect(); } catch { } }), 1500); }
+  };
+}
+window.heroAudio = heroAudio;
 function hero() {
   const c = cvs = $('#orb'); if (!c) return;
   const ctx = c.getContext('2d'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -521,20 +570,16 @@ function hero() {
       if (!s) { clearInterval(cdT); cd.hidden = true; } };
     tick(); cdT = setInterval(tick, 1000);
   }
-  sndFill($('.hero-fx')); let heroSnd = false; const NOTE = [783.99, 659.26, 587.33, 523.25, 440, 392, 329.63, 293.66, 220], sb = $('.orb-snd');
-  const pluck = (i, pan) => {
-    const c2 = sndCtx; if (!c2 || c2.state !== 'running') return; const t0 = c2.currentTime, o = c2.createOscillator(), h = c2.createOscillator(), g = c2.createGain(), hg = c2.createGain();
-    o.type = 'sine'; o.frequency.value = NOTE[i % 9]; h.type = 'sine'; h.frequency.value = NOTE[i % 9] * 2; hg.gain.value = .25; h.connect(hg); hg.connect(g); o.connect(g);
-    g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.11, t0 + .015); g.gain.exponentialRampToValueAtTime(.0001, t0 + 1.8);
-    let last = g; if (c2.createStereoPanner) { const p = c2.createStereoPanner(); p.pan.value = Math.max(-1, Math.min(1, pan)); g.connect(p); last = p; } last.connect(c2.destination);
-    o.start(t0); h.start(t0); o.stop(t0 + 1.9); h.stop(t0 + 1.9); if (i < 2) vib(18);
-  };
-  const heroOff = () => { heroSnd = false; if (sb) sb.setAttribute('aria-pressed', 'false'); };
+  sndFill($('.hero-fx')); let heroSnd = false; const sb = $('.orb-snd');
+  const NOTE = [523.25, 440, 392, 329.63, 293.66, 261.63, 220, 196, 196];
+  let ha = null, lastP = 0;
+  const heroOff = () => { heroSnd = false; if (sb) sb.setAttribute('aria-pressed', 'false'); if (ha) { ha.stop(); ha = null; } };
+  const pluck = (i, pan) => { const now = performance.now(); if (!ha || now - lastP < 900 || Math.random() < .35) return; lastP = now; ha.note(NOTE[i % 9], pan); if (i < 2) vib(18); };
   if (sb && !reduce) {
     sb.hidden = false; sb.onclick = () => {
       if (heroSnd) { heroOff(); return; }
       const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; sndCtx = sndCtx || new AC(); sndCtx.resume && sndCtx.resume();
-      sndSet('', ''); heroSnd = true; sb.setAttribute('aria-pressed', 'true'); vib(30);
+      sndSet('', ''); heroSnd = true; ha = heroAudio(sndCtx); sb.setAttribute('aria-pressed', 'true'); vib(30);
     };
   }
   function frame() {

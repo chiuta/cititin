@@ -16,3 +16,10 @@ source: https://cititin.wordpress.com/cum-ne-gasesti/
 **Susține stația:** poți încărca stația cu donații sau te poți auto-invita la o cafea ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
 
 Rezervări: [Rezervă un loc](#/pagina/rezervari).
+
+
+## Stația Voyager I
+
+„Stația Voyager I” este numele sub care ne primim publicul: te răpim poetic o oră, duminica, la Strada Grigore Alexandrescu 14, București. Despre stație, programul ei și cum rezervi un loc găsești pe paginile [Rezervări](#/pagina/rezervari) și [Evenimente](#/eticheta/eveniment).
+
+[▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
