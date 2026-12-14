@@ -196,4 +196,5 @@ await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'CNAME'), join(SITE_DIR, 'CNAME')); } catch { }
+try { await cp(join(ROOT, '.well-known'), join(SITE_DIR, '.well-known'), { recursive: true }); await writeFile(join(SITE_DIR, '.nojekyll'), ''); } catch { }
 console.log(`Site complet în ${SITE_DIR}: ${SUM.posts + SUM.pages} pagini-ghid (3 limbi), sitemap.xml, rss.xml ×3, robots.txt, 404.html`);
