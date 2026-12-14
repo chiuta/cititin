@@ -10,17 +10,7 @@ Hi, I’m the Invisible Man, this is my playlist from the office. Give it a try.
 
 [Listen to the playlist on Spotify](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 
-### The participants’ route — Episode 1: Cotrocirea
-
-[The Invisible Man – Episode 1: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
-
-### Testimonials
-
-[Invisible Man testimonials](https://www.youtube.com/watch?v=n5Rn8MejCTc)
-
-### Invisible Man testimonials 2
-
-[Invisible Man testimonials 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
+Testimonials and the participants’ route are now on the [Testimonials](#/pagina/testimoniale) page.
 
 ### Invitation: Episode 1
 

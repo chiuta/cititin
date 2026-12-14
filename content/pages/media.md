@@ -11,17 +11,7 @@ Bună, sunt Omul Invizibil, ăsta e playlistul meu de la birou. Give it a try.
 
 [Ascultă playlistul pe Spotify](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 
-### Traseul participanților — Episodul 1: Cotrocirea
-
-[Omul Invizibil – Episodul 1: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
-
-### Testimoniale
-
-[Testimoniale Omul Invizibil](https://www.youtube.com/watch?v=n5Rn8MejCTc)
-
-### Testimoniale Omul Invizibil 2
-
-[Testimoniale Omul Invizibil 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
+Testimoniale și traseul participanților se găsesc acum pe pagina [Testimoniale](#/pagina/testimoniale).
 
 ### Invitație: Episodul 1
 

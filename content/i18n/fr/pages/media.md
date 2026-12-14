@@ -10,17 +10,7 @@ Salut, je suis l’Homme invisible, voici ma playlist de bureau. Give it a try.
 
 [Écouter la playlist sur Spotify](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 
-### Le parcours des participants — Épisode 1 : Cotrocirea
-
-[L’Homme invisible – Épisode 1 : Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
-
-### Témoignages
-
-[Témoignages de l’Homme invisible](https://www.youtube.com/watch?v=n5Rn8MejCTc)
-
-### Témoignages de l’Homme invisible 2
-
-[Témoignages de l’Homme invisible 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
+Les témoignages et le parcours des participants se trouvent désormais sur la page [Témoignages](#/pagina/testimoniale).
 
 ### Invitation : Épisode 1
 
