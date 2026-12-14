@@ -21,4 +21,8 @@ Bookings: [Book a seat](#/pagina/rezervari).
 
 “Voyager I Station” is the name under which we welcome our audience: we abduct you poetically for an hour on Sundays at Strada Grigore Alexandrescu 14, Bucharest. You will find the station, its programme and how to book a seat on the [Bookings](#/pagina/rezervari) and [Events](#/eticheta/eveniment) pages.
 
-[▶ Voyager – Messengers to the Stars (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
+[▶ Voyager – Messengers to the Stars (2D, 6 min)](https://videos.trom.tf/w/4ae25da6-ce4c-48d1-8649-3454df24dd73)
+
+[▶ Voyager – Messengers to the Stars (3D SBS, 6 min)](https://videos.trom.tf/w/e0ce8783-f53e-4e4f-b808-3baeafd96ab1)
+
+The 3D version is half side-by-side (left–right), made for VR glasses or a 3D TV; on an ordinary screen it shows two images next to each other.

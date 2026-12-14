@@ -383,11 +383,23 @@ function route() {
 }
 function ptEmbeds(root) {
   if (!root) return;
-  $$('a[href^="https://videos.trom.tf/w/"]', root).forEach(a => {
-    const p = a.parentElement, m = a.href.match(/\/w\/([\w-]+)/); if (!m || p.tagName !== 'P' || p.textContent.trim() !== a.textContent.trim()) return;
-    const fig = document.createElement('figure'); fig.className = 'pt';
-    fig.innerHTML = `<button type="button" class="pt-play" data-pt="${esc(m[1])}" aria-label="${esc(_('Redă videoclipul: {0}', a.textContent.replace(/^▶\s*/, '')))}"><img src="${cfg.localBase ? cfg.localBase + '/media' : '/media'}/orb/voyager-video.jpg" alt="" width="850" height="480"><span aria-hidden="true">▶</span></button><figcaption>${esc(a.textContent.replace(/^▶\s*/, ''))} · <a href="${esc(a.href)}" rel="noopener" target="_blank">${_('Deschide pe videos.trom.tf')}</a><br><small class="muted">${_('Videoclipul se încarcă de pe videos.trom.tf doar la click.')}</small></figcaption>`;
-    p.replaceWith(fig);
+  const isPt = p => p && p.tagName === 'P' && p.children.length === 1 && p.children[0].matches('a[href^="https://videos.trom.tf/w/"]') && p.textContent.trim() === p.children[0].textContent.trim();
+  const mk = a => { const id = a.href.match(/\/w\/([\w-]+)/)[1], cap = a.textContent.replace(/^▶\s*/, ''), fig = document.createElement('div'); fig.className = 'pt';
+    fig.innerHTML = `<button type="button" class="pt-play" data-pt="${esc(id)}" aria-label="${esc(_('Redă videoclipul: {0}', cap))}"><img src="${(cfg.localBase ? cfg.localBase + '/media' : '/media')}/orb/voyager-video.jpg" alt="" width="850" height="480"><span aria-hidden="true">▶</span></button><p class="pt-cap">${esc(cap)} · <a href="${esc(a.href)}" rel="noopener" target="_blank">${_('Deschide pe videos.trom.tf')}</a><br><small class="muted">${_('Videoclipul se încarcă de pe videos.trom.tf doar la click.')}</small></p>`; fig._h = fig.innerHTML; return fig; };
+  [...root.children].forEach(p => {
+    if (!p.isConnected || !isPt(p)) return;
+    const grp = [p]; let n = p.nextElementSibling; while (isPt(n)) { grp.push(n); n = n.nextElementSibling; }
+    if (grp.length === 1) { p.replaceWith(mk(p.children[0])); return; }
+    const w = document.createElement('div'); w.className = 'pt-tabs'; const tl = document.createElement('div'); tl.className = 'pt-tl'; tl.setAttribute('role', 'tablist'); tl.setAttribute('aria-label', _('Versiunea videoclipului')); w.append(tl);
+    grp.forEach((g, i) => {
+      const a = g.children[0], lab = (a.textContent.match(/\((\dD)/) || [, 'Video'])[1], uid = 'pt' + Math.random().toString(36).slice(2, 7), fig = mk(a);
+      const tb = document.createElement('button'); tb.type = 'button'; tb.setAttribute('role', 'tab'); tb.id = uid + 't'; tb.setAttribute('aria-controls', uid + 'p'); tb.setAttribute('aria-selected', i === 0); tb.tabIndex = i === 0 ? 0 : -1; tb.textContent = lab; tl.append(tb);
+      fig.id = uid + 'p'; fig.setAttribute('role', 'tabpanel'); fig.setAttribute('aria-labelledby', uid + 't'); fig.hidden = i !== 0; w.append(fig);
+    });
+    const tabs = [...tl.children], panes = [...w.querySelectorAll('.pt')];
+    const sel = i => { tabs.forEach((b, k) => { b.setAttribute('aria-selected', k === i); b.tabIndex = k === i ? 0 : -1; }); panes.forEach((f, k) => { f.hidden = k !== i; if (k !== i && f.querySelector('iframe')) f.innerHTML = f._h; }); tabs[i].focus(); };
+    tabs.forEach((b, i) => { b.onclick = () => sel(i); b.onkeydown = e => { const k = e.key; if (k === 'ArrowRight') sel((i + 1) % tabs.length); else if (k === 'ArrowLeft') sel((i - 1 + tabs.length) % tabs.length); else if (k === 'Home') sel(0); else if (k === 'End') sel(tabs.length - 1); else return; e.preventDefault(); }; });
+    grp.slice(1).forEach(g => g.remove()); p.replaceWith(w);
   });
 }
 function proseLb(root) {
@@ -448,7 +460,7 @@ document.addEventListener('click', async e => {
   const pi = e.target.closest && e.target.closest('img[data-lb]');
   if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
   const t = e.target.closest('button,a'); if (!t) return;
-  if (t.dataset.pt) { const f = t.closest('.pt'); f.querySelector('button').outerHTML = `<div class="pt-frame"><iframe src="https://videos.trom.tf/videos/embed/${encodeURIComponent(t.dataset.pt)}?autoplay=1&title=0&warningTitle=0" title="${esc(f.querySelector('figcaption').textContent.split(' · ')[0])}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-presentation" referrerpolicy="no-referrer"></iframe></div>`; return; }
+  if (t.dataset.pt) { const f = t.closest('.pt'); f.querySelector('.pt-play').outerHTML = `<div class="pt-frame"><iframe src="https://videos.trom.tf/videos/embed/${encodeURIComponent(t.dataset.pt)}?autoplay=1&title=0&warningTitle=0" title="${esc(f.querySelector('.pt-cap').textContent.split(' · ')[0])}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-presentation" referrerpolicy="no-referrer"></iframe></div>`; return; }
   if (t.classList.contains('vib')) { sndVib = !sndVib; try { localStorage.setItem('orb-vib', sndVib ? '1' : '0'); } catch { } $$('button.vib').forEach(b => b.setAttribute('aria-pressed', sndVib)); if (sndVib) vib(60); return; }
   if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = _('Copiat ✓'); setTimeout(() => t.textContent = x, 1600); } catch { } }
   if (t.dataset.qr) {

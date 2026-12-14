@@ -278,3 +278,8 @@ html[data-fx=gheata] .lb img,html[data-fx=gheata] .ss-stage img{filter:saturate(
 .pt-play span{position:absolute;inset:0;display:grid;place-items:center;font-size:3.2rem;color:#fff;text-shadow:0 2px 14px #000}
 .pt-play:focus-visible{outline:3px solid var(--acc,#c18bff);outline-offset:3px}
 .pt-frame{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.pt-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pt-tabs{margin:1.2rem 0}.pt-tabs .pt{margin:.6rem 0}
+.pt-tl{display:flex;gap:.4rem}.pt-tl [role=tab]{min-height:44px;min-width:5rem;padding:0 1.2rem;font:inherit;font-weight:700;color:inherit;background:transparent;border:1px solid var(--line);border-radius:999px;cursor:pointer}
+.pt-tl [role=tab][aria-selected=true]{background:var(--acc,#c18bff);color:var(--on,#000);border-color:transparent}
+.pt-tl [role=tab]:focus-visible{outline:3px solid var(--acc,#c18bff);outline-offset:2px}
+.pt-cap{margin:.5rem 0 0;font-size:.95rem}

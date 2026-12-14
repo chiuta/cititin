@@ -23,3 +23,7 @@ Rezervări: [Rezervă un loc](#/pagina/rezervari).
 „Stația Voyager I” este numele sub care ne primim publicul: te răpim poetic o oră, duminica, la Strada Grigore Alexandrescu 14, București. Despre stație, programul ei și cum rezervi un loc găsești pe paginile [Rezervări](#/pagina/rezervari) și [Evenimente](#/eticheta/eveniment).
 
 [▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
+
+[▶ Voyager – Mesagerii spre stele (3D SBS, 6 min)](https://videos.trom.tf/w/05ebf20d-1728-4664-90fb-00c617bc6967)
+
+Versiunea 3D este „side-by-side” (jumătate, stânga–dreapta), pentru ochelari VR sau televizor 3D; pe un ecran obișnuit apar două imagini alăturate.

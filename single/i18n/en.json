@@ -206,6 +206,7 @@
   "secunde": "seconds",
   "Redă videoclipul: {0}": "Play the video: {0}",
   "Deschide pe videos.trom.tf": "Open on videos.trom.tf",
-  "Videoclipul se încarcă de pe videos.trom.tf doar la click.": "The video loads from videos.trom.tf only on click."
+  "Videoclipul se încarcă de pe videos.trom.tf doar la click.": "The video loads from videos.trom.tf only on click.",
+  "Versiunea videoclipului": "Video version"
  }
 }
