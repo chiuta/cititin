@@ -95,7 +95,7 @@ for (const lang of LANGS) {
       title: site.title, tagline: I ? I.tagline : site.tagline, description: I ? I.description : site.description, url: URL_, blog: 'https://cititin.wordpress.com',
       email: site.email, support: site.support, postsOnHome: site.postsOnHome,
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
-      localBase: SITE_DIR ? '' : 'content',
+      localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag)
     },
@@ -174,7 +174,7 @@ ${fixHtml(body)}</article>
 <p class="m"><a href="../../#/${kind}/${slug}">${e(ST.open)}</a></p></main>
 <footer class="m">${e(ST.foot)}</footer></body></html>`;
   }
-  const cardOf = p => ogOk(p) ? `${URL_}/og/${ogDir(lang)}${p.s}.jpg` : DEFAULT_IMG;
+  const cardOf = p => ogOk(p) ? `${process.env.OG_BASE || URL_ + '/og'}/${ogDir(lang)}${p.s}.jpg` : DEFAULT_IMG;
   for (const p of posts) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
   for (const p of pages) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, desc: `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
   allUrls.push({ lang, path: '/' }, ...pages.map(p => ({ lang, path: `/pagina/${p.s}/` })), ...posts.map(p => ({ lang, path: `/articol/${p.s}/`, lastmod: p.d })));

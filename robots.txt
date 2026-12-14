@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cititin.fediverse.ro/sitemap.xml
