@@ -9,5 +9,3 @@ Spectacle de théâtre-laboratoire de style grotowskien, de théâtre po(h)étiq
 Le sujet poétique de ce dimanche est Liliana Ursu et ses poèmes.
 
 Actions et gestes poétiques : Valentina Chiriță, Mara Țibuleac, Luiza Ghindă, Olga Berar et Adrian Ciglenean.
-
-[lien billets](https://www.entertix.ro/evenimente/25440/citit-n-liliana-ursu-20-octombrie-2024-kultur-21-bucuresti.html)

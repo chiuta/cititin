@@ -291,7 +291,7 @@ const views = {
     document.title = `${p.t} · ORB`;
     return `<article class="wrap post"${p.rl ? ' lang="ro"' : ''}><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · <time>${fmt(p.d)}</time> · ${_('{0} min de citit', p.m)}</p>
       <h1>${esc(p.t)}</h1>
-      ${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<p><a class="btn" href="#/pagina/rezervari">${_('Rezervă un loc')}</a></p>` : ''}
+      ${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) && new Date(p.d).getTime() >= Date.parse(new Date().toISOString().slice(0, 10)) ? `<p><a class="btn" href="#/pagina/rezervari">${_('Rezervă un loc')}</a></p>` : ''}
       ${p.c && !p.h.includes(p.c) ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
       ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
       <div class="prose">${fix(p.h)}</div>${chips(p.g)}

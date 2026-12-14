@@ -8,5 +8,3 @@ You probably did your civic duty during the day. You settle comfortably into one
 A laboratory-theatre performance in the Grotowskian style, of po(h)etic theatre in the Naumian style, and of live radio theatre insofar as young lioness love has ever bitten you in the face.
 
 ![](/media/2024/11/1.-afis-jpg-citit-in-nichita-ii.jpg)
-
-[tickets](https://www.entertix.ro/events/26087/citit-in-nichita-stanescu-24-november-2024-kultur-21-bucuresti.html)

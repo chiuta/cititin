@@ -13,5 +13,3 @@ Datoria cetățenească probabil ți-ai făcut-o în timpul zilei. Te așezi con
 Spectacol de teatru-laborator în stil grotovskian, de teatru po(h)etic în stil naumian și de teatru radiofonic live în măsura în care leoaică tânără, iubirea, te-a mușcat vreodată de față.
 
 ![](/media/2024/11/1.-afis-jpg-citit-in-nichita-ii.jpg)
-
-[bilete](https://www.entertix.ro/events/26087/citit-in-nichita-stanescu-24-november-2024-kultur-21-bucuresti.html)

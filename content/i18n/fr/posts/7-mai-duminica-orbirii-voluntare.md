@@ -8,7 +8,7 @@ dès 17 h 30 à unteatru nous traversons, de façon radicale et intuitive, l’u
 
 les yeux fermés, bien sûr, on voit beaucoup mieux.
 
-[Événement FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)  👈 👁️ 👉 [Billets](https://eventbook.ro/theater/bilete-citit-gellu-naum)
+[Événement FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
 ![7 mai, duminica orbirii voluntare](/media/fb/108.jpg)
 

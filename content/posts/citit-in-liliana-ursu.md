@@ -14,5 +14,3 @@ Spectacol de teatru-laborator în stil grotovskian, de teatru po(h)etic în spir
 Subiectul poetic prezent duminica aceasta este Liliana Ursu și poeziile sale.
 
 Acțiuni și gesturi poetice: Valentina Chiriță, Mara Țibuleac, Luiza Ghindă, Olga Berar și Adrian Ciglenean.
-
-[link bilete](https://www.entertix.ro/evenimente/25440/citit-n-liliana-ursu-20-octombrie-2024-kultur-21-bucuresti.html)

@@ -9,5 +9,3 @@ A laboratory-theatre performance in the Grotowskian style, of po(h)etic theatre 
 The poetic subject this Sunday is Liliana Ursu and her poems.
 
 Poetic actions and gestures: Valentina Chiriță, Mara Țibuleac, Luiza Ghindă, Olga Berar and Adrian Ciglenean.
-
-[tickets link](https://www.entertix.ro/evenimente/25440/citit-n-liliana-ursu-20-octombrie-2024-kultur-21-bucuresti.html)

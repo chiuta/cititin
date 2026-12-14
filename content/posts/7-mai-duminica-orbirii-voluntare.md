@@ -13,7 +13,7 @@ de la ora 5:30 PM la unteatru traversăm radical-intuitiv universul po(h)etic al
 
 cu ochii închiși, firește, se vede mult mai bine.
 
-[Eveniment FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)  👈 👁️ 👉 [Bilete](https://eventbook.ro/theater/bilete-citit-gellu-naum)
+[Eveniment FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
 ![7 mai, duminica orbirii voluntare](/media/fb/108.jpg)
 

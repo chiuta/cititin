@@ -8,5 +8,3 @@ Ton devoir de citoyen, tu l’as probablement accompli dans la journée. Tu t’
 Spectacle de théâtre-laboratoire de style grotowskien, de théâtre po(h)étique de style naumien et de théâtre radiophonique en direct dans la mesure où la jeune lionne, l’amour, t’a déjà mordu au visage.
 
 ![](/media/2024/11/1.-afis-jpg-citit-in-nichita-ii.jpg)
-
-[billets](https://www.entertix.ro/events/26087/citit-in-nichita-stanescu-24-november-2024-kultur-21-bucuresti.html)
