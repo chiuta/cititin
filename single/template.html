@@ -523,9 +523,11 @@ function qrPage() {
 /* ---------- evenimente globale ---------- */
 document.addEventListener('change', e => { if (e.target.matches && e.target.matches('select.snd')) { sndSet(e.target.value, e.target.closest('#lb') ? 'lb' : 'ss'); return; } const s = e.target; if (!s.matches || !s.matches('select.fx')) return; document.documentElement.dataset.fx = s.value; LS('orb-fx', s.value || null); $$('select.fx').forEach(x => x.value = s.value); });
 document.addEventListener('click', async e => {
+  if ($('#menu').classList.contains('open') && !e.target.closest('#menu,.burger')) { $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); }
   const pi = e.target.closest && e.target.closest('img[data-lb]');
   if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
   const t = e.target.closest('button,a'); if (!t) return;
+  if (t.matches('#menu a')) { $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); }
   if (t.dataset.embed) { const f = t.closest('.pt'); f.querySelector('.pt-play').outerHTML = `<div class="pt-frame"><iframe src="${esc(t.dataset.embed)}" title="${esc(f.querySelector('.pt-cap').textContent.split(' · ')[0])}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-presentation" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`; return; }
   if (t.classList.contains('vib')) { sndVib = !sndVib; try { localStorage.setItem('orb-vib', sndVib ? '1' : '0'); } catch { } $$('button.vib').forEach(b => b.setAttribute('aria-pressed', sndVib)); if (sndVib) vib(60); return; }
   if (t.dataset.copy) { try { await navigator.clipboard.writeText(t.dataset.copy); const x = t.textContent; t.textContent = _('Copiat ✓'); setTimeout(() => t.textContent = x, 1600); } catch { } }
@@ -544,7 +546,7 @@ document.addEventListener('click', async e => {
   if (t.dataset.map) { $('#map').innerHTML = `<iframe title="${esc(_('Harta stației Voyager I'))}" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=26.0859%2C44.4485%2C26.0939%2C44.4532&layer=mapnik&marker=44.450867%2C26.0899579"></iframe>`; }
   const yt = e.target.closest('.video[data-yt] a');
   if (yt) { e.preventDefault(); const v = yt.parentElement; v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" title="${_('Videoclip')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
-  if (t.classList.contains('burger')) { const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
+  if (t.classList.contains('burger')) { document.documentElement.style.setProperty('--hh', Math.round($('.top').getBoundingClientRect().bottom) + 'px'); const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
 });
 let lbFrom = null;
 let lbTimer = 0, lbIdx = -1, lbList = [];
@@ -589,7 +591,7 @@ let lbX = null; $('#lb').addEventListener('touchstart', e => { lbX = e.touches[0
 $('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Z.s === 1 && e.changedTouches.length === 1 && e.touches.length === 0 && Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
 function closeLb() { const lb = $('#lb'); if (lb.hidden) return; if (sndFrom === 'lb') sndSet('', ''); lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
-addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape' && $('#menu').classList.contains('open')) { $('#menu').classList.remove('open'); const bgn = $('.burger'); bgn.setAttribute('aria-expanded', 'false'); bgn.focus(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
 addEventListener('hashchange', () => { sndSet('', ''); ttsStop(); route(); });
 
 /* ---------- hero: orbite animate ---------- */

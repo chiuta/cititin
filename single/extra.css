@@ -299,3 +299,16 @@ body.has-cd{padding-bottom:5.2rem}
 @media print{.tts{display:none}}
 .pt-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.2rem}.pt-row .pt{margin:0}
 .pt-play img{aspect-ratio:16/9}
+/* ---- meniu optimizat pentru telefon și tabletă: buton „Meniu” până la 1100 px, panou cu butoane mari pe coloane ---- */
+@media(max-width:1100px){
+.burger{display:block;order:3;min-height:44px}
+.top #tema{order:2;margin-left:auto;margin-right:.5rem;min-height:44px}
+nav#menu{display:none;position:fixed;left:0;right:0;top:var(--hh,64px);max-height:calc(100vh - var(--hh,64px));max-height:calc(100dvh - var(--hh,64px));overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;flex-direction:row;flex-wrap:wrap;align-items:stretch;justify-content:flex-start;gap:.4rem;padding:.8rem max(1rem,env(safe-area-inset-left)) 1rem max(1rem,env(safe-area-inset-right));background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 16px 32px rgba(0,0,0,.45);z-index:19}
+nav#menu.open{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr))}
+nav#menu a{display:flex;align-items:center;min-height:48px;padding:.4rem .9rem;border:1px solid var(--line);border-radius:12px;font-size:.82rem;letter-spacing:.1em;white-space:normal;color:var(--fg)}
+nav#menu a[aria-current=page]{background:var(--acc,#c18bff);color:var(--on,#000);border-color:transparent;font-weight:700}
+nav#menu .langs{grid-column:1/-1;order:-1;margin:0;padding:0 0 .3rem;border:0;display:flex;gap:.4rem}
+nav#menu .langs a{flex:0 1 5rem;justify-content:center;min-height:44px;padding:.3rem .5rem;font-size:.85rem}
+nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#000);text-decoration:none;border-color:transparent}
+}
+@media(min-width:1101px) and (max-width:1300px){nav#menu{gap:.6rem}nav#menu a{font-size:.7rem;letter-spacing:.05em}.top .brand span{display:none}}
