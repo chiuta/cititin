@@ -208,6 +208,17 @@
   "Deschide pe videos.trom.tf": "Open on videos.trom.tf",
   "Videoclipul se încarcă de pe videos.trom.tf doar la click.": "The video loads from videos.trom.tf only on click.",
   "Versiunea videoclipului": "Video version",
-  "Închide cronometrul": "Close the countdown"
+  "Închide cronometrul": "Close the countdown",
+  "Lectură audio": "Audio reading",
+  "Ascultă": "Listen",
+  "Pauză": "Pause",
+  "Paragraful anterior": "Previous paragraph",
+  "Paragraful următor": "Next paragraph",
+  "Oprește lectura": "Stop reading",
+  "Voce": "Voice",
+  "Viteză": "Speed",
+  "Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).": "No voice for {0} is available on this device. Install one in the system settings (e.g. “Natural”, “Premium” or “Enhanced” voices).",
+  "Voce online (☁): textul poate fi trimis furnizorului vocii.": "Online voice (☁): the text may be sent to the voice provider.",
+  "Lectura nu a putut porni. Încearcă altă voce.": "Reading could not start. Try another voice."
  }
 }

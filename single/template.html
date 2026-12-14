@@ -375,11 +375,66 @@ function route() {
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
-  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); }
+  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }
+/* ---------- lectură audio (Web Speech API; vocile vin de la browser/sistem) ---------- */
+let ttsStop = () => { };
+function ttsScore(v, lang) {
+  const n = v.name + ' ' + v.voiceURI, lg = (v.lang || '').replace('_', '-').toLowerCase(); if (!lg.startsWith(lang)) return -1;
+  let s = 0; if (/natural|neural|multilingual/i.test(n)) s += 60; if (/premium|enhanced|siri|compact/i.test(n)) s += /compact/i.test(n) ? -5 : 45; if (/google/i.test(n)) s += 25; if (/microsoft/i.test(n)) s += 20;
+  if (/\b(ioana|alina|emil|andrei|samantha|serena|daniel|aria|jenny|guy|sonia|ryan|denise|henri|eloise|vivienne|remy|amelie|amélie|thomas|audrey|marie|nicolas|lea|léa)\b/i.test(n)) s += 12;
+  if (['ro-ro', 'en-gb', 'en-us', 'fr-fr'].includes(lg)) s += 8; if (v.localService) s += 3; if (v.default) s += 1; if (/espeak|robot|festival/i.test(n)) s -= 30; return s;
+}
+function ttsInit(prose) {
+  ttsStop(); if (!prose || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+  const lang = cfg.lang || 'ro', syn = speechSynthesis, h1 = prose.closest('article, section')?.querySelector('h1');
+  const skip = el => el.matches('figure,.ss,.pt,.pt-tabs,.rez-grid,.mapbox,nav,iframe,script,style,.qr-row,.share') || !el.textContent.trim();
+  const blocks = [...(h1 ? [h1] : []), ...[...prose.children].filter(el => !skip(el))];
+  if (!blocks.length) return;
+  const wrap = document.createElement('div'); wrap.className = 'tts noprint'; wrap.setAttribute('role', 'group'); wrap.setAttribute('aria-label', _('Lectură audio'));
+  wrap.innerHTML = `<button type="button" class="tts-play" aria-pressed="false">▶ <span>${_('Ascultă')}</span></button><button type="button" class="tts-prev" aria-label="${esc(_('Paragraful anterior'))}">⏮</button><button type="button" class="tts-next" aria-label="${esc(_('Paragraful următor'))}">⏭</button><button type="button" class="tts-stop" aria-label="${esc(_('Oprește lectura'))}">⏹</button>
+    <label><span class="sr">${_('Voce')}</span><select class="tts-voice"></select></label><label><span class="sr">${_('Viteză')}</span><select class="tts-rate">${[.8, .9, 1, 1.1, 1.25, 1.5].map(r => `<option value="${r}"${r === 1 ? ' selected' : ''}>${r}×</option>`).join('')}</select></label><p class="tts-st muted" aria-live="polite"></p>`;
+  prose.before(wrap);
+  const $w = s => $(s, wrap), vsel = $w('.tts-voice'), rsel = $w('.tts-rate'), st = $w('.tts-st'), play = $w('.tts-play');
+  let pref = {}; try { pref = JSON.parse(LS('orb-tts') || '{}'); } catch { }
+  const save = () => LS('orb-tts', JSON.stringify(pref)); if (pref.rate) rsel.value = pref.rate;
+  let voices = [], bi = 0, ci = 0, playing = false, token = 0, chunks = [];
+  const loadVoices = () => {
+    voices = syn.getVoices().map(v => [v, ttsScore(v, lang)]).filter(x => x[1] >= 0).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+    const keep = vsel.value; vsel.innerHTML = voices.map((v, i) => `<option value="${esc(v.voiceURI)}">${i === 0 ? '★ ' : ''}${esc(v.name)}${v.localService ? '' : ' ☁'}</option>`).join('');
+    const want = keep || pref[lang]; if (want && voices.some(v => v.voiceURI === want)) vsel.value = want;
+    const none = !voices.length; wrap.classList.toggle('none', none); vsel.hidden = none; play.disabled = none;
+    note();
+    if (none) st.textContent = _('Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).', (new Intl.DisplayNames([lang], { type: 'language' }).of(lang)));
+  };
+  const cur = () => voices.find(v => v.voiceURI === vsel.value) || voices[0];
+  const note = () => { const v = cur(); if (v && !playing) st.textContent = v.localService ? '' : _('Voce online (☁): textul poate fi trimis furnizorului vocii.'); };
+  const split = txt => { const out = []; (txt.replace(/\s+/g, ' ').match(/[^.!?…;]+[.!?…;]*\s*/g) || [txt]).forEach(s => { s = s.trim(); while (s.length > 220) { let k = s.lastIndexOf(',', 220); if (k < 60) k = s.lastIndexOf(' ', 220); if (k < 20) k = 220; out.push(s.slice(0, k + 1).trim()); s = s.slice(k + 1).trim(); } if (s) out.push(s); }); return out; };
+  const textOf = el => el.matches('ul,ol') ? [...el.querySelectorAll('li')].map(li => li.textContent.trim().replace(/[.;:]*$/, '') + '.').join(' ') : el.textContent;
+  const mark = () => { prose.parentElement.querySelectorAll('.tts-now').forEach(x => x.classList.remove('tts-now')); if (playing && blocks[bi]) { const el = blocks[bi]; el.classList.add('tts-now'); const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 90) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } };
+  const ui = () => { play.setAttribute('aria-pressed', playing); play.innerHTML = playing ? `⏸ <span>${_('Pauză')}</span>` : `▶ <span>${_('Ascultă')}</span>`; mark(); };
+  const halt = () => { token++; try { syn.cancel(); } catch { } };
+  const say = () => {
+    if (!playing) return; if (bi >= blocks.length) { playing = false; bi = 0; ci = 0; ui(); return; }
+    if (!ci) chunks = split(textOf(blocks[bi])); if (ci >= chunks.length) { bi++; ci = 0; mark(); return say(); }
+    const my = ++token, u = new SpeechSynthesisUtterance(chunks[ci]), v = cur(); u.lang = v ? v.lang : lang; if (v) try { u.voice = v; } catch { } u.rate = +rsel.value || 1;
+    u.onend = () => { if (my === token && playing) { ci++; say(); } };
+    u.onerror = e => { if (my === token && e.error !== 'canceled' && e.error !== 'interrupted') { playing = false; ui(); st.textContent = _('Lectura nu a putut porni. Încearcă altă voce.'); } };
+    try { syn.speak(u); } catch { playing = false; ui(); }
+  };
+  const go = d => { const was = playing; halt(); bi = Math.max(0, Math.min(blocks.length - 1, bi + d)); ci = 0; if (was) { mark(); setTimeout(say, 60); } else { playing = true; ui(); setTimeout(say, 60); } };
+  play.onclick = () => { if (playing) { playing = false; halt(); ui(); } else { playing = true; st.textContent = ''; ui(); try { syn.resume(); } catch { } halt(); setTimeout(say, 60); } };
+  $w('.tts-prev').onclick = () => go(-1); $w('.tts-next').onclick = () => go(1);
+  $w('.tts-stop').onclick = () => { playing = false; halt(); bi = 0; ci = 0; ui(); note(); };
+  vsel.onchange = () => { pref[lang] = vsel.value; save(); note(); if (playing) { halt(); setTimeout(say, 60); } };
+  rsel.onchange = () => { pref.rate = rsel.value; save(); if (playing) { halt(); setTimeout(say, 60); } };
+  loadVoices(); if (syn.addEventListener) syn.addEventListener('voiceschanged', loadVoices); else syn.onvoiceschanged = loadVoices; setTimeout(loadVoices, 600);
+  ttsStop = () => { playing = false; halt(); if (syn.removeEventListener) syn.removeEventListener('voiceschanged', loadVoices); prose.parentElement?.querySelectorAll('.tts-now').forEach(x => x.classList.remove('tts-now')); };
+}
+addEventListener('pagehide', () => ttsStop());
 function ptEmbeds(root) {
   if (!root) return;
   const isPt = p => p && p.tagName === 'P' && p.children.length === 1 && p.children[0].matches('a[href^="https://videos.trom.tf/w/"]') && p.textContent.trim() === p.children[0].textContent.trim();
@@ -523,7 +578,7 @@ $('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = 
 function closeLb() { const lb = $('#lb'); if (lb.hidden) return; if (sndFrom === 'lb') sndSet('', ''); lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
 addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
-addEventListener('hashchange', () => { sndSet('', ''); route(); });
+addEventListener('hashchange', () => { sndSet('', ''); ttsStop(); route(); });
 
 /* ---------- hero: orbite animate ---------- */
 /* Sunet orbital: pad cald de tip drone (sol–la–do–re–mi–fa), inspirat din coloana sonoră a documentarului Voyager:

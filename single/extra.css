@@ -288,3 +288,12 @@ html[data-fx=gheata] .lb img,html[data-fx=gheata] .ss-stage img{filter:saturate(
 body.has-cd{padding-bottom:5.2rem}
 @media (max-width:520px){.cdbar{gap:.1rem .8rem;padding:.4rem 3rem .4rem .6rem}.cdb-n{gap:.5rem;font-size:.65rem}.cdb-n b{font-size:1.05rem}.cdb-t{font-size:.8rem}body.has-cd{padding-bottom:6rem}}
 @media print{.cdbar{display:none}body.has-cd{padding-bottom:0}}
+.tts{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:0 0 1.2rem;padding:.5rem .6rem;border:1px solid var(--line);border-radius:14px;background:var(--card,rgba(0,0,0,.2))}
+.tts button,.tts select{min-height:44px;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 .9rem;cursor:pointer}
+.tts select{max-width:15rem;background:var(--bg2,transparent);color:inherit}.tts select option{color:#000;background:#fff}
+.tts .tts-play{font-weight:700}.tts .tts-play[aria-pressed=true]{background:var(--acc,#c18bff);color:var(--on,#000);border-color:transparent}
+.tts button:focus-visible,.tts select:focus-visible{outline:3px solid var(--acc,#c18bff);outline-offset:2px}.tts button:disabled{opacity:.5;cursor:not-allowed}
+.tts-st{flex-basis:100%;margin:0;font-size:.85rem}.tts-st:empty{display:none}
+.tts-now{outline:2px solid currentColor}
+.tts-now{background:color-mix(in srgb,var(--acc,#c18bff) 22%,transparent);outline:2px solid color-mix(in srgb,var(--acc,#c18bff) 55%,transparent);outline-offset:4px;border-radius:6px}
+@media print{.tts{display:none}}

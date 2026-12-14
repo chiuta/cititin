@@ -22,8 +22,24 @@ Rezervări: [Rezervă un loc](#/pagina/rezervari).
 
 „Stația Voyager I” este numele sub care ne primim publicul: te răpim poetic o oră, duminica, la Strada Grigore Alexandrescu 14, București. Despre stație, programul ei și cum rezervi un loc găsești pe paginile [Rezervări](#/pagina/rezervari) și [Evenimente](#/eticheta/eveniment).
 
+Videoclipul este disponibil în română, engleză și franceză, în variantele 2D și 3D.
+
+### Română
+
 [▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 
 [▶ Voyager – Mesagerii spre stele (3D SBS, 6 min)](https://videos.trom.tf/w/05ebf20d-1728-4664-90fb-00c617bc6967)
+
+### English
+
+[▶ Voyager – Messengers to the Stars (2D, 6 min)](https://videos.trom.tf/w/4ae25da6-ce4c-48d1-8649-3454df24dd73)
+
+[▶ Voyager – Messengers to the Stars (3D SBS, 6 min)](https://videos.trom.tf/w/e0ce8783-f53e-4e4f-b808-3baeafd96ab1)
+
+### Français
+
+[▶ Voyager – Messagers vers les étoiles (2D, 6 min)](https://videos.trom.tf/w/09b2e612-5ba6-49a7-bd12-0ad332f05355)
+
+[▶ Voyager – Messagers vers les étoiles (3D SBS, 6 min)](https://videos.trom.tf/w/d636e8f1-626d-4912-bbfc-8070f989b6d8)
 
 Versiunea 3D este „side-by-side” (jumătate, stânga–dreapta), pentru ochelari VR sau televizor 3D; pe un ecran obișnuit apar două imagini alăturate.
