@@ -161,8 +161,7 @@ ${extra}`;
         author: { '@type': 'Person', name: site.author }, publisher: { '@type': 'Organization', name: 'Citit În' }, mainEntityOfPage: url }
         : { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, url, inLanguage: lang });
     return `<!doctype html>
-<html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
+<html lang="${lang}"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · ORB</title>
 <link rel="icon" href="${root}icon-512.png" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path })}
@@ -186,7 +185,7 @@ if (!SITE_DIR) process.exit(0);
 const urlEl = u => `<url><loc>${e(URL_ + BASE[u.lang] + u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}${LANGS.map(c => `<xhtml:link rel="alternate" hreflang="${c}" href="${e(URL_ + BASE[c] + u.path)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${e(URL_ + u.path)}"/></url>`;
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${allUrls.map(urlEl).join('\n')}\n</urlset>\n`);
 await put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${URL_}/sitemap.xml\n`);
-await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pagina nu a fost găsită · ORB</title><style>${STUB_CSS}</style><main><h1>404</h1><p>Pagina căutată nu există. <a href="/">Înapoi la ${e(SITE_NAME)}</a>.</p><p lang="en">Page not found. <a href="/en/">Back to ${e(SITE_NAME)}</a>.</p><p lang="fr">Page introuvable. <a href="/fr/">Retour à ${e(SITE_NAME)}</a>.</p></main>`);
+await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pagina nu a fost găsită · ORB</title><style>${STUB_CSS}</style><main><h1>404</h1><p>Pagina căutată nu există. <a href="/">Înapoi la ${e(SITE_NAME)}</a>.</p><p lang="en">Page not found. <a href="/en/">Back to ${e(SITE_NAME)}</a>.</p><p lang="fr">Page introuvable. <a href="/fr/">Retour à ${e(SITE_NAME)}</a>.</p></main>`);
 await put('.nojekyll', '');
 await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
 for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
