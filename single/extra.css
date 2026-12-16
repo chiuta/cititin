@@ -313,12 +313,16 @@ nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#00
 }
 @media(min-width:1101px) and (max-width:1300px){nav#menu{gap:.6rem}nav#menu a{font-size:.7rem;letter-spacing:.05em}.top .brand span{display:none}}
 
-/* ORB·BRO — siglă palindromică: aceeași literă, oglindită; punctul devine un glob central */
-.hero h1.pal{display:flex;justify-content:center;align-items:center;gap:.1em;letter-spacing:.04em;font-weight:800}
-.hero h1.pal>span{display:inline-block;background:inherit;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:inherit}
-.hero h1.pal>.pal-r{transform:scaleX(-1)}
-.pal-dot{display:inline-block;flex:0 0 auto;width:.58em;height:.58em;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff 0,var(--acc) 42%,var(--acc2) 100%);box-shadow:0 0 .35em var(--acc),0 0 .9em color-mix(in srgb,var(--acc2) 55%,transparent),inset -.06em -.06em .12em rgba(0,0,0,.35)}
-@media(prefers-reduced-motion:no-preference){.pal-dot{animation:palpulse 5s ease-in-out infinite}@keyframes palpulse{50%{transform:scale(1.12);box-shadow:0 0 .5em var(--acc),0 0 1.3em color-mix(in srgb,var(--acc2) 65%,transparent),inset -.06em -.06em .12em rgba(0,0,0,.35)}}}
+/* ORB.RO — scris ORBRO cu punctul (inel mare sub linia de bază) între ORB și RO, după desenul lui Alexio; O-urile groase, R și B subțiri, punctul = inel mare sub linia de bază, între cele două B */
+.hero h1.pal{display:flex;justify-content:center;align-items:baseline;gap:0;letter-spacing:.03em;font-weight:400;font-size:clamp(2.4rem,10.5vw,5.4rem);white-space:nowrap;padding-bottom:.45em;margin-bottom:-.2em}
+.hero h1.pal>span{display:inline-block;flex:none;background:inherit;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:inherit}
+.pal .o{font-weight:900;font-size:1.14em;line-height:.8;letter-spacing:.02em}
+.pal-dot{display:inline-block;flex:0 0 auto;align-self:baseline;width:.82em;height:.82em;margin:0 -.12em 0 -.06em;transform:translateY(.43em);border-radius:50%;position:relative;
+ background:radial-gradient(circle at 36% 30%,color-mix(in srgb,#fff 38%,transparent),transparent 55%);
+ box-shadow:0 0 .5em color-mix(in srgb,var(--acc) 60%,transparent)}
+.pal-dot::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--acc),var(--acc2),#fff,var(--acc));-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - .11em),#000 calc(100% - .1em));mask:radial-gradient(farthest-side,transparent calc(100% - .11em),#000 calc(100% - .1em))}
+.pal-dot::after{content:"";position:absolute;inset:.1em;border-radius:50%;border:.045em solid color-mix(in srgb,var(--acc2) 70%,transparent);transform:translate(.06em,.07em);opacity:.8}
+@media(prefers-reduced-motion:no-preference){.pal-dot{animation:palpulse 6s ease-in-out infinite}@keyframes palpulse{50%{transform:translateY(.43em) scale(1.07)}}}
 [data-theme^=contrast] .hero h1.pal>span{background:none;-webkit-text-fill-color:var(--fg);color:var(--fg)}
-[data-theme^=contrast] .pal-dot{background:var(--fg);box-shadow:none}
-@media(forced-colors:active){.hero h1.pal>span{-webkit-text-fill-color:CanvasText;background:none}.pal-dot{background:CanvasText;forced-color-adjust:none}}
+[data-theme^=contrast] .pal-dot{background:none;box-shadow:none}[data-theme^=contrast] .pal-dot::before{background:var(--fg)}[data-theme^=contrast] .pal-dot::after{border-color:var(--fg)}
+@media(forced-colors:active){.hero h1.pal>span{-webkit-text-fill-color:CanvasText;background:none}.pal-dot::before{background:CanvasText;forced-color-adjust:none}}
