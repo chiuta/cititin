@@ -663,7 +663,7 @@ function hero() {
     ctx.clearRect(0, 0, W, H);
     for (const s of stars) { ctx.globalAlpha = .3 + .3 * Math.sin(t * .8 + s.p); ctx.fillStyle = star; ctx.fillRect(s.x * W, s.y * H, s.s, s.s); }
     ctx.globalAlpha = 1;
-    const cx = W * (W > 800 ? .72 : .5), cy = H * (W > 800 ? .5 : .28), R = Math.min(W, H) * (W > 800 ? .8 : .55);
+    const cx = W * (W > 800 ? .56 : .5), cy = H * (W > 800 ? .5 : .28), R = Math.min(W, H) * (W > 800 ? .8 : .55);
     const hue0 = rings[0].hue, g = ctx.createRadialGradient(cx, cy, 2, cx, cy, R * .09);
     g.addColorStop(0, light > 60 ? '#fff' : `hsl(${hue0},70%,30%)`); g.addColorStop(.4, `hsl(${hue0},90%,${light}%)`); g.addColorStop(1, `hsla(${hue0 + 80},90%,${light}%,0)`);
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * .09, 0, 6.283); ctx.fill();
