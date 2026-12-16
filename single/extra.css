@@ -312,3 +312,13 @@ nav#menu .langs a{flex:0 1 5rem;justify-content:center;min-height:44px;padding:.
 nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#000);text-decoration:none;border-color:transparent}
 }
 @media(min-width:1101px) and (max-width:1300px){nav#menu{gap:.6rem}nav#menu a{font-size:.7rem;letter-spacing:.05em}.top .brand span{display:none}}
+
+/* ORB·BRO — siglă palindromică: aceeași literă, oglindită; punctul devine un glob central */
+.hero h1.pal{display:flex;justify-content:center;align-items:center;gap:.1em;letter-spacing:.04em;font-weight:800}
+.hero h1.pal>span{display:inline-block;background:inherit;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:inherit}
+.hero h1.pal>.pal-r{transform:scaleX(-1)}
+.pal-dot{display:inline-block;flex:0 0 auto;width:.58em;height:.58em;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff 0,var(--acc) 42%,var(--acc2) 100%);box-shadow:0 0 .35em var(--acc),0 0 .9em color-mix(in srgb,var(--acc2) 55%,transparent),inset -.06em -.06em .12em rgba(0,0,0,.35)}
+@media(prefers-reduced-motion:no-preference){.pal-dot{animation:palpulse 5s ease-in-out infinite}@keyframes palpulse{50%{transform:scale(1.12);box-shadow:0 0 .5em var(--acc),0 0 1.3em color-mix(in srgb,var(--acc2) 65%,transparent),inset -.06em -.06em .12em rgba(0,0,0,.35)}}}
+[data-theme^=contrast] .hero h1.pal>span{background:none;-webkit-text-fill-color:var(--fg);color:var(--fg)}
+[data-theme^=contrast] .pal-dot{background:var(--fg);box-shadow:none}
+@media(forced-colors:active){.hero h1.pal>span{-webkit-text-fill-color:CanvasText;background:none}.pal-dot{background:CanvasText;forced-color-adjust:none}}
