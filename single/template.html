@@ -47,7 +47,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-const NEXT_EVENT = Date.parse('2026-12-20T17:00:00+02:00'); // duminica viitoare, ora 17:00 (București)
+const NEXT_EVENT = Date.parse('2026-12-27T17:00:00+02:00'); // duminică 27 decembrie 2026, ora 17:00 (București)
 const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const pageSlugs = new Set(pages.map(p => p.s));
 const bySlug = new Map(posts.map(p => [p.s, p]));
