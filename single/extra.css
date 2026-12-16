@@ -332,7 +332,7 @@ nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#00
 .sg{--sg-fg:#fff;--sg-bg:#0b0b17;display:flex;flex-direction:column;align-items:center;gap:.45rem;width:clamp(5.2rem,27vw,7.6rem);color:var(--sg-fg);text-decoration:none;-webkit-tap-highlight-color:transparent}
 .sg-ic{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s}
 .sg-t{color:var(--fg);font-size:clamp(.6rem,2.4vw,.78rem);font-weight:700;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;text-align:center;transition:color .25s,letter-spacing .35s,text-shadow .35s;margin-right:-.2em}
-.sg:hover .sg-ic,.sg:focus-visible .sg-ic{transform:translateY(-4px) scale(1.06);filter:drop-shadow(0 10px 22px color-mix(in srgb,var(--acc) 55%,transparent))}
+.sg:hover .sg-ic,.sg:focus-visible .sg-ic{filter:drop-shadow(0 8px 20px color-mix(in srgb,var(--acc) 55%,transparent))}
 .sg:hover .sg-t,.sg:focus-visible .sg-t{color:var(--acc);letter-spacing:.3em;text-shadow:0 0 .9em color-mix(in srgb,var(--acc) 70%,transparent)}
 .sg:focus-visible{outline:2px solid var(--acc);outline-offset:6px;border-radius:12px}
 .sg-fr{fill:var(--sg-bg);stroke:var(--sg-fg);stroke-width:5}.sg-lidf{fill:#000}
@@ -343,31 +343,12 @@ nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#00
 .sg-st{fill:none;stroke:var(--sg-fg);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.sg-th{stroke-width:4.2}.sg-thin{stroke-width:2.2}
 .sg-iris{fill:#2c2c5a;stroke:var(--sg-fg);stroke-width:1.2}.sg-pup{fill:#05050b}.sg-hl{fill:#fff}
 .sg-iris2{fill:#0d0d22}.sg-dot{fill:#fff;opacity:.5}
-/* 1 · pleoapa închisă se deschide */
-.sg-open{opacity:0;transition:opacity .35s .1s}
-.sg-lash{transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
-.sg-1:hover .sg-open,.sg-1:focus-visible .sg-open{opacity:1}
-.sg-1:hover .sg-lash,.sg-1:focus-visible .sg-lash{transform:scaleY(-1)}
-/* 2 · ochiul clipește; la selectare pleoapa se închide */
-.sg-lid{transform:translateY(-100px)}.sg-lidf{fill:var(--sg-bg)}.sg-lidl{stroke-width:3.4}.sg-lidk{stroke-width:2.6}
-.sg-2:hover .sg-lid,.sg-2:focus-visible .sg-lid{animation:sg-shut .6s cubic-bezier(.5,0,.3,1) forwards}
-@keyframes sg-shut{to{transform:translateY(0)}}
-/* 3 · antena Voyager se orientează și emite */
-.sg-dish{transform-origin:43px 59px;transition:transform .8s cubic-bezier(.3,1.3,.5,1)}
-.sg-sig path{fill:none;stroke:#15151f;stroke-width:3.2;stroke-linecap:round;opacity:0}
-.sg-3:hover .sg-dish,.sg-3:focus-visible .sg-dish{transform:rotate(-7deg) translate(2px,-2px)}
-.sg-3:hover .sg-sig path,.sg-3:focus-visible .sg-sig path{animation:sg-sig 1.4s ease-out infinite}.sg-3:hover .sg-sig path:nth-child(2),.sg-3:focus-visible .sg-sig path:nth-child(2){animation-delay:.35s}
-@keyframes sg-sig{0%{opacity:0;transform:translate(-3px,3px)}35%{opacity:1}100%{opacity:0;transform:translate(3px,-3px)}}
-/* clipit ocazional al ochiului (și pe ecrane fără mouse) */
-@media(prefers-reduced-motion:no-preference){
- .sg-2 .sg-lid{animation:sg-blink 9s 2s infinite}
- .sg-2:hover .sg-lid,.sg-2:focus-visible .sg-lid{animation:sg-shut .6s cubic-bezier(.5,0,.3,1) forwards}
- @keyframes sg-blink{0%,93%,100%{transform:translateY(-100px)}95.5%{transform:translateY(0)}}
- .sg-1 .sg-lash{animation:sg-wink 11s 4s infinite}
- .sg-1:hover .sg-lash,.sg-1:focus-visible .sg-lash{animation:none}
- @keyframes sg-wink{0%,94%,100%{transform:none}97%{transform:scaleY(.82)}}
-}
-@media(prefers-reduced-motion:reduce){.sg-ic,.sg-t,.sg-lash,.sg-dish{transition:none}}
+/* sigle statice: fără animații; doar numele se evidențiază la selectare */
+.sg-open,.sg-sig{display:none}.sg-lid{display:none}
 [data-theme^=contrast] .sg{--sg-fg:#fff;--sg-bg:#000}[data-theme^=contrast] .sg-fill{fill:#fff}[data-theme^=contrast] .sg-ink{fill:#000}
 @media(forced-colors:active){.sg{--sg-fg:CanvasText;--sg-bg:Canvas}.sg-fill{fill:CanvasText}.sg-ink{fill:Canvas}}
 .sg-2{--sg-bg:#000}.sg-lid .sg-lidf{fill:#000}
+
+.band.sigle .sigle,.sigle{margin:0 auto;justify-content:center}
+.hero-logo{width:96px}
+.sg,.sg *{animation:none!important;transition:none!important}
