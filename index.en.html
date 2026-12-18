@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-theme="animata">
 <head>
-<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-42tBRjvrsfSV4d2CJawqZS/Ld7mf0vd21RZ/g6nkf3M=' 'sha256-GK45n4EYK8nekW6cd7GV3yDMWNby1VpisIWimfG/F4A=' 'sha256-qXEMqyGVv718YL2Q1AmXRElydnQ+9r+9+DKjhyZh0tA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-42tBRjvrsfSV4d2CJawqZS/Ld7mf0vd21RZ/g6nkf3M=' 'sha256-GK45n4EYK8nekW6cd7GV3yDMWNby1VpisIWimfG/F4A=' 'sha256-kRUAIQs9hZfU+L8Zm+QMGICI9G1UDXFLy7NWm4jhn+I='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -2788,7 +2788,7 @@ const vidCard = (kind, id, cap, url) => {
   return `<button type="button" class="pt-play" data-embed="${esc(embed)}" aria-label="${esc(_('Redă videoclipul: {0}', cap))}"><img src="${(cfg.localBase ? cfg.localBase + '/media' : '/media')}/${poster}" alt="" width="480" height="360" loading="lazy"><span aria-hidden="true">▶</span></button><p class="pt-cap">${esc(cap)} · <a href="${esc(url)}" rel="noopener" target="_blank">${_('Deschide pe {0}', host)}</a><br><small class="muted">${_('Videoclipul se încarcă de pe {0} doar la click.', host)}</small></p>`;
 };
 // Pagina „Calitate și securitate”: scoruri măsurate la construire + verificări în direct în browser
-const LH = { date: '2026-12-18', ver: '13.9', perf: 100, a11y: 100, bp: 100, seo: 100, fcp: '1,3 s', lcp: '1,3 s', tbt: '50 ms', cls: '0' };
+const LH = { date: '2026-12-18', ver: '12.8.2', perf: 31, a11y: 100, bp: 100, seo: 100, fcp: '10,0 s', lcp: '10,3 s', tbt: '1170 ms', cls: '0,069' };
 function calitateMod(root) {
   const ph = [...root.querySelectorAll('p')].find(p => p.textContent.trim() === '[[calitate]]'); if (!ph) return;
   const sc = (n, l) => `<div class="q-sc ${n >= 90 ? 'ok' : n >= 50 ? 'mid' : 'bad'}"><b>${n}</b><span>${l}</span></div>`;
