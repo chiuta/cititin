@@ -8,6 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="ORB">
 <meta name="format-detection" content="telephone=no">
 <title>ORB — Citit În</title>
+<script>if(/^#\/(articol|pagina|articole)/.test(location.hash)&&/\/$/.test(location.pathname)&&location.protocol!=='file:'){var l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='';l.href=location.pathname+'bodies.json';document.head.appendChild(l)}else if((location.hash===''||location.hash==='#/')&&location.protocol!=='file:'){var h=document.createElement('link');h.rel='preload';h.as='image';h.href='/bg/home.webp';document.head.appendChild(h)}</script>
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#050816">
 <!--@META-->
@@ -22,7 +23,7 @@
 <a class="skip" href="#app">Sari la conținut</a>
 <header class="top" role="banner">
   <a class="brand" href="#/"><img class="logo" src="data:image/webp;base64,UklGRoYEAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSJUAAAABcFTbttNc1jOSooKFBlAGOlLkgIe0aaO/mzbKu/NEhIK2bZj1YVggADAgK5uWzp/L2TZlBhjwlcXmykBdNwvYV/IDOXnU+UQechgMxcDRGSgfORSwZH3hxGBNvKwT7D+J9x7pY/b48/mRVgpLTqxqCizprFuKqOXfU7Uy0fn3dfiDDg/R4TM6vEiHX8nwNCG+J8MbAQBWUDggygMAANASAJ0BKkgASAA+YS6SR6QioaGj9VtAgAwJaWytCfN/672gf1XojvLx+L+Q4f/UBn6GOf9vbm5kv/e/wfoA+ff+3/fvgJ/k39c/5/AYfsURKJ2hVi16W2DcTB501jTXeUvwRe9dctvQVVPtxVId/iNlsEbFdZ7srb7rhpN4GRsZmNXbslzARmJ7t2d6kpS4lROZ52KxiQXEfbM8tEgYAAD+jvxess6xxR8AB8fxzxzolH38lb1nF7FFeVT0P/Pi9XPUEGFM+rXqVqwOiKoUv3+mLStF0FCacSr7tq6xR0oFzoy5I4KivKiarCZjZT1EQ+Fouru2aKeDHa66Pl/ERHKnQRHkEohTfQaCtNZmsr0KV6IcvJZtMOFFrkm80YlRAvTyznAnRgD97Ssil1PRa+PNBOZhvsBnltFeN3PHdGEI0DCvpXufhjNOkuQd0P035VryNWERvrpfsi4hCU8JKVagcawa+EpuNe7lCsOIVaezW60kg/4rRtKlMXer2XkXr35Ea/zmPmPefmoLZ7L/zqLXgl73wycoGTqmYvqK9I3FEFVNnb/v7FRb/Ax9/iBzsHuBTTuyaHdVrN+wuzI8o5nQMX0wuMv/XWf1uHv7a17HVTl5Eg3qIeXS8vIfUcIwXlgsNm7DtVMl6uTjut34QC3bh+O79ThRX7k8aed3JCn8r9HA6MMFAouvLkElg44FzYX8cNHDik1cttjD7X0aC/8Um+eXPDXh2b/8NBi6TFoRVzHDTIl8flk2Zo+zWLy2rYO8MkcaYh22i0m4FgiRQooASrw+Xc3WywmeX9VPH6uut2vEtUerykrH/xG7jp0ereuVU9YRSsN8j2mloSD8n/82k4eqQ0HMRUc2vZ3agvquYW09d2UuCocfelwrXoycRyHlr9dk4gormG9F3/4T/Q5wx9SZytRoPJuCY9u5bAV56w9+4M8mKZ1pz71Zg2ClsV3+IZukbd+8nuH3oVWca/+6amp7yQ7VE1T4qseZmcfrAJ9dZOcLW1D+Xf0j/GML8tg9rhhIxNcff1fH1V/ON///Sw+WZBLafClHqsgx7Srd7uigd+GFqEXnFW8I9V4g97+vaX4qDpXB+bHkJw+H2zOfABIbUM/evIa4yz18Jkf5lDxHtzTkTxdyC4mr+LuBiuEh/u9Mj1+D0qLLghSHftP/1bfaU7RIx6YdVbLku3RAjAWKimtVlr//er/tebx/nGaCzBqGslHEAr+MWzKtWkF0sNL0PTzIjEKBmbUkrTCzDdGVwN9wJyYbyL431jN9jqQXwbfhJOgAAAA=" width="24" height="28" alt=""><span>ORB</span></a>
-  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Meniu: deschide sau închide meniul principal">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
   <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button>
 </header>
@@ -64,7 +65,7 @@ addEventListener('error', e => {
 document.addEventListener('submit', e => { const f = e.target; if (f && f.matches && f.matches('form[role=search]')) e.preventDefault(); });
 const fix = h => h
   .replace(/https:\/\/i\.ytimg\.com\/vi\/(Y6VTuGdy8O0|n5Rn8MejCTc|g93ZPRqWT2Q)\/hqdefault\.jpg/g, (m, id) => '/media/orb/yt-' + id + '.jpg')
-  .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
+  .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async"${DIMS[p] && !/\swidth=/.test(r) ? ` width="${DIMS[p][0]}" height="${DIMS[p][1]}"` : ''}>`)
   .replace(/href="\/articol\/([^"\/]+)\/"/g, 'href="#/articol/$1"')
   .replace(/href="\/eticheta\/([^"\/]+)\/"/g, 'href="#/eticheta/$1"')
   .replace(/href="\/([a-z0-9-]+)\/"/g, (m, s) => pageSlugs.has(s) ? `href="#/pagina/${s}"` : m);
@@ -344,7 +345,7 @@ $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(c
   <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a> · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
 (() => {
   document.documentElement.lang = cfg.lang || 'ro';
-  $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Deschide sau închide meniul principal'));
+  $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.setAttribute('aria-label', _('Meniu: deschide sau închide meniul principal'));
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
   fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
 })();
@@ -365,9 +366,10 @@ function setMeta(title, desc, path, image) {
   set('meta[name="twitter:title"]', title); set('meta[name="twitter:description"]', desc); set('meta[name="twitter:image"]', img);
 }
 let bodyP = null;
+const DIMS = D.dims || {};
 function needBodies() {
   if (!cfg.bodies || bodyP === true) return null;
-  return bodyP || (bodyP = fetch(cfg.bodies).then(r => r.json()).then(b => { posts.forEach((p, i) => { p.h = b.p[i][0]; p.x = b.p[i][1]; }); pages.forEach((p, i) => { p.h = b.g[i]; }); bodyP = true; }).catch(() => { bodyP = null; }));
+  return bodyP || (bodyP = fetch(cfg.bodies).then(r => r.json()).then(b => { posts.forEach((p, i) => { p.h = b.p[i][0]; p.x = b.p[i][1]; }); pages.forEach((p, i) => { p.h = b.g[i]; }); Object.assign(DIMS, b.d || {}); bodyP = true; }).catch(() => { bodyP = null; }));
 }
 function route() {
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
@@ -386,7 +388,7 @@ function route() {
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
   if (name === 'pagina' && b === 'calitate') calitateMod($('.prose'));
-  if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
+  if (name === 'pagina' || name === 'articol') { const i1 = $('.prose img'); if (i1) { i1.loading = 'eager'; i1.fetchPriority = 'high'; } ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();

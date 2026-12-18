@@ -20,6 +20,21 @@ const SITE_DIR = ARGS[0] === '--site' ? resolve(process.cwd(), ARGS[1] || 'dist'
 const OUT0 = SITE_DIR ? join(SITE_DIR, 'index.html') : (ARGS[0] ? resolve(process.cwd(), ARGS[0]) : join(ROOT, 'index.html'));
 const site = JSON.parse(await readFile(join(ROOT, 'site.config.json'), 'utf8'));
 try { const cn = (await readFile(join(ROOT, 'CNAME'), 'utf8')).trim().split(/\s+/)[0]; if (cn) site.singleUrl = 'https://' + cn; } catch { }
+const up2https = s => s.replace(/(href|src)="http:\/\/((?:www\.|m\.)?(?:facebook\.com|youtube\.com|youtu\.be)|[a-z0-9-]+\.wordpress\.com)/g, '$1="https://$2');
+function imgSize(b) {
+  try {
+    if (b[0] === 0x89 && b[1] === 0x50) return [b.readUInt32BE(16), b.readUInt32BE(20)];
+    if (b[0] === 0x47 && b[1] === 0x49) return [b.readUInt16LE(6), b.readUInt16LE(8)];
+    if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const k = b.toString('ascii', 12, 16);
+      if (k === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+      if (k === 'VP8L') { const v = b.readUInt32LE(21); return [(v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1]; }
+      if (k === 'VP8X') return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
+    }
+    if (b[0] === 0xff && b[1] === 0xd8) { let i = 2; while (i < b.length) { if (b[i] !== 0xff) { i++; continue; } const m = b[i + 1]; if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; i += 2 + b.readUInt16BE(i + 2); } }
+  } catch { }
+  return null;
+}
 const IM = JSON.parse(await readFile(join(ROOT, 'content/media-map.json'), 'utf8'));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const repoPath = site.repo.replace('https://github.com/', '');
@@ -88,13 +103,15 @@ for (const lang of LANGS) {
   const posts = (await loadAll('content/posts', lang)).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
     .map(({ meta, body, slug, rl }) => ({
       s: slug, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
-      u: meta.summary || '', c: meta.cover || '', h: md(body, lang), m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
+      u: meta.summary || '', c: meta.cover || '', h: up2https(md(body, lang)), m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
       x: norm([meta.title, meta.summary, (meta.tags || []).join(' '), body.replace(/[#*>`\[\]()!_]/g, ' ')].join(' ')).replace(/\s+/g, ' ').slice(0, 9000),
       src: meta.source || '', ...(rl ? { rl: 1 } : {})
     })).sort((a, b) => new Date(b.d) - new Date(a.d));
-  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug }) => ({ s: slug, t: meta.title || slug, h: md(body, lang) }));
+  const pages = (await loadAll('content/pages', lang)).map(({ meta, body, slug }) => ({ s: slug, t: meta.title || slug, h: up2https(md(body, lang)) }));
   const used = new Set();
   for (const p of [...posts, ...pages]) for (const m of (p.h + ' ' + (p.c || '')).matchAll(/\/media\/[A-Za-z0-9._\/-]+/g)) used.add(m[0]);
+  const dims = {};
+  for (const pth of used) { try { const d = imgSize(await readFile(join(ROOT, 'content', pth.replace(/^\//, '')))); if (d && d[0] > 0 && d[1] > 0) dims[pth] = d; } catch { } }
   const im = Object.fromEntries(Object.entries(IM).filter(([k]) => used.has(k)));
   const ogOk = p => existsSync(join(ROOT, 'content/og', ogDir(lang), p.s + '.jpg'));
   const evTag = I ? (I.tags['eveniment'] || 'eveniment') : 'eveniment';
@@ -110,7 +127,7 @@ for (const lang of LANGS) {
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag)
     },
     T: I ? I.ui : {},
-    posts: lazy ? posts.map(p => ({ ...p, h: '', x: '' })) : posts, pages: lazy ? pages.map(p => ({ ...p, h: '' })) : pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
+    posts: lazy ? posts.map(p => ({ ...p, h: '', x: '' })) : posts, pages: lazy ? pages.map(p => ({ ...p, h: '' })) : pages, IM: im, dims: lazy ? {} : dims, OG: posts.filter(ogOk).map(p => p.s)
   };
   const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
   const up = lang === 'ro' || !SITE_DIR ? '' : '../';
@@ -139,7 +156,7 @@ ${SITE_DIR && altPath !== null ? alts(altPath) + '\n' : ''}<link rel="alternate"
 <meta name="twitter:description" content="${e(desc)}">
 <meta name="twitter:image" content="${e(image)}">
 ${extra}`;
-  const indexMeta = (SITE_DIR ? `<link rel="preload" as="image" href="${up}bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://cititin.wordpress.com">\n` : '') + `<link rel="icon" href="${up}icon-48.png" type="image/png" sizes="48x48">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
+  const indexMeta = '' + `<link rel="icon" href="${up}icon-48.png" type="image/png" sizes="48x48">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
     title: SITE_NAME, desc, url: URL_ + base + '/', image: DEFAULT_IMG, altPath: '/',
     extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: lang, description: desc, publisher: { '@type': 'Organization', name: 'Citit În', url: 'https://cititin.wordpress.com' } })
   });
@@ -151,7 +168,7 @@ ${extra}`;
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), seal(html));
-  if (lazy) await writeFile(join(dirname(outFile(lang)), 'bodies.json'), JSON.stringify({ p: posts.map(p => [p.h, p.x]), g: pages.map(p => p.h) }));
+  if (lazy) await writeFile(join(dirname(outFile(lang)), 'bodies.json'), JSON.stringify({ p: posts.map(p => [p.h, p.x]), g: pages.map(p => p.h), d: dims }));
   console.log(`${outFile(lang)}: ${(html.length / 1e6).toFixed(2)} MB · ${posts.length} articole, ${pages.length} pagini, ${Object.keys(im).length} imagini externe`);
   if (!SITE_DIR) continue;
 
