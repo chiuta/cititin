@@ -59,8 +59,9 @@ const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu)
 const img = (l, cls = '', alt = '') => `<img ${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}" data-fb="${esc(alt0(l))}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
 addEventListener('error', e => {
   const t = e.target;
-  if (t && t.tagName === 'IMG' && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
+  if (t && (t.tagName === 'IMG' || t.tagName === 'AUDIO') && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
 }, true);
+document.addEventListener('submit', e => { const f = e.target; if (f && f.matches && f.matches('form[role=search]')) e.preventDefault(); });
 const fix = h => h
   .replace(/https:\/\/i\.ytimg\.com\/vi\/(Y6VTuGdy8O0|n5Rn8MejCTc|g93ZPRqWT2Q)\/hqdefault\.jpg/g, (m, id) => '/media/orb/yt-' + id + '.jpg')
   .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
@@ -274,7 +275,7 @@ const views = {
     ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('ORB.ro', 'https://orb.ro')}${qrCard(_('Blogul Citit În'), cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}`;
   },
   articole() {
-    return wrap(`<h1>${_('Articole')}</h1><form role="search" onsubmit="return false"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
+    return wrap(`<h1>${_('Articole')}</h1><form role="search"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
       <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
   etichete() {
@@ -466,7 +467,7 @@ function calitateMod(root) {
   <p class="q-note">${_('Măsurat la {0} · Lighthouse {1}, emulare mobil, rețea 4G încetinită, CPU ×4 · FCP {2} · LCP {3} · TBT {4} · CLS {5}', LH.date, LH.ver, LH.fcp, LH.lcp, LH.tbt, LH.cls)}</p></section>
   <section class="q-box"><h2>${_('Performanță în direct (această vizită)')}</h2><ul class="q-list">${row('q-ttfb', _('Timp până la primul octet'))}${row('q-fcp', _('Prima afișare (FCP)'))}${row('q-lcp', _('Cel mai mare element (LCP)'))}${row('q-cls', _('Salturi de aspect (CLS)'))}${row('q-load', _('Încărcare completă'))}${row('q-size', _('Date transferate'))}${row('q-req', _('Cereri de rețea'))}</ul></section>
   <section class="q-box"><h2>${_('Securitate verificată acum, în browserul tău')}</h2><ul class="q-list">${sec}${row('q-csp', _('Politică de securitate a conținutului (CSP)'))}${row('q-cook', _('Cookie-uri'))}${row('q-3p', _('Scripturi și stiluri de la terți'))}${row('q-hosts', _('Gazde externe contactate'))}${row('q-store', _('Date salvate local'))}<li><span class="q-k">${_('Urmărire și analiză')}</span><span class="q-v ok">✓ ${_('fără analiză, fără pixeli de urmărire, fără fingerprinting')}</span></li></ul></section>
-  <section class="q-box"><h2>${_('Măsuri de securitate aplicate')}</h2><ul class="q-meas"><li>${_('CSP prin meta: surse limitate la acest domeniu; YouTube (nocookie), PeerTube și OpenStreetMap doar în cadre, la cerere')}</li><li>${_('Fără cookie-uri, fără urmărire, fără scripturi terțe')}</li><li>${_('object-src dezactivat; base-uri și form-action limitate la acest domeniu')}</li><li>${_('Politică de referrer: strict-origin-when-cross-origin')}</li><li>${_('Videoclipurile externe se încarcă doar după clic; la deschiderea paginii nu se contactează terți')}</li><li>security.txt — <a href="${cfg.url}/.well-known/security.txt" rel="noopener">/.well-known/security.txt</a></li><li>${_('Limită cunoscută: scripturile inline sunt permise (site-ul e o singură pagină autonomă); trecerea la hash-uri SHA-256 este planificată')}</li></ul></section>
+  <section class="q-box"><h2>${_('Măsuri de securitate aplicate')}</h2><ul class="q-meas"><li>${_('CSP prin meta: surse limitate la acest domeniu; YouTube (nocookie), PeerTube și OpenStreetMap doar în cadre, la cerere')}</li><li>${_('Fără cookie-uri, fără urmărire, fără scripturi terțe')}</li><li>${_('object-src dezactivat; base-uri și form-action limitate la acest domeniu')}</li><li>${_('Politică de referrer: strict-origin-when-cross-origin')}</li><li>${_('Videoclipurile externe se încarcă doar după clic; la deschiderea paginii nu se contactează terți')}</li><li>security.txt — <a href="${cfg.url}/.well-known/security.txt" rel="noopener">/.well-known/security.txt</a></li><li>${_('Scripturile inline sunt permise doar prin hash SHA-256 (fără „unsafe-inline” pentru scripturi)')}</li></ul></section>
   <p class="q-note">${_('Construit la {0} · {1} articole, {2} pagini.', cfg.built || '', posts.length, pages.length)}</p>`;
   const set = (id, ok, txt) => { const e = document.getElementById(id); if (e) { e.className = 'q-v ' + (ok === true ? 'ok' : ok === false ? 'bad' : 'info'); e.textContent = (ok === true ? '✓ ' : ok === false ? '✗ ' : 'ℹ ') + txt; } };
   const fmt = ms => ms < 1000 ? Math.round(ms) + ' ms' : (ms / 1000).toFixed(ms < 10000 ? 2 : 1).replace('.', ',') + ' s';

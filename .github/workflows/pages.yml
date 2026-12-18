@@ -22,6 +22,7 @@ jobs:
           node-version: latest
       - run: |
           node scripts/build-single.mjs --site dist
+          node scripts/verify-security.mjs dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -266,7 +266,7 @@
   "object-src dezactivat; base-uri și form-action limitate la acest domeniu": "object-src disabled; base-uri and form-action limited to this domain",
   "Politică de referrer: strict-origin-when-cross-origin": "Referrer policy: strict-origin-when-cross-origin",
   "Videoclipurile externe se încarcă doar după clic; la deschiderea paginii nu se contactează terți": "External videos load only after a click; no third party is contacted when the page opens",
-  "Limită cunoscută: scripturile inline sunt permise (site-ul e o singură pagină autonomă); trecerea la hash-uri SHA-256 este planificată": "Known limit: inline scripts are allowed (the site is one self-contained page); moving to SHA-256 hashes is planned",
+  "Scripturile inline sunt permise doar prin hash SHA-256 (fără „unsafe-inline” pentru scripturi)": "Inline scripts are allowed only via SHA-256 hash (no “unsafe-inline” for scripts)",
   "Construit la {0} · {1} articole, {2} pagini.": "Built on {0} · {1} articles, {2} pages."
  }
 }
