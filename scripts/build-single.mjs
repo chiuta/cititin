@@ -93,7 +93,7 @@ for (const lang of LANGS) {
   const data = {
     cfg: {
       title: site.title, tagline: I ? I.tagline : site.tagline, description: I ? I.description : site.description, url: URL_, blog: 'https://cititin.wordpress.com',
-      email: site.email, support: site.support, postsOnHome: site.postsOnHome,
+      built: new Date().toISOString().slice(0, 10), email: site.email, support: site.support, postsOnHome: site.postsOnHome,
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,

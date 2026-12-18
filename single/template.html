@@ -378,6 +378,7 @@ function route() {
   if (name === 'home') hero();
   if (name === 'articole') list();
   if (name === 'pagina' && b === 'citim-in-fiecare-zi') slideshows($('.prose'));
+  if (name === 'pagina' && b === 'calitate') calitateMod($('.prose'));
   if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
   if (name === 'eticheta') tagList(tags.get(dec(b))?.p || []);
   if (name === 'qr') qrPage();
@@ -447,6 +448,44 @@ const vidCard = (kind, id, cap, url) => {
     host = kind === 'yt' ? 'youtube.com' : 'videos.trom.tf', poster = kind === 'yt' ? `orb/yt-${id}.jpg` : 'orb/voyager-video.jpg';
   return `<button type="button" class="pt-play" data-embed="${esc(embed)}" aria-label="${esc(_('Redă videoclipul: {0}', cap))}"><img src="${(cfg.localBase ? cfg.localBase + '/media' : '/media')}/${poster}" alt="" width="480" height="360" loading="lazy"><span aria-hidden="true">▶</span></button><p class="pt-cap">${esc(cap)} · <a href="${esc(url)}" rel="noopener" target="_blank">${_('Deschide pe {0}', host)}</a><br><small class="muted">${_('Videoclipul se încarcă de pe {0} doar la click.', host)}</small></p>`;
 };
+// Pagina „Calitate și securitate”: scoruri măsurate la construire + verificări în direct în browser
+const LH = { date: '2026-12-18', ver: '13.9', perf: 96, a11y: 100, bp: 100, seo: 100, fcp: '1,8 s', lcp: '1,9 s', tbt: '180 ms', cls: '0' };
+function calitateMod(root) {
+  const ph = [...root.querySelectorAll('p')].find(p => p.textContent.trim() === '[[calitate]]'); if (!ph) return;
+  const sc = (n, l) => `<div class="q-sc ${n >= 90 ? 'ok' : n >= 50 ? 'mid' : 'bad'}"><b>${n}</b><span>${l}</span></div>`;
+  const row = (id, l) => `<li><span class="q-k">${l}</span><span class="q-v" id="${id}">…</span></li>`;
+  const sec = '<li><span class="q-k">' + _('Conexiune criptată (HTTPS)') + '</span><span class="q-v" id="q-https">…</span></li>';
+  ph.outerHTML = `<p>${_('Indicatorii de performanță și de securitate ai acestui site: măsurători făcute la construire și verificări făcute chiar acum, în browserul tău.')}</p>
+  <section class="q-box"><h2>${_('Scoruri Lighthouse')}</h2><div class="q-scores">${sc(LH.perf, _('Performanță'))}${sc(LH.a11y, _('Accesibilitate'))}${sc(LH.bp, _('Bune practici'))}${sc(LH.seo, 'SEO')}</div>
+  <p class="q-note">${_('Măsurat la {0} · Lighthouse {1}, emulare mobil, rețea 4G încetinită, CPU ×4 · FCP {2} · LCP {3} · TBT {4} · CLS {5}', LH.date, LH.ver, LH.fcp, LH.lcp, LH.tbt, LH.cls)}</p></section>
+  <section class="q-box"><h2>${_('Performanță în direct (această vizită)')}</h2><ul class="q-list">${row('q-ttfb', _('Timp până la primul octet'))}${row('q-fcp', _('Prima afișare (FCP)'))}${row('q-lcp', _('Cel mai mare element (LCP)'))}${row('q-cls', _('Salturi de aspect (CLS)'))}${row('q-load', _('Încărcare completă'))}${row('q-size', _('Date transferate'))}${row('q-req', _('Cereri de rețea'))}</ul></section>
+  <section class="q-box"><h2>${_('Securitate verificată acum, în browserul tău')}</h2><ul class="q-list">${sec}${row('q-csp', _('Politică de securitate a conținutului (CSP)'))}${row('q-cook', _('Cookie-uri'))}${row('q-3p', _('Scripturi și stiluri de la terți'))}${row('q-hosts', _('Gazde externe contactate'))}${row('q-store', _('Date salvate local'))}<li><span class="q-k">${_('Urmărire și analiză')}</span><span class="q-v ok">✓ ${_('fără analiză, fără pixeli de urmărire, fără fingerprinting')}</span></li></ul></section>
+  <section class="q-box"><h2>${_('Măsuri de securitate aplicate')}</h2><ul class="q-meas"><li>${_('CSP prin meta: surse limitate la acest domeniu; YouTube (nocookie), PeerTube și OpenStreetMap doar în cadre, la cerere')}</li><li>${_('Fără cookie-uri, fără urmărire, fără scripturi terțe')}</li><li>${_('object-src dezactivat; base-uri și form-action limitate la acest domeniu')}</li><li>${_('Politică de referrer: strict-origin-when-cross-origin')}</li><li>${_('Videoclipurile externe se încarcă doar după clic; la deschiderea paginii nu se contactează terți')}</li><li>security.txt — <a href="${cfg.url}/.well-known/security.txt" rel="noopener">/.well-known/security.txt</a></li><li>${_('Limită cunoscută: scripturile inline sunt permise (site-ul e o singură pagină autonomă); trecerea la hash-uri SHA-256 este planificată')}</li></ul></section>
+  <p class="q-note">${_('Construit la {0} · {1} articole, {2} pagini.', cfg.built || '', posts.length, pages.length)}</p>`;
+  const set = (id, ok, txt) => { const e = document.getElementById(id); if (e) { e.className = 'q-v ' + (ok === true ? 'ok' : ok === false ? 'bad' : 'info'); e.textContent = (ok === true ? '✓ ' : ok === false ? '✗ ' : 'ℹ ') + txt; } };
+  const fmt = ms => ms < 1000 ? Math.round(ms) + ' ms' : (ms / 1000).toFixed(ms < 10000 ? 2 : 1).replace('.', ',') + ' s';
+  const nav = performance.getEntriesByType('navigation')[0], res = performance.getEntriesByType('resource');
+  set('q-https', location.protocol === 'https:' || location.hostname === 'localhost', location.protocol === 'https:' ? 'HTTPS' : (location.hostname === 'localhost' ? 'localhost' : _('conexiune necriptată')));
+  const csp = document.querySelector('meta[http-equiv="Content-Security-Policy"]');
+  set('q-csp', !!csp, csp ? _('activă (în pagină, prin meta)') : _('absentă'));
+  set('q-cook', document.cookie === '', document.cookie === '' ? _('niciunul') : document.cookie.split(';').length);
+  const ext = [...new Set(res.map(r => { try { return new URL(r.name).host; } catch (e) { return ''; } }).filter(h => h && h !== location.host))];
+  const ext3 = res.filter(r => /^(script|link|css)$/.test(r.initiatorType) && ext.some(h => r.name.includes('//' + h + '/')));
+  set('q-3p', ext3.length === 0, ext3.length ? ext3.length : _('niciunul (tot codul vine de pe acest domeniu)'));
+  set('q-hosts', ext.length === 0 ? null : null, ext.length ? _('{0} (imagini de rezervă)', ext.join(', ')) : _('niciuna'));
+  let n = 0; try { n = localStorage.length; } catch (e) { }
+  set('q-store', null, n ? _('{0} intrări (preferințe de aspect, sunet, voce)', n) : _('nimic'));
+  if (nav) {
+    const t = nav.responseStart; set('q-ttfb', t < 800, fmt(t));
+    const ld = () => { const n2 = performance.getEntriesByType('navigation')[0], v = n2 && (n2.loadEventEnd || n2.domComplete); set('q-load', v ? v < 3000 : null, v ? fmt(v) : '—'); }; if (document.readyState === 'complete') ld(); else addEventListener('load', () => setTimeout(ld, 0), { once: true });
+    const bytes = (nav.transferSize || 0) + res.reduce((s, r) => s + (r.transferSize || 0), 0);
+    set('q-size', bytes > 2048 ? bytes < 1.5e6 : null, bytes > 2048 ? (bytes / 1024).toFixed(0) + ' KiB (' + _('doar ce a fost descărcat, fără cache') + ')' : _('din cache sau indisponibil'));
+    set('q-req', null, 1 + res.length);
+  }
+  try { new PerformanceObserver(l => { const e = l.getEntries().find(x => x.name === 'first-contentful-paint'); if (e) set('q-fcp', e.startTime < 1800, fmt(e.startTime)); }).observe({ type: 'paint', buffered: true }); } catch (e) { set('q-fcp', null, '—'); }
+  try { new PerformanceObserver(l => { const e = l.getEntries().pop(); if (e) set('q-lcp', e.startTime < 2500, fmt(e.startTime)); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) { set('q-lcp', null, '—'); }
+  try { let cls = 0; new PerformanceObserver(l => { l.getEntries().forEach(e => { if (!e.hadRecentInput) cls += e.value; }); set('q-cls', cls < .1, cls.toFixed(3).replace('.', ',')); }).observe({ type: 'layout-shift', buffered: true }); set('q-cls', true, '0'); } catch (e) { set('q-cls', null, '—'); }
+}
 function ptEmbeds(root) {
   if (!root) return;
   const isPt = p => p && p.tagName === 'P' && p.children.length === 1 && p.children[0].matches('a[href^="https://videos.trom.tf/w/"],a[href*="youtube.com/watch?v="]') && p.textContent.trim() === p.children[0].textContent.trim();

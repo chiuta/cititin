@@ -352,3 +352,18 @@ nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#00
 .band.sigle .sigle,.sigle{margin:0 auto;justify-content:center}
 .hero-logo{width:96px}
 .sg,.sg *{animation:none!important;transition:none!important}
+
+/* Calitate și securitate */
+.q-box{margin:1.6rem 0;padding:1.2rem 1.3rem;border:1px solid color-mix(in srgb,var(--fg) 18%,transparent);border-radius:1rem;background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.q-box h2{margin:0 0 .9rem;font-size:1.15rem}
+.q-scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.2rem,1fr));gap:.8rem}
+.q-sc{display:flex;flex-direction:column;align-items:center;gap:.2rem;padding:.9rem .4rem;border-radius:.9rem;border:3px solid var(--qc,#0c6);text-align:center}
+.q-sc b{font-size:2rem;line-height:1;color:var(--qc,#0c6)}.q-sc span{font-size:.8rem;letter-spacing:.04em}
+.q-sc.ok{--qc:#0a8f55}.q-sc.mid{--qc:#c77700}.q-sc.bad{--qc:#c62828}
+.q-note{font-size:.85rem;opacity:.8;margin:.8rem 0 0}
+.q-list,.q-meas{list-style:none;margin:0;padding:0}
+.q-list li{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.55rem 0;border-top:1px solid color-mix(in srgb,var(--fg) 12%,transparent)}.q-list li:first-child{border-top:0}
+.q-k{font-weight:600}.q-v{font-variant-numeric:tabular-nums}.q-v.ok{color:#0a8f55;font-weight:700}.q-v.bad{color:#c62828;font-weight:700}.q-v.info{opacity:.9}
+.q-meas li{position:relative;padding:.35rem 0 .35rem 1.5rem}.q-meas li::before{content:"✓";position:absolute;left:0;color:#0a8f55;font-weight:700}.q-meas li:last-child::before{content:"ℹ";color:inherit}
+[data-theme^=dark] .q-v.ok,[data-theme=animata] .q-v.ok,.q-v.ok{color:#2fcf8a}
+@media(prefers-color-scheme:light){html:not([data-theme^=dark]):not([data-theme=animata]) .q-v.ok{color:#0a8f55}}
