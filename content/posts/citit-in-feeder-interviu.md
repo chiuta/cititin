@@ -9,7 +9,7 @@ draft: false
 ---
 **“Pentru mine spațiul e un fel de reality check. Cu cât îl cunoști mai bine cu atât e mai cooperant. Ce ajunge să defineasca cel mai obiectiv un spațiu e aerul pe care îl conține si cum se poate modela el. Am lucrat în multe spații inconfortabile care acum îmi plac.” Olga Berar**
 
-restul interviului [aici](http://www.feeder.ro/2016/10/06/citit/)
+restul interviului [aici](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
 ![citit în feeder interviu](/media/fb/178.jpg)
 

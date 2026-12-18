@@ -17,7 +17,7 @@ Detalii eveniment:
 
 Mulțumim, Vali Petridean, pentru dreptul de afolosi ilustrația-fundal  
 
-[http://www.valipetridean.com/](http://www.valipetridean.com/)
+[http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 
 ## Comentarii
 

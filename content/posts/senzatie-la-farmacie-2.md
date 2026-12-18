@@ -15,7 +15,7 @@ taxa de participare: 80 RON Înscriere și detalii la Laura 0744.185.949 și ema
 
 Atelierul se desfășoară zilnic în intervalul 18:00-21:00 iar în zilele de sâmbătă și duminică programul va fi extins de comun acord cu participanții.
 
-Atelierul include elemente teoretice și practice, exerciții și metodologie. În particular, se va explora posibilitatea de a re-interpreta un context dat (în acest caz expoziția Muzeului Farmaciei – [http://muzeulfarmaciei.ro/](http://muzeulfarmaciei.ro/)) într-o manieră personală, non-formală, interactivă și totodată spectaculoasă.
+Atelierul include elemente teoretice și practice, exerciții și metodologie. În particular, se va explora posibilitatea de a re-interpreta un context dat (în acest caz expoziția Muzeului Farmaciei – [http://www.muzeulfarmaciei.ro/](https://web.archive.org/web/20240120201722/http://www.muzeulfarmaciei.ro/)) într-o manieră personală, non-formală, interactivă și totodată spectaculoasă.
 
 **Detalii și înscrieri:**
 
