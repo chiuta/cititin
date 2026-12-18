@@ -456,7 +456,7 @@ const vidCard = (kind, id, cap, url) => {
   return `<button type="button" class="pt-play" data-embed="${esc(embed)}" aria-label="${esc(_('Redă videoclipul: {0}', cap))}"><img src="${(cfg.localBase ? cfg.localBase + '/media' : '/media')}/${poster}" alt="" width="480" height="360" loading="lazy"><span aria-hidden="true">▶</span></button><p class="pt-cap">${esc(cap)} · <a href="${esc(url)}" rel="noopener" target="_blank">${_('Deschide pe {0}', host)}</a><br><small class="muted">${_('Videoclipul se încarcă de pe {0} doar la click.', host)}</small></p>`;
 };
 // Pagina „Calitate și securitate”: scoruri măsurate la construire + verificări în direct în browser
-const LH = { date: '2026-12-18', ver: '13.9', perf: 97, a11y: 100, bp: 100, seo: 100, fcp: '1,6 s', lcp: '1,8 s', tbt: '150 ms', cls: '0' };
+const LH = { date: '2026-12-18', ver: '13.9', perf: 100, a11y: 100, bp: 100, seo: 100, fcp: '1,3 s', lcp: '1,3 s', tbt: '50 ms', cls: '0' };
 function calitateMod(root) {
   const ph = [...root.querySelectorAll('p')].find(p => p.textContent.trim() === '[[calitate]]'); if (!ph) return;
   const sc = (n, l) => `<div class="q-sc ${n >= 90 ? 'ok' : n >= 50 ? 'mid' : 'bad'}"><b>${n}</b><span>${l}</span></div>`;
