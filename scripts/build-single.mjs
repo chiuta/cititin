@@ -61,7 +61,9 @@ const minCss = x => x.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*([{};,>])\s*/
 const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8'));
 const bgNames = ['home', 'articole', 'etichete', 'laborator', 'media', 'afise', 'qr', 'contact', 'articol'];
 const qr = (await readFile(join(ROOT, 'vendor/qrcode.js'), 'utf8')).replace(/<\/script/gi, '<\\/script');
-const tpl = await readFile(join(ROOT, 'single/template.html'), 'utf8');
+let tpl = await readFile(join(ROOT, 'single/template.html'), 'utf8');
+const sgFiles = [];
+if (SITE_DIR) tpl = tpl.split('\n').map(l => { if (!l.includes('class="sigle"')) return l; let i = 0; return l.replace(/data:image\/webp;base64,([A-Za-z0-9+\/=]+)/g, (m, b64) => { const n = `sigle-${++i}.webp`; sgFiles.push([n, Buffer.from(b64, 'base64')]); return '/' + n; }); }).join('\n');
 const bgB64 = {};
 if (!SITE_DIR) for (const n of bgNames) bgB64[n] = (await readFile(join(ROOT, 'single/fractals', n + '.webp'))).toString('base64');
 const DEFAULT_IMG = `${URL_}/og-default.jpg`;
@@ -195,6 +197,7 @@ for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), jo
 await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
 await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
 await cp(join(ROOT, 'single/icon-48.png'), join(SITE_DIR, 'icon-48.png'));
+for (const [n, buf] of sgFiles) await writeFile(join(SITE_DIR, n), buf);
 await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }
