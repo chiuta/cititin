@@ -367,4 +367,3 @@ nav#menu .langs a[aria-current]{background:var(--acc,#c18bff);color:var(--on,#00
 .q-meas li{position:relative;padding:.35rem 0 .35rem 1.5rem}.q-meas li::before{content:"✓";position:absolute;left:0;color:#0a8f55;font-weight:700}.q-meas li:last-child::before{content:"ℹ";color:inherit}
 [data-theme^=dark] .q-v.ok,[data-theme=animata] .q-v.ok,.q-v.ok{color:#2fcf8a}
 @media(prefers-color-scheme:light){html:not([data-theme^=dark]):not([data-theme=animata]) .q-v.ok{color:#0a8f55}}
-.band ~ .band{content-visibility:auto;contain-intrinsic-size:auto 700px}
