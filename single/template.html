@@ -363,9 +363,15 @@ function setMeta(title, desc, path, image) {
   set('meta[property="og:title"]', title); set('meta[property="og:description"]', desc); set('meta[property="og:url"]', url); set('meta[property="og:image"]', img);
   set('meta[name="twitter:title"]', title); set('meta[name="twitter:description"]', desc); set('meta[name="twitter:image"]', img);
 }
+let bodyP = null;
+function needBodies() {
+  if (!cfg.bodies || bodyP === true) return null;
+  return bodyP || (bodyP = fetch(cfg.bodies).then(r => r.json()).then(b => { posts.forEach((p, i) => { p.h = b.p[i][0]; p.x = b.p[i][1]; }); pages.forEach((p, i) => { p.h = b.g[i]; }); bodyP = true; }).catch(() => { bodyP = null; }));
+}
 function route() {
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
   const name = a || 'home', app = $('#app');
+  if ((name === 'articol' || name === 'pagina') && needBodies()) { app.innerHTML = '<p class="wrap" style="padding:4rem 0" role="status">…</p>'; needBodies().then(() => { if (bodyP === true) route(); else app.innerHTML = notFound(); }); return; }
   if (stop) { stop(); stop = null; cvs = null; }
   const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound();
   setBg(name, b);
@@ -552,7 +558,8 @@ function tagList(items) { const out = $('#lista'), more = $('#mai'); if (out && 
 function list() {
   const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); const evSet = new Set((tags.get(cfg.eventTag || 'eveniment')?.p || []).map(p => p.s)); const base = posts.filter(p => !evSet.has(p.s));
   const L = infinite(out, more, base);
-  q.oninput = () => { const v = norm(q.value.trim()); const cur = v ? posts.filter(p => p.x.includes(v)) : base; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; L.reset(cur); };
+  q.onfocus = () => needBodies();
+  q.oninput = () => { const v = norm(q.value.trim()); if (v && needBodies()) { needBodies().then(() => q.oninput()); return; } const cur = v ? posts.filter(p => p.x.includes(v)) : base; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; L.reset(cur); };
 }
 function qrPage() {
   const u = $('#qu'), o = $('#qout'); const run = () => { o.innerHTML = u.value.trim() ? `<div class="qr-row one">${qrCard(_('Codul tău'), u.value.trim())}</div>` : ''; };

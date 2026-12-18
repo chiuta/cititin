@@ -90,6 +90,7 @@ for (const lang of LANGS) {
   const im = Object.fromEntries(Object.entries(IM).filter(([k]) => used.has(k)));
   const ogOk = p => existsSync(join(ROOT, 'content/og', ogDir(lang), p.s + '.jpg'));
   const evTag = I ? (I.tags['eveniment'] || 'eveniment') : 'eveniment';
+  const lazy = !!SITE_DIR;
   const data = {
     cfg: {
       title: site.title, tagline: I ? I.tagline : site.tagline, description: I ? I.description : site.description, url: URL_, blog: 'https://cititin.wordpress.com',
@@ -97,10 +98,11 @@ for (const lang of LANGS) {
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
+      ...(lazy ? { bodies: base + '/bodies.json' } : {}),
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag)
     },
     T: I ? I.ui : {},
-    posts, pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
+    posts: lazy ? posts.map(p => ({ ...p, h: '', x: '' })) : posts, pages: lazy ? pages.map(p => ({ ...p, h: '' })) : pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
   };
   const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
   const up = lang === 'ro' || !SITE_DIR ? '' : '../';
@@ -129,7 +131,7 @@ ${SITE_DIR && altPath !== null ? alts(altPath) + '\n' : ''}<link rel="alternate"
 <meta name="twitter:description" content="${e(desc)}">
 <meta name="twitter:image" content="${e(image)}">
 ${extra}`;
-  const indexMeta = (SITE_DIR ? `<link rel="preload" as="image" href="${up}bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://cititin.wordpress.com">\n` : '') + `<link rel="icon" href="${up}icon-512.png" type="image/png">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
+  const indexMeta = (SITE_DIR ? `<link rel="preload" as="image" href="${up}bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://cititin.wordpress.com">\n` : '') + `<link rel="icon" href="${up}icon-48.png" type="image/png" sizes="48x48">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
     title: SITE_NAME, desc, url: URL_ + base + '/', image: DEFAULT_IMG, altPath: '/',
     extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: lang, description: desc, publisher: { '@type': 'Organization', name: 'Citit În', url: 'https://cititin.wordpress.com' } })
   });
@@ -141,6 +143,7 @@ ${extra}`;
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), html);
+  if (lazy) await writeFile(join(dirname(outFile(lang)), 'bodies.json'), JSON.stringify({ p: posts.map(p => [p.h, p.x]), g: pages.map(p => p.h) }));
   console.log(`${outFile(lang)}: ${(html.length / 1e6).toFixed(2)} MB · ${posts.length} articole, ${pages.length} pagini, ${Object.keys(im).length} imagini externe`);
   if (!SITE_DIR) continue;
 
@@ -163,7 +166,7 @@ ${extra}`;
     return `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · ORB</title>
-<link rel="icon" href="${root}icon-512.png" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png">
+<link rel="icon" href="${root}icon-48.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path })}
 <script>location.replace('../../#/${kind}/${slug}')</script>
 <style>${STUB_CSS}</style></head><body>
@@ -191,6 +194,7 @@ await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
 for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
 await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
 await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
+await cp(join(ROOT, 'single/icon-48.png'), join(SITE_DIR, 'icon-48.png'));
 await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }
