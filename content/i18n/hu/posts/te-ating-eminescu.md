@@ -6,7 +6,7 @@ Eminescu paradoxon, mert költői szubsztanciáját gyakran elvakítja képének
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![megérintünk, eminescu](/media/fb/161.jpg)
+![érintelek Eminescu](/media/fb/161.jpg)
 
 
-![megérintünk, eminescu](/media/fb/160.jpg)
+![érintelek Eminescu](/media/fb/160.jpg)

@@ -8,7 +8,7 @@ Poetické predstavenie v Curtea Space Gallery, v predvečer Turíc.
 
 **Kde:** Curtea Space Gallery, Bukurešť
 
-![poetické ison (na Turíce)](/media/fb/042.jpg)
+![poetický ison (na Turíce)](/media/fb/042.jpg)
 
 
-![poetické ison (na Turíce)](/media/fb/041.jpg)
+![poetický ison (na Turíce)](/media/fb/041.jpg)

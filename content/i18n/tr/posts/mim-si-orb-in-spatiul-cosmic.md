@@ -10,7 +10,7 @@ Büyük ve küçük çocuklar için uzay sınavı gösterisi.
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim ve ORB ko(s)mik uzayda](/media/fb/063.jpg)
+![Mim ve KÖR, ko(s)mik uzayda](/media/fb/063.jpg)
 
 
-![Mim ve ORB ko(s)mik uzayda](/media/fb/065.jpg)
+![Mim ve KÖR, ko(s)mik uzayda](/media/fb/065.jpg)

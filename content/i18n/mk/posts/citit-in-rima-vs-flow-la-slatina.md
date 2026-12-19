@@ -2,7 +2,7 @@
 title: Citit În Рима vs. Flow во Slatina
 summary: Недела, 16 јуни во 6 – претстава на театар и сетилна поезија. Хип-хоп лирика (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Сетилно интерпретирани од Citit În со извонредно учество
 ---
-![Citit În Рима vs. Flow во Slatina](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Citit În Рима наспроти Flow во Слатина](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 Недела, 16 јуни во 6 – претстава на театар и сетилна поезија.  
 

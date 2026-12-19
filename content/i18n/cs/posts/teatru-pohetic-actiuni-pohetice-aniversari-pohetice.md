@@ -18,7 +18,7 @@ Oslavili jsme pana Gellu v unteatru, jak jsme nejlépe uměli: s kočkou Lií, l
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![pohetické divadlo • pohetické akce • pohetická výročí](/media/fb/088.jpg)
+![poetické divadlo • poetické akce • poetická výročí](/media/fb/088.jpg)
 
 
-![pohetické divadlo • pohetické akce • pohetická výročí](/media/fb/087.jpg)
+![poetické divadlo • poetické akce • poetická výročí](/media/fb/087.jpg)

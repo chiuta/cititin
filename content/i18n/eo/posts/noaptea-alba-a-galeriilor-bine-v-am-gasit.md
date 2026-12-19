@@ -10,13 +10,13 @@ Mergema po(h)ezia teatra performanco pri kiu vi rakontos kaj oni ne kredos al vi
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Blanka Nokto de la Galerioj – Bone. Ni trovis vin. Kondiĉoj kaj reguloj.](/media/fb/032.jpg)
+![Blanka Nokto de la Galerioj – Bine. V-am găsit. Terminoj kaj kondiĉoj.](/media/fb/032.jpg)
 
-![Blanka Nokto de la Galerioj – Bone. Ni trovis vin. Kondiĉoj kaj reguloj.](/media/fb/034.jpg)
+![Blanka Nokto de la Galerioj – Bine. V-am găsit. Terminoj kaj kondiĉoj.](/media/fb/034.jpg)
 
 
-![Blanka Nokto de la Galerioj – Bone. Ni trovis vin. Kondiĉoj kaj reguloj.](/media/fb/008.jpg)
+![Blanka Nokto de la Galerioj – Bine. V-am găsit. Terminoj kaj kondiĉoj.](/media/fb/008.jpg)
 
-![Blanka Nokto de la Galerioj – Bone. Ni trovis vin. Kondiĉoj kaj reguloj.](/media/fb/009.png)
+![Blanka Nokto de la Galerioj – Bine. V-am găsit. Terminoj kaj kondiĉoj.](/media/fb/009.png)
 
-![Blanka Nokto de la Galerioj – Bone. Ni trovis vin. Kondiĉoj kaj reguloj.](/media/fb/031.jpg)
+![Blanka Nokto de la Galerioj – Bine. V-am găsit. Terminoj kaj kondiĉoj.](/media/fb/031.jpg)

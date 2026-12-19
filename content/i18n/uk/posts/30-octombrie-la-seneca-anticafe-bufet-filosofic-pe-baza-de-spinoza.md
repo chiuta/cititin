@@ -8,7 +8,7 @@ summary: «Етика» Спінози лягла в основу цієї ко�
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![30 жовтня в Seneca Anticafe – філософський буфет (за Спінозою)](/media/fb/193.jpg)
+![30 жовтня в Seneca Anticafe – філософський бюфет (за Спінозою)](/media/fb/193.jpg)
 
 
-![30 жовтня в Seneca Anticafe – філософський буфет (за Спінозою)](/media/fb/191.jpg)
+![30 жовтня в Seneca Anticafe – філософський бюфет (за Спінозою)](/media/fb/191.jpg)

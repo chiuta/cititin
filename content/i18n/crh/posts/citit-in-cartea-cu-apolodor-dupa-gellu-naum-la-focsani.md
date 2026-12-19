@@ -10,9 +10,9 @@ yine de Apolodor’dır.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Apolodor Kitabı. Gellu Naum’dan soñ, Focșani’de](/media/fb/012.jpg)
+![Citit În Apolodor kitabı. Gellu Naum'dan, Focşani'de](/media/fb/012.jpg)
 
-![Citit În Apolodor Kitabı. Gellu Naum’dan soñ, Focșani’de](/media/fb/190.jpg)
+![Citit În Apolodor kitabı. Gellu Naum'dan, Focşani'de](/media/fb/190.jpg)
 
 
-![Citit În Apolodor Kitabı. Gellu Naum’dan soñ, Focșani’de](/media/fb/011.jpg)
+![Citit În Apolodor kitabı. Gellu Naum'dan, Focşani'de](/media/fb/011.jpg)

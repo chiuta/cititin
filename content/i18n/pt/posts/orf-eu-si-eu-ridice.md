@@ -6,4 +6,4 @@ orf**eu e eu**rídice, uma performance sensorial sobre a fuga atrás da imagem e
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu e eu rídice](/media/fb/172.jpg)
+![orf eu e eu levanto](/media/fb/172.jpg)

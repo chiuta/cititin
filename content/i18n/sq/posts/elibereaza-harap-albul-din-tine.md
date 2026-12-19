@@ -8,7 +8,7 @@ nga ora 14:00 deri në 17:00 në Muzeun Etnografik të Cluj-it. Programime dhe d
 
 ![12656226_1103495189681313_1795830022_o](/media/2016/02/12656226_1103495189681313_1795830022_o.jpg)
 
-![Çlirojeni Harap-Albul brenda vetes!](/media/fb/192.jpg)
+![Çliro Harap-Albul nga brenda teje!](/media/fb/192.jpg)
 
 
-![Çlirojeni Harap-Albul brenda vetes!](/media/fb/189.jpg)
+![Çliro Harap-Albul nga brenda teje!](/media/fb/189.jpg)

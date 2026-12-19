@@ -1,12 +1,12 @@
 ---
 title: encore un pressage de printemps. pour nichita.
-summary: ”Moare numai cel care se știe pe sine,
+summary: « Ne meurt que celui qui se connaît lui-même,
 ---
-”Moare numai cel care se știe pe sine,  
+« Ne meurt que celui qui se connaît lui-même,  
 
-se naște numai cel care își este  
+ne naît que celui qui est  
 
-sieși martor.”  
+témoin de lui-même. »  
 
 [https://www.facebook.com/events/1615937561996420/](https://www.facebook.com/events/1615937561996420/?ref=3&ref_newsfeed_story_type=regular&source=3&source_newsfeed_story_type=regular)
 

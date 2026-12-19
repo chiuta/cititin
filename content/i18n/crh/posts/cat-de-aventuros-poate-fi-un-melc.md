@@ -10,4 +10,4 @@ Maceraya yazılmaq içün 0721.831.160 numarasına telefon etiñiz 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![salyangoz ne qadar maceralı ola bile?](/media/fb/188.jpg)
+![salyangoz ne qadar maceralı ola bilir?](/media/fb/188.jpg)

@@ -10,4 +10,4 @@ summary: カタツムリのコステルほど愉快で冒険好きなカタツ�
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![カタツムリはどこまで冒険好きになれる？](/media/fb/188.jpg)
+![カタツムリはどれほど冒険的になれるのか？](/media/fb/188.jpg)

@@ -2,7 +2,7 @@
 title: Citit În questo tempo e spazio (2)
 summary: Il poeta impareggiabile = Mircea Cărtărescu al quadrato – eppure, la lezione sul cubo, altre frazioni poetiche qui: https://www.facebook.com/events/1646234722269547/ Forza Eminescu!
 ---
-![citit in acest timp si spatiu locandina 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![citit in questo tempo e spazio locandina 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 Il poeta impareggiabile = Mircea Cărtărescu al quadrato – eppure, la lezione sul cubo
 

@@ -10,11 +10,11 @@ csukott szemmel, persze, sokkal jobban látni.
 
 [FB-esemény](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![Május 7., az önkéntes megvakulás vasárnapja](/media/fb/108.jpg)
+![május 7., az önkéntes vakság vasárnapja](/media/fb/108.jpg)
 
-![Május 7., az önkéntes megvakulás vasárnapja](/media/fb/111.jpg)
+![május 7., az önkéntes vakság vasárnapja](/media/fb/111.jpg)
 
 
-![Május 7., az önkéntes megvakulás vasárnapja](/media/fb/112.jpg)
+![május 7., az önkéntes vakság vasárnapja](/media/fb/112.jpg)
 
-![Május 7., az önkéntes megvakulás vasárnapja](/media/fb/114.jpg)
+![május 7., az önkéntes vakság vasárnapja](/media/fb/114.jpg)

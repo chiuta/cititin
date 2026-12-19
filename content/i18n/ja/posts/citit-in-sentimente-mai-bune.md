@@ -8,4 +8,4 @@ summary: 詩的演劇。盲目の演劇。サブマージョン（没入より�
 
 **場所：** Strada Louis Blanc 10番地、București
 
-![より良い感情を読む](/media/fb/255.jpg)
+![Citit în より良い感情](/media/fb/255.jpg)

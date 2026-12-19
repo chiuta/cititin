@@ -6,7 +6,7 @@ summary: «Для меня пространство — своего рода п
 
 остальная часть интервью [здесь](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![читай в feeder интервью](/media/fb/178.jpg)
+![citit în feeder интервью](/media/fb/178.jpg)
 
 
-![читай в feeder интервью](/media/fb/177.jpg)
+![citit în feeder интервью](/media/fb/177.jpg)

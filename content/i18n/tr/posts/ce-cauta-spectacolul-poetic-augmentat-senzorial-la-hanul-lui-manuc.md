@@ -29,17 +29,17 @@ Nichita'ya haç çıkarıp içeri girdik. Hanın kendisine ya da iç avludaki te
 
 [etkinlik bağlantısı](https://www.facebook.com/events/6009887935803396)
 
-![duyusal olarak zenginleştirilmiş şiir gösterisi Manuc Hanı'nda ne arıyordu?](/media/fb/100.jpg)
+![Manuc Hanı'nda duyusal olarak güçlendirilmiş şiirsel gösteri ne arıyordu?](/media/fb/100.jpg)
 
-![duyusal olarak zenginleştirilmiş şiir gösterisi Manuc Hanı'nda ne arıyordu?](/media/fb/125.jpg)
+![Manuc Hanı'nda duyusal olarak güçlendirilmiş şiirsel gösteri ne arıyordu?](/media/fb/125.jpg)
 
-![duyusal olarak zenginleştirilmiş şiir gösterisi Manuc Hanı'nda ne arıyordu?](/media/fb/146.jpg)
+![Manuc Hanı'nda duyusal olarak güçlendirilmiş şiirsel gösteri ne arıyordu?](/media/fb/146.jpg)
 
-![duyusal olarak zenginleştirilmiş şiir gösterisi Manuc Hanı'nda ne arıyordu?](/media/fb/163.jpg)
+![Manuc Hanı'nda duyusal olarak güçlendirilmiş şiirsel gösteri ne arıyordu?](/media/fb/163.jpg)
 
 
-![duyusal olarak zenginleştirilmiş şiir gösterisi Manuc Hanı'nda ne arıyordu?](/media/fb/102.jpg)
+![Manuc Hanı'nda duyusal olarak güçlendirilmiş şiirsel gösteri ne arıyordu?](/media/fb/102.jpg)
 
-![duyusal olarak zenginleştirilmiş şiir gösterisi Manuc Hanı'nda ne arıyordu?](/media/fb/124.jpg)
+![Manuc Hanı'nda duyusal olarak güçlendirilmiş şiirsel gösteri ne arıyordu?](/media/fb/124.jpg)
 
-![duyusal olarak zenginleştirilmiş şiir gösterisi Manuc Hanı'nda ne arıyordu?](/media/fb/144.jpg)
+![Manuc Hanı'nda duyusal olarak güçlendirilmiş şiirsel gösteri ne arıyordu?](/media/fb/144.jpg)

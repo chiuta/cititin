@@ -16,7 +16,7 @@ Ecco fatto – lavoro di poesia AI compiuto:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![Sappiamo quanto è prezioso il tuo tempo, perciò ogni domenica ne sprecheremo un'ora…](/media/fb/113.jpg)
+![Sappiamo quanto sia prezioso il tuo tempo, perciò ogni domenica ne sprecheremo un'ora…](/media/fb/113.jpg)
 
 
-![Sappiamo quanto è prezioso il tuo tempo, perciò ogni domenica ne sprecheremo un'ora…](/media/fb/121.jpg)
+![Sappiamo quanto sia prezioso il tuo tempo, perciò ogni domenica ne sprecheremo un'ora…](/media/fb/121.jpg)

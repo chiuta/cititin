@@ -8,7 +8,7 @@ Poezia spektaklo ĉe Curtea Space Gallery, en la antaŭtago de la Rusalii.
 
 **Kie:** Curtea Space Gallery, Bukareŝto
 
-![poezia izono (por la Rusalii)](/media/fb/042.jpg)
+![poezia ison (por Pentekosto)](/media/fb/042.jpg)
 
 
-![poezia izono (por la Rusalii)](/media/fb/041.jpg)
+![poezia ison (por Pentekosto)](/media/fb/041.jpg)

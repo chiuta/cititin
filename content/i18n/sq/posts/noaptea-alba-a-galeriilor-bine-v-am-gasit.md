@@ -10,13 +10,13 @@ Një performancë teatri po(h)etik imersiv për të cilën do të tregoni dhe nu
 
 Rezervime dhe detaje (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Nata e Bardhë e Galerive – Mirë. Ju gjetëm. Termat dhe kushtet.](/media/fb/032.jpg)
+![Nata e Bardhë e Galerive – Bine. V-am găsit. Kushtet dhe afatet.](/media/fb/032.jpg)
 
-![Nata e Bardhë e Galerive – Mirë. Ju gjetëm. Termat dhe kushtet.](/media/fb/034.jpg)
+![Nata e Bardhë e Galerive – Bine. V-am găsit. Kushtet dhe afatet.](/media/fb/034.jpg)
 
 
-![Nata e Bardhë e Galerive – Mirë. Ju gjetëm. Termat dhe kushtet.](/media/fb/008.jpg)
+![Nata e Bardhë e Galerive – Bine. V-am găsit. Kushtet dhe afatet.](/media/fb/008.jpg)
 
-![Nata e Bardhë e Galerive – Mirë. Ju gjetëm. Termat dhe kushtet.](/media/fb/009.png)
+![Nata e Bardhë e Galerive – Bine. V-am găsit. Kushtet dhe afatet.](/media/fb/009.png)
 
-![Nata e Bardhë e Galerive – Mirë. Ju gjetëm. Termat dhe kushtet.](/media/fb/031.jpg)
+![Nata e Bardhë e Galerive – Bine. V-am găsit. Kushtet dhe afatet.](/media/fb/031.jpg)

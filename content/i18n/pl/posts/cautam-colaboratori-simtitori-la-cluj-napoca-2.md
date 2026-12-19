@@ -2,7 +2,7 @@
 title: Szukamy współpracowników czujących w Cluj-Napoca
 summary: Jeśli chcesz dołączyć do nas i wspólnie stworzyć spektakl teatru sensoryczno-labiryntowego, oto dobra okazja: 20–26 MAJA, w ramach Dni Cluj: montaż i wykonanie trasy sensorycznej przedstawiającej „drogę
 ---
-![Szukamy współpracowników czujących w Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Szukamy współpracowników z wrażliwością w Klużu-Napoce](/media/2013/05/flyer-13.jpg)
 
 Jeśli chcesz dołączyć do nas i wspólnie stworzyć spektakl teatru sensoryczno-labiryntowego, oto dobra okazja:  
 

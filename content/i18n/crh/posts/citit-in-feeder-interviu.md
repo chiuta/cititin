@@ -6,7 +6,7 @@ summary: “Men içün mekân bir türlü aqiqat teşkerüvidir. Onı ne qadar y
 
 intervyuniñ qalğanı [mında](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în feeder intervyu](/media/fb/178.jpg)
+![citit în feeder söbet](/media/fb/178.jpg)
 
 
-![citit în feeder intervyu](/media/fb/177.jpg)
+![citit în feeder söbet](/media/fb/177.jpg)

@@ -12,8 +12,8 @@ summary: 1 Haziran'da elimizden geldiğince çocukluk yaşadık, çünkü Arthub
 
 [Topîrceanu 2 etkinlik bağlantısı](https://www.facebook.com/events/520864873442754)
 
-![İki kez Topîrceanu, küçük ve büyük çocuklar için](/media/fb/025.jpg)
+![Topîrceanu iki kez, küçük ve büyük çocuklar için](/media/fb/025.jpg)
 
-![İki kez Topîrceanu, küçük ve büyük çocuklar için](/media/fb/028.jpg)
+![Topîrceanu iki kez, küçük ve büyük çocuklar için](/media/fb/028.jpg)
 
-![İki kez Topîrceanu, küçük ve büyük çocuklar için](/media/fb/105.jpg)
+![Topîrceanu iki kez, küçük ve büyük çocuklar için](/media/fb/105.jpg)

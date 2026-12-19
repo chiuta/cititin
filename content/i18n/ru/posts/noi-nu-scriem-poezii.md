@@ -8,6 +8,6 @@ summary: В каждый момент где-то во Вселенной кто
 
 [https://www.facebook.com/events/1670342719909620/](https://www.facebook.com/events/1670342719909620/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
 
-![мы не пишем стихи, мы читаем стихи действия (✨mircea cărtărescu)](/media/fb/128.jpg)
+![мы не пишем стихи, мы читаем стихи действия (✨Мирча Кэртэреску)](/media/fb/128.jpg)
 
-![мы не пишем стихи, мы читаем стихи действия (✨mircea cărtărescu)](/media/fb/187.jpg)
+![мы не пишем стихи, мы читаем стихи действия (✨Мирча Кэртэреску)](/media/fb/187.jpg)

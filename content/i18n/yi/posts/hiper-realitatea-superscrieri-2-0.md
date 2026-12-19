@@ -12,4 +12,4 @@ Fundatia Friends for Friends, מיר דאַנקען!
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![היפּער־רעאַליטעט סופּערסקריבירס 2.0](/media/fb/162.jpg)
+![היפּער־רעאַליטעט סופּערשריפֿטן 2.0](/media/fb/162.jpg)

@@ -8,7 +8,7 @@ summary: „Етика“ Spinoze је основа овог концепта ч
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![30. октобра у Seneca Anticafe – филозофски шведски сто (на основу Spinoze)](/media/fb/193.jpg)
+![30. октобра у Seneca Anticafe – филозофски бифе (на бази Спинозе)](/media/fb/193.jpg)
 
 
-![30. октобра у Seneca Anticafe – филозофски шведски сто (на основу Spinoze)](/media/fb/191.jpg)
+![30. октобра у Seneca Anticafe – филозофски бифе (на бази Спинозе)](/media/fb/191.jpg)

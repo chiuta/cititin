@@ -10,4 +10,4 @@ Selam, insan, hello, bienvenue! Seni pazar günü bir saatliğine şiirsel olara
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Hoş geldiniz – Voyager I İstasyonu Karşılama Programı](/media/fb/033.jpg)
+![Bine v-am găsit – Voyager I İstasyonu Karşılama Programı](/media/fb/033.jpg)

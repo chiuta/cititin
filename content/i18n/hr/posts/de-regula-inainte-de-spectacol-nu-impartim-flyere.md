@@ -16,9 +16,9 @@ Hv[ala, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Obično prije predstave ne dijelimo letke…](/media/fb/198.jpg)
+![U pravilu, prije predstave ne dijelimo letke…](/media/fb/198.jpg)
 
-![Obično prije predstave ne dijelimo letke…](/media/fb/207.jpg)
+![U pravilu, prije predstave ne dijelimo letke…](/media/fb/207.jpg)
 
 
-![Obično prije predstave ne dijelimo letke…](/media/fb/209.jpg)
+![U pravilu, prije predstave ne dijelimo letke…](/media/fb/209.jpg)

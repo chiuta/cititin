@@ -10,4 +10,4 @@ val chimic ender rastlanan bir şiirsel evrendir. sizin için bir iyilik çölü
 
 [etkinlik bağlantısı](https://fb.me/e/4muvJeCJc)
 
-![val chimic kişisel havayı hareket ettirir](/media/fb/085.jpg)
+![kimyasal dalga kişisel havayı hareketlendirir](/media/fb/085.jpg)

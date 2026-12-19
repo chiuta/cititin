@@ -12,8 +12,8 @@ summary: 1 czerwca byliśmy dziećmi, na ile się dało, bo drzwi w Arthub otwor
 
 [link do wydarzenia Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu dwa razy, dla małych i dużych dzieci](/media/fb/025.jpg)
+![Topîrceanu dwa razy, dla małych i dużych](/media/fb/025.jpg)
 
-![Topîrceanu dwa razy, dla małych i dużych dzieci](/media/fb/028.jpg)
+![Topîrceanu dwa razy, dla małych i dużych](/media/fb/028.jpg)
 
-![Topîrceanu dwa razy, dla małych i dużych dzieci](/media/fb/105.jpg)
+![Topîrceanu dwa razy, dla małych i dużych](/media/fb/105.jpg)

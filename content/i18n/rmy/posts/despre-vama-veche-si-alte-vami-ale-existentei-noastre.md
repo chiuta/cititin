@@ -12,8 +12,8 @@ Detalji e evenimentosqe:
 
 [https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
 
-![Vaš Vama Veche thaj aver vami e amare dživdipesqe](/media/fb/256.jpg)
+![Vaš e Vama Veche thaj aver vami le amare dživdipnaske](/media/fb/256.jpg)
 
-![Vaš Vama Veche thaj aver vami e amare dživdipesqe](/media/fb/258.jpg)
+![Vaš e Vama Veche thaj aver vami le amare dživdipnaske](/media/fb/258.jpg)
 
-![Vaš Vama Veche thaj aver vami e amare dživdipesqe](/media/fb/259.jpg)
+![Vaš e Vama Veche thaj aver vami le amare dživdipnaske](/media/fb/259.jpg)

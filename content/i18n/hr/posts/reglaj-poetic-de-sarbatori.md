@@ -10,4 +10,4 @@ Nevizualna kazališna predstava s Adinom Iftime, Olgom Berar i Adrianom Ciglenea
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Dobro. Našli smo vas. Pjesničko ugađanje za blagdane](/media/fb/010.jpg)
+![Bine. V-am găsit Pjesnički podešavač blagdana](/media/fb/010.jpg)

@@ -10,4 +10,4 @@ Salut, umano, hello, bienvenue! Ti rapiamo poeticamente per un'ora di domenica s
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Programma di Accoglienza della Stazione Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Programma di accoglienza della Stazione Voyager I](/media/fb/033.jpg)

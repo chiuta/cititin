@@ -10,7 +10,7 @@ Büyük ve kiçik balalar içün uzaylıq sınav oyunı.
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim ve ORB ko(s)mik makânda](/media/fb/063.jpg)
+![Mim ve ORB ko(s)mik fezada](/media/fb/063.jpg)
 
 
-![Mim ve ORB ko(s)mik makânda](/media/fb/065.jpg)
+![Mim ve ORB ko(s)mik fezada](/media/fb/065.jpg)

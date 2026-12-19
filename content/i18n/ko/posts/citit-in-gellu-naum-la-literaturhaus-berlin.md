@@ -6,4 +6,4 @@ ICR Berlin의 초청으로, 자발적 실명 훈련이 이제 독일어로도 �
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum, 베를린 Literaturhaus에서](/media/fb/171.jpg)
+![Citit În 베를린 문학의 집에서 옐루 나움](/media/fb/171.jpg)

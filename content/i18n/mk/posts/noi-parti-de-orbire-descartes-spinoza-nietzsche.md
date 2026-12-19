@@ -8,8 +8,8 @@ summary: Продолжение на серијата „camera obscura: нов�
 
 **Каде:** Филозофски факултет, Универзитетот во București
 
-![нови делови на слепило: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![нови делови на слепило: Декарт, Спиноза, Ниче](/media/fb/051.jpg)
 
-![нови делови на слепило: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![нови делови на слепило: Декарт, Спиноза, Ниче](/media/fb/052.jpg)
 
-![нови делови на слепило: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![нови делови на слепило: Декарт, Спиноза, Ниче](/media/fb/054.jpg)

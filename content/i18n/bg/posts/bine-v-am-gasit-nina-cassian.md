@@ -10,4 +10,4 @@ summary: Невизуален поетичен спектакъл на лабо�
 
 Резервации и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Добре. Намерихме ви Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit Нина Касиан](/media/fb/151.jpg)

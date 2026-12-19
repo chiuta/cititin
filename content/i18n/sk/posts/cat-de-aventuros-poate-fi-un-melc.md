@@ -10,4 +10,4 @@ Zavolajte na 0721.831.160 a dohodnite si termín dobrodružstva 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![nakoľko dobrodružný môže byť slimák?](/media/fb/188.jpg)
+![aké dobrodružné môže byť slimáčie?](/media/fb/188.jpg)

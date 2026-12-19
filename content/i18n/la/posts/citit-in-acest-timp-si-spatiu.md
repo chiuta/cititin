@@ -12,9 +12,9 @@ plures fractiones poeticae hic:
 
 Vis Eminescu!
 
-![Citit În hoc tempore et spatio (2)](/media/fb/232.jpg)
+![Citit În hoc tempus et spatium (2)](/media/fb/232.jpg)
 
 
-![Citit În hoc tempore et spatio (2)](/media/fb/230.jpg)
+![Citit În hoc tempus et spatium (2)](/media/fb/230.jpg)
 
-![Citit În hoc tempore et spatio (2)](/media/fb/231.jpg)
+![Citit În hoc tempus et spatium (2)](/media/fb/231.jpg)

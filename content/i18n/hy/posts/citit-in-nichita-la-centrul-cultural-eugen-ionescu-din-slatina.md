@@ -12,4 +12,4 @@ summary: Կիրակի՝ մարտի 17-ին, ժամը 17:30-ին, Slatina-ի «Eu
 
 [http://www.facebook.com/events/139643936210273/](http://www.facebook.com/events/139643936210273/)
 
-![Citit în Nichita։ Slatina-ի «Eugen Ionescu» Մշակույթի կենտրոնում](/media/fb/284.jpg)
+![Citit în Նիկիտա։ Սլատինայի Եուջեն Իոնեսկու մշակութային կենտրոնում](/media/fb/284.jpg)

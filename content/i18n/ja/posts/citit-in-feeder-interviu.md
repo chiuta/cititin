@@ -6,7 +6,7 @@ summary: 「私にとって空間は、一種のリアリティ・チェック�
 
 インタビューの続きは[こちら](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![Citit în Feeder インタビュー](/media/fb/178.jpg)
+![Citit în フィーダー インタビュー](/media/fb/178.jpg)
 
 
-![Citit în Feeder インタビュー](/media/fb/177.jpg)
+![Citit în フィーダー インタビュー](/media/fb/177.jpg)

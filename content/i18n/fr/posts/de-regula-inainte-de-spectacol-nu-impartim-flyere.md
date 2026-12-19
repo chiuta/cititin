@@ -4,7 +4,7 @@ summary: …mais quand nous le faisons, c’est de bon cœur. À Brașov, par am
 ---
 …mais quand nous le faisons, c’est de bon cœur. À Brașov, par amour pour Nichita.
 
-Mu[lţumim, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+Merci, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
 ![2](/media/2015/08/2.jpg)](https://cititin.wordpress.com/wp-content/uploads/2015/08/2.jpg) ![3](/media/2015/08/3.jpg)
 

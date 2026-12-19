@@ -8,6 +8,6 @@ summary: 与 Alexandru Pribeagu 和 Adrian Ciglenean 一起——我们直接走
 
 **地点：** Louis Blanc 街10号展厅，政府大楼后面
 
-![献给拼花地板的十四行诗](/media/fb/069.jpg)
+![木地板十四行诗](/media/fb/069.jpg)
 
-![献给拼花地板的十四行诗](/media/fb/068.jpg)
+![木地板十四行诗](/media/fb/068.jpg)

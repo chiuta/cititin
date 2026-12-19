@@ -2,7 +2,7 @@
 title: Citit În Рима vs Flow. Малку / нешто попливно во Focșani
 summary: Некои го сакаат Фестивалот на виното. Ние го сакаме само виното што зборува. Вистината. Во стихови. Да се почувствува! https://www.facebook.com/events/242867965860639/
 ---
-![Citit În Рима vs. Flow. Малку/ нешто попливно во Focșani](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
+![Citit În Рима наспроти Flow. Малку/ малку позабрзано во Фокшани](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
 
 Некои го сакаат Фестивалот на виното.  
 

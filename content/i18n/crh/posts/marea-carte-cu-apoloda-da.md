@@ -10,4 +10,4 @@ Büyük ve kiçik balalar içün dadaist matine.
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![APOLODA!DA! İLE BÜYÜK KİTAP](/media/fb/015.jpg)
+![APOLODA!DA! BÜYÜK KİTABI](/media/fb/015.jpg)

@@ -18,7 +18,7 @@ Svetkolas le rajes Gellu ko unteatru sar džanglam: e mačka Lia, jekh cikni mig
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![poetikano teatro • poetikane ćerdipa • poetikane godine](/media/fb/088.jpg)
+![teatro pohetikano • akcije pohetika • godyaki pohetika](/media/fb/088.jpg)
 
 
-![poetikano teatro • poetikane ćerdipa • poetikane godine](/media/fb/087.jpg)
+![teatro pohetikano • akcije pohetika • godyaki pohetika](/media/fb/087.jpg)

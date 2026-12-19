@@ -12,9 +12,9 @@ summary: 比類なき詩人＝ミルチャ・カルタレスクの二乗――�
 
 エミネスクの力を！
 
-![Citit În この時、この空間で (2)](/media/fb/232.jpg)
+![Citit În この時間と空間(2)](/media/fb/232.jpg)
 
 
-![Citit În この時、この空間で (2)](/media/fb/230.jpg)
+![Citit În この時間と空間(2)](/media/fb/230.jpg)
 
-![Citit În この時、この空間で (2)](/media/fb/231.jpg)
+![Citit În この時間と空間(2)](/media/fb/231.jpg)

@@ -2,7 +2,7 @@
 title: Citit În Rumence Dersi. Yeniden. Başka bir rumence dersi. Bütün rumence dersleri :)
 summary: Slatina'daki Radu Greceanu Ulusal Koleji'nden öğretmen ve iyi dost Victor Iacobescu'nun daveti üzerine, eski bir fikri yeni bir formatta sahneye koyuyoruz. IX-B sınıfının rumence dersinde tiyatro ve duyusal şiir.
 ---
-![Citit În Rumence Dersi. Yeniden. Başka bir rumence dersi. Bütün rumence dersleri :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Citit În Edebiyat Dersi. Yine. Bir başka edebiyat dersi. Bütün edebiyat dersleri :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 Slatina'daki Radu Greceanu Ulusal Koleji'nden öğretmen ve iyi dost Victor Iacobescu'nun daveti üzerine, eski bir fikri yeni bir formatta sahneye koyuyoruz.
 

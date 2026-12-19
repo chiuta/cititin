@@ -10,4 +10,4 @@ Zadzwońcie pod numer 0721.831.160, aby zapisać się na przygodę 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![jak przygodowy może być ślimak?](/media/fb/188.jpg)
+![jak bardzo przygodowy może być ślimak?](/media/fb/188.jpg)

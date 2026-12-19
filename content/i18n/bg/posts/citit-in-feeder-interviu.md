@@ -6,7 +6,7 @@ summary: „За мен пространството е нещо като про
 
 останалата част от интервюто [тук](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în интервю за feeder](/media/fb/178.jpg)
+![citit în feeder интервю](/media/fb/178.jpg)
 
 
-![citit în интервю за feeder](/media/fb/177.jpg)
+![citit în feeder интервю](/media/fb/177.jpg)

@@ -14,9 +14,9 @@ summary: 3人の俳優、1本のヴァイオリン、ニキータ・ステネス
 
 🙂
 
-![Citit În 五人で――11月19日月曜日、Casa Carol 53、21:00](/media/fb/019.jpg)
+![Citit în 五 – 11月19日月曜日、カロル53の家、21時](/media/fb/019.jpg)
 
-![Citit În 五人で――11月19日月曜日、Casa Carol 53、21:00](/media/fb/324.jpg)
+![Citit în 五 – 11月19日月曜日、カロル53の家、21時](/media/fb/324.jpg)
 
 
-![Citit În 五人で――11月19日月曜日、Casa Carol 53、21:00](/media/fb/325.jpg)
+![Citit în 五 – 11月19日月曜日、カロル53の家、21時](/media/fb/325.jpg)

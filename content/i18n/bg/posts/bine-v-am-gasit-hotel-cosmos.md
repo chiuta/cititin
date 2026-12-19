@@ -10,9 +10,9 @@ summary: Спектакъл на невизуален театър по анто
 
 Резервации и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Добре. Намерихме ви HOTEL COSMOS](/media/fb/018.jpg)
+![Bine. V-am găsit ХОТЕЛ КОСМОС](/media/fb/018.jpg)
 
-![Добре. Намерихме ви HOTEL COSMOS](/media/fb/312.jpg)
+![Bine. V-am găsit ХОТЕЛ КОСМОС](/media/fb/312.jpg)
 
 
-![Добре. Намерихме ви HOTEL COSMOS](/media/fb/310.jpg)
+![Bine. V-am găsit ХОТЕЛ КОСМОС](/media/fb/310.jpg)

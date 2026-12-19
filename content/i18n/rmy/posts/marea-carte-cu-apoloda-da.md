@@ -10,4 +10,4 @@ Dadaistiko matineo vaš bare thaj cikne čhave.
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![O BARO LIL E APOLODA!DA!](/media/fb/015.jpg)
+![E BARI LIL E APOLODOSQI](/media/fb/015.jpg)

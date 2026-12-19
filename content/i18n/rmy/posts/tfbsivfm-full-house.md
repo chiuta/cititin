@@ -10,9 +10,9 @@ TFBthajVFM si jekh serija e imersive predstavenqi vaš e thana thaj e manuša so
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBthajVFM full house](/media/fb/176.jpg)
+![TFBșiVFM pherdo than](/media/fb/176.jpg)
 
 
-![TFBthajVFM full house](/media/fb/174.jpg)
+![TFBșiVFM pherdo than](/media/fb/174.jpg)
 
-![TFBthajVFM full house](/media/fb/175.jpg)
+![TFBșiVFM pherdo than](/media/fb/175.jpg)

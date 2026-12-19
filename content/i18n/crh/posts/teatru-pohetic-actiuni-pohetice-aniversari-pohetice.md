@@ -19,7 +19,7 @@ Gellu bey'ni unteatru'da nasıl bilgenimizce bayram ettik: Lia qedisi ile, azç�
 ![](/media/2023/08/dsc_0754_original.jpg)
 
 
-![po(h)etik tiyatro • po(h)etik areketler • po(h)etik yıldönümleri](/media/fb/088.jpg)
+![pohetik tiyatro • pohetik areketler • pohetik yıldönümler](/media/fb/088.jpg)
 
 
-![po(h)etik tiyatro • po(h)etik areketler • po(h)etik yıldönümleri](/media/fb/087.jpg)
+![pohetik tiyatro • pohetik areketler • pohetik yıldönümler](/media/fb/087.jpg)

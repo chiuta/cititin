@@ -10,4 +10,4 @@ val chimic si jekh rrado poetikano lumja. jekh pustinja e lačhimasqi vaš tumen
 
 [linko e evenimentosqo](https://fb.me/e/4muvJeCJc)
 
-![val chimic miškavel e personalno vazdux](/media/fb/085.jpg)
+![chemikani balval cirdel o personalno vazdukho](/media/fb/085.jpg)

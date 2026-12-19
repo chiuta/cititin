@@ -6,7 +6,7 @@ summary: “对我来说,空间是一种现实检验。你越了解它,它就越
 
 访谈其余部分见[这里](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în feeder 访谈](/media/fb/178.jpg)
+![Citit în Feeder 访谈](/media/fb/178.jpg)
 
 
-![citit în feeder 访谈](/media/fb/177.jpg)
+![Citit în Feeder 访谈](/media/fb/177.jpg)

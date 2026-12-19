@@ -8,7 +8,7 @@ summary: „Etika“ Spinozy je základem tohoto konceptu smyslového představe
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![30. října v Seneca Anticafe – filozofický bufet (na základě Spinozy)](/media/fb/193.jpg)
+![30. října v Seneca Anticafe – filozofický bufet (podle Spinozy)](/media/fb/193.jpg)
 
 
-![30. října v Seneca Anticafe – filozofický bufet (na základě Spinozy)](/media/fb/191.jpg)
+![30. října v Seneca Anticafe – filozofický bufet (podle Spinozy)](/media/fb/191.jpg)

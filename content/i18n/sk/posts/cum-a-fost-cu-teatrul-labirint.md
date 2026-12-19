@@ -8,17 +8,17 @@ summary: (znovu)rozprávané po 10 rokoch večným dospievajúcim. Držte sa nit
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![ako to bolo s divadlom-labyrintom](/media/fb/215.jpg)
+![ako to bolo s labyrintovým divadlom](/media/fb/215.jpg)
 
 
-![ako to bolo s divadlom-labyrintom](/media/fb/208.jpg)
+![ako to bolo s labyrintovým divadlom](/media/fb/208.jpg)
 
-![ako to bolo s divadlom-labyrintom](/media/fb/211.jpg)
+![ako to bolo s labyrintovým divadlom](/media/fb/211.jpg)
 
-![ako to bolo s divadlom-labyrintom](/media/fb/212.jpg)
+![ako to bolo s labyrintovým divadlom](/media/fb/212.jpg)
 
-![ako to bolo s divadlom-labyrintom](/media/fb/213.jpg)
+![ako to bolo s labyrintovým divadlom](/media/fb/213.jpg)
 
-![ako to bolo s divadlom-labyrintom](/media/fb/214.jpg)
+![ako to bolo s labyrintovým divadlom](/media/fb/214.jpg)
 
-![ako to bolo s divadlom-labyrintom](/media/fb/210.jpg)
+![ako to bolo s labyrintovým divadlom](/media/fb/210.jpg)

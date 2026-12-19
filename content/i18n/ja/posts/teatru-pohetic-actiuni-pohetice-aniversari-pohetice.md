@@ -18,7 +18,7 @@ summary: 私たちなりのやり方で、unteatruにてゲッル氏を祝いま
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![詩的(pohetic)演劇・詩的行為・詩的記念祭](/media/fb/088.jpg)
+![詩(ポ)的演劇 • 詩(ポ)的アクション • 詩(ポ)的記念日](/media/fb/088.jpg)
 
 
-![詩的(pohetic)演劇・詩的行為・詩的記念祭](/media/fb/087.jpg)
+![詩(ポ)的演劇 • 詩(ポ)的アクション • 詩(ポ)的記念日](/media/fb/087.jpg)

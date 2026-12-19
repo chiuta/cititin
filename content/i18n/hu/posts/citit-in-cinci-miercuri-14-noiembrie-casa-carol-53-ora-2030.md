@@ -14,9 +14,9 @@ Természetesen adományokat is elfogadunk!
 
 🙂
 
-![citit în öten – hétfő, november 19., Casa Carol 53, 21:00](/media/fb/019.jpg)
+![Citit în öt – hétfő, november 19., Casa Carol 53, 21:00 óra](/media/fb/019.jpg)
 
-![citit în öten – hétfő, november 19., Casa Carol 53, 21:00](/media/fb/324.jpg)
+![Citit în öt – hétfő, november 19., Casa Carol 53, 21:00 óra](/media/fb/324.jpg)
 
 
-![citit în öten – hétfő, november 19., Casa Carol 53, 21:00](/media/fb/325.jpg)
+![Citit în öt – hétfő, november 19., Casa Carol 53, 21:00 óra](/media/fb/325.jpg)

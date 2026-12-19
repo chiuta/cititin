@@ -10,11 +10,11 @@ con los ojos cerrados, claro, se ve mucho mejor.
 
 [Evento de FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7 de mayo, el domingo de la ceguera voluntaria](/media/fb/108.jpg)
+![7 de mayo, domingo de la ceguera voluntaria](/media/fb/108.jpg)
 
-![7 de mayo, el domingo de la ceguera voluntaria](/media/fb/111.jpg)
+![7 de mayo, domingo de la ceguera voluntaria](/media/fb/111.jpg)
 
 
-![7 de mayo, el domingo de la ceguera voluntaria](/media/fb/112.jpg)
+![7 de mayo, domingo de la ceguera voluntaria](/media/fb/112.jpg)
 
-![7 de mayo, el domingo de la ceguera voluntaria](/media/fb/114.jpg)
+![7 de mayo, domingo de la ceguera voluntaria](/media/fb/114.jpg)

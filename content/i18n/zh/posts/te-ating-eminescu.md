@@ -6,6 +6,6 @@ Eminescu 是一个悖论，因为他的诗歌实质常常被他形象的争议�
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![我触碰你 eminescu](/media/fb/161.jpg)
+![我触摸你 埃米内斯库](/media/fb/161.jpg)
 
-![我触碰你 eminescu](/media/fb/160.jpg)
+![我触摸你 埃米内斯库](/media/fb/160.jpg)

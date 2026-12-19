@@ -42,6 +42,6 @@ preto – nechajte ma
 
 nech vám vyjdem v ústrety so zavretými očami.
 
-![„Nechajte ma ísť medzi vami nemého, nech vám vyjdem v ústrety so zavretými očami.“](/media/fb/060.jpg)
+![Nechajte ma kráčať nemého medzi vami, vyjsť vám v ústrety so zavretými očami.](/media/fb/060.jpg)
 
-![„Nechajte ma ísť medzi vami nemého, nech vám vyjdem v ústrety so zavretými očami.“](/media/fb/075.jpg)
+![Nechajte ma kráčať nemého medzi vami, vyjsť vám v ústrety so zavretými očami.](/media/fb/075.jpg)

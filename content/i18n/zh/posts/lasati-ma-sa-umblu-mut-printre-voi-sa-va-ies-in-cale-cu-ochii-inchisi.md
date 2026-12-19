@@ -2,7 +2,7 @@
 title: “让我在你们中间哑然行走，闭着眼睛迎面走向你们。”
 summary: Citit În 感官诗歌演出 Lucian Blaga。在 Colivie！https://www.facebook.com/events/1546049528757067/ 这里是我的家。那边是太阳和有蜂箱的花园。
 ---
-![Blaga 海报](/media/2015/04/afis-blaga.jpg)
+![海报 布拉加](/media/2015/04/afis-blaga.jpg)
 
 Citit În 感官诗歌演出 Lucian Blaga。在 Colivie！
 
@@ -42,6 +42,6 @@ Citit În 感官诗歌演出 Lucian Blaga。在 Colivie！
 
 闭着眼睛迎面走向你们。
 
-![“让我在你们中间哑然行走，闭着眼睛迎面走向你们。”](/media/fb/060.jpg)
+![让我沉默地走在你们中间,闭着眼睛迎面而来。](/media/fb/060.jpg)
 
-![“让我在你们中间哑然行走，闭着眼睛迎面走向你们。”](/media/fb/075.jpg)
+![让我沉默地走在你们中间,闭着眼睛迎面而来。](/media/fb/075.jpg)

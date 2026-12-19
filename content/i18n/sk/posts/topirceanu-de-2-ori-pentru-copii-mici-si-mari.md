@@ -12,8 +12,8 @@ na 1. júna sme sa vrátili do detstva, koľko sa len dalo, pretože sme otvoril
 
 [odkaz na udalosť Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu dvakrát, pre malé aj veľké deti](/media/fb/025.jpg)
+![Topîrceanu dvakrát, pre malých i veľkých](/media/fb/025.jpg)
 
-![Topîrceanu dvakrát, pre malé aj veľké deti](/media/fb/028.jpg)
+![Topîrceanu dvakrát, pre malých i veľkých](/media/fb/028.jpg)
 
-![Topîrceanu dvakrát, pre malé aj veľké deti](/media/fb/105.jpg)
+![Topîrceanu dvakrát, pre malých i veľkých](/media/fb/105.jpg)

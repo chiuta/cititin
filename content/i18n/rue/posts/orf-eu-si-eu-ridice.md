@@ -6,4 +6,4 @@ summary: Орфей і Ейрідіка, сензоріальный перфор
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![орф ей і ей ридіце](/media/fb/172.jpg)
+![орф еу і еу рідіче](/media/fb/172.jpg)

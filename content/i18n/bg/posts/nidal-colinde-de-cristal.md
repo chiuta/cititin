@@ -10,6 +10,6 @@ summary: Концерт с Nidal Ștefan Hamad Al-Essa на станция Voyag
 
 Резервации и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Кристални коледарски песни“ на Voyager I](/media/fb/013.jpg)
+![NIDAL „Кристални коледни песни“ във Вояджър I](/media/fb/013.jpg)
 
-![NIDAL „Кристални коледарски песни“ на Voyager I](/media/fb/014.jpg)
+![NIDAL „Кристални коледни песни“ във Вояджър I](/media/fb/014.jpg)

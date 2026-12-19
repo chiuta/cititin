@@ -10,9 +10,9 @@ O maior leitor
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În O Livro de Apolodor, segundo Gellu Naum, em Focşani](/media/fb/012.jpg)
+![Citit În O Livro de Apolodor. segundo Gellu Naum em Focșani](/media/fb/012.jpg)
 
-![Citit În O Livro de Apolodor, segundo Gellu Naum, em Focşani](/media/fb/190.jpg)
+![Citit În O Livro de Apolodor. segundo Gellu Naum em Focșani](/media/fb/190.jpg)
 
 
-![Citit În O Livro de Apolodor, segundo Gellu Naum, em Focşani](/media/fb/011.jpg)
+![Citit În O Livro de Apolodor. segundo Gellu Naum em Focșani](/media/fb/011.jpg)

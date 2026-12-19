@@ -12,8 +12,8 @@ Etkinlik ayrıntıları:
 
 [https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
 
-![Vama Veche ve varoluşumuzun diğer gümrükleri üzerine](/media/fb/256.jpg)
+![Vama Veche ve varoluşumuzun diğer gümrükleri hakkında](/media/fb/256.jpg)
 
-![Vama Veche ve varoluşumuzun diğer gümrükleri üzerine](/media/fb/258.jpg)
+![Vama Veche ve varoluşumuzun diğer gümrükleri hakkında](/media/fb/258.jpg)
 
-![Vama Veche ve varoluşumuzun diğer gümrükleri üzerine](/media/fb/259.jpg)
+![Vama Veche ve varoluşumuzun diğer gümrükleri hakkında](/media/fb/259.jpg)

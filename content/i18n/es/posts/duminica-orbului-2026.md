@@ -8,23 +8,23 @@ Para recibir el Domingo del Ciego nos preparamos el sábado por la noche y celeb
 
 **Dónde:** Curtea Space Gallery, Bucarest
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/043.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/043.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/049.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/049.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/133.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/133.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/143.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/143.jpg)
 
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/044.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/044.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/045.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/045.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/046.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/046.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/047.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/047.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/048.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/048.jpg)
 
-![Duminica Orbului – teatro po(h)ético](/media/fb/050.jpg)
+![Domingo del Ciego – teatro po(h)ético](/media/fb/050.jpg)

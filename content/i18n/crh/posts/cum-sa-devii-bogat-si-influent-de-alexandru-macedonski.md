@@ -28,13 +28,13 @@ P.S. ´Citit În´ teatr laboratoriyasınıñ başqa temaşalarına da barıñı
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/196.jpg)
+![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/196.jpg)
 
-![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/223.jpg)
+![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/223.jpg)
 
-![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/229.jpg)
+![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/229.jpg)
 
 
-![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/225.jpg)
+![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/225.jpg)
 
-![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/226.jpg)
+![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/226.jpg)

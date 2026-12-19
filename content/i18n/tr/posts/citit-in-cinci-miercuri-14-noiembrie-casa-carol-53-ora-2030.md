@@ -14,9 +14,9 @@ Elbette bağışları kabul ediyoruz !
 
 🙂
 
-![citit în beş – 19 Kasım Pazartesi, Casa Carol 53, saat 21:00](/media/fb/019.jpg)
+![citit în beş – pazartesi, 19 Kasım, Casa Carol 53, saat 21:00](/media/fb/019.jpg)
 
-![citit în beş – 19 Kasım Pazartesi, Casa Carol 53, saat 21:00](/media/fb/324.jpg)
+![citit în beş – pazartesi, 19 Kasım, Casa Carol 53, saat 21:00](/media/fb/324.jpg)
 
 
-![citit în beş – 19 Kasım Pazartesi, Casa Carol 53, saat 21:00](/media/fb/325.jpg)
+![citit în beş – pazartesi, 19 Kasım, Casa Carol 53, saat 21:00](/media/fb/325.jpg)

@@ -10,11 +10,11 @@ summary: 오후 5시 30분부터 unteatru에서 Gellu Naum의 시적(po(h)etic) 
 
 [FB 행사](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![5월 7일, 자발적 실명의 일요일](/media/fb/108.jpg)
+![5월 7일, 자발적 눈멂의 일요일](/media/fb/108.jpg)
 
-![5월 7일, 자발적 실명의 일요일](/media/fb/111.jpg)
+![5월 7일, 자발적 눈멂의 일요일](/media/fb/111.jpg)
 
 
-![5월 7일, 자발적 실명의 일요일](/media/fb/112.jpg)
+![5월 7일, 자발적 눈멂의 일요일](/media/fb/112.jpg)
 
-![5월 7일, 자발적 실명의 일요일](/media/fb/114.jpg)
+![5월 7일, 자발적 눈멂의 일요일](/media/fb/114.jpg)

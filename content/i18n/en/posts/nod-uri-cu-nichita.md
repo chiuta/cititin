@@ -1,10 +1,10 @@
 ---
 title: knots with Nichita
-summary: “Nu curge din elceea ce vrei să curgă din el!Nu cade din elceea ce vrei să cadă din el!Nu moare în el ceea ce vrei să moară în el,împărate!” – Nod 2
+summary: “Let not flow out of it what you want to flow out of it! Let not fall out of it what you want to fall out of it! Let not die in it what you want to die in it, emperor!” – Knot 2
 ---
 ![](/media/2024/11/1.-citit-in-nichita-jpg-qr.jpg)
 
-## “Nu curge din elceea ce vrei să curgă din el!Nu cade din elceea ce vrei să cadă din el!Nu moare în el ceea ce vrei să moară în el,împărate!” – Nod 2
+## “Let not flow out of it what you want to flow out of it! Let not fall out of it what you want to fall out of it! Let not die in it what you want to die in it, emperor!” – Knot 2
 
 ![](/media/2024/11/dsc_6281.jpg)
 

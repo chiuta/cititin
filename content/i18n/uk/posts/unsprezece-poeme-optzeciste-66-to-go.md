@@ -2,7 +2,7 @@
 title: одинадцять поем вісімдесятників (66 to go…)
 summary: «Я — плід, що впав. Я — падіння, що дало плід. Очерет і небесні тіла. Небесні тіла й очерет.» М. Кертереску тут: https://www.facebook.com/events/384651575051114/ афіша: https://cristinaropota
 ---
-![афіша Крістіни з більшою датою](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
+![афіша Крістіна з більшою датою](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
 
 «Я — плід, що впав  
 

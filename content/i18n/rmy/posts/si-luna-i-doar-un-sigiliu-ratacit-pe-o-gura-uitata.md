@@ -8,4 +8,4 @@ summary: Linko e evenimentosqo
 
 [Linko e evenimentosqo](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![thaj o ćhon si numa jekh pečato našardo / pe jekh mui bisterdo](/media/fb/126.jpg)
+![thaj e čhon si numa jekh sigilo urdino / pe jekh muj bisterdi](/media/fb/126.jpg)

@@ -10,16 +10,16 @@ summary: “人的头脑是一座舞台，其他所有人都成为演员”，�
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![OM 剧场。手工制作，在 Rădăuţi。](/media/fb/200.jpg)
+![OM剧院。手工制作,在拉道乌齐。](/media/fb/200.jpg)
 
-![OM 剧场。手工制作，在 Rădăuţi。](/media/fb/240.jpg)
+![OM剧院。手工制作,在拉道乌齐。](/media/fb/240.jpg)
 
-![OM 剧场。手工制作，在 Rădăuţi。](/media/fb/278.jpg)
+![OM剧院。手工制作,在拉道乌齐。](/media/fb/278.jpg)
 
-![OM 剧场。手工制作，在 Rădăuţi。](/media/fb/199.jpg)
+![OM剧院。手工制作,在拉道乌齐。](/media/fb/199.jpg)
 
-![OM 剧场。手工制作，在 Rădăuţi。](/media/fb/239.jpg)
+![OM剧院。手工制作,在拉道乌齐。](/media/fb/239.jpg)
 
-![OM 剧场。手工制作，在 Rădăuţi。](/media/fb/241.jpg)
+![OM剧院。手工制作,在拉道乌齐。](/media/fb/241.jpg)
 
-![OM 剧场。手工制作，在 Rădăuţi。](/media/fb/276.jpg)
+![OM剧院。手工制作,在拉道乌齐。](/media/fb/276.jpg)

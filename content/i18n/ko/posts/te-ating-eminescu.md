@@ -6,7 +6,7 @@ Eminescu는 역설적인 인물입니다. 그의 시적 본질이 종종 그의 
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![당신을 만져요, Eminescu](/media/fb/161.jpg)
+![에미네스쿠를 만진다](/media/fb/161.jpg)
 
 
-![당신을 만져요, Eminescu](/media/fb/160.jpg)
+![에미네스쿠를 만진다](/media/fb/160.jpg)

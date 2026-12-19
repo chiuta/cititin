@@ -10,9 +10,9 @@ To nadal Apolodor.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Księga z Apolodorem. według Gellu Nauma w Focșani](/media/fb/012.jpg)
+![Citit În Księga o Apolodorze. według Gellu Naum we Focszani](/media/fb/012.jpg)
 
-![Citit În Księga z Apolodorem. według Gellu Nauma w Focșani](/media/fb/190.jpg)
+![Citit În Księga o Apolodorze. według Gellu Naum we Focszani](/media/fb/190.jpg)
 
 
-![Citit În Księga z Apolodorem. według Gellu Nauma w Focșani](/media/fb/011.jpg)
+![Citit În Księga o Apolodorze. według Gellu Naum we Focszani](/media/fb/011.jpg)

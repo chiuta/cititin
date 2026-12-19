@@ -8,4 +8,4 @@ Yaz portföyünüzde meşhurlarnıñ toyuna davetiye eksik olsa, sizni 4 tarihiy
 
  [tedbir bağlantısı](https://fb.me/e/XVvhAiCG)
 
-![şiirli toy mevsimini açamız](/media/fb/101.jpg)
+![şiiriy toy sezonını açamız](/media/fb/101.jpg)

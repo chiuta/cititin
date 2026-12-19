@@ -10,13 +10,13 @@ Pohlcujúci po(h)etický divadelný performance, o ktorom budete rozprávať a n
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Biela noc galérií – Dobre. Našli sme vás. Zmluvné podmienky.](/media/fb/032.jpg)
+![Biela noc galérií – Bine. V-am găsit. Podmienky a ustanovenia.](/media/fb/032.jpg)
 
-![Biela noc galérií – Dobre. Našli sme vás. Zmluvné podmienky.](/media/fb/034.jpg)
+![Biela noc galérií – Bine. V-am găsit. Podmienky a ustanovenia.](/media/fb/034.jpg)
 
 
-![Biela noc galérií – Dobre. Našli sme vás. Zmluvné podmienky.](/media/fb/008.jpg)
+![Biela noc galérií – Bine. V-am găsit. Podmienky a ustanovenia.](/media/fb/008.jpg)
 
-![Biela noc galérií – Dobre. Našli sme vás. Zmluvné podmienky.](/media/fb/009.png)
+![Biela noc galérií – Bine. V-am găsit. Podmienky a ustanovenia.](/media/fb/009.png)
 
-![Biela noc galérií – Dobre. Našli sme vás. Zmluvné podmienky.](/media/fb/031.jpg)
+![Biela noc galérií – Bine. V-am găsit. Podmienky a ustanovenia.](/media/fb/031.jpg)

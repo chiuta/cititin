@@ -8,7 +8,7 @@ Kurs na poziomie początkującym dla osób pracujących w teatrze lub w dziedzin
 
 **Gdzie:** Strada Plantelor 4, Bukareszt
 
-![Kurs Social Media dla Artystów](/media/fb/067.jpg)
+![Kurs social mediów dla artystów](/media/fb/067.jpg)
 
 
-![Kurs Social Media dla Artystów](/media/fb/072.jpg)
+![Kurs social mediów dla artystów](/media/fb/072.jpg)

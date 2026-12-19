@@ -10,4 +10,4 @@ Espectáculo de teatro no visual con Adina Iftime, Olga Berar y Adrian Ciglenean
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit. Ajuste Poético de Fiestas](/media/fb/010.jpg)
+![Bine. V-am găsit Ajuste poético de fiestas](/media/fb/010.jpg)

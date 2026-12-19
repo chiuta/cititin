@@ -12,8 +12,8 @@ Detajet e eventit:
 
 [https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
 
-![Për Vama Vechen dhe doganat e tjera të ekzistencës sonë](/media/fb/256.jpg)
+![Rreth Vama Veche dhe doganave të tjera të ekzistencës sonë](/media/fb/256.jpg)
 
-![Për Vama Vechen dhe doganat e tjera të ekzistencës sonë](/media/fb/258.jpg)
+![Rreth Vama Veche dhe doganave të tjera të ekzistencës sonë](/media/fb/258.jpg)
 
-![Për Vama Vechen dhe doganat e tjera të ekzistencës sonë](/media/fb/259.jpg)
+![Rreth Vama Veche dhe doganave të tjera të ekzistencës sonë](/media/fb/259.jpg)

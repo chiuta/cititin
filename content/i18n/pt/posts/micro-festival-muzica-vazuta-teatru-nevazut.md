@@ -6,9 +6,9 @@ summary: https://www.facebook.com/events/108692546250456/
 
 [https://www.facebook.com/events/108692546250456/](https://www.facebook.com/events/108692546250456/)
 
-![microfestival. música vista / teatro não visto](/media/fb/180.jpg)
+![micro-festival. música vista / teatro invisível](/media/fb/180.jpg)
 
-![microfestival. música vista / teatro não visto](/media/fb/181.jpg)
+![micro-festival. música vista / teatro invisível](/media/fb/181.jpg)
 
 
-![microfestival. música vista / teatro não visto](/media/fb/179.png)
+![micro-festival. música vista / teatro invisível](/media/fb/179.png)

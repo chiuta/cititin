@@ -10,9 +10,9 @@ A TFBésVFM városi emblematikus helyekről és emberekről szóló immerzív el
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBésVFM teltház](/media/fb/176.jpg)
+![TFBșiVFM teltház](/media/fb/176.jpg)
 
 
-![TFBésVFM teltház](/media/fb/174.jpg)
+![TFBșiVFM teltház](/media/fb/174.jpg)
 
-![TFBésVFM teltház](/media/fb/175.jpg)
+![TFBșiVFM teltház](/media/fb/175.jpg)

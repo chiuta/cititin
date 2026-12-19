@@ -16,9 +16,9 @@ Dě[kujeme, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Obvykle před představením letáky nerozdáváme…](/media/fb/198.jpg)
+![Před představením obvykle letáky nerozdáváme…](/media/fb/198.jpg)
 
-![Obvykle před představením letáky nerozdáváme…](/media/fb/207.jpg)
+![Před představením obvykle letáky nerozdáváme…](/media/fb/207.jpg)
 
 
-![Obvykle před představením letáky nerozdáváme…](/media/fb/209.jpg)
+![Před představením obvykle letáky nerozdáváme…](/media/fb/209.jpg)

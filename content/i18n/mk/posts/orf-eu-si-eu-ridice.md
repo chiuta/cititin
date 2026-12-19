@@ -6,4 +6,4 @@ summary: орфеј и еуридика, сензорен перформанс �
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![орф еу и еу ридике](/media/fb/172.jpg)
+![orf јас и јас дигни](/media/fb/172.jpg)

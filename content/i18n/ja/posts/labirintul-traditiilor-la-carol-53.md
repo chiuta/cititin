@@ -2,7 +2,7 @@
 title: Carol 53での伝統の迷宮
 summary: Compania de Teatru LabirintとAsociația A-Maze me!が、明日(7月25日木曜)午後6時からCarol 53で、伝統とそれが私たちをどう定義するかをテーマにした感覚的迷宮演劇のプレゼンテーションにご招待します。
 ---
-![Carol 53での伝統の迷宮](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
+![カロル53での伝統の迷宮](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
 
 Compania de Teatru LabirintとAsociația A-Maze me!が、明日(7月25日木曜)午後6時からCarol 53で、伝統とそれが私たちをどう定義するかをテーマにした感覚的迷宮演劇のプレゼンテーションにご招待します。
 

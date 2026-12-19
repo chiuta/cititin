@@ -10,7 +10,7 @@ Spectaculum probationis spatialis pro pueris magnis et parvis.
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mimus et ORB in spatio co(s)mico](/media/fb/063.jpg)
+![Mimus et CAECUS in spatio co(s)mico](/media/fb/063.jpg)
 
 
-![Mimus et ORB in spatio co(s)mico](/media/fb/065.jpg)
+![Mimus et CAECUS in spatio co(s)mico](/media/fb/065.jpg)

@@ -12,4 +12,4 @@ Details und Reservierungen im Link:
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![Hyperrealität Superscrieri 2.0](/media/fb/162.jpg)
+![Hyperrealität Überschreibungen 2.0](/media/fb/162.jpg)

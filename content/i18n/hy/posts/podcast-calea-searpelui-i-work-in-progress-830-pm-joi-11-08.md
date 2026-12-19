@@ -12,10 +12,10 @@ summary: Այս երեկո Citit În-ը դառնում է Ascultat În։ Գտե�
 
 այստեղ [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![Calea Șearpelui I փոդքասթ (work in progress) – երեկոյան 8:30, հինգշաբթի 11.08](/media/fb/182.jpg)
+![podcast Calea Șearpelui I (work in progress) – երեկոյան ժամը 8:30, հինգշաբթի 11.08](/media/fb/182.jpg)
 
-![Calea Șearpelui I փոդքասթ (work in progress) – երեկոյան 8:30, հինգշաբթի 11.08](/media/fb/186.jpg)
+![podcast Calea Șearpelui I (work in progress) – երեկոյան ժամը 8:30, հինգշաբթի 11.08](/media/fb/186.jpg)
 
-![Calea Șearpelui I փոդքասթ (work in progress) – երեկոյան 8:30, հինգշաբթի 11.08](/media/fb/184.jpg)
+![podcast Calea Șearpelui I (work in progress) – երեկոյան ժամը 8:30, հինգշաբթի 11.08](/media/fb/184.jpg)
 
-![Calea Șearpelui I փոդքասթ (work in progress) – երեկոյան 8:30, հինգշաբթի 11.08](/media/fb/185.jpg)
+![podcast Calea Șearpelui I (work in progress) – երեկոյան ժամը 8:30, հինգշաբթի 11.08](/media/fb/185.jpg)

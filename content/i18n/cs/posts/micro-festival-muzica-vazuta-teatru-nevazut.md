@@ -6,9 +6,9 @@ summary: https://www.facebook.com/events/108692546250456/
 
 [https://www.facebook.com/events/108692546250456/](https://www.facebook.com/events/108692546250456/)
 
-![mikrofestival. viděná hudba / neviděné divadlo](/media/fb/180.jpg)
+![mikrofestival. hudba vidět / divadlo neviditelné](/media/fb/180.jpg)
 
-![mikrofestival. viděná hudba / neviděné divadlo](/media/fb/181.jpg)
+![mikrofestival. hudba vidět / divadlo neviditelné](/media/fb/181.jpg)
 
 
-![mikrofestival. viděná hudba / neviděné divadlo](/media/fb/179.png)
+![mikrofestival. hudba vidět / divadlo neviditelné](/media/fb/179.png)

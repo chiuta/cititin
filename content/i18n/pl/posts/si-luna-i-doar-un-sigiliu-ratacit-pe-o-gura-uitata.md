@@ -8,4 +8,4 @@ summary: Link do wydarzenia
 
 [Link do wydarzenia](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![i księżyc to tylko pieczęć zagubiona / na zapomnianych ustach](/media/fb/126.jpg)
+![a księżyc to tylko zabłąkana pieczęć / na zapomnianych ustach](/media/fb/126.jpg)

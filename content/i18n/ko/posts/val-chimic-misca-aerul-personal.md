@@ -10,4 +10,4 @@ val chimic은 드문 시적 우주입니다. 여러분을 위한 선(善)의 사
 
 [행사 링크](https://fb.me/e/4muvJeCJc)
 
-![val chimic이 개인의 공기를 움직입니다](/media/fb/085.jpg)
+![화학적 파도가 개인의 공기를 흔든다](/media/fb/085.jpg)

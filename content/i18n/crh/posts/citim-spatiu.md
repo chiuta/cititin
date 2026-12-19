@@ -2,7 +2,7 @@
 title: mekânnı oqumız
 summary: Şahsiy mekân, hayalî mekân, mimarlıq mekânı, boş mekân, Capitol’nıñ poetik mekânı. Fırsat içün Save or Cancel’ge teşekkür etemiz, tafsilât ve rezervasyon (yerler sıñırlı) mında: https://www.facebook.com/events/1663490407312393/
 ---
-![Capitol afişası](/media/2016/09/afis-capitol.png)
+![capitol afişası](/media/2016/09/afis-capitol.png)
 
   
 

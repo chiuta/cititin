@@ -12,4 +12,4 @@ Friends for Friends財団に感謝します!
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![ハイパーリアリティ スーパースクリエリ 2.0](/media/fb/162.jpg)
+![ハイパーリアリティ スーパー書き込み 2.0](/media/fb/162.jpg)

@@ -10,4 +10,4 @@ Hívd a 0721.831.160-as számot, hogy bejelentkezz a kalandra 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![mennyire kalandos lehet egy csiga?](/media/fb/188.jpg)
+![mennyire lehet kalandos egy csiga?](/media/fb/188.jpg)

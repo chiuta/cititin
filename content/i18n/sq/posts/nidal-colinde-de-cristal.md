@@ -10,6 +10,6 @@ Koncert me Nidal Ștefan Hamad Al-Essa në stacionin Voyager I, me bileta në hy
 
 Rezervime dhe detaje (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Kolinda Kristali” te Voyager I](/media/fb/013.jpg)
+![NIDAL „Kolinda kristali” në Voyager I](/media/fb/013.jpg)
 
-![NIDAL „Kolinda Kristali” te Voyager I](/media/fb/014.jpg)
+![NIDAL „Kolinda kristali” në Voyager I](/media/fb/014.jpg)

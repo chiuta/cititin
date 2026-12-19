@@ -10,11 +10,11 @@ se zavřenýma očima se samozřejmě vidí mnohem lépe.
 
 [Událost na FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7. května, neděle dobrovolného zaslepení](/media/fb/108.jpg)
+![7. května, neděle dobrovolné slepoty](/media/fb/108.jpg)
 
-![7. května, neděle dobrovolného zaslepení](/media/fb/111.jpg)
+![7. května, neděle dobrovolné slepoty](/media/fb/111.jpg)
 
 
-![7. května, neděle dobrovolného zaslepení](/media/fb/112.jpg)
+![7. května, neděle dobrovolné slepoty](/media/fb/112.jpg)
 
-![7. května, neděle dobrovolného zaslepení](/media/fb/114.jpg)
+![7. května, neděle dobrovolné slepoty](/media/fb/114.jpg)

@@ -28,13 +28,13 @@ P.S. Besucht auch die anderen Aufführungen aus dem Hause des Theaterlabors ´Ci
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Wie wird man reich und einflussreich. Scenario von Alexandru Macedonski.](/media/fb/196.jpg)
+![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Wie wird man reich und einflussreich. Scenario von Alexandru Macedonski.](/media/fb/223.jpg)
+![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Wie wird man reich und einflussreich. Scenario von Alexandru Macedonski.](/media/fb/229.jpg)
+![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Wie wird man reich und einflussreich. Scenario von Alexandru Macedonski.](/media/fb/225.jpg)
+![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Wie wird man reich und einflussreich. Scenario von Alexandru Macedonski.](/media/fb/226.jpg)
+![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/226.jpg)

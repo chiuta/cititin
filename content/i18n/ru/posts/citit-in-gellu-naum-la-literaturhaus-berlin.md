@@ -6,4 +6,4 @@ summary: По приглашению ICR Berlin наши упражнения д
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Гелу Наум в Literaturhaus, Берлин](/media/fb/171.jpg)
+![Citit În Желлу Наум в Literaturhaus, Берлин](/media/fb/171.jpg)

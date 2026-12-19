@@ -10,9 +10,9 @@ TFBaVFM je seriál imerzivních představení o emblematických místech a lidec
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBaVFM vyprodáno](/media/fb/176.jpg)
+![TFBșiVFM plný sál](/media/fb/176.jpg)
 
 
-![TFBaVFM vyprodáno](/media/fb/174.jpg)
+![TFBșiVFM plný sál](/media/fb/174.jpg)
 
-![TFBaVFM vyprodáno](/media/fb/175.jpg)
+![TFBșiVFM plný sál](/media/fb/175.jpg)

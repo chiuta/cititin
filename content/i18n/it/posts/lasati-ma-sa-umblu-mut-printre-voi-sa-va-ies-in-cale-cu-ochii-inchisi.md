@@ -42,6 +42,6 @@ andare muto in mezzo a voi,
 
 venirvi incontro con gli occhi chiusi.
 
-![Lăsaţi-mă andare muto in mezzo a voi, venirvi incontro con gli occhi chiusi.](/media/fb/060.jpg)
+![Lasciatemi camminare muto in mezzo a voi, venirvi incontro a occhi chiusi.](/media/fb/060.jpg)
 
-![Lăsaţi-mă andare muto in mezzo a voi, venirvi incontro con gli occhi chiusi.](/media/fb/075.jpg)
+![Lasciatemi camminare muto in mezzo a voi, venirvi incontro a occhi chiusi.](/media/fb/075.jpg)

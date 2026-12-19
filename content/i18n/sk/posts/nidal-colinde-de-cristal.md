@@ -10,6 +10,6 @@ Koncert s Nidalom Ștefanom Hamadom Al-Essom na stanici Voyager I, so vstupenkam
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Krištáľové koledy“ na Voyageri I](/media/fb/013.jpg)
+![NIDAL „Kryštálové koledy“ vo Voyager I](/media/fb/013.jpg)
 
-![NIDAL „Krištáľové koledy“ na Voyageri I](/media/fb/014.jpg)
+![NIDAL „Kryštálové koledy“ vo Voyager I](/media/fb/014.jpg)

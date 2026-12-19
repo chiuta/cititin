@@ -8,4 +8,4 @@ Kdyby vám v letním programu chyběla pozvánka na svatbu nějakých celebrit, 
 
  [odkaz na událost](https://fb.me/e/XVvhAiCG)
 
-![otevíráme sezónu poetických svateb](/media/fb/101.jpg)
+![otevíráme sezonu poetických svateb](/media/fb/101.jpg)

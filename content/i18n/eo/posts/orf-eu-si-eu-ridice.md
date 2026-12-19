@@ -6,4 +6,4 @@ orf**eo kaj eŭ**ridiko, senspertea performanco pri la forkuro post la bildo kaj
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu kaj eu ridice](/media/fb/172.jpg)
+![orf mi kaj mi leviĝu](/media/fb/172.jpg)

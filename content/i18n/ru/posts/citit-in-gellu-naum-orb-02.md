@@ -8,4 +8,4 @@ summary: Берём Ольгу Берар за скрипку и наносим 
 
 **Где:** Show-room Louis Blanc, 10, за зданием Правительства
 
-![Citit în Гелу Наум](/media/fb/183.jpg)
+![Citit în Желлу Наум](/media/fb/183.jpg)

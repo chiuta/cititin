@@ -2,7 +2,7 @@
 title: leggiamo lo spazio
 summary: Lo spazio personale, lo spazio immaginario, lo spazio architettonico, lo spazio vuoto, lo spazio poetico Capitol. Grazie a Save or Cancel per l'opportunità, dettagli e prenotazioni (posti limitati) qui: https://www.facebook.com/events/1663490407312393/
 ---
-![locandina capitol](/media/2016/09/afis-capitol.png)
+![locandina capitolo](/media/2016/09/afis-capitol.png)
 
   
 

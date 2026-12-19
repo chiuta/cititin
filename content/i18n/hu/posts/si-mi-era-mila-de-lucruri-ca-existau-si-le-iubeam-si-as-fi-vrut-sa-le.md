@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, performatív portré, érzékszervileg kiegészítv
 
 [az esemény linkje](https://fb.me/e/xPwRvKJ9)
 
-![és sajnáltam a dolgokat, mert léteztek, és szerettem őket, és meg akartam védeni őket](/media/fb/127.jpg)
+![és sajnáltam a dolgokat, hogy léteztek, és szerettem őket, és meg akartam védeni őket](/media/fb/127.jpg)

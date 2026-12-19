@@ -8,23 +8,23 @@ Na privítanie Nedele slepého sa v sobotu večer pripravujeme a v nedeľu popol
 
 **Kde:** Curtea Space Gallery, Bukurešť
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/043.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/043.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/049.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/049.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/133.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/133.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/143.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/143.jpg)
 
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/044.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/044.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/045.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/045.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/046.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/046.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/047.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/047.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/048.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/048.jpg)
 
-![Nedeľa slepého – po(h)etické divadlo](/media/fb/050.jpg)
+![Nedeľa slepca – po(h)etické divadlo](/media/fb/050.jpg)

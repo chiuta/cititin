@@ -10,6 +10,6 @@ summary: 보이저 I 스테이션에서 열리는 Nidal Ștefan Hamad Al-Essa의
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL “크리스털 캐럴” – 보이저 I에서](/media/fb/013.jpg)
+![NIDAL 「크리스털 캐럴」 보이저 1호에서](/media/fb/013.jpg)
 
-![NIDAL “크리스털 캐럴” – 보이저 I에서](/media/fb/014.jpg)
+![NIDAL 「크리스털 캐럴」 보이저 1호에서](/media/fb/014.jpg)

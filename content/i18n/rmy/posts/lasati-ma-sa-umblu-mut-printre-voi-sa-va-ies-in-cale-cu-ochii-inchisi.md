@@ -42,6 +42,6 @@ te phirav lolo maškar tumende,
 
 te avav ande tumaro drom e phandle jakhenca.
 
-![“Muk man te phirav lolo maškar tumende, te avav ande tumaro drom e phandle jakhenca.”](/media/fb/060.jpg)
+![Mukhen man te phirav bešto maškar tumende, te avav ando drom le phandle jakhenca.](/media/fb/060.jpg)
 
-![“Muk man te phirav lolo maškar tumende, te avav ande tumaro drom e phandle jakhenca.”](/media/fb/075.jpg)
+![Mukhen man te phirav bešto maškar tumende, te avav ando drom le phandle jakhenca.](/media/fb/075.jpg)

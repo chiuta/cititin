@@ -10,4 +10,4 @@ Matiné dadaísta para niños grandes y pequeños.
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![EL GRAN LIBRO DE APOLODA!DA!](/media/fb/015.jpg)
+![¡EL GRAN LIBRO DE APOLODA!DA!](/media/fb/015.jpg)

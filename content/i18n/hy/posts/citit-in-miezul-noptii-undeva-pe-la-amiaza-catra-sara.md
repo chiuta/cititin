@@ -10,4 +10,4 @@ Cluj-Napoca։ Երբևէ առաջին զգայական ալբոմի շնորհա
 
 [https://www.facebook.com/events/439389709483253/](https://www.facebook.com/events/439389709483253/)
 
-![Citit În Կեսգիշերին՝ ինչ-որ տեղ կեսօրին՝ դեպի երեկո։](/media/fb/283.jpg)
+![Citit În Կեսգիշերը ինչ-որ տեղ կեսօրին, երեկոյին մոտ։](/media/fb/283.jpg)

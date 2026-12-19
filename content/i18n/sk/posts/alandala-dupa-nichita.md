@@ -2,7 +2,7 @@
 title: alandala podľa Nichitu
 summary: v sobotu o 7 „zmizol si z mojej mysle! vráť sa mi do srdca!“ https://www.facebook.com/events/774673355982902/
 ---
-![plagát alandala](/media/2015/05/afis-alandala.jpg)
+![plagát chaoticky](/media/2015/05/afis-alandala.jpg)
 
 v sobotu o 7  
 

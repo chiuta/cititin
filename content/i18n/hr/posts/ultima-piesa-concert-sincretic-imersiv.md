@@ -8,13 +8,13 @@ Sinkretički imerzivni koncert u MINA – Muzeju nove imerzivne umjetnosti, Buku
 
 **Gdje:** MINA – Muzej nove imerzivne umjetnosti, Bukurešt
 
-![Posljednja skladba – sinkretički imerzivni koncert](/media/fb/001.png)
+![Posljednja skladba – imerzivni sinkretički koncert](/media/fb/001.png)
 
-![Posljednja skladba – sinkretički imerzivni koncert](/media/fb/006.jpg)
+![Posljednja skladba – imerzivni sinkretički koncert](/media/fb/006.jpg)
 
-![Posljednja skladba – sinkretički imerzivni koncert](/media/fb/055.jpg)
+![Posljednja skladba – imerzivni sinkretički koncert](/media/fb/055.jpg)
 
 
-![Posljednja skladba – sinkretički imerzivni koncert](/media/fb/007.jpg)
+![Posljednja skladba – imerzivni sinkretički koncert](/media/fb/007.jpg)
 
-![Posljednja skladba – sinkretički imerzivni koncert](/media/fb/017.jpg)
+![Posljednja skladba – imerzivni sinkretički koncert](/media/fb/017.jpg)

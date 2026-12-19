@@ -10,6 +10,6 @@ Konzert mit Nidal Ștefan Hamad Al-Essa auf der Station Voyager I, mit Eintritts
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Kristallkolinde“ auf Voyager I](/media/fb/013.jpg)
+![NIDAL „Kristall-Weihnachtslieder“ bei Voyager I](/media/fb/013.jpg)
 
-![NIDAL „Kristallkolinde“ auf Voyager I](/media/fb/014.jpg)
+![NIDAL „Kristall-Weihnachtslieder“ bei Voyager I](/media/fb/014.jpg)

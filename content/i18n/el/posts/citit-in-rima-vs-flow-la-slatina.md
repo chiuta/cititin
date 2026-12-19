@@ -2,7 +2,7 @@
 title: Citit În Ρίμα vs. Flow στη Slatina
 summary: Κυριακή 16 Ιουνίου στις 6 – παράσταση θεάτρου και αισθητηριακής ποίησης. Hip-hop λυρική (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Ερμηνευμένη αισθητηριακά από το Citit În με τη συμμετοχή
 ---
-![Citit În Ρίμα vs. Flow στη Slatina](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Citit În Ρίμα vs. Flow στο Σλατίνα](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 Κυριακή 16 Ιουνίου στις 6 – παράσταση θεάτρου και αισθητηριακής ποίησης.  
 

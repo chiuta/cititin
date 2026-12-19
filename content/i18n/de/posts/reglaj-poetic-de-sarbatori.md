@@ -10,4 +10,4 @@ Nicht-visuelle Theateraufführung mit Adina Iftime, Olga Berar und Adrian Ciglen
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit. Poetische Feiertagseinstellung](/media/fb/010.jpg)
+![Bine. V-am găsit Poetische Feiertagseinstellung](/media/fb/010.jpg)

@@ -2,7 +2,7 @@
 title: biz şiir yazmaymız, areket şiirlerini oquymız (✨mircea cărtărescu)
 summary: Er anda, Kâinatnıñ bir yerinde, kimse bir şiir yazmay. Vaziyet Focșani'deki Halq Ateneumında, cuma künü saat 6'dan 7:15'ke qadar bundan soñ böyle devam etmez. https://www.facebook.com/events/1670342719
 ---
-![afiş citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
+![citit in cartarescu 3 afişası](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 
 Er anda, Kâinatnıñ bir yerinde, kimse bir şiir yazmay. Vaziyet Focșani'deki Halq Ateneumında, cuma künü saat 6'dan 7:15'ke qadar bundan soñ böyle devam etmez.  
 

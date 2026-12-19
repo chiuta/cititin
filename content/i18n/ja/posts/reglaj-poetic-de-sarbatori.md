@@ -10,4 +10,4 @@ summary: アディナ・イフティメ、オルガ・ベラル、アドリア�
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![ようこそ。見つけましたよ。祝祭の詩的チューニング](/media/fb/010.jpg)
+![Bine. V-am găsit 祝祭の詩的チューニング](/media/fb/010.jpg)

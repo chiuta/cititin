@@ -2,7 +2,7 @@
 title: Kërkojmë bashkëpunëtorë ndijues në Cluj-Napoca
 summary: Nëse dëshiron të vish me ne dhe të krijojmë bashkë një shfaqje teatri shqisor-labirint, ja një rast i mirë: 20-26 MAJ, në kuadër të Ditëve të Clujit: montimi dhe interpretimi i një itinerari shqisor që paraqet “rrugën e qytetarit nga para Epokës së Gurit drejt gurit kub e deri te bordura”
 ---
-![Kërkojmë bashkëpunëtorë ndijues në Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Kërkojmë bashkëpunëtorë shqisorë në Cluj-Napoca](/media/2013/05/flyer-13.jpg)
 
 Nëse dëshiron të vish me ne dhe të krijojmë bashkë një shfaqje teatri shqisor-labirint, ja një rast i mirë:  
 

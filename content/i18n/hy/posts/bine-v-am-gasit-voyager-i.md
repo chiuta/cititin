@@ -10,4 +10,4 @@ summary: Ողջույն, մարդ, hello, bienvenue։ Կիրակի օրը մեկ
 
 Ամրագրումներ և մանրամասներ (WhatsApp)՝ 0721 831 160 · teatruimersiv@gmail.com
 
-![Բարի գալուստ – Voyager I կայանի դիմավորման ծրագիր](/media/fb/033.jpg)
+![Bine v-am găsit – Voyager I կայանի դիմավորման ծրագիր](/media/fb/033.jpg)

@@ -6,9 +6,9 @@ summary: https://www.facebook.com/events/108692546250456/
 
 [https://www.facebook.com/events/108692546250456/](https://www.facebook.com/events/108692546250456/)
 
-![マイクロ・フェスティバル。見える音楽/見えない演劇](/media/fb/180.jpg)
+![マイクロフェスティバル。目に見える音楽 / 目に見えない演劇](/media/fb/180.jpg)
 
-![マイクロ・フェスティバル。見える音楽/見えない演劇](/media/fb/181.jpg)
+![マイクロフェスティバル。目に見える音楽 / 目に見えない演劇](/media/fb/181.jpg)
 
 
-![マイクロ・フェスティバル。見える音楽/見えない演劇](/media/fb/179.png)
+![マイクロフェスティバル。目に見える音楽 / 目に見えない演劇](/media/fb/179.png)

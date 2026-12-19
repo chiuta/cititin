@@ -8,7 +8,7 @@ Z Alexandru Pribeagu i Adrianem Ciglenean – wchodzimy prosto w parkiet.
 
 **Gdzie:** Showroom Louis Blanc nr 10, za siedzibą Rządu
 
-![Sonet dla parkietu](/media/fb/069.jpg)
+![Sonet na parkiet](/media/fb/069.jpg)
 
 
-![Sonet dla parkietu](/media/fb/068.jpg)
+![Sonet na parkiet](/media/fb/068.jpg)

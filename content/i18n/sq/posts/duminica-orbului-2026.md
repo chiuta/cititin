@@ -8,23 +8,23 @@ Në pritje të së Dielës së të Verbrit përgatitemi të shtunën në mbrëmj
 
 **Ku:** Curtea Space Gallery, Bukuresht
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/043.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/043.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/049.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/049.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/133.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/133.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/143.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/143.jpg)
 
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/044.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/044.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/045.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/045.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/046.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/046.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/047.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/047.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/048.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/048.jpg)
 
-![E diela e të Verbrit – teatër po(h)etik](/media/fb/050.jpg)
+![E diela e të verbrit – teatër po(h)etik](/media/fb/050.jpg)

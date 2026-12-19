@@ -29,17 +29,17 @@ Nichitam signo crucis muniti ingressi sumus. Non in ipsum hospitium neque in tab
 
 [nexus eventus](https://www.facebook.com/events/6009887935803396)
 
-![quid quaerebat spectaculum poeticum, sensibus auctum, apud Hanul lui Manuc?](/media/fb/100.jpg)
+![quid quaerebat spectaculum poeticum, sensibus auctum, in Deversorio Manuc?](/media/fb/100.jpg)
 
-![quid quaerebat spectaculum poeticum, sensibus auctum, apud Hanul lui Manuc?](/media/fb/125.jpg)
+![quid quaerebat spectaculum poeticum, sensibus auctum, in Deversorio Manuc?](/media/fb/125.jpg)
 
-![quid quaerebat spectaculum poeticum, sensibus auctum, apud Hanul lui Manuc?](/media/fb/146.jpg)
+![quid quaerebat spectaculum poeticum, sensibus auctum, in Deversorio Manuc?](/media/fb/146.jpg)
 
-![quid quaerebat spectaculum poeticum, sensibus auctum, apud Hanul lui Manuc?](/media/fb/163.jpg)
+![quid quaerebat spectaculum poeticum, sensibus auctum, in Deversorio Manuc?](/media/fb/163.jpg)
 
 
-![quid quaerebat spectaculum poeticum, sensibus auctum, apud Hanul lui Manuc?](/media/fb/102.jpg)
+![quid quaerebat spectaculum poeticum, sensibus auctum, in Deversorio Manuc?](/media/fb/102.jpg)
 
-![quid quaerebat spectaculum poeticum, sensibus auctum, apud Hanul lui Manuc?](/media/fb/124.jpg)
+![quid quaerebat spectaculum poeticum, sensibus auctum, in Deversorio Manuc?](/media/fb/124.jpg)
 
-![quid quaerebat spectaculum poeticum, sensibus auctum, apud Hanul lui Manuc?](/media/fb/144.jpg)
+![quid quaerebat spectaculum poeticum, sensibus auctum, in Deversorio Manuc?](/media/fb/144.jpg)

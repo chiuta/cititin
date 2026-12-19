@@ -8,6 +8,6 @@ Omni momento, alicubi in Universo, aliquis poesin non scribit. Res sic diutius p
 
 [https://www.facebook.com/events/1670342719909620/](https://www.facebook.com/events/1670342719909620/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
 
-![nos poesias non scribimus, poesias actionis legimus (✨mircea cărtărescu)](/media/fb/128.jpg)
+![non poemata scribimus, poemata actionis legimus (✨mircea cărtărescu)](/media/fb/128.jpg)
 
-![nos poesias non scribimus, poesias actionis legimus (✨mircea cărtărescu)](/media/fb/187.jpg)
+![non poemata scribimus, poemata actionis legimus (✨mircea cărtărescu)](/media/fb/187.jpg)

@@ -14,9 +14,9 @@ Samozřejmě přijímáme dary!
 
 🙂
 
-![citit în cinci – v pondělí 19. listopadu, Casa Carol 53, ve 21:00](/media/fb/019.jpg)
+![citit în pět – pondělí 19. listopadu, Casa Carol 53, 21:00](/media/fb/019.jpg)
 
-![citit în cinci – v pondělí 19. listopadu, Casa Carol 53, ve 21:00](/media/fb/324.jpg)
+![citit în pět – pondělí 19. listopadu, Casa Carol 53, 21:00](/media/fb/324.jpg)
 
 
-![citit în cinci – v pondělí 19. listopadu, Casa Carol 53, ve 21:00](/media/fb/325.jpg)
+![citit în pět – pondělí 19. listopadu, Casa Carol 53, 21:00](/media/fb/325.jpg)

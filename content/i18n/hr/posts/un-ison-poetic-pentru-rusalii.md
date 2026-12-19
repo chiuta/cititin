@@ -8,7 +8,7 @@ Pjesnička predstava u Curtea Space Gallery uoči Duhova.
 
 **Gdje:** Curtea Space Gallery, Bukurešt
 
-![pjesnički ison (za Duhove)](/media/fb/042.jpg)
+![poetski ison (za Duhove)](/media/fb/042.jpg)
 
 
-![pjesnički ison (za Duhove)](/media/fb/041.jpg)
+![poetski ison (za Duhove)](/media/fb/041.jpg)

@@ -8,15 +8,15 @@ jeden dzień, jedna godzina, jedno miejsce. poezja. czytamy lepiej.
 
 [link do wydarzenia](https://fb.me/e/5uaTArqwi), rezerwacje i szczegóły pod adresem cititin23@gmail.com
 
-![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/140.jpg)
+![26.02.2023 – wiosenny dzień, karnawał, ostatki](/media/fb/140.jpg)
 
-![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/137.jpg)
+![26.02.2023 – wiosenny dzień, karnawał, ostatki](/media/fb/137.jpg)
 
 
-![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/134.jpg)
+![26.02.2023 – wiosenny dzień, karnawał, ostatki](/media/fb/134.jpg)
 
-![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/136.jpg)
+![26.02.2023 – wiosenny dzień, karnawał, ostatki](/media/fb/136.jpg)
 
-![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/135.jpg)
+![26.02.2023 – wiosenny dzień, karnawał, ostatki](/media/fb/135.jpg)
 
-![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/138.jpg)
+![26.02.2023 – wiosenny dzień, karnawał, ostatki](/media/fb/138.jpg)

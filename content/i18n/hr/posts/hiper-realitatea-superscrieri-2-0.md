@@ -12,4 +12,4 @@ Pojedinosti i rezervacije na poveznici:
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![hiper-stvarnost superscrieri 2.0](/media/fb/162.jpg)
+![hiperrealnost superupisi 2.0](/media/fb/162.jpg)

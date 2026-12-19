@@ -4,10 +4,10 @@ summary:
 ---
 ![Imaginea](/media/2012/10/gustari-senzoriale-3.jpg)
 
-![Sa vaš e simturi](/media/fb/292.jpg)
+![Sagda vaš o simturo](/media/fb/292.jpg)
 
 
-![Sa vaš e simturi](/media/fb/296.jpg)
+![Sagda vaš o simturo](/media/fb/296.jpg)
 
 ## Komentarija
 

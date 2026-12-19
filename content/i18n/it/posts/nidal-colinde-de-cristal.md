@@ -10,6 +10,6 @@ Concerto con Nidal Ștefan Hamad Al-Essa sulla stazione Voyager I, con biglietti
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL «Colinde de Cristal» a Voyager I](/media/fb/013.jpg)
+![NIDAL «Colinde di cristallo» al Voyager I](/media/fb/013.jpg)
 
-![NIDAL «Colinde de Cristal» a Voyager I](/media/fb/014.jpg)
+![NIDAL «Colinde di cristallo» al Voyager I](/media/fb/014.jpg)

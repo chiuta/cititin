@@ -10,4 +10,4 @@ summary: 안녕하세요, 사람님, hello, bienvenue! 일요일 한 시간 동�
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![만났네요 – Voyager I 정거장 환영 프로그램](/media/fb/033.jpg)
+![Bine v-am găsit – 보이저 1호 기지 환영 프로그램](/media/fb/033.jpg)

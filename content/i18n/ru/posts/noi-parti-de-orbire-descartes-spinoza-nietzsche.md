@@ -8,8 +8,8 @@ summary: Продолжение серии «camera obscura: новые част
 
 **Где:** философский факультет, Бухарестский университет
 
-![новые части слепоты: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![новые части слепоты: Декарт, Спиноза, Ницше](/media/fb/051.jpg)
 
-![новые части слепоты: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![новые части слепоты: Декарт, Спиноза, Ницше](/media/fb/052.jpg)
 
-![новые части слепоты: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![новые части слепоты: Декарт, Спиноза, Ницше](/media/fb/054.jpg)

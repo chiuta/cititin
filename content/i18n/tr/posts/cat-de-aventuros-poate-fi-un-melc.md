@@ -10,4 +10,4 @@ Maceraya yazılmak için 0721.831.160 numarasını arayın 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![bir salyangoz ne kadar maceracı olabilir?](/media/fb/188.jpg)
+![bir salyangoz ne kadar maceraperest olabilir?](/media/fb/188.jpg)

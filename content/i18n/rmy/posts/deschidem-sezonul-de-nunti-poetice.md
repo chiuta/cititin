@@ -8,4 +8,4 @@ Te tumen naj ande vara-portofolio o akharipe ko abiav varesavere xanamikenqo, am
 
  [linko e evenimentosqo](https://fb.me/e/XVvhAiCG)
 
-![putraras o sezono e poetikane abiavenqo](/media/fb/101.jpg)
+![phravas o sezono le poetikane abiavengo](/media/fb/101.jpg)

@@ -8,7 +8,7 @@ Teatrda yaki sanat saasında çalışqanlar içün başlanğıç derecesindeki k
 
 **Yer:** Plantelor sokağı 4 No., București
 
-![Sanatkârlar içün Social Media kursı](/media/fb/067.jpg)
+![Sanatkârlar içün Sosyal Medya Kursu](/media/fb/067.jpg)
 
 
-![Sanatkârlar içün Social Media kursı](/media/fb/072.jpg)
+![Sanatkârlar içün Sosyal Medya Kursu](/media/fb/072.jpg)

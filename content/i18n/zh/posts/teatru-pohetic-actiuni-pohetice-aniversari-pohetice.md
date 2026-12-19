@@ -18,6 +18,6 @@ summary: 我们在 unteatru 尽己所能地庆祝了 Gellu 先生的生日：有
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![诗意（pohetic）戏剧 • 诗意行动 • 诗意庆典](/media/fb/088.jpg)
+![诗意戏剧 • 诗意行动 • 诗意纪念日](/media/fb/088.jpg)
 
-![诗意（pohetic）戏剧 • 诗意行动 • 诗意庆典](/media/fb/087.jpg)
+![诗意戏剧 • 诗意行动 • 诗意纪念日](/media/fb/087.jpg)

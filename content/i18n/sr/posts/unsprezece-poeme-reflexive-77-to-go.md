@@ -2,7 +2,7 @@
 title: једанаест рефлексивних песама (77 to go…)
 summary: представа сензорне поезије у оквиру пројекта No.88 у ArtYourself Gallery https://www.facebook.com/events/1784308445128329/ „отварам прозор и део сам света тек сам изашао испод туша
 ---
-![плакат citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![плакат citit in рефлексиви 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 представа сензорне поезије у оквиру пројекта [No.88](http://bit.ly/1HYyZBE) у ArtYourself Gallery
 

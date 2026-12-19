@@ -8,35 +8,35 @@ in the lovely lounge of the Open Heart teahouse we blow into the wings of the po
 
 **Nod 14**
 
-– La ea nu se vede
+– On her it doesn’t show
 
-pentru că ea este timidă,
+because she is shy,
 
-și se acoperă cu propria ei privire, –
+and covers herself with her own gaze, –
 
-și se ascunde.
+and hides.
 
-– Nici la tine nu se vede,
+– On you it doesn’t show either,
 
-mi-a zis el.
+he told me.
 
-– Cum de nu se vede?
+– How come it doesn’t show?
 
-– Păi nu se vede, mi-a mai zis el.
+– Well, it just doesn’t, he told me again.
 
-– Chiar nu se vede?
+– It really doesn’t show?
 
-– Nu se vede. Întreab-o pe ea
+– It doesn’t. Ask her
 
-dacă nu mă crezi, –
+if you don’t believe me, –
 
-și mai lăsați-mă în genere
+and in general leave
 
-amândoi în pace,
+both of us in peace,
 
-că am treabă, –
+for I’ve work to do, –
 
-și ce trebuie eu să fac
+and what I have to do
 
-nu se vede.
+doesn’t show.
 

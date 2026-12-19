@@ -12,4 +12,4 @@ summary: сензоріальный перформанс Citit În @Zilele Super
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![гіпер-реальность superscrieri 2.0](/media/fb/162.jpg)
+![гіперреальность суперписаня 2.0](/media/fb/162.jpg)

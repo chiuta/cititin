@@ -10,4 +10,4 @@ Selâm, insan, hello, bienvenue! Seni bazar künü bir saatke Voyager I istasyon
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Hoş keldiñiz – Voyager I İstasyonınıñ Qarşılav Programı](/media/fb/033.jpg)
+![Bine v-am găsit – Voyager I İstasyonınıñ Qarşılav Programı](/media/fb/033.jpg)

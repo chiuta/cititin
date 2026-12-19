@@ -10,17 +10,17 @@ summary: 사람의 마음은 다른 모두가 배우가 되는 무대라고, 불
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![OM 연극. 손으로 만든 이야기, Rădăuţi에서.](/media/fb/200.jpg)
+![OM 극장. 라다우치에서 손으로 만든.](/media/fb/200.jpg)
 
-![OM 연극. 손으로 만든 이야기, Rădăuţi에서.](/media/fb/240.jpg)
+![OM 극장. 라다우치에서 손으로 만든.](/media/fb/240.jpg)
 
-![OM 연극. 손으로 만든 이야기, Rădăuţi에서.](/media/fb/278.jpg)
+![OM 극장. 라다우치에서 손으로 만든.](/media/fb/278.jpg)
 
 
-![OM 연극. 손으로 만든 이야기, Rădăuţi에서.](/media/fb/199.jpg)
+![OM 극장. 라다우치에서 손으로 만든.](/media/fb/199.jpg)
 
-![OM 연극. 손으로 만든 이야기, Rădăuţi에서.](/media/fb/239.jpg)
+![OM 극장. 라다우치에서 손으로 만든.](/media/fb/239.jpg)
 
-![OM 연극. 손으로 만든 이야기, Rădăuţi에서.](/media/fb/241.jpg)
+![OM 극장. 라다우치에서 손으로 만든.](/media/fb/241.jpg)
 
-![OM 연극. 손으로 만든 이야기, Rădăuţi에서.](/media/fb/276.jpg)
+![OM 극장. 라다우치에서 손으로 만든.](/media/fb/276.jpg)

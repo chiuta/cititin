@@ -6,4 +6,4 @@ Su invito dell'ICR Berlino, i nostri esercizi di cecità volontaria, ora anche i
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum alla Literaturhaus, Berlino](/media/fb/171.jpg)
+![Citit În Gellu Naum al Literaturhaus, Berlino](/media/fb/171.jpg)

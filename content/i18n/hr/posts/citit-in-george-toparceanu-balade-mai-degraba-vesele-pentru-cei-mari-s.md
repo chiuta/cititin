@@ -22,9 +22,9 @@ Prošao je Ekspres… ”
 
 G.Topârceanu – Ekspres
 
-![Citit În George Topârceanu (prije vesele balade za velike i male)](/media/fb/107.jpg)
+![Citit În George Topârceanu (balade prije vesele za velike i male)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (prije vesele balade za velike i male)](/media/fb/103.jpg)
+![Citit În George Topârceanu (balade prije vesele za velike i male)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (prije vesele balade za velike i male)](/media/fb/106.jpg)
+![Citit În George Topârceanu (balade prije vesele za velike i male)](/media/fb/106.jpg)

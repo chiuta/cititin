@@ -8,9 +8,9 @@ Beijada a Praça do Museu.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 
-![Espinosa lido de olhos fechados em Cluj.](/media/fb/110.jpg)
+![Citit Spinoza de olhos fechados em Cluj.](/media/fb/110.jpg)
 
-![Espinosa lido de olhos fechados em Cluj.](/media/fb/195.jpg)
+![Citit Spinoza de olhos fechados em Cluj.](/media/fb/195.jpg)
 
 
-![Espinosa lido de olhos fechados em Cluj.](/media/fb/197.jpg)
+![Citit Spinoza de olhos fechados em Cluj.](/media/fb/197.jpg)

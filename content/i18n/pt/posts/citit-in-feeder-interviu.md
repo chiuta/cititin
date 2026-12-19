@@ -6,7 +6,7 @@ summary: «Para mim, o espaço é uma espécie de reality check. Quanto melhor o
 
 o resto da entrevista [aqui](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în entrevista feeder](/media/fb/178.jpg)
+![citit în feeder entrevista](/media/fb/178.jpg)
 
 
-![citit în entrevista feeder](/media/fb/177.jpg)
+![citit în feeder entrevista](/media/fb/177.jpg)

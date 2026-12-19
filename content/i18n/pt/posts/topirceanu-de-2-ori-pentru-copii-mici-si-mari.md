@@ -12,8 +12,8 @@ no 1.º de junho voltámos à infância o mais que pudemos, porque abrimos a por
 
 [link do evento Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu duas vezes, para crianças pequenas e grandes](/media/fb/025.jpg)
+![Topîrceanu 2 vezes, para pequenos e grandes](/media/fb/025.jpg)
 
-![Topîrceanu duas vezes, para crianças pequenas e grandes](/media/fb/028.jpg)
+![Topîrceanu 2 vezes, para pequenos e grandes](/media/fb/028.jpg)
 
-![Topîrceanu duas vezes, para crianças pequenas e grandes](/media/fb/105.jpg)
+![Topîrceanu 2 vezes, para pequenos e grandes](/media/fb/105.jpg)

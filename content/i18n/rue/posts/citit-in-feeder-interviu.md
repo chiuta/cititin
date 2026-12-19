@@ -6,7 +6,7 @@ summary: “Про мене є простір чимось як reality check. �
 
 остаток інтервю [ту](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în feeder інтервю](/media/fb/178.jpg)
+![citit în Фідер інтервю](/media/fb/178.jpg)
 
 
-![citit în feeder інтервю](/media/fb/177.jpg)
+![citit în Фідер інтервю](/media/fb/177.jpg)

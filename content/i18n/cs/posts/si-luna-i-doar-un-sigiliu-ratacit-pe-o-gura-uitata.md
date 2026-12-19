@@ -8,4 +8,4 @@ summary: Odkaz na událost
 
 [Odkaz na událost](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![a měsíc je jen zbloudilá pečeť / na zapomenutých ústech](/media/fb/126.jpg)
+![a měsíc je jen zatoulaná pečeť / na zapomenutých ústech](/media/fb/126.jpg)

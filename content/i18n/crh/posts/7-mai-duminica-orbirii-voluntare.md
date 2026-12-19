@@ -10,11 +10,11 @@ közler yumuq, tabiiy ki, daa çoq körüne.
 
 [FB tedbiri](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7 mayıs, könüllü korlıqnıñ bazarı](/media/fb/108.jpg)
+![7 mayıs, könüllü körlikniñ bazar küni](/media/fb/108.jpg)
 
-![7 mayıs, könüllü korlıqnıñ bazarı](/media/fb/111.jpg)
+![7 mayıs, könüllü körlikniñ bazar küni](/media/fb/111.jpg)
 
 
-![7 mayıs, könüllü korlıqnıñ bazarı](/media/fb/112.jpg)
+![7 mayıs, könüllü körlikniñ bazar küni](/media/fb/112.jpg)
 
-![7 mayıs, könüllü korlıqnıñ bazarı](/media/fb/114.jpg)
+![7 mayıs, könüllü körlikniñ bazar küni](/media/fb/114.jpg)

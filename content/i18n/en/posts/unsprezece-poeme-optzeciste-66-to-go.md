@@ -1,16 +1,16 @@
 ---
 title: eleven poems of the eighties (66 to go…)
-summary: Trestii și corpuri cerești
+summary: Reeds and heavenly bodies
 ---
 ![poster Cristina with bigger date](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
 
-“Sunt fructul căzut  
+“I am the fallen fruit  
 
-Sunt căderea fructificată  
+I am the fall made fruitful  
 
-Trestii și corpuri cerești  
+Reeds and heavenly bodies  
 
-Corpuri cerești și trestii.”
+Heavenly bodies and reeds.”
 
 M. Cărtărescu is here:
 

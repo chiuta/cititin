@@ -10,9 +10,9 @@ Lexuesi më i madh
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Libri me Apolodor. sipas Gellu Naum në Focșani](/media/fb/012.jpg)
+![Citit În Libri me Apolodorin. sipas Gellu Naum në Focșani](/media/fb/012.jpg)
 
-![Citit În Libri me Apolodor. sipas Gellu Naum në Focșani](/media/fb/190.jpg)
+![Citit În Libri me Apolodorin. sipas Gellu Naum në Focșani](/media/fb/190.jpg)
 
 
-![Citit În Libri me Apolodor. sipas Gellu Naum në Focșani](/media/fb/011.jpg)
+![Citit În Libri me Apolodorin. sipas Gellu Naum në Focșani](/media/fb/011.jpg)

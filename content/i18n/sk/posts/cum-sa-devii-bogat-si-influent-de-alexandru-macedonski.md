@@ -28,13 +28,13 @@ P.S. Choďte aj na ďalšie predstavenia značky divadelného laboratória ´Cit
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/196.jpg)
+![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/223.jpg)
+![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/229.jpg)
+![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/225.jpg)
+![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/226.jpg)
+![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/226.jpg)

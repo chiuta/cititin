@@ -8,7 +8,7 @@ katar e 14:00 dži e 17:00 ando Muzeul Etnografic andar Cluj. Programipe thaj de
 
 ![12656226_1103495189681313_1795830022_o](/media/2016/02/12656226_1103495189681313_1795830022_o.jpg)
 
-![Mukh le Harap-Alb andar tu!](/media/fb/192.jpg)
+![Mukh e Harap-Albo andar tu!](/media/fb/192.jpg)
 
 
-![Mukh le Harap-Alb andar tu!](/media/fb/189.jpg)
+![Mukh e Harap-Albo andar tu!](/media/fb/189.jpg)

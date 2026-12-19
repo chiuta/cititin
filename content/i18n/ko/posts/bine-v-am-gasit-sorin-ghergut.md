@@ -10,7 +10,7 @@ summary: 비시각 시적 연극 공연.
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![안녕하세요. 만났네요 Sorin Gherguț](/media/fb/021.jpg)
+![Bine. V-am găsit 소린 거르구츠](/media/fb/021.jpg)
 
 
-![안녕하세요. 만났네요 Sorin Gherguț](/media/fb/002.jpg)
+![Bine. V-am găsit 소린 거르구츠](/media/fb/002.jpg)

@@ -8,7 +8,7 @@ summary: “Etika” Spinoze temelj je ovog koncepta osjetilne predstave koja ž
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![30. listopada u Seneca Anticafeu – filozofski švedski stol (na temelju Spinoze)](/media/fb/193.jpg)
+![30. listopada u Seneca Anticafe – filozofski bife (na bazi Spinoze)](/media/fb/193.jpg)
 
 
-![30. listopada u Seneca Anticafeu – filozofski švedski stol (na temelju Spinoze)](/media/fb/191.jpg)
+![30. listopada u Seneca Anticafe – filozofski bife (na bazi Spinoze)](/media/fb/191.jpg)

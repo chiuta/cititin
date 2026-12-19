@@ -10,4 +10,4 @@ summary: 달팽이 Costel보다 더 유쾌하게 모험적인 달팽이가 있�
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![달팽이는 얼마나 모험적일 수 있을까요?](/media/fb/188.jpg)
+![달팽이는 얼마나 모험적일 수 있을까?](/media/fb/188.jpg)

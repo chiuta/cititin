@@ -10,7 +10,7 @@ summary: 大きな子も小さな子も楽しめる宇宙トライアル公演�
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![ミムとORB、コ(ス)ミックな空間で](/media/fb/063.jpg)
+![ミムとORB、宇宙的(コ(ス)ミック)空間にて](/media/fb/063.jpg)
 
 
-![ミムとORB、コ(ス)ミックな空間で](/media/fb/065.jpg)
+![ミムとORB、宇宙的(コ(ス)ミック)空間にて](/media/fb/065.jpg)

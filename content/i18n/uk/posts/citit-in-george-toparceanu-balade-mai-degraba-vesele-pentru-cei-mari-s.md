@@ -22,9 +22,9 @@ summary: https://www.facebook.com/events/1423440081293319/ мантра весн
 
 G.Topârceanu – Експрес
 
-![Citit În George Topârceanu (скоріше веселі балади для дорослих і малих)](/media/fb/107.jpg)
+![Citit În Георге Топирчану (скоріше веселі балади для дорослих і малих)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (скоріше веселі балади для дорослих і малих)](/media/fb/103.jpg)
+![Citit În Георге Топирчану (скоріше веселі балади для дорослих і малих)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (скоріше веселі балади для дорослих і малих)](/media/fb/106.jpg)
+![Citit În Георге Топирчану (скоріше веселі балади для дорослих і малих)](/media/fb/106.jpg)

@@ -10,4 +10,4 @@ Dadaistička matineja za velike i male.
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![VELIKA KNJIGA S APOLODOM!DA!](/media/fb/015.jpg)
+![VELIKA KNJIGA O APOLODA!DA!](/media/fb/015.jpg)

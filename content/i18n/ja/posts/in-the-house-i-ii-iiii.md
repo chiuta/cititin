@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: 家の中で I, II, IIII
 summary: 10月9日、10日、11日のパフォーマンス・シリーズ(ライブ)。本物の詩人、ミュージシャン、作曲家、俳優たちが、ブカレスト、ベルリン、サンフランシスコの台所で互いに言葉を重ね合う仮想の家。
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

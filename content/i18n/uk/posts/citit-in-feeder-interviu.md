@@ -6,7 +6,7 @@ summary: «Для мене простір — це свого роду пере�
 
 решта інтерв’ю [тут](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![читаємо у feeder: інтерв’ю](/media/fb/178.jpg)
+![citit în feeder інтерв'ю](/media/fb/178.jpg)
 
 
-![читаємо у feeder: інтерв’ю](/media/fb/177.jpg)
+![citit în feeder інтерв'ю](/media/fb/177.jpg)

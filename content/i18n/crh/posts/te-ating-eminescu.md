@@ -7,7 +7,7 @@ Eminescu bir paradokstır, çünki onıñ şiirli cevheri çoqusı vaqıt sureti
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
 
-![sanga tiyem eminescu](/media/fb/161.jpg)
+![saña tiyem eminescu](/media/fb/161.jpg)
 
 
-![sanga tiyem eminescu](/media/fb/160.jpg)
+![saña tiyem eminescu](/media/fb/160.jpg)

@@ -10,4 +10,4 @@ Hallo, Mensch, hello, bienvenue! Wir entführen dich poetisch für eine Stunde a
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Willkommen – Empfangsprogramm der Station Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Begrüßungsprogramm der Station Voyager I](/media/fb/033.jpg)

@@ -10,7 +10,7 @@ Svemirska probna predstava za velike i male.
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim i ORB u ko(s)mičnom prostoru](/media/fb/063.jpg)
+![Mim i ORB u ko(s)mičkom prostoru](/media/fb/063.jpg)
 
 
-![Mim i ORB u ko(s)mičnom prostoru](/media/fb/065.jpg)
+![Mim i ORB u ko(s)mičkom prostoru](/media/fb/065.jpg)

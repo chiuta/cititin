@@ -10,4 +10,4 @@ Dadaista matiné nagy és kis gyerekeknek.
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![AZ APOLODA!DA! NAGY KÖNYVE](/media/fb/015.jpg)
+![APOLODOR NAGY KÖNYVE!](/media/fb/015.jpg)

@@ -10,4 +10,4 @@ val chimic je vzácny poetický vesmír. púšť dobra pre vás
 
 [odkaz na udalosť](https://fb.me/e/4muvJeCJc)
 
-![val chimic hýbe osobným vzduchom](/media/fb/085.jpg)
+![chemická vlna hýbe osobným vzduchom](/media/fb/085.jpg)

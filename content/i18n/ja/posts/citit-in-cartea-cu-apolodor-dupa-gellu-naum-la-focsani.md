@@ -10,9 +10,9 @@ summary: いちばん偉大な読者は、やはりアポロドール。 https:/
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În『アポロドールの本』――ジェッル・ナウムに倣って、フォクシャニで](/media/fb/012.jpg)
+![Citit În アポロドルの本。フォクシャニでのゲッル・ナウム作品より](/media/fb/012.jpg)
 
-![Citit În『アポロドールの本』――ジェッル・ナウムに倣って、フォクシャニで](/media/fb/190.jpg)
+![Citit În アポロドルの本。フォクシャニでのゲッル・ナウム作品より](/media/fb/190.jpg)
 
 
-![Citit În『アポロドールの本』――ジェッル・ナウムに倣って、フォクシャニで](/media/fb/011.jpg)
+![Citit În アポロドルの本。フォクシャニでのゲッル・ナウム作品より](/media/fb/011.jpg)

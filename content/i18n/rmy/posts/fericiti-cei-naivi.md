@@ -2,7 +2,7 @@
 title: Baxtale le naivne …
 summary: … ke lengi si e poezija e palune so kon si e jakhenca phandle kamen te genen la angle. Detalji e evenimentosqe: https://www.facebook.com/events/149110281944753/ Źukaras, Vali Petridean, vaš o zakono te hasnaras
 ---
-![Baxtale le naivne ...](/media/2013/06/citit-in-iv-2.jpg)
+![Bahtale le naivne ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … ke lengi si e poezija e palune so kon si e jakhenca phandle kamen te genen la angle.
 

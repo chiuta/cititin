@@ -10,4 +10,4 @@ val chimic është një univers poetik i rrallë. një shkretëtirë mirësie p�
 
 [lidhja e eventit](https://fb.me/e/4muvJeCJc)
 
-![val chimic e lëviz ajrin personal](/media/fb/085.jpg)
+![vale kimike lëvizin ajrin personal](/media/fb/085.jpg)

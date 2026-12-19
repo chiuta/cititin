@@ -12,8 +12,8 @@ summary: 6월 1일 어린이날에는 할 수 있는 만큼 어린 시절을 보
 
 [Topîrceanu 2 행사 링크](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu를 두 번, 어린이와 어른을 위하여](/media/fb/025.jpg)
+![어린이와 어른을 위한 토프르체아누, 두 번](/media/fb/025.jpg)
 
-![Topîrceanu를 두 번, 어린이와 어른을 위하여](/media/fb/028.jpg)
+![어린이와 어른을 위한 토프르체아누, 두 번](/media/fb/028.jpg)
 
-![Topîrceanu를 두 번, 어린이와 어른을 위하여](/media/fb/105.jpg)
+![어린이와 어른을 위한 토프르체아누, 두 번](/media/fb/105.jpg)

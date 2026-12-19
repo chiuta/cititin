@@ -22,9 +22,9 @@ summary: https://www.facebook.com/events/1423440081293319/ мантрата на
 
 G.Topârceanu – Експресот
 
-![Citit În George Topârceanu (балади повеќе весели за големи и мали)](/media/fb/107.jpg)
+![Citit În Џорџ Топарчану (балади поскоро весели за големи и мали)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (балади повеќе весели за големи и мали)](/media/fb/103.jpg)
+![Citit În Џорџ Топарчану (балади поскоро весели за големи и мали)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (балади повеќе весели за големи и мали)](/media/fb/106.jpg)
+![Citit În Џорџ Топарчану (балади поскоро весели за големи и мали)](/media/fb/106.jpg)

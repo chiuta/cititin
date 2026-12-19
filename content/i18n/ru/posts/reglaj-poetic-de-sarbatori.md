@@ -10,4 +10,4 @@ summary: Спектакль невизуального театра с Adina Ift
 
 Бронирование и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit. Поэтическая настройка к праздникам](/media/fb/010.jpg)
+![Bine. V-am găsit Праздничная поэтическая настройка](/media/fb/010.jpg)

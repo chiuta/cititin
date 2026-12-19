@@ -28,13 +28,13 @@ P.D. Id también a otros espectáculos de la marca del laboratorio de teatro ´C
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Cómo volverse rico e influyente. Scenario de Alexandru Macedonski.](/media/fb/196.jpg)
+![Cómo hacerte rico e influyente. Guion de Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Cómo volverse rico e influyente. Scenario de Alexandru Macedonski.](/media/fb/223.jpg)
+![Cómo hacerte rico e influyente. Guion de Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Cómo volverse rico e influyente. Scenario de Alexandru Macedonski.](/media/fb/229.jpg)
+![Cómo hacerte rico e influyente. Guion de Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Cómo volverse rico e influyente. Scenario de Alexandru Macedonski.](/media/fb/225.jpg)
+![Cómo hacerte rico e influyente. Guion de Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Cómo volverse rico e influyente. Scenario de Alexandru Macedonski.](/media/fb/226.jpg)
+![Cómo hacerte rico e influyente. Guion de Alexandru Macedonski.](/media/fb/226.jpg)

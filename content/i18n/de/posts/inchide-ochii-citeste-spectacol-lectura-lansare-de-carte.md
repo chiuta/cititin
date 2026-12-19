@@ -10,42 +10,42 @@ Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean 
 
 Link zur Veranstaltung [hier](https://www.facebook.com/events/1626619507848985).
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/109.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/109.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/148.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/148.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/153.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/153.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/164.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/164.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/292.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/292.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/323.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/323.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/330.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/330.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/150.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/150.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/149.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/149.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/152.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/152.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/154.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/154.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/155.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/155.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/319.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/319.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/320.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/320.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/321.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/321.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/322.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/322.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/326.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/326.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/327.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/327.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/328.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/328.jpg)
 
-![schließ die Augen. lies. Lesevorstellung. Buchpremiere.](/media/fb/329.jpg)
+![Schließ die Augen. Lies. Leseaufführung. Buchpräsentation.](/media/fb/329.jpg)

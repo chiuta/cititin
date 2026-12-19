@@ -2,7 +2,7 @@
 title: Cluj-Napoca’da duyuvcı hemkârlar axtaramız
 summary: Eger bizim menen beraber olmaq ve duyğu teatrı-labirint temaşasını birge yaratmaq isteseñ, mında yahşı fırsat: 20-26 MAYIS, Cluj Künleri çerçivesinde: duyğu yolunıñ cem etilmesi ve temsil etilmesi
 ---
-![Cluj-Napoca’da duyuvcı hemkârlar axtaramız](/media/2013/05/flyer-13.jpg)
+![Cluj-Napoca'da duyğulı ortaqlar izleymiz](/media/2013/05/flyer-13.jpg)
 
 Eger bizim menen beraber olmaq ve duyğu teatrı-labirint temaşasını birge yaratmaq isteseñ, mında yahşı fırsat:  
 

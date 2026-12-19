@@ -10,11 +10,11 @@ summary: 午後5時30分から unteatru で、ジェッル・ナウムの詩（�
 
 [FBイベント](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![5月7日、自発的な盲目の日曜日](/media/fb/108.jpg)
+![5月7日、自ら目を閉じる日曜日](/media/fb/108.jpg)
 
-![5月7日、自発的な盲目の日曜日](/media/fb/111.jpg)
+![5月7日、自ら目を閉じる日曜日](/media/fb/111.jpg)
 
 
-![5月7日、自発的な盲目の日曜日](/media/fb/112.jpg)
+![5月7日、自ら目を閉じる日曜日](/media/fb/112.jpg)
 
-![5月7日、自発的な盲目の日曜日](/media/fb/114.jpg)
+![5月7日、自ら目を閉じる日曜日](/media/fb/114.jpg)

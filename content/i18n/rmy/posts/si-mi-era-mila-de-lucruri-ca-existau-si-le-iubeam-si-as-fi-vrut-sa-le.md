@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, performativno portreto, simturenqe baripe – poeti
 
 [linko e evenimentosqo](https://fb.me/e/xPwRvKJ9)
 
-![thaj ažukerlas man dukh vaš e sa kaj si, thaj kamavas len, thaj kamavas te arakhav len](/media/fb/127.jpg)
+![thaj sas mange iertisaripe vaš le butja kaj egzistirinas, thaj kamavas len, thaj kamavas te arakhav len](/media/fb/127.jpg)

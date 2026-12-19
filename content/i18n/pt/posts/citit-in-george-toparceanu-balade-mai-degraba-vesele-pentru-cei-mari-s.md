@@ -22,9 +22,9 @@ Passou o Expresso… »
 
 G. Topârceanu – O Expresso
 
-![Citit În George Topârceanu (baladas mais para o alegre, para grandes e pequenos)](/media/fb/107.jpg)
+![Citit În George Topârceanu (baladas mais alegres para grandes e pequenos)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (baladas mais para o alegre, para grandes e pequenos)](/media/fb/103.jpg)
+![Citit În George Topârceanu (baladas mais alegres para grandes e pequenos)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (baladas mais para o alegre, para grandes e pequenos)](/media/fb/106.jpg)
+![Citit În George Topârceanu (baladas mais alegres para grandes e pequenos)](/media/fb/106.jpg)

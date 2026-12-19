@@ -10,6 +10,6 @@ Koncerto le Nidal Ștefan Hamad Al-Essa ki stanica Voyager I, e bileturenca ko u
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Kristalna Kolindi” ko Voyager I](/media/fb/013.jpg)
+![NIDAL „Colinde de Cristal” ko Voyager I](/media/fb/013.jpg)
 
-![NIDAL „Kristalna Kolindi” ko Voyager I](/media/fb/014.jpg)
+![NIDAL „Colinde de Cristal” ko Voyager I](/media/fb/014.jpg)

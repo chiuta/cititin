@@ -14,9 +14,9 @@ Naravno da prihvaćamo donacije !
 
 🙂
 
-![citit în petoro – ponedjeljak, 19. studenoga, Casa Carol 53, u 21:00](/media/fb/019.jpg)
+![citit în pet – ponedjeljak, 19. studenoga, Casa Carol 53, u 21:00](/media/fb/019.jpg)
 
-![citit în petoro – ponedjeljak, 19. studenoga, Casa Carol 53, u 21:00](/media/fb/324.jpg)
+![citit în pet – ponedjeljak, 19. studenoga, Casa Carol 53, u 21:00](/media/fb/324.jpg)
 
 
-![citit în petoro – ponedjeljak, 19. studenoga, Casa Carol 53, u 21:00](/media/fb/325.jpg)
+![citit în pet – ponedjeljak, 19. studenoga, Casa Carol 53, u 21:00](/media/fb/325.jpg)

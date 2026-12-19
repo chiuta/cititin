@@ -2,7 +2,7 @@
 title: Cluj-Napoca'da, sokaq şiirinde Citit În.
 summary: tedbirniñ tafsilâtı bu yerde: http://www.facebook.com/events/540497285982934/
 ---
-![afiş 4](/media/2013/02/afis-4.jpg)
+![afişa 4](/media/2013/02/afis-4.jpg)
 
 tedbirniñ tafsilâtı bu yerde:  
 

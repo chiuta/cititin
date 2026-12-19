@@ -8,6 +8,6 @@ summary: 宇宙のどこかで、どの瞬間にも、誰かが詩を書いて�
 
 [https://www.facebook.com/events/1670342719909620/](https://www.facebook.com/events/1670342719909620/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
 
-![私たちは詩を書かない、行為の詩を読む(✨ミルチェア・カルタレスク)](/media/fb/128.jpg)
+![私たちは詩を書かない、行動の詩を読む(✨ミルチェア・カルタレスク)](/media/fb/128.jpg)
 
-![私たちは詩を書かない、行為の詩を読む(✨ミルチェア・カルタレスク)](/media/fb/187.jpg)
+![私たちは詩を書かない、行動の詩を読む(✨ミルチェア・カルタレスク)](/media/fb/187.jpg)

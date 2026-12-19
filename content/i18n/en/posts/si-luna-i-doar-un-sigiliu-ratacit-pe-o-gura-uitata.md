@@ -1,10 +1,10 @@
 ---
 title: “and the moon is just a seal gone astray / on a forgotten mouth”
-summary: Nu te mira Spre deosebire de mâna mea inima mea nu are riduri și continuă să fie o fereastră prin care pot privi, oricând, marea, caprifoiul, porumbeii, pe cei dragi și cele nouă cete de îngeri
+summary: Don’t be surprised Unlike my hand my heart has no wrinkles and keeps being a window through which I can look, at any time, at the sea, the honeysuckle, the doves, my loved ones and the nine choirs of angels
 ---
 ![](/media/2023/03/liliana1_v2.jpg)
 
-*Nu te mira Spre deosebire de mâna mea inima mea nu are riduri și continuă să fie o fereastră prin care pot privi, oricând, marea, caprifoiul, porumbeii, pe cei dragi și cele nouă cete de îngeri*
+*Don’t be surprised Unlike my hand my heart has no wrinkles and keeps being a window through which I can look, at any time, at the sea, the honeysuckle, the doves, my loved ones and the nine choirs of angels*
 
 [Event link](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 

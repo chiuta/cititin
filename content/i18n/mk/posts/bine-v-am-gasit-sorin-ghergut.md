@@ -10,6 +10,6 @@ summary: Претстава на поетски невизуелен теата�
 
 Резервации и детали (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Добро. Ве најдовме Sorin Gherguț](/media/fb/021.jpg)
+![Bine. V-am găsit Сорин Гергуц](/media/fb/021.jpg)
 
-![Добро. Ве најдовме Sorin Gherguț](/media/fb/002.jpg)
+![Bine. V-am găsit Сорин Гергуц](/media/fb/002.jpg)

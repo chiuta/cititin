@@ -10,4 +10,4 @@ Dadaistická matiné pre veľkých aj malých.
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![VEĽKÁ KNIHA S APOLODOU!DA!](/media/fb/015.jpg)
+![VEĽKÁ KNIHA O APOLODOVI!DA!](/media/fb/015.jpg)

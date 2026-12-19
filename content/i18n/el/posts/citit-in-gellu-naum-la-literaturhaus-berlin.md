@@ -6,4 +6,4 @@ summary: Έπειτα από πρόσκληση του ICR Βερολίνου, �
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum στο Literaturhaus, Βερολίνο](/media/fb/171.jpg)
+![Citit În Γκέλου Ναούμ στο Literaturhaus, Βερολίνο](/media/fb/171.jpg)

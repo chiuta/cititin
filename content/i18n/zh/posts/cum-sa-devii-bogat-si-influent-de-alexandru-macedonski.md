@@ -28,13 +28,13 @@ P.S. 也请去看戏剧实验室“Citit În”的其他演出。更多信息见
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![如何变得富有而有影响力。Alexandru Macedonski 的剧本。](/media/fb/196.jpg)
+![如何变得富有且有影响力。亚历山德鲁·马切多尔斯基编剧。](/media/fb/196.jpg)
 
-![如何变得富有而有影响力。Alexandru Macedonski 的剧本。](/media/fb/223.jpg)
+![如何变得富有且有影响力。亚历山德鲁·马切多尔斯基编剧。](/media/fb/223.jpg)
 
-![如何变得富有而有影响力。Alexandru Macedonski 的剧本。](/media/fb/229.jpg)
+![如何变得富有且有影响力。亚历山德鲁·马切多尔斯基编剧。](/media/fb/229.jpg)
 
 
-![如何变得富有而有影响力。Alexandru Macedonski 的剧本。](/media/fb/225.jpg)
+![如何变得富有且有影响力。亚历山德鲁·马切多尔斯基编剧。](/media/fb/225.jpg)
 
-![如何变得富有而有影响力。Alexandru Macedonski 的剧本。](/media/fb/226.jpg)
+![如何变得富有且有影响力。亚历山德鲁·马切多尔斯基编剧。](/media/fb/226.jpg)

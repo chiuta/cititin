@@ -28,13 +28,13 @@ Not: ´Citit În´ tiyatro laboratuvarının diğer gösterilerine de gidin. Dah
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Nasıl zengin ve nüfuzlu olunur. Alexandru Macedonski'den Scenario.](/media/fb/196.jpg)
+![Zengin ve etkili nasıl olunur. Alexandru Macedonski'den senaryo.](/media/fb/196.jpg)
 
-![Nasıl zengin ve nüfuzlu olunur. Alexandru Macedonski'den Scenario.](/media/fb/223.jpg)
+![Zengin ve etkili nasıl olunur. Alexandru Macedonski'den senaryo.](/media/fb/223.jpg)
 
-![Nasıl zengin ve nüfuzlu olunur. Alexandru Macedonski'den Scenario.](/media/fb/229.jpg)
+![Zengin ve etkili nasıl olunur. Alexandru Macedonski'den senaryo.](/media/fb/229.jpg)
 
 
-![Nasıl zengin ve nüfuzlu olunur. Alexandru Macedonski'den Scenario.](/media/fb/225.jpg)
+![Zengin ve etkili nasıl olunur. Alexandru Macedonski'den senaryo.](/media/fb/225.jpg)
 
-![Nasıl zengin ve nüfuzlu olunur. Alexandru Macedonski'den Scenario.](/media/fb/226.jpg)
+![Zengin ve etkili nasıl olunur. Alexandru Macedonski'den senaryo.](/media/fb/226.jpg)

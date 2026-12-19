@@ -10,4 +10,4 @@ Citit În լաբորատորիայի ոչ տեսողական պոետիկ ներ
 
 Ամրագրումներ և մանրամասներ (WhatsApp)՝ 0721 831 160 · teatruimersiv@gmail.com
 
-![Բարի. Գտանք ձեզ։ Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit Նինա Կասսիան](/media/fb/151.jpg)

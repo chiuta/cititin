@@ -10,4 +10,4 @@ summary: 很难相信还有哪只蜗牛比蜗牛 Costel 更愉快地爱冒险。
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![一只蜗牛能有多爱冒险?](/media/fb/188.jpg)
+![一只蜗牛能有多冒险?](/media/fb/188.jpg)

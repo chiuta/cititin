@@ -2,7 +2,7 @@
 title: Citit În La clase de rumano. Otra vez. Otra clase de rumano. Todas las clases de rumano :)
 summary: Por invitación del profesor y buen amigo Victor Iacobescu, del Colegio Nacional Radu Greceanu de Slatina, ponemos en juego una idea más antigua en un formato nuevo. Teatro y poesía sensorial en la clase de rumano
 ---
-![Citit În La clase de rumano. Otra vez. Otra clase de rumano. Todas las clases de rumano :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Citit În La hora de rumano. Otra vez. Otra hora de rumano. Todas las horas de rumano :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 Por invitación del profesor y buen amigo Victor Iacobescu, del Colegio Nacional Radu Greceanu de Slatina, ponemos en juego una idea más antigua en un formato nuevo.
 

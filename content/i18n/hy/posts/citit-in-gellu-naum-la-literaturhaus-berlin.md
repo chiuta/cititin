@@ -6,4 +6,4 @@ ICR Berlin-ի հրավերով՝ կամավոր կուրացման մեր վար
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum Literaturhaus-ում, Berlin](/media/fb/171.jpg)
+![Citit În Գելու Նաում Literaturhaus-ում, Բեռլին](/media/fb/171.jpg)

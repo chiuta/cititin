@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, imago performativa, sensibus aucta – theatrum poe
 
 [nexus eventus](https://fb.me/e/xPwRvKJ9)
 
-![et miserebat me rerum quod exsistebant, et eas amabam, et eas defendere voluissem](/media/fb/127.jpg)
+![et rerum me miserebat quod erant, et eas amabam, et eas defendere voluissem](/media/fb/127.jpg)

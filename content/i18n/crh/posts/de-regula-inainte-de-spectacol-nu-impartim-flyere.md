@@ -16,9 +16,9 @@ Teşekkür [ederiz, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Adetince, temaşadan evel flyer ayırmaymız…](/media/fb/198.jpg)
+![Adetince, temaşa aldından flayer dağıtmaymız…](/media/fb/198.jpg)
 
-![Adetince, temaşadan evel flyer ayırmaymız…](/media/fb/207.jpg)
+![Adetince, temaşa aldından flayer dağıtmaymız…](/media/fb/207.jpg)
 
 
-![Adetince, temaşadan evel flyer ayırmaymız…](/media/fb/209.jpg)
+![Adetince, temaşa aldından flayer dağıtmaymız…](/media/fb/209.jpg)

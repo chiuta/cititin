@@ -16,7 +16,7 @@ Buyurun – yapay zekâ şiiri işi tamam:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![Zamanınızın ne kadar değerli olduğunu biliyoruz, bu yüzden her pazar ondan bir saati biz heba edeceğiz…](/media/fb/113.jpg)
+![Zamanınızın ne kadar değerli olduğunu biliyoruz, bu yüzden her pazar ondan bir saatini boşa harcayacağız…](/media/fb/113.jpg)
 
 
-![Zamanınızın ne kadar değerli olduğunu biliyoruz, bu yüzden her pazar ondan bir saati biz heba edeceğiz…](/media/fb/121.jpg)
+![Zamanınızın ne kadar değerli olduğunu biliyoruz, bu yüzden her pazar ondan bir saatini boşa harcayacağız…](/media/fb/121.jpg)

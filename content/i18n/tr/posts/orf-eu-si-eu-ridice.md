@@ -6,4 +6,4 @@ orf**eu și eu**ridice, imgenin peşinden koşma ve içerik özlemi üzerine duy
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf ben ve ben ridice](/media/fb/172.jpg)
+![orf ben ve ben kaldırsın](/media/fb/172.jpg)

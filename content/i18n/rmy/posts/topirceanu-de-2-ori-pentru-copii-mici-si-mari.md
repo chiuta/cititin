@@ -12,8 +12,8 @@ ko 1 jun kerdam ćhavorripe sar šaj ke putrdam e vudar ko Arthub ko 28 maj thaj
 
 [linko e evenimentosqo Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu duj var, vaš cikne thaj bare čhave](/media/fb/025.jpg)
+![Topîrceanu duj var, vaš le cikne thaj le bare](/media/fb/025.jpg)
 
-![Topîrceanu duj var, vaš cikne thaj bare čhave](/media/fb/028.jpg)
+![Topîrceanu duj var, vaš le cikne thaj le bare](/media/fb/028.jpg)
 
-![Topîrceanu duj var, vaš cikne thaj bare čhave](/media/fb/105.jpg)
+![Topîrceanu duj var, vaš le cikne thaj le bare](/media/fb/105.jpg)

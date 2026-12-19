@@ -12,8 +12,8 @@ Papa la Șoni、Incubator 107、Drumul Ceaiului、La Pescăriaのご支援に感
 
 [https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
 
-![ヴァマ・ヴェケと、私たちの存在のもうひとつの関所について](/media/fb/256.jpg)
+![ヴァマ・ヴェーケと私たちの存在の他の関門について](/media/fb/256.jpg)
 
-![ヴァマ・ヴェケと、私たちの存在のもうひとつの関所について](/media/fb/258.jpg)
+![ヴァマ・ヴェーケと私たちの存在の他の関門について](/media/fb/258.jpg)
 
-![ヴァマ・ヴェケと、私たちの存在のもうひとつの関所について](/media/fb/259.jpg)
+![ヴァマ・ヴェーケと私たちの存在の他の関門について](/media/fb/259.jpg)

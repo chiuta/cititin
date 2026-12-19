@@ -6,7 +6,7 @@ summary: „Pre mňa je priestor akousi kontrolou reality. Čím lepšie ho pozn
 
 zvyšok rozhovoru [tu](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![čítame vo feeder rozhovor](/media/fb/178.jpg)
+![citit în feeder rozhovor](/media/fb/178.jpg)
 
 
-![čítame vo feeder rozhovor](/media/fb/177.jpg)
+![citit în feeder rozhovor](/media/fb/177.jpg)

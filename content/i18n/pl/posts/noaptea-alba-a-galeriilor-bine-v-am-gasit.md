@@ -10,13 +10,13 @@ Performans imersyjnego teatru po(h)etyckiego, o którym będziecie opowiadać i 
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Biała Noc Galerii – Bine. V-am găsit. Regulamin i warunki.](/media/fb/032.jpg)
+![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/032.jpg)
 
-![Biała Noc Galerii – Bine. V-am găsit. Regulamin i warunki.](/media/fb/034.jpg)
+![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/034.jpg)
 
 
-![Biała Noc Galerii – Bine. V-am găsit. Regulamin i warunki.](/media/fb/008.jpg)
+![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/008.jpg)
 
-![Biała Noc Galerii – Bine. V-am găsit. Regulamin i warunki.](/media/fb/009.png)
+![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/009.png)
 
-![Biała Noc Galerii – Bine. V-am găsit. Regulamin i warunki.](/media/fb/031.jpg)
+![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/031.jpg)

@@ -2,7 +2,7 @@
 title: Citit În Sat rumunjskoga. Opet. Još jedan sat rumunjskoga. Svi sati rumunjskoga :)
 summary: Na poziv profesora i dobrog prijatelja Victora Iacobescua iz Colegiul Național Radu Greceanu Slatina stavljamo na kocku stariju ideju u novom formatu. Kazalište i osjetilna poezija na satu rumunjskoga r
 ---
-![Citit În Sat rumunjskoga. Opet. Još jedan sat rumunjskoga. Svi sati rumunjskoga :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Citit În Sat rumunjskog. Opet. Još jedan sat rumunjskog. Svi sati rumunjskog :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 Na poziv profesora i dobrog prijatelja Victora Iacobescua iz Colegiul Național Radu Greceanu Slatina stavljamo na kocku stariju ideju u novom formatu.
 

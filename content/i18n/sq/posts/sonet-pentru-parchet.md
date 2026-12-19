@@ -8,7 +8,7 @@ Me Alexandru Pribeagu dhe Adrian Ciglenean – hyjmë drejt në parket.
 
 **Ku:** Show-room Louis Blanc nr. 10, pas Qeverisë
 
-![Sonet për parket](/media/fb/069.jpg)
+![Sonetë për parketin](/media/fb/069.jpg)
 
 
-![Sonet për parket](/media/fb/068.jpg)
+![Sonetë për parketin](/media/fb/068.jpg)

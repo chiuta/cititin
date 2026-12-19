@@ -8,15 +8,15 @@ ein Tag, eine Stunde, ein Ort. Poesie. wir lesen besser.
 
 [Link zur Veranstaltung](https://fb.me/e/5uaTArqwi), Reservierungen und Details unter cititin23@gmail.com
 
-![26.02.2023 – ein Frühlingstag, Karneval, Lăsata Secului](/media/fb/140.jpg)
+![26.02.2023 – Frühlingstag, Karneval, Fastnacht](/media/fb/140.jpg)
 
-![26.02.2023 – ein Frühlingstag, Karneval, Lăsata Secului](/media/fb/137.jpg)
+![26.02.2023 – Frühlingstag, Karneval, Fastnacht](/media/fb/137.jpg)
 
 
-![26.02.2023 – ein Frühlingstag, Karneval, Lăsata Secului](/media/fb/134.jpg)
+![26.02.2023 – Frühlingstag, Karneval, Fastnacht](/media/fb/134.jpg)
 
-![26.02.2023 – ein Frühlingstag, Karneval, Lăsata Secului](/media/fb/136.jpg)
+![26.02.2023 – Frühlingstag, Karneval, Fastnacht](/media/fb/136.jpg)
 
-![26.02.2023 – ein Frühlingstag, Karneval, Lăsata Secului](/media/fb/135.jpg)
+![26.02.2023 – Frühlingstag, Karneval, Fastnacht](/media/fb/135.jpg)
 
-![26.02.2023 – ein Frühlingstag, Karneval, Lăsata Secului](/media/fb/138.jpg)
+![26.02.2023 – Frühlingstag, Karneval, Fastnacht](/media/fb/138.jpg)

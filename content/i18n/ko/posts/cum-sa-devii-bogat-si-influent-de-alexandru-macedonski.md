@@ -28,13 +28,13 @@ P.S. 연극 실험실 ´Citit În´의 다른 공연에도 가 보세요. 더 �
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![부자가 되고 영향력을 얻는 법. Alexandru Macedonski의 시나리오.](/media/fb/196.jpg)
+![부유하고 영향력 있는 사람이 되는 법. 알렉산드루 마체돈스키의 시나리오.](/media/fb/196.jpg)
 
-![부자가 되고 영향력을 얻는 법. Alexandru Macedonski의 시나리오.](/media/fb/223.jpg)
+![부유하고 영향력 있는 사람이 되는 법. 알렉산드루 마체돈스키의 시나리오.](/media/fb/223.jpg)
 
-![부자가 되고 영향력을 얻는 법. Alexandru Macedonski의 시나리오.](/media/fb/229.jpg)
+![부유하고 영향력 있는 사람이 되는 법. 알렉산드루 마체돈스키의 시나리오.](/media/fb/229.jpg)
 
 
-![부자가 되고 영향력을 얻는 법. Alexandru Macedonski의 시나리오.](/media/fb/225.jpg)
+![부유하고 영향력 있는 사람이 되는 법. 알렉산드루 마체돈스키의 시나리오.](/media/fb/225.jpg)
 
-![부자가 되고 영향력을 얻는 법. Alexandru Macedonski의 시나리오.](/media/fb/226.jpg)
+![부유하고 영향력 있는 사람이 되는 법. 알렉산드루 마체돈스키의 시나리오.](/media/fb/226.jpg)

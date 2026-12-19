@@ -10,13 +10,13 @@ summary: 語っても信じてもらえない、没入型の詩的(po(h)etic)演
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![ギャラリーの白夜――ようこそ。見つけましたよ。利用規約。](/media/fb/032.jpg)
+![ギャラリーの白夜 – Bine. V-am găsit。利用規約。](/media/fb/032.jpg)
 
-![ギャラリーの白夜――ようこそ。見つけましたよ。利用規約。](/media/fb/034.jpg)
+![ギャラリーの白夜 – Bine. V-am găsit。利用規約。](/media/fb/034.jpg)
 
 
-![ギャラリーの白夜――ようこそ。見つけましたよ。利用規約。](/media/fb/008.jpg)
+![ギャラリーの白夜 – Bine. V-am găsit。利用規約。](/media/fb/008.jpg)
 
-![ギャラリーの白夜――ようこそ。見つけましたよ。利用規約。](/media/fb/009.png)
+![ギャラリーの白夜 – Bine. V-am găsit。利用規約。](/media/fb/009.png)
 
-![ギャラリーの白夜――ようこそ。見つけましたよ。利用規約。](/media/fb/031.jpg)
+![ギャラリーの白夜 – Bine. V-am găsit。利用規約。](/media/fb/031.jpg)

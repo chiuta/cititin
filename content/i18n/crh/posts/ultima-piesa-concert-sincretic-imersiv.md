@@ -9,13 +9,13 @@ MINA – Immersiv Yañı Sanat Muzeyinde, Bükreşte immersiv sinkretik konçert
 **Yer:** MINA – Immersiv Yañı Sanat Muzeyi, Bükreş
 
 
-![Soñki parça – immersiv sinkretik konçert](/media/fb/001.png)
+![Soñki parça – sinkretik imersiv konsert](/media/fb/001.png)
 
-![Soñki parça – immersiv sinkretik konçert](/media/fb/006.jpg)
+![Soñki parça – sinkretik imersiv konsert](/media/fb/006.jpg)
 
-![Soñki parça – immersiv sinkretik konçert](/media/fb/055.jpg)
+![Soñki parça – sinkretik imersiv konsert](/media/fb/055.jpg)
 
 
-![Soñki parça – immersiv sinkretik konçert](/media/fb/007.jpg)
+![Soñki parça – sinkretik imersiv konsert](/media/fb/007.jpg)
 
-![Soñki parça – immersiv sinkretik konçert](/media/fb/017.jpg)
+![Soñki parça – sinkretik imersiv konsert](/media/fb/017.jpg)

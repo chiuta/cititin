@@ -10,4 +10,4 @@ val chimic to rzadki wszechświat poetycki. pustka dobra dla państwa
 
 [link do wydarzenia](https://fb.me/e/4muvJeCJc)
 
-![val chimic porusza osobiste powietrze](/media/fb/085.jpg)
+![chemiczna fala porusza osobiste powietrze](/media/fb/085.jpg)

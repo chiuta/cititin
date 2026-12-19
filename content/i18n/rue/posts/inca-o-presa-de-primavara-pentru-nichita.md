@@ -12,4 +12,4 @@ summary: ”Умирає лем тот, хто ся знає, народжує �
 
 [https://www.facebook.com/events/1615937561996420/](https://www.facebook.com/events/1615937561996420/?ref=3&ref_newsfeed_story_type=regular&source=3&source_newsfeed_story_type=regular)
 
-![НІЧІТА афіша 4](/media/2015/05/nichita-afis-4.jpg)
+![НІКІТА афіша 4](/media/2015/05/nichita-afis-4.jpg)

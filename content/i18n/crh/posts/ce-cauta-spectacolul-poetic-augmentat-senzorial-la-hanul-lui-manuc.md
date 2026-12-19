@@ -29,17 +29,17 @@ Nichita’ğa haç çıqarıp kirdik. Hannıñ özüne de, iç avlunıñ terasas
 
 [tedbirge bağlantı](https://www.facebook.com/events/6009887935803396)
 
-![Hanul lui Manuc’ta duyğu ile zenginleştirilgen poetik temaşa ne axtara edi?](/media/fb/100.jpg)
+![Manuc Hanında duyğuen büyütilgen şiiriy temaşa ne izley edi?](/media/fb/100.jpg)
 
-![Hanul lui Manuc’ta duyğu ile zenginleştirilgen poetik temaşa ne axtara edi?](/media/fb/125.jpg)
+![Manuc Hanında duyğuen büyütilgen şiiriy temaşa ne izley edi?](/media/fb/125.jpg)
 
-![Hanul lui Manuc’ta duyğu ile zenginleştirilgen poetik temaşa ne axtara edi?](/media/fb/146.jpg)
+![Manuc Hanında duyğuen büyütilgen şiiriy temaşa ne izley edi?](/media/fb/146.jpg)
 
-![Hanul lui Manuc’ta duyğu ile zenginleştirilgen poetik temaşa ne axtara edi?](/media/fb/163.jpg)
+![Manuc Hanında duyğuen büyütilgen şiiriy temaşa ne izley edi?](/media/fb/163.jpg)
 
 
-![Hanul lui Manuc’ta duyğu ile zenginleştirilgen poetik temaşa ne axtara edi?](/media/fb/102.jpg)
+![Manuc Hanında duyğuen büyütilgen şiiriy temaşa ne izley edi?](/media/fb/102.jpg)
 
-![Hanul lui Manuc’ta duyğu ile zenginleştirilgen poetik temaşa ne axtara edi?](/media/fb/124.jpg)
+![Manuc Hanında duyğuen büyütilgen şiiriy temaşa ne izley edi?](/media/fb/124.jpg)
 
-![Hanul lui Manuc’ta duyğu ile zenginleştirilgen poetik temaşa ne axtara edi?](/media/fb/144.jpg)
+![Manuc Hanında duyğuen büyütilgen şiiriy temaşa ne izley edi?](/media/fb/144.jpg)

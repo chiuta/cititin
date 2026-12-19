@@ -2,19 +2,19 @@
 title: Atelie teatri shqisor-labirint dhe poezie shqisore në Cluj-Napoca
 summary: një nga mundësitë për të eksploruar teatrin shqisor-labirint dhe poetikën shqisore. Një nga shanset për t’u bërë pjesë e Citit În 🙂 detaje të ngjarjes https://www.facebook.com/events/152942358207186/
 ---
-![Atelie teatri shqisor-labirint dhe poezie shqisore në Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
+![Punëtori teatri shqisor-labirint dhe poezi shqisore në Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 
 një nga mundësitë për të eksploruar teatrin shqisor-labirint dhe poetikën shqisore. Një nga shanset për t’u bërë pjesë e Citit În 🙂  
 
 detaje të ngjarjes [https://www.facebook.com/events/152942358207186/](https://www.facebook.com/events/152942358207186/)
 
-![Atelie teatri shqisor-labirint dhe poezie shqisore në Cluj-Napoca](/media/fb/220.jpg)
+![Punëtori teatri shqisor-labirint dhe poezi shqisore në Cluj-Napoca](/media/fb/220.jpg)
 
-![Atelie teatri shqisor-labirint dhe poezie shqisore në Cluj-Napoca](/media/fb/227.jpg)
+![Punëtori teatri shqisor-labirint dhe poezi shqisore në Cluj-Napoca](/media/fb/227.jpg)
 
-![Atelie teatri shqisor-labirint dhe poezie shqisore në Cluj-Napoca](/media/fb/290.jpg)
+![Punëtori teatri shqisor-labirint dhe poezi shqisore në Cluj-Napoca](/media/fb/290.jpg)
 
 
-![Atelie teatri shqisor-labirint dhe poezie shqisore në Cluj-Napoca](/media/fb/221.jpg)
+![Punëtori teatri shqisor-labirint dhe poezi shqisore në Cluj-Napoca](/media/fb/221.jpg)
 
-![Atelie teatri shqisor-labirint dhe poezie shqisore në Cluj-Napoca](/media/fb/218.jpg)
+![Punëtori teatri shqisor-labirint dhe poezi shqisore në Cluj-Napoca](/media/fb/218.jpg)

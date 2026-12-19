@@ -12,8 +12,8 @@ il 1° giugno abbiamo fatto i bambini finché si è potuto, perché abbiamo aper
 
 [link all'evento Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu due volte, per piccoli e grandi](/media/fb/025.jpg)
+![Topîrceanu due volte, per bambini piccoli e grandi](/media/fb/025.jpg)
 
-![Topîrceanu due volte, per piccoli e grandi](/media/fb/028.jpg)
+![Topîrceanu due volte, per bambini piccoli e grandi](/media/fb/028.jpg)
 
-![Topîrceanu due volte, per piccoli e grandi](/media/fb/105.jpg)
+![Topîrceanu due volte, per bambini piccoli e grandi](/media/fb/105.jpg)

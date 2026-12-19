@@ -10,4 +10,4 @@ Poranek dadaistyczny dla dużych i małych dzieci.
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![WIELKA KSIĘGA Z APOLODĄ!DĄ!](/media/fb/015.jpg)
+![WIELKA KSIĘGA O APOLODA!DA!](/media/fb/015.jpg)

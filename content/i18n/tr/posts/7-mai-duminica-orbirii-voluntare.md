@@ -10,11 +10,11 @@ gözler kapalıyken, elbette, çok daha iyi görünür.
 
 [FB etkinliği](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7 Mayıs, gönüllü körlüğün pazarı](/media/fb/108.jpg)
+![7 Mayıs, gönüllü körlük pazarı](/media/fb/108.jpg)
 
-![7 Mayıs, gönüllü körlüğün pazarı](/media/fb/111.jpg)
+![7 Mayıs, gönüllü körlük pazarı](/media/fb/111.jpg)
 
 
-![7 Mayıs, gönüllü körlüğün pazarı](/media/fb/112.jpg)
+![7 Mayıs, gönüllü körlük pazarı](/media/fb/112.jpg)
 
-![7 Mayıs, gönüllü körlüğün pazarı](/media/fb/114.jpg)
+![7 Mayıs, gönüllü körlük pazarı](/media/fb/114.jpg)

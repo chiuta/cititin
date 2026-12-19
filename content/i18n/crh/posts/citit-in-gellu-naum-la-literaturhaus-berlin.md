@@ -6,4 +6,4 @@ ICR Berlin’niñ davetinde, könüllü körlik tecribelerimiz şimdi Alman tili
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum Literaturhaus’ta, Berlin](/media/fb/171.jpg)
+![Citit În Gellu Naum Literaturhaus'ta, Berlin](/media/fb/171.jpg)

@@ -10,7 +10,7 @@ Probno predstava ando kosmosi vaš bare thaj cikne čhave.
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim thaj ORB ando co(s)mic than](/media/fb/063.jpg)
+![Mimo thaj KOREO ando co(s)mikano than](/media/fb/063.jpg)
 
 
-![Mim thaj ORB ando co(s)mic than](/media/fb/065.jpg)
+![Mimo thaj KOREO ando co(s)mikano than](/media/fb/065.jpg)

@@ -2,7 +2,7 @@
 title: (películas poéticas)։ Porto, փետրվար
 summary: Շարունակում ենք երևակել պոեզիա և ներկայություն նաև Porto-ում։ Այսպես թե այնպես, սպասում ենք ձեզ՝ https://www.facebook.com/events/424650577668499/
 ---
-![(películas poéticas)։ Porto, փետրվար](/media/2014/01/eugenio-de-andrade-cover.jpg)
+![(películas poéticas)։ Պորտու, փետրվար](/media/2014/01/eugenio-de-andrade-cover.jpg)
 
 Շարունակում ենք երևակել պոեզիա և ներկայություն նաև Porto-ում։ Այսպես թե այնպես, սպասում ենք ձեզ.  
 

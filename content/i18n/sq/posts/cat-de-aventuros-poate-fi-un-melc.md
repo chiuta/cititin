@@ -10,4 +10,4 @@ Telefononi në 0721.831.160 për të rezervuar aventurën 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![sa aventurier mund të jetë një kërmill?](/media/fb/188.jpg)
+![sa aventuroz mund të jetë një kërmill?](/media/fb/188.jpg)

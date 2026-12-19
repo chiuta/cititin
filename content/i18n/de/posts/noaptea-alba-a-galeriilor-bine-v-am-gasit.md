@@ -10,12 +10,12 @@ Eine immersive po(h)etische Theater-Performance, von der Sie erzählen werden un
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Lange Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/032.jpg)
+![Weiße Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/032.jpg)
 
-![Lange Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/034.jpg)
+![Weiße Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/034.jpg)
 
-![Lange Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/008.jpg)
+![Weiße Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/008.jpg)
 
-![Lange Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/009.png)
+![Weiße Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/009.png)
 
-![Lange Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/031.jpg)
+![Weiße Nacht der Galerien – Bine. V-am găsit. Allgemeine Geschäftsbedingungen.](/media/fb/031.jpg)

@@ -6,7 +6,7 @@ Eminescu je paradoks jer je njegova pjesnička supstancija često zasljepljena k
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![diram te eminescu](/media/fb/161.jpg)
+![dodirujem te eminescu](/media/fb/161.jpg)
 
 
-![diram te eminescu](/media/fb/160.jpg)
+![dodirujem te eminescu](/media/fb/160.jpg)

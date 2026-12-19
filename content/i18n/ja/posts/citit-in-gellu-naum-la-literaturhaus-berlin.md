@@ -6,4 +6,4 @@ ICRベルリンの招待により、私たちの自発的な盲目のエクサ�
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În ジェッル・ナウム ベルリンのLiteraturhausにて](/media/fb/171.jpg)
+![Citit În ベルリン文学の家でのゲッル・ナウム](/media/fb/171.jpg)

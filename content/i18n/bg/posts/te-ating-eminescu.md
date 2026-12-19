@@ -6,7 +6,7 @@ Eminescu е парадокс, защото поетичната му същно�
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![докосвам те, Eminescu](/media/fb/161.jpg)
+![докосвам те Еминеску](/media/fb/161.jpg)
 
 
-![докосвам те, Eminescu](/media/fb/160.jpg)
+![докосвам те Еминеску](/media/fb/160.jpg)

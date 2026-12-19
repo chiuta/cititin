@@ -16,9 +16,9 @@ Köszönjük, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Általában az előadás előtt nem osztunk szórólapot…](/media/fb/198.jpg)
+![Általában az előadás előtt nem osztunk szórólapokat…](/media/fb/198.jpg)
 
-![Általában az előadás előtt nem osztunk szórólapot…](/media/fb/207.jpg)
+![Általában az előadás előtt nem osztunk szórólapokat…](/media/fb/207.jpg)
 
 
-![Általában az előadás előtt nem osztunk szórólapot…](/media/fb/209.jpg)
+![Általában az előadás előtt nem osztunk szórólapokat…](/media/fb/209.jpg)

@@ -12,9 +12,9 @@ mais frações poéticas aqui:
 
 Força Eminescu!
 
-![Citit În neste tempo e espaço (2)](/media/fb/232.jpg)
+![Citit În este tempo e espaço (2)](/media/fb/232.jpg)
 
 
-![Citit În neste tempo e espaço (2)](/media/fb/230.jpg)
+![Citit În este tempo e espaço (2)](/media/fb/230.jpg)
 
-![Citit În neste tempo e espaço (2)](/media/fb/231.jpg)
+![Citit În este tempo e espaço (2)](/media/fb/231.jpg)

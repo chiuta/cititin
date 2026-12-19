@@ -14,9 +14,9 @@ summary: Τρεις ηθοποιοί, ένα βιολί, ο Nichita Stănescu. �
 
 🙂
 
-![citit în πέντε – Δευτέρα 19 Νοεμβρίου, Casa Carol 53, ώρα 21:00](/media/fb/019.jpg)
+![citit în cinci – Δευτέρα, 19 Νοεμβρίου, Casa Carol 53, ώρα 21:00](/media/fb/019.jpg)
 
-![citit în πέντε – Δευτέρα 19 Νοεμβρίου, Casa Carol 53, ώρα 21:00](/media/fb/324.jpg)
+![citit în cinci – Δευτέρα, 19 Νοεμβρίου, Casa Carol 53, ώρα 21:00](/media/fb/324.jpg)
 
 
-![citit în πέντε – Δευτέρα 19 Νοεμβρίου, Casa Carol 53, ώρα 21:00](/media/fb/325.jpg)
+![citit în cinci – Δευτέρα, 19 Νοεμβρίου, Casa Carol 53, ώρα 21:00](/media/fb/325.jpg)

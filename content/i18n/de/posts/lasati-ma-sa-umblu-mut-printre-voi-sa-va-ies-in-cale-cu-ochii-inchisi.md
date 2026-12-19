@@ -42,6 +42,6 @@ stumm unter euch wandeln,
 
 euch mit geschlossenen Augen entgegentreten.
 
-![„Lasst mich stumm unter euch wandeln, euch mit geschlossenen Augen entgegentreten.“](/media/fb/060.jpg)
+![Lasst mich stumm unter euch wandeln, euch mit geschlossenen Augen entgegentreten.](/media/fb/060.jpg)
 
-![„Lasst mich stumm unter euch wandeln, euch mit geschlossenen Augen entgegentreten.“](/media/fb/075.jpg)
+![Lasst mich stumm unter euch wandeln, euch mit geschlossenen Augen entgegentreten.](/media/fb/075.jpg)

@@ -6,4 +6,4 @@ summary: орфей и эвридика, сенсорный перформанс
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![орф эу и эу ридике](/media/fb/172.jpg)
+![Орфей и я поднимемся](/media/fb/172.jpg)

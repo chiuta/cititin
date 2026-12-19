@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: 在房子里 I, II, IIII
 summary: 10月9日、10日和11日的现场表演连续剧，一座虚拟的房子，真正的诗人、音乐家、作曲家、演员在布加勒斯特、柏林和旧金山的厨房里你一言我一语，却不知怎的没有把手肘撑在斯坦福客厅的桌子上。
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

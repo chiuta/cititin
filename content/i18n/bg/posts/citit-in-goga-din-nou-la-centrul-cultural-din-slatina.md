@@ -2,7 +2,7 @@
 title: Citit În Goga. Отново в Културния център в Slatina
 summary: След гласуване на учениците-актьори от Slatina Octavian Goga надмина с голяма преднина Nichita Stănescu, Minulescu и Eminescu. Кой би повярвал? Скритата страст към Goga диша в рецитирането, докосването, усещането 🙂
 ---
-![Citit În Goga. Отново в Културния център в Slatina](/media/2013/03/citit-in-goga.jpg)
+![Citit În Гога. Отново в Културния център в Слатина](/media/2013/03/citit-in-goga.jpg)
 
 След гласуване на учениците-актьори от Slatina Octavian Goga надмина с голяма преднина Nichita Stănescu, Minulescu и Eminescu. Кой би повярвал? Скритата страст към Goga диша в рецитирането, докосването, усещането 🙂
 

@@ -8,4 +8,4 @@ summary: פּאָעטישער טעאַטער. בלינדער טעאַטער. ס�
 
 **וווּ:** Strada Louis Blanc נומ׳ 10, București
 
-![citit în בעסערע געפֿילן](/media/fb/255.jpg)
+![Citit în בעסערע געפֿילן](/media/fb/255.jpg)

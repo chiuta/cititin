@@ -6,7 +6,7 @@ summary: „Für mich ist der Raum eine Art Realitätscheck. Je besser man ihn k
 
 das restliche Interview [hier](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în feeder Interview](/media/fb/178.jpg)
+![citit în Feeder-Interview](/media/fb/178.jpg)
 
 
-![citit în feeder Interview](/media/fb/177.jpg)
+![citit în Feeder-Interview](/media/fb/177.jpg)

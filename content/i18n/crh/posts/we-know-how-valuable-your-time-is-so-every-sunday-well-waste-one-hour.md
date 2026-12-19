@@ -17,7 +17,7 @@ Mine – AI şiir işi tamam:
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
 
-![Vaqtıñnıñ ne qadar qıymetli olğanını bilemiz, onıñ içün er bazar bir saatını israf etecegiz…](/media/fb/113.jpg)
+![Vaqtıñnıñ ne qadar qıymetli olğanını bilemiz, onıñ içün er bazar ondan bir saatnı boşa keçirecegiz…](/media/fb/113.jpg)
 
 
-![Vaqtıñnıñ ne qadar qıymetli olğanını bilemiz, onıñ içün er bazar bir saatını israf etecegiz…](/media/fb/121.jpg)
+![Vaqtıñnıñ ne qadar qıymetli olğanını bilemiz, onıñ içün er bazar ondan bir saatnı boşa keçirecegiz…](/media/fb/121.jpg)

@@ -12,11 +12,11 @@ summary: Тази вечер Citit În става Ascultat În. Намерете
 
 тук [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвъртък 11.08](/media/fb/182.jpg)
+![подкаст Calea Șearpelui I (в процес на работа) – 20:30 ч., четвъртък 11.08](/media/fb/182.jpg)
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвъртък 11.08](/media/fb/186.jpg)
+![подкаст Calea Șearpelui I (в процес на работа) – 20:30 ч., четвъртък 11.08](/media/fb/186.jpg)
 
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвъртък 11.08](/media/fb/184.jpg)
+![подкаст Calea Șearpelui I (в процес на работа) – 20:30 ч., четвъртък 11.08](/media/fb/184.jpg)
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвъртък 11.08](/media/fb/185.jpg)
+![подкаст Calea Șearpelui I (в процес на работа) – 20:30 ч., четвъртък 11.08](/media/fb/185.jpg)

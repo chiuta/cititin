@@ -6,4 +6,4 @@ summary: 실험실 12년 차, 시리즈 9와 함께 다시 출발선에 섰습�
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![시리즈 9를 위한 명함](/media/fb/084.jpg)
+![시리즈 9 명함](/media/fb/084.jpg)

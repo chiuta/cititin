@@ -10,4 +10,4 @@ Përshëndetje, njeri, hello, bienvenue! Të rrëmbejmë poetikisht për një or
 
 Rezervime dhe detaje (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mirë se vini – Programi i Pritjes i Stacionit Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Programi i Mirëseardhjes i Stacionit Voyager I](/media/fb/033.jpg)

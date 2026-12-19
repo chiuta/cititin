@@ -2,7 +2,7 @@
 title: Cluj-Napoca'da hissedebilen iş ortakları arıyoruz
 summary: Bize katılıp birlikte bir duyusal labirent tiyatro gösterisi yaratmak istiyorsan, işte iyi bir fırsat: 20-26 MAYIS, Cluj Günleri kapsamında: “vatandaşın Taş Devri öncesinden kübik taşa ve kaldırım taşına uzanan yolunu” temsil eden bir duyusal parkurun kurulması ve yorumlanması; 25 ve 26 MAYIS'ta halka açık gösterimlerle.
 ---
-![Cluj-Napoca'da hissedebilen iş ortakları arıyoruz](/media/2013/05/flyer-13.jpg)
+![Cluj-Napoca'da duyarlı iş birlikçileri arıyoruz](/media/2013/05/flyer-13.jpg)
 
 Bize katılıp birlikte bir duyusal labirent tiyatro gösterisi yaratmak istiyorsan, işte iyi bir fırsat:  
 

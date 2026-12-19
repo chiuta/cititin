@@ -10,9 +10,9 @@ summary: Ο μεγαλύτερος αναγνώστης είναι πάλι ο A
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Το βιβλίο του Apolodor. σύμφωνα με τον Gellu Naum στο Focșani](/media/fb/012.jpg)
+![Citit În Το βιβλίο με τον Απολόδορ. βασισμένο στον Γκέλου Ναούμ στο Φοκσάνι](/media/fb/012.jpg)
 
-![Citit În Το βιβλίο του Apolodor. σύμφωνα με τον Gellu Naum στο Focșani](/media/fb/190.jpg)
+![Citit În Το βιβλίο με τον Απολόδορ. βασισμένο στον Γκέλου Ναούμ στο Φοκσάνι](/media/fb/190.jpg)
 
 
-![Citit În Το βιβλίο του Apolodor. σύμφωνα με τον Gellu Naum στο Focșani](/media/fb/011.jpg)
+![Citit În Το βιβλίο με τον Απολόδορ. βασισμένο στον Γκέλου Ναούμ στο Φοκσάνι](/media/fb/011.jpg)

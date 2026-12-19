@@ -12,9 +12,9 @@ summary: Неспоредливиот поет = Mircea Cărtărescu на ква
 
 Силата на Eminescu!
 
-![Citit În во ова време и простор (2)](/media/fb/232.jpg)
+![Citit În ова време и простор (2)](/media/fb/232.jpg)
 
 
-![Citit În во ова време и простор (2)](/media/fb/230.jpg)
+![Citit În ова време и простор (2)](/media/fb/230.jpg)
 
-![Citit În во ова време и простор (2)](/media/fb/231.jpg)
+![Citit În ова време и простор (2)](/media/fb/231.jpg)

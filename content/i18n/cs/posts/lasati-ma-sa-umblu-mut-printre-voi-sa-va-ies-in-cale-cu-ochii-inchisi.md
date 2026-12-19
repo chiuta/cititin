@@ -2,7 +2,7 @@
 title: „Nechte mě chodit mezi vámi němého, vyjít vám vstříc se zavřenýma očima.“
 summary: představení smyslové poezie Citit În Lucian Blaga. V Colivie! https://www.facebook.com/events/1546049528757067/ Tady je můj dům. Za ním slunce a zahrada s úly.
 ---
-![plakát Blaga](/media/2015/04/afis-blaga.jpg)
+![plakát blaga](/media/2015/04/afis-blaga.jpg)
 
 představení smyslové poezie Citit În Lucian Blaga. V Colivie!
 

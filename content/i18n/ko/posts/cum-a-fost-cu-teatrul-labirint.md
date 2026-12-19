@@ -8,17 +8,17 @@ summary: 영원한 청소년이 10년 만에 (다시) 들려주는 이야기. �
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![미로 연극은 어땠을까](/media/fb/215.jpg)
+![미로 연극은 어땠나](/media/fb/215.jpg)
 
 
-![미로 연극은 어땠을까](/media/fb/208.jpg)
+![미로 연극은 어땠나](/media/fb/208.jpg)
 
-![미로 연극은 어땠을까](/media/fb/211.jpg)
+![미로 연극은 어땠나](/media/fb/211.jpg)
 
-![미로 연극은 어땠을까](/media/fb/212.jpg)
+![미로 연극은 어땠나](/media/fb/212.jpg)
 
-![미로 연극은 어땠을까](/media/fb/213.jpg)
+![미로 연극은 어땠나](/media/fb/213.jpg)
 
-![미로 연극은 어땠을까](/media/fb/214.jpg)
+![미로 연극은 어땠나](/media/fb/214.jpg)
 
-![미로 연극은 어땠을까](/media/fb/210.jpg)
+![미로 연극은 어땠나](/media/fb/210.jpg)

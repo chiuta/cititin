@@ -10,4 +10,4 @@ Spektakl teatru niewizualnego z Adiną Iftime, Olgą Berar i Adrianem Ciglenean.
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Poetyckie Strojenie na Święta](/media/fb/010.jpg)
+![Bine. V-am găsit Świąteczna regulacja poetycka](/media/fb/010.jpg)

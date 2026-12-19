@@ -6,4 +6,4 @@ summary: אויף דער אײַנלאָדונג פֿון ICR Berlin, אונדז�
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum ביי Literaturhaus, Berlin](/media/fb/171.jpg)
+![Citit În געלו נאַום אין ליטעראַטורהאַוס, בערלין](/media/fb/171.jpg)

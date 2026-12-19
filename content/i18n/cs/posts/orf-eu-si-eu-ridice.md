@@ -6,4 +6,4 @@ orf**eus a eu**rydika, smyslový performance o honbě za obrazem a touze po obsa
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu a eu ridice](/media/fb/172.jpg)
+![orf já a já zvedni](/media/fb/172.jpg)

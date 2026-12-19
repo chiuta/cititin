@@ -28,13 +28,13 @@ P.S. Idite i na druge predstave s oznakom kazališnog laboratorija ´Citit În´
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Kako postati bogat i utjecajan. Scenario Alexandrua Macedonskog.](/media/fb/196.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Kako postati bogat i utjecajan. Scenario Alexandrua Macedonskog.](/media/fb/223.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Kako postati bogat i utjecajan. Scenario Alexandrua Macedonskog.](/media/fb/229.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Kako postati bogat i utjecajan. Scenario Alexandrua Macedonskog.](/media/fb/225.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Kako postati bogat i utjecajan. Scenario Alexandrua Macedonskog.](/media/fb/226.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/226.jpg)

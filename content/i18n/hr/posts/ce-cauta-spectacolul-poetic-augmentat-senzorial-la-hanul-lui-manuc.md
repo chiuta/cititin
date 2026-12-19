@@ -29,17 +29,17 @@ Prekrižili smo se pred Nichitom i ušli. Ne u sam han niti na terasu u unutarnj
 
 [poveznica na događaj](https://www.facebook.com/events/6009887935803396)
 
-![što je tražila poetska predstava, osjetilno proširena, u Manucovu hanu?](/media/fb/100.jpg)
+![što je tražila poetska, osjetilno proširena predstava u Hanu lui Manuc?](/media/fb/100.jpg)
 
-![što je tražila poetska predstava, osjetilno proširena, u Manucovu hanu?](/media/fb/125.jpg)
+![što je tražila poetska, osjetilno proširena predstava u Hanu lui Manuc?](/media/fb/125.jpg)
 
-![što je tražila poetska predstava, osjetilno proširena, u Manucovu hanu?](/media/fb/146.jpg)
+![što je tražila poetska, osjetilno proširena predstava u Hanu lui Manuc?](/media/fb/146.jpg)
 
-![što je tražila poetska predstava, osjetilno proširena, u Manucovu hanu?](/media/fb/163.jpg)
+![što je tražila poetska, osjetilno proširena predstava u Hanu lui Manuc?](/media/fb/163.jpg)
 
 
-![što je tražila poetska predstava, osjetilno proširena, u Manucovu hanu?](/media/fb/102.jpg)
+![što je tražila poetska, osjetilno proširena predstava u Hanu lui Manuc?](/media/fb/102.jpg)
 
-![što je tražila poetska predstava, osjetilno proširena, u Manucovu hanu?](/media/fb/124.jpg)
+![što je tražila poetska, osjetilno proširena predstava u Hanu lui Manuc?](/media/fb/124.jpg)
 
-![što je tražila poetska predstava, osjetilno proširena, u Manucovu hanu?](/media/fb/144.jpg)
+![što je tražila poetska, osjetilno proširena predstava u Hanu lui Manuc?](/media/fb/144.jpg)

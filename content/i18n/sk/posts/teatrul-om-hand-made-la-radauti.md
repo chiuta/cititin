@@ -10,17 +10,17 @@ o ľudskej ruke a jeho vášni pre hand-made v sobotu v Rădăuți, pre toho, kt
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![Divadlo ČLOVEK. Ručne robené v Rădăuți.](/media/fb/200.jpg)
+![Divadlo OM. Robené rukami v Rădăuți.](/media/fb/200.jpg)
 
-![Divadlo ČLOVEK. Ručne robené v Rădăuți.](/media/fb/240.jpg)
+![Divadlo OM. Robené rukami v Rădăuți.](/media/fb/240.jpg)
 
-![Divadlo ČLOVEK. Ručne robené v Rădăuți.](/media/fb/278.jpg)
+![Divadlo OM. Robené rukami v Rădăuți.](/media/fb/278.jpg)
 
 
-![Divadlo ČLOVEK. Ručne robené v Rădăuți.](/media/fb/199.jpg)
+![Divadlo OM. Robené rukami v Rădăuți.](/media/fb/199.jpg)
 
-![Divadlo ČLOVEK. Ručne robené v Rădăuți.](/media/fb/239.jpg)
+![Divadlo OM. Robené rukami v Rădăuți.](/media/fb/239.jpg)
 
-![Divadlo ČLOVEK. Ručne robené v Rădăuți.](/media/fb/241.jpg)
+![Divadlo OM. Robené rukami v Rădăuți.](/media/fb/241.jpg)
 
-![Divadlo ČLOVEK. Ručne robené v Rădăuți.](/media/fb/276.jpg)
+![Divadlo OM. Robené rukami v Rădăuți.](/media/fb/276.jpg)

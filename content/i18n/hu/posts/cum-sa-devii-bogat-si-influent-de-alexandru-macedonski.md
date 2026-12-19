@@ -28,13 +28,13 @@ P.S. Menjetek el a „Citit În” színházi laboratórium más előadásaira i
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Hogyan légy gazdag és befolyásos. Alexandru Macedonski forgatókönyve.](/media/fb/196.jpg)
+![Hogyan légy gazdag és befolyásos. Forgatókönyv: Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Hogyan légy gazdag és befolyásos. Alexandru Macedonski forgatókönyve.](/media/fb/223.jpg)
+![Hogyan légy gazdag és befolyásos. Forgatókönyv: Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Hogyan légy gazdag és befolyásos. Alexandru Macedonski forgatókönyve.](/media/fb/229.jpg)
+![Hogyan légy gazdag és befolyásos. Forgatókönyv: Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Hogyan légy gazdag és befolyásos. Alexandru Macedonski forgatókönyve.](/media/fb/225.jpg)
+![Hogyan légy gazdag és befolyásos. Forgatókönyv: Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Hogyan légy gazdag és befolyásos. Alexandru Macedonski forgatókönyve.](/media/fb/226.jpg)
+![Hogyan légy gazdag és befolyásos. Forgatókönyv: Alexandru Macedonski.](/media/fb/226.jpg)

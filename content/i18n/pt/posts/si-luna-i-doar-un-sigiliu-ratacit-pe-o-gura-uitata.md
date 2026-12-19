@@ -8,4 +8,4 @@ summary: Link do evento
 
 [Link do evento](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![e a lua é apenas um selo perdido / numa boca esquecida](/media/fb/126.jpg)
+![e a lua é apenas um selo extraviado / numa boca esquecida](/media/fb/126.jpg)

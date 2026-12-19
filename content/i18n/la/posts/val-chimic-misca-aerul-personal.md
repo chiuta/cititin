@@ -10,4 +10,4 @@ val chimic est universum poeticum rarum. solitudo boni pro vobis
 
 [nexus eventus](https://fb.me/e/4muvJeCJc)
 
-![val chimic aerem personalem movet](/media/fb/085.jpg)
+![unda chemica aerem personalem movet](/media/fb/085.jpg)

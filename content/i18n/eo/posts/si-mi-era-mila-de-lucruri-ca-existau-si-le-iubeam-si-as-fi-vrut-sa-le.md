@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, performa portreto, senspertee pligrandigita – poe
 
 [ligilo al la evento](https://fb.me/e/xPwRvKJ9)
 
-![kaj mi kompatis la aferojn, ke ili ekzistis, kaj mi amis ilin, kaj mi dezirus defendi ilin](/media/fb/127.jpg)
+![kaj mi kompatis la aĵojn, ke ili ekzistis, kaj mi amis ilin, kaj mi dezirus ilin defendi](/media/fb/127.jpg)

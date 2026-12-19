@@ -10,4 +10,4 @@ summary: Здравей, човече, hello, bienvenue! Отвличаме те
 
 Резервации и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Добре заварихме ви – Програма за посрещане на станция Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Програма за посрещане на станция Вояджър I](/media/fb/033.jpg)

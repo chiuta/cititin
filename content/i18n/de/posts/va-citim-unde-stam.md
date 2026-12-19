@@ -2,7 +2,7 @@
 title: wir lesen euch, wo wir stehen
 summary: wir lesen 16 Menschen am Stadtrand, Donnerstag ab 20 Uhr, und lassen sie dann auf der Magistrale IMGB-Pipera frei, direkt von der Metrostation Dimitrie Leonida aus. Should be fun for everyone
 ---
-![Plakat Citit în Unde stăm A4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in wo ich stehe, A4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 wir lesen 16 Menschen am Stadtrand, Donnerstag ab 20 Uhr, und lassen sie dann auf der Magistrale IMGB-Pipera frei, direkt von der Metrostation Dimitrie Leonida aus.  
 

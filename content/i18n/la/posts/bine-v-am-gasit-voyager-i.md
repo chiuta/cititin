@@ -10,4 +10,4 @@ Salve, homo, hello, bienvenue! Te poetice per unam horam die dominico in station
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Benigne vos invenimus – Programma Receptionis Stationis Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Programma Salutationis Stationis Voyager I](/media/fb/033.jpg)

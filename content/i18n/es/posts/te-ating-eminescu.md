@@ -6,7 +6,7 @@ Eminescu es una paradoja porque su sustancia poética queda a menudo cegada por 
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![te toco eminescu](/media/fb/161.jpg)
+![te toco Eminescu](/media/fb/161.jpg)
 
 
-![te toco eminescu](/media/fb/160.jpg)
+![te toco Eminescu](/media/fb/160.jpg)

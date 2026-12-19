@@ -8,8 +8,8 @@ O ćirdipe e serijakoro „camera obscura: nevi kotora e koripesqi” ko Fakulte
 
 **Kaj:** Fakulteto e Filozofijakoro, Universiteto andar București
 
-![nevi kotora e koripesqi: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![neve kotora e koripnaske: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
 
-![nevi kotora e koripesqi: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![neve kotora e koripnaske: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
 
-![nevi kotora e koripesqi: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![neve kotora e koripnaske: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)

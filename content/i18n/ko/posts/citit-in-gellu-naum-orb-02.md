@@ -8,4 +8,4 @@ Olga Berar를 바이올린째로 붙잡아 꿈속에서 Gellu 선생님을 찾�
 
 **장소:** Show-room Louis Blanc nr. 10, 정부 청사 뒤편
 
-![citit în gellu naum](/media/fb/183.jpg)
+![Citit în 옐루 나움](/media/fb/183.jpg)

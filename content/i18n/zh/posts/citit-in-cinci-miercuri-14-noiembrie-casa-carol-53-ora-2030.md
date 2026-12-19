@@ -14,9 +14,9 @@ summary: 三位演员,一把小提琴,Nichita Stănescu。你只需闭上眼睛�
 
 🙂
 
-![citit în 五人——11月19日星期一,Casa Carol 53,晚9点](/media/fb/019.jpg)
+![Citit în 五 ——11月19日星期一,Carol 53 之家,晚上9点](/media/fb/019.jpg)
 
-![citit în 五人——11月19日星期一,Casa Carol 53,晚9点](/media/fb/324.jpg)
+![Citit în 五 ——11月19日星期一,Carol 53 之家,晚上9点](/media/fb/324.jpg)
 
 
-![citit în 五人——11月19日星期一,Casa Carol 53,晚9点](/media/fb/325.jpg)
+![Citit în 五 ——11月19日星期一,Carol 53 之家,晚上9点](/media/fb/325.jpg)

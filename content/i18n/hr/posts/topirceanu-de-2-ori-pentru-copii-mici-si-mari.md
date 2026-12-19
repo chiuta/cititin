@@ -12,8 +12,8 @@ za 1. lipnja djetinjili smo koliko se moglo jer smo otvorili vrata u Arthubu 28.
 
 [poveznica na događaj Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu dvaput, za male i velike](/media/fb/025.jpg)
+![Topîrceanu 2 puta, za male i velike](/media/fb/025.jpg)
 
-![Topîrceanu dvaput, za male i velike](/media/fb/028.jpg)
+![Topîrceanu 2 puta, za male i velike](/media/fb/028.jpg)
 
-![Topîrceanu dvaput, za male i velike](/media/fb/105.jpg)
+![Topîrceanu 2 puta, za male i velike](/media/fb/105.jpg)

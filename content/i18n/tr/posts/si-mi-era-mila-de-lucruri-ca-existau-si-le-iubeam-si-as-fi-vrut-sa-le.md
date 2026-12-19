@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, performatif portre, duyusal olarak zenginleştirilm
 
 [etkinlik bağlantısı](https://fb.me/e/xPwRvKJ9)
 
-![ve varoldukları için nesnelere acıyordum, onları seviyordum ve onları korumak isterdim](/media/fb/127.jpg)
+![ve eşyalara acıyordum, var oldukları için, ve onları seviyordum, ve onları korumak isterdim](/media/fb/127.jpg)

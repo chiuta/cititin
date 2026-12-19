@@ -22,9 +22,9 @@ summary: https://www.facebook.com/events/1423440081293319/ мантра прол
 
 G. Topârceanu – Експрес
 
-![Citit În George Topârceanu (баладе пре веселе за велике и мале)](/media/fb/107.jpg)
+![Citit În Џорџ Топирчану (баладе пре веселе за велике и мале)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (баладе пре веселе за велике и мале)](/media/fb/103.jpg)
+![Citit În Џорџ Топирчану (баладе пре веселе за велике и мале)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (баладе пре веселе за велике и мале)](/media/fb/106.jpg)
+![Citit În Џорџ Топирчану (баладе пре веселе за велике и мале)](/media/fb/106.jpg)

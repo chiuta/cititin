@@ -10,17 +10,17 @@ o lidské ruce a jeho vášni pro hand-made v sobotu v Rădăuți, pro ty, kdo j
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![Teatrul OM. Ručně vyrobeno v Rădăuți.](/media/fb/200.jpg)
+![Divadlo OM. Ručně dělané v Rădăuți.](/media/fb/200.jpg)
 
-![Teatrul OM. Ručně vyrobeno v Rădăuți.](/media/fb/240.jpg)
+![Divadlo OM. Ručně dělané v Rădăuți.](/media/fb/240.jpg)
 
-![Teatrul OM. Ručně vyrobeno v Rădăuți.](/media/fb/278.jpg)
+![Divadlo OM. Ručně dělané v Rădăuți.](/media/fb/278.jpg)
 
 
-![Teatrul OM. Ručně vyrobeno v Rădăuți.](/media/fb/199.jpg)
+![Divadlo OM. Ručně dělané v Rădăuți.](/media/fb/199.jpg)
 
-![Teatrul OM. Ručně vyrobeno v Rădăuți.](/media/fb/239.jpg)
+![Divadlo OM. Ručně dělané v Rădăuți.](/media/fb/239.jpg)
 
-![Teatrul OM. Ručně vyrobeno v Rădăuți.](/media/fb/241.jpg)
+![Divadlo OM. Ručně dělané v Rădăuți.](/media/fb/241.jpg)
 
-![Teatrul OM. Ručně vyrobeno v Rădăuți.](/media/fb/276.jpg)
+![Divadlo OM. Ručně dělané v Rădăuți.](/media/fb/276.jpg)

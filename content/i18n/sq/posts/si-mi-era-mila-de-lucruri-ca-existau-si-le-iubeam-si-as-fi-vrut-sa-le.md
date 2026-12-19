@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, portret performativ, i shtuar shqisor – teatër p
 
 [lidhja e eventit](https://fb.me/e/xPwRvKJ9)
 
-![dhe më vinte keq për sendet që ekzistonin, dhe i doja, dhe do të kisha dashur t’i mbroja](/media/fb/127.jpg)
+![dhe më vinte keq për sendet që ekzistonin, dhe i doja, dhe do të kisha dashur t'i mbroja](/media/fb/127.jpg)

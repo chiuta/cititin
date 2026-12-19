@@ -6,7 +6,7 @@ O Eminescu si jekh paradokso ke leskiri poetikani substanca si but var korarde k
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![ćhuvav tut eminescu](/media/fb/161.jpg)
+![te pipinav eminescu](/media/fb/161.jpg)
 
 
-![ćhuvav tut eminescu](/media/fb/160.jpg)
+![te pipinav eminescu](/media/fb/160.jpg)

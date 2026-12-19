@@ -29,17 +29,17 @@ Benzemo-nos a Nichita e entrámos. Não na estalagem propriamente dita, nem no t
 
 [link do evento](https://www.facebook.com/events/6009887935803396)
 
-![o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/100.jpg)
+![o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/100.jpg)
 
-![o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/125.jpg)
+![o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/125.jpg)
 
-![o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/146.jpg)
+![o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/146.jpg)
 
-![o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/163.jpg)
+![o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/163.jpg)
 
 
-![o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/102.jpg)
+![o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/102.jpg)
 
-![o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/124.jpg)
+![o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/124.jpg)
 
-![o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/144.jpg)
+![o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?](/media/fb/144.jpg)

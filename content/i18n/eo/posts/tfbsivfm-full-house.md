@@ -10,9 +10,9 @@ TFBșiVFM estas serio de mergemaj spektakloj pri emblemaj lokoj kaj homoj de la 
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM plena salono](/media/fb/176.jpg)
+![TFB kaj VFM plena salono](/media/fb/176.jpg)
 
 
-![TFBșiVFM plena salono](/media/fb/174.jpg)
+![TFB kaj VFM plena salono](/media/fb/174.jpg)
 
-![TFBșiVFM plena salono](/media/fb/175.jpg)
+![TFB kaj VFM plena salono](/media/fb/175.jpg)

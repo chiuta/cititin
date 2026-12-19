@@ -18,7 +18,7 @@ Oslávili sme pána Gellua v unteatru tak, ako sme vedeli: s mačkou Liou, miern
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![po(h)etické divadlo • po(h)etické akcie • po(h)etické oslavy](/media/fb/088.jpg)
+![pohetické divadlo • pohetické akcie • pohetické výročia](/media/fb/088.jpg)
 
 
-![po(h)etické divadlo • po(h)etické akcie • po(h)etické oslavy](/media/fb/087.jpg)
+![pohetické divadlo • pohetické akcie • pohetické výročia](/media/fb/087.jpg)

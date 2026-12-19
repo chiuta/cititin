@@ -2,7 +2,7 @@
 title: Bahtlı olsun saf olğanlar …
 summary: … çünki közleri yumuq olğanlar ilk evel oqumaq istegen soñki şiir olarnıñdir. Tedbirniñ tafsilâtı: https://www.facebook.com/events/149110281944753/ Teşekkür etemiz, Vali Petridean, arqa plan resimden faydalanmaq aqqı içün
 ---
-![Bahtlı olsun saf olğanlar ...](/media/2013/06/citit-in-iv-2.jpg)
+![Saf yürekliler bahtlıdır ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … çünki közleri yumuq olğanlar ilk evel oqumaq istegen soñki şiir olarnıñdir.
 

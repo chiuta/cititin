@@ -8,13 +8,13 @@ Syntetický imerzivní koncert v MINA – Muzeu nového imerzivního umění, Bu
 
 **Kde:** MINA – Muzeum nového imerzivního umění, Bukurešť
 
-![Poslední skladba – syntetický imerzivní koncert](/media/fb/001.png)
+![Poslední skladba – synkretický imerzivní koncert](/media/fb/001.png)
 
-![Poslední skladba – syntetický imerzivní koncert](/media/fb/006.jpg)
+![Poslední skladba – synkretický imerzivní koncert](/media/fb/006.jpg)
 
-![Poslední skladba – syntetický imerzivní koncert](/media/fb/055.jpg)
+![Poslední skladba – synkretický imerzivní koncert](/media/fb/055.jpg)
 
 
-![Poslední skladba – syntetický imerzivní koncert](/media/fb/007.jpg)
+![Poslední skladba – synkretický imerzivní koncert](/media/fb/007.jpg)
 
-![Poslední skladba – syntetický imerzivní koncert](/media/fb/017.jpg)
+![Poslední skladba – synkretický imerzivní koncert](/media/fb/017.jpg)

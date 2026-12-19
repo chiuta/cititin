@@ -8,4 +8,4 @@ summary: Поетічный театер. Сліпый театер. Субме�
 
 **Де:** Улиця Louis Blanc nr. 10, București
 
-![Citit în лїпшы чутя](/media/fb/255.jpg)
+![Citit în лучші чутя](/media/fb/255.jpg)

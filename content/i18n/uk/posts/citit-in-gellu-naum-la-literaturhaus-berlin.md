@@ -6,4 +6,4 @@ summary: На запрошення ICR Berlin — наші вправи добр
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum в Literaturhaus, Берлін](/media/fb/171.jpg)
+![Citit În Геллу Наум у Literaturhaus, Берлін](/media/fb/171.jpg)

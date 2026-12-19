@@ -10,4 +10,4 @@ summary: Невизуелна поетска претстава на лабор�
 
 Резервации и детали (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Добро. Ве најдовме Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit Нина Касијан](/media/fb/151.jpg)

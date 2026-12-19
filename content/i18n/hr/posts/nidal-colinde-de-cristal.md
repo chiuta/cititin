@@ -10,6 +10,6 @@ Koncert Nidala Ștefana Hamada Al-Essa na postaji Voyager I, s ulaznicama na ula
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Kristalne kolede” na Voyageru I](/media/fb/013.jpg)
+![NIDAL „Kristalne koledice” na Voyageru I](/media/fb/013.jpg)
 
-![NIDAL „Kristalne kolede” na Voyageru I](/media/fb/014.jpg)
+![NIDAL „Kristalne koledice” na Voyageru I](/media/fb/014.jpg)

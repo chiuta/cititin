@@ -8,39 +8,39 @@ a sensory poetry performance Citit În Lucian Blaga. At La Colivie!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 
-Aici e casa mea. Dincolo soarele şi grădină cu stupi.  
+Here is my house. Beyond it the sun and a garden with beehives.  
 
-Voi treceţi pe drum, vă uitaţi printre gratii de poartă  
+You pass along the road, you peer through the gate’s bars  
 
-şi aşteptaţi să vorbesc. – De unde să-ncep?  
+and wait for me to speak. – Where do I begin?  
 
-Credeţi-mă, credeţi-mă,  
+Believe me, believe me,  
 
-despre orişice poţi să vorbeşti cât vrei:  
+about anything at all you can talk as much as you like:  
 
-despre soartă şi despre şarpele binelui,  
+about fate and about the serpent of the good,  
 
-despre arhanghelii cari ară cu plugul  
+about the archangels who plough with a plough  
 
-gradinile omului,  
+the gardens of man,  
 
-despre cerul spre care creştem,  
+about the sky toward which we grow,  
 
-despre ură şi cădere, tristeţe şi răstigniri  
+about hatred and falling, sadness and crucifixions  
 
-şi înainte de toate despre marea trecere.  
+and before all else about the great passing.  
 
-Dar cuvintele sunt lacrimile celor ce ar fi voit  
+But words are the tears of those who would have wished  
 
-aşa de mult să plânga şi n-au putut.  
+so much to weep and could not.  
 
-Amare foarte sunt toate cuvintele,  
+Very bitter are all words,  
 
-de-aceea – lăsaţi-mă  
+that is why – let me  
 
-să umblu mut printre voi,  
+walk mute among you,  
 
-să vă ies în cale cu ochii închişi.
+meet you with my eyes closed.
 
 ![Let me walk mute among you, let me meet you with my eyes closed.](/media/fb/060.jpg)
 

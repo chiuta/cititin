@@ -6,4 +6,4 @@ E shtunë dhe e diel (28, 29 korrik) Tete-a-Tete priti në Parkun Herăstrău pi
 
 Çfarë mund të jetë më e bukur se një kafshatë e thjeshtë dhe e paharrueshme? (Një drekë e bollshme me miqtë në mes të gushtit :))
 
-![pasdite 6](/media/2012/07/gustari-6.jpg)
+![kafshata 6](/media/2012/07/gustari-6.jpg)

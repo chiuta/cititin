@@ -10,9 +10,9 @@ Il più grande lettore
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Il libro di Apolodor. da Gellu Naum a Focşani](/media/fb/012.jpg)
+![Citit În Il libro con Apolodor. da Gellu Naum a Focşani](/media/fb/012.jpg)
 
-![Citit În Il libro di Apolodor. da Gellu Naum a Focşani](/media/fb/190.jpg)
+![Citit În Il libro con Apolodor. da Gellu Naum a Focşani](/media/fb/190.jpg)
 
 
-![Citit În Il libro di Apolodor. da Gellu Naum a Focşani](/media/fb/011.jpg)
+![Citit În Il libro con Apolodor. da Gellu Naum a Focşani](/media/fb/011.jpg)

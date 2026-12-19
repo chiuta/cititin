@@ -12,4 +12,4 @@ Detalhes e reservas no link:
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![hiper-realidade superscrieri 2.0](/media/fb/162.jpg)
+![hiper-realidade sobrescritos 2.0](/media/fb/162.jpg)

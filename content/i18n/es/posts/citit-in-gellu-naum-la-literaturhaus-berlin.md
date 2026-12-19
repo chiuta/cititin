@@ -6,4 +6,4 @@ Por invitación del ICR Berlín, nuestros ejercicios de ceguera voluntaria, ahor
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum en el Literaturhaus, Berlín](/media/fb/171.jpg)
+![Citit În Gellu Naum en la Literaturhaus, Berlín](/media/fb/171.jpg)

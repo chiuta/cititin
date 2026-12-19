@@ -42,6 +42,6 @@ da hodam nijem među vama,
 
 da vam izađem ususret zatvorenih očiju.
 
-![Pustite me da hodam nijem među vama, da vam izađem ususret zatvorenih očiju.](/media/fb/060.jpg)
+![Pustite me da hodam nijem među vama, da vam izađem u susret zatvorenih očiju.](/media/fb/060.jpg)
 
-![Pustite me da hodam nijem među vama, da vam izađem ususret zatvorenih očiju.](/media/fb/075.jpg)
+![Pustite me da hodam nijem među vama, da vam izađem u susret zatvorenih očiju.](/media/fb/075.jpg)

@@ -2,7 +2,7 @@
 title: Citit În Рифма vs. Флоу 2
 summary: на фабрике. Бывшая фабрика Flacăra в Клуже – хип-хоп-лирика без прикрас 🙂 Подробности события здесь: http://www.facebook.com/events/158849910936944/
 ---
-![Citit În Рифма vs. Флоу 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![Citit În Рифма против флоу 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
 на фабрике. Бывшая фабрика Flacăra в Клуже – хип-хоп-лирика без прикрас 🙂  
 

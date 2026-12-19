@@ -10,4 +10,4 @@ val chimic estas rara poezia universo. dezerto de bono por vi
 
 [ligilo al la evento](https://fb.me/e/4muvJeCJc)
 
-![val chimic movas la personan aeron](/media/fb/085.jpg)
+![kemia ondo movas la personan aeron](/media/fb/085.jpg)

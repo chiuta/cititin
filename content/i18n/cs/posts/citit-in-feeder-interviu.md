@@ -6,7 +6,7 @@ summary: „Pro mě je prostor jakýsi test reality. Čím lépe ho poznáš, t�
 
 zbytek rozhovoru [zde](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în rozhovor pro Feeder](/media/fb/178.jpg)
+![citit în feeder rozhovor](/media/fb/178.jpg)
 
 
-![citit în rozhovor pro Feeder](/media/fb/177.jpg)
+![citit în feeder rozhovor](/media/fb/177.jpg)

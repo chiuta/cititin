@@ -16,7 +16,7 @@ Proszę – poezja AI załatwiona:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![Wiemy, jak cenny jest twój czas, więc w każdą niedzielę zmarnujemy jedną godzinę z niego…](/media/fb/113.jpg)
+![Wiemy, jak cenny jest twój czas, więc w każdą niedzielę zmarnujemy z niego godzinę…](/media/fb/113.jpg)
 
 
-![Wiemy, jak cenny jest twój czas, więc w każdą niedzielę zmarnujemy jedną godzinę z niego…](/media/fb/121.jpg)
+![Wiemy, jak cenny jest twój czas, więc w każdą niedzielę zmarnujemy z niego godzinę…](/media/fb/121.jpg)

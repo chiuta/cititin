@@ -10,4 +10,4 @@ summary: 非视觉戏剧演出，演员 Adina Iftime、Olga Berar 和 Adrian Cig
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![很好。我们找到你们了。节日诗意调校](/media/fb/010.jpg)
+![Bine. V-am găsit 节日诗意调音](/media/fb/010.jpg)

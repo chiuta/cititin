@@ -8,7 +8,7 @@ Le Alexandru Pribeagu thaj Adrian Ciglenean – ulaza direkt ando parketo.
 
 **Kaj:** Show-room Louis Blanc nr. 10, palal e Guvernos
 
-![Sonetos vaš o parketo](/media/fb/069.jpg)
+![Soneto vaš o parketo](/media/fb/069.jpg)
 
 
-![Sonetos vaš o parketo](/media/fb/068.jpg)
+![Soneto vaš o parketo](/media/fb/068.jpg)

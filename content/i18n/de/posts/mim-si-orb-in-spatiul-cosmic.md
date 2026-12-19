@@ -10,6 +10,6 @@ Eine Raumprobe-Aufführung für große und kleine Kinder.
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim und ORB im ko(s)mischen Raum](/media/fb/063.jpg)
+![Mime und BLINDER im ko(s)mischen Raum](/media/fb/063.jpg)
 
-![Mim und ORB im ko(s)mischen Raum](/media/fb/065.jpg)
+![Mime und BLINDER im ko(s)mischen Raum](/media/fb/065.jpg)

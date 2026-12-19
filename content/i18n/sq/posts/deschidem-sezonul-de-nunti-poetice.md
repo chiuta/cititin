@@ -8,4 +8,4 @@ Në rast se portofolit tuaj veror i mungonte ftesa në dasmën e disa personazhe
 
  [lidhja e eventit](https://fb.me/e/XVvhAiCG)
 
-![çelim sezonin e dasmave poetike](/media/fb/101.jpg)
+![hapim sezonin e dasmave poetike](/media/fb/101.jpg)

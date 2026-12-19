@@ -6,4 +6,4 @@ summary: 周六和周日，Tete-a-Tete 在 Herăstrău 公园举办了 Citit În
 
 还有什么比简单而难忘的小食更美好？（八月中旬与朋友们共享的一顿丰盛午餐 :)）
 
-![感官小食 6](/media/2012/07/gustari-6.jpg)
+![小点心 6](/media/2012/07/gustari-6.jpg)

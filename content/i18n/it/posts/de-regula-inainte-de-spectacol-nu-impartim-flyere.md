@@ -16,9 +16,9 @@ Gra[zie, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Di regola, prima dello spettacolo non distribuiamo volantini…](/media/fb/198.jpg)
+![Di solito, prima dello spettacolo non distribuiamo volantini…](/media/fb/198.jpg)
 
-![Di regola, prima dello spettacolo non distribuiamo volantini…](/media/fb/207.jpg)
+![Di solito, prima dello spettacolo non distribuiamo volantini…](/media/fb/207.jpg)
 
 
-![Di regola, prima dello spettacolo non distribuiamo volantini…](/media/fb/209.jpg)
+![Di solito, prima dello spettacolo non distribuiamo volantini…](/media/fb/209.jpg)

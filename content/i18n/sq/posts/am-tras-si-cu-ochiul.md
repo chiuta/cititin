@@ -10,7 +10,7 @@ foto nga mihai dudoiu @mihai_du2u
 - ![](/media/2024/10/6d93078f-affc-4a74-aeaa-dd05124efcde.jpg)
 - ![](/media/2024/10/whatsapp-image-2024-10-10-at-09.07.38.jpeg) **
 
-![edhe ne i hodhëm një sy](/media/fb/097.jpg)
+![hodhëm edhe një sy](/media/fb/097.jpg)
 
 
-![edhe ne i hodhëm një sy](/media/fb/099.jpg)
+![hodhëm edhe një sy](/media/fb/099.jpg)

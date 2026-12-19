@@ -10,6 +10,6 @@ Koncert Nidala Ștefana Hamada Al-Essy na stanici Voyager I, se vstupenkami u vc
 
 Rezervace a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Křišťálové koledy“ na Voyageru I](/media/fb/013.jpg)
+![NIDAL „Křišťálové koledy“ ve Voyageru I](/media/fb/013.jpg)
 
-![NIDAL „Křišťálové koledy“ na Voyageru I](/media/fb/014.jpg)
+![NIDAL „Křišťálové koledy“ ve Voyageru I](/media/fb/014.jpg)

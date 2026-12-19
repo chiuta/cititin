@@ -10,4 +10,4 @@ val chimic je rijedak pjesnički svemir. pustoš dobra za vas
 
 [poveznica na događaj](https://fb.me/e/4muvJeCJc)
 
-![val chimic pokreće osobni zrak](/media/fb/085.jpg)
+![kemijski val pokreće osobni zrak](/media/fb/085.jpg)

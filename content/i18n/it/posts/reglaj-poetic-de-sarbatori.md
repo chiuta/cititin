@@ -10,4 +10,4 @@ Spettacolo di teatro non visivo con Adina Iftime, Olga Berar e Adrian Ciglenean.
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bene. Vi abbiamo trovati. Messa a punto poetica per le feste](/media/fb/010.jpg)
+![Bine. V-am găsit Regolazione poetica delle feste](/media/fb/010.jpg)

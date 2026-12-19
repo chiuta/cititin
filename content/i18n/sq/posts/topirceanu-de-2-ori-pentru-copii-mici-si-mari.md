@@ -12,8 +12,8 @@ më 1 qershor kemi jetuar fëmijërinë sa na u dha mundësia, sepse e hapëm de
 
 [lidhja e eventit Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu dy herë, për fëmijë të vegjël e të mëdhenj](/media/fb/025.jpg)
+![Topîrceanu 2 herë, për të vegjël dhe të mëdhenj](/media/fb/025.jpg)
 
-![Topîrceanu dy herë, për fëmijë të vegjël e të mëdhenj](/media/fb/028.jpg)
+![Topîrceanu 2 herë, për të vegjël dhe të mëdhenj](/media/fb/028.jpg)
 
-![Topîrceanu dy herë, për fëmijë të vegjël e të mëdhenj](/media/fb/105.jpg)
+![Topîrceanu 2 herë, për të vegjël dhe të mëdhenj](/media/fb/105.jpg)

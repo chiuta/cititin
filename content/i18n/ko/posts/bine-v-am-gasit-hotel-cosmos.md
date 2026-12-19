@@ -10,9 +10,9 @@ summary: 비시각 연극 공연. 루마니아 SF 시선집 «Hotel Cosmos»에�
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![안녕하세요. 만났네요 HOTEL COSMOS](/media/fb/018.jpg)
+![Bine. V-am găsit 호텔 코스모스](/media/fb/018.jpg)
 
-![안녕하세요. 만났네요 HOTEL COSMOS](/media/fb/312.jpg)
+![Bine. V-am găsit 호텔 코스모스](/media/fb/312.jpg)
 
 
-![안녕하세요. 만났네요 HOTEL COSMOS](/media/fb/310.jpg)
+![Bine. V-am găsit 호텔 코스모스](/media/fb/310.jpg)

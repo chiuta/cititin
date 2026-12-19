@@ -10,9 +10,9 @@ summary: Највећи читалац је опет Apolodor. https://www.faceb
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Cartea cu Apolodor. по Gellu Naumu у Focşani](/media/fb/012.jpg)
+![Citit În Књига о Аполодору. по Гелу Науму у Фокшанију](/media/fb/012.jpg)
 
-![Citit În Cartea cu Apolodor. по Gellu Naumu у Focşani](/media/fb/190.jpg)
+![Citit În Књига о Аполодору. по Гелу Науму у Фокшанију](/media/fb/190.jpg)
 
 
-![Citit În Cartea cu Apolodor. по Gellu Naumu у Focşani](/media/fb/011.jpg)
+![Citit În Књига о Аполодору. по Гелу Науму у Фокшанију](/media/fb/011.jpg)

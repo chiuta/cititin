@@ -6,4 +6,4 @@ summary: 12 godina laboratorija i opet smo na startu s 9. serijom. novi prostori
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![posjetnice za 9. seriju](/media/fb/084.jpg)
+![posjetnice za seriju 9](/media/fb/084.jpg)

@@ -42,6 +42,6 @@ andar mudo entre ustedes,
 
 salirles al paso con los ojos cerrados.
 
-![Déjenme andar mudo entre ustedes, salirles al paso con los ojos cerrados.](/media/fb/060.jpg)
+![Dejadme caminar mudo entre vosotros, salir a vuestro encuentro con los ojos cerrados.](/media/fb/060.jpg)
 
-![Déjenme andar mudo entre ustedes, salirles al paso con los ojos cerrados.](/media/fb/075.jpg)
+![Dejadme caminar mudo entre vosotros, salir a vuestro encuentro con los ojos cerrados.](/media/fb/075.jpg)

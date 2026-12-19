@@ -16,9 +16,9 @@ Gra[cias, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Por regla general, antes del espectáculo no repartimos flyers…](/media/fb/198.jpg)
+![Por lo general, antes del espectáculo no repartimos flyers…](/media/fb/198.jpg)
 
-![Por regla general, antes del espectáculo no repartimos flyers…](/media/fb/207.jpg)
+![Por lo general, antes del espectáculo no repartimos flyers…](/media/fb/207.jpg)
 
 
-![Por regla general, antes del espectáculo no repartimos flyers…](/media/fb/209.jpg)
+![Por lo general, antes del espectáculo no repartimos flyers…](/media/fb/209.jpg)

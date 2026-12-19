@@ -10,9 +10,9 @@ TFBșiVFM to serial spektakli imersyjnych o emblematycznych miejscach i ludziach
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBiVFM full house](/media/fb/176.jpg)
+![TFBșiVFM komplet publiczności](/media/fb/176.jpg)
 
 
-![TFBiVFM full house](/media/fb/174.jpg)
+![TFBșiVFM komplet publiczności](/media/fb/174.jpg)
 
-![TFBiVFM full house](/media/fb/175.jpg)
+![TFBșiVFM komplet publiczności](/media/fb/175.jpg)

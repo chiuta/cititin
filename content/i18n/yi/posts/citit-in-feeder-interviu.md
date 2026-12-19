@@ -6,7 +6,7 @@ summary: “פֿאַר מיר איז די שפּאַציע אַ מין ריאַ�
 
 דער רעשט פֿון דעם אינטערוויו [דאָ](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în feeder אינטערוויו](/media/fb/178.jpg)
+![citit în פֿידער אינטערװיו](/media/fb/178.jpg)
 
 
-![citit în feeder אינטערוויו](/media/fb/177.jpg)
+![citit în פֿידער אינטערװיו](/media/fb/177.jpg)

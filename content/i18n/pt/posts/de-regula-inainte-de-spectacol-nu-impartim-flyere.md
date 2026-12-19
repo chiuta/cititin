@@ -16,9 +16,9 @@ Ob[rigado, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Por norma, antes do espetáculo não distribuímos flyers…](/media/fb/198.jpg)
+![Em regra, antes do espetáculo não distribuímos panfletos…](/media/fb/198.jpg)
 
-![Por norma, antes do espetáculo não distribuímos flyers…](/media/fb/207.jpg)
+![Em regra, antes do espetáculo não distribuímos panfletos…](/media/fb/207.jpg)
 
 
-![Por norma, antes do espetáculo não distribuímos flyers…](/media/fb/209.jpg)
+![Em regra, antes do espetáculo não distribuímos panfletos…](/media/fb/209.jpg)

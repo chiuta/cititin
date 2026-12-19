@@ -10,4 +10,4 @@ summary: Здраво, човече, hello, bienvenue! Поетски те от�
 
 Резервације и детаљи (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Добродошли – Програм дочека на станици Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Програм дочека станице Војаџер I](/media/fb/033.jpg)

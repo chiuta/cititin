@@ -16,9 +16,9 @@ Fal[enderit, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Zakonisht, para shfaqjes nuk ndajmë flyera…](/media/fb/198.jpg)
+![Zakonisht, para shfaqjes nuk ndajmë fletushka…](/media/fb/198.jpg)
 
-![Zakonisht, para shfaqjes nuk ndajmë flyera…](/media/fb/207.jpg)
+![Zakonisht, para shfaqjes nuk ndajmë fletushka…](/media/fb/207.jpg)
 
 
-![Zakonisht, para shfaqjes nuk ndajmë flyera…](/media/fb/209.jpg)
+![Zakonisht, para shfaqjes nuk ndajmë fletushka…](/media/fb/209.jpg)

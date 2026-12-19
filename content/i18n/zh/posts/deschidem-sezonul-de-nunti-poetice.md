@@ -8,4 +8,4 @@ summary: 如果您的夏季日程里还缺一张名人婚礼的请柬，我们�
 
  [活动链接](https://fb.me/e/XVvhAiCG)
 
-![诗意婚礼季开幕](/media/fb/101.jpg)
+![我们开启诗意婚礼季](/media/fb/101.jpg)

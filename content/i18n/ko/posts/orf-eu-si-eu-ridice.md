@@ -6,4 +6,4 @@ summary: 오르페우스와 에우리디케, 이미지를 쫓는 도피와 콘�
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![오르프 에우 시 에우리디체](/media/fb/172.jpg)
+![오르프 나 그리고 내가 일어선다](/media/fb/172.jpg)

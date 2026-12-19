@@ -10,4 +10,4 @@ val chimic egy ritka költői univerzum. egy jóságos puszta az Ön számára
 
 [az esemény linkje](https://fb.me/e/4muvJeCJc)
 
-![val chimic megmozgatja a személyes levegőt](/media/fb/085.jpg)
+![kémiai hullám mozgatja a személyes levegőt](/media/fb/085.jpg)

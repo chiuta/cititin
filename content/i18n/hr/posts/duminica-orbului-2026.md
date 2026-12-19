@@ -8,23 +8,23 @@ Ususret Slijepoj nedjelji pripremamo se u subotu navečer, a slavimo u nedjelju 
 
 **Gdje:** Curtea Space Gallery, Bukurešt
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/043.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/043.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/049.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/049.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/133.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/133.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/143.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/143.jpg)
 
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/044.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/044.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/045.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/045.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/046.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/046.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/047.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/047.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/048.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/048.jpg)
 
-![Slijepa nedjelja – po(h)etsko kazalište](/media/fb/050.jpg)
+![Nedjelja slijepca – po(h)etično kazalište](/media/fb/050.jpg)

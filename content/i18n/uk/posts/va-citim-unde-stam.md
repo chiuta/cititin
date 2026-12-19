@@ -2,7 +2,7 @@
 title: читаємо вас там, де стоїмо
 summary: читаємо 16 людей на околиці міста в четвер о 8-й, а потім відпускаємо їх магістраллю ІМГБ–Піпера просто від метро Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276
 ---
-![citit în unde stăm a4 фінал](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in де ми стоїмо a4 фінал](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 читаємо 16 людей на околиці міста в четвер о 8-й, а потім відпускаємо їх магістраллю ІМГБ–Піпера просто від метро Dimitrie Leonida.  
 

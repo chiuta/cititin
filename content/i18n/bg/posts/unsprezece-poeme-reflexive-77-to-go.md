@@ -2,7 +2,7 @@
 title: единайсет рефлексивни стихотворения (77 to go…)
 summary: спектакъл на сензорна поезия в рамките на проекта No.88 в ArtYourself Gallery https://www.facebook.com/events/1784308445128329/ „отварям прозореца и съм част от света току-що излязох изпод душа с цяло тяло
 ---
-![афиш Citit În рефлексивни 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![афиш citit in рефлексивни 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 спектакъл на сензорна поезия в рамките на проекта [No.88](http://bit.ly/1HYyZBE) в ArtYourself Gallery
 

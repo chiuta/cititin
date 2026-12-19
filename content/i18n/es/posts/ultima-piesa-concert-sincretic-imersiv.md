@@ -8,13 +8,13 @@ Concierto sincrético inmersivo en MINA – Museo del Arte Nuevo Inmersivo, Buca
 
 **Dónde:** MINA – Museo del Arte Nuevo Inmersivo, Bucarest
 
-![Ultima piesă – concierto sincrético inmersivo](/media/fb/001.png)
+![La última pieza – concierto sincrético inmersivo](/media/fb/001.png)
 
-![Ultima piesă – concierto sincrético inmersivo](/media/fb/006.jpg)
+![La última pieza – concierto sincrético inmersivo](/media/fb/006.jpg)
 
-![Ultima piesă – concierto sincrético inmersivo](/media/fb/055.jpg)
+![La última pieza – concierto sincrético inmersivo](/media/fb/055.jpg)
 
 
-![Ultima piesă – concierto sincrético inmersivo](/media/fb/007.jpg)
+![La última pieza – concierto sincrético inmersivo](/media/fb/007.jpg)
 
-![Ultima piesă – concierto sincrético inmersivo](/media/fb/017.jpg)
+![La última pieza – concierto sincrético inmersivo](/media/fb/017.jpg)

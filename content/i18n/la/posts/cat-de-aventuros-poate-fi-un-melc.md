@@ -10,4 +10,4 @@ Telephonate ad 0721.831.160 ut vos ad aventuram inscribatis 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![quam audax esse potest cochlea?](/media/fb/188.jpg)
+![quam periculosus esse potest cochlea?](/media/fb/188.jpg)

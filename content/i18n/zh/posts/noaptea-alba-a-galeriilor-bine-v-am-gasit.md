@@ -10,13 +10,13 @@ summary: 一场沉浸式诗意（po(h)etic）戏剧表演，你们讲出来也�
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![画廊白夜——很好。我们找到你们了。条款与条件。](/media/fb/032.jpg)
+![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/032.jpg)
 
-![画廊白夜——很好。我们找到你们了。条款与条件。](/media/fb/034.jpg)
+![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/034.jpg)
 
-![画廊白夜——很好。我们找到你们了。条款与条件。](/media/fb/008.jpg)
+![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/008.jpg)
 
-![画廊白夜——很好。我们找到你们了。条款与条件。](/media/fb/009.png)
+![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/009.png)
 
-![画廊白夜——很好。我们找到你们了。条款与条件。](/media/fb/031.jpg)
+![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/031.jpg)
 

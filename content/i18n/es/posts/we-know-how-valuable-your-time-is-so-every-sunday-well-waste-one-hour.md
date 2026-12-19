@@ -16,7 +16,7 @@ Aquí tienen – trabajo de poesía de IA hecho:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![Sabemos lo valioso que es su tiempo, así que cada domingo les malgastaremos una hora…](/media/fb/113.jpg)
+![Sabemos lo valioso que es tu tiempo, así que cada domingo te haremos perder una hora…](/media/fb/113.jpg)
 
 
-![Sabemos lo valioso que es su tiempo, así que cada domingo les malgastaremos una hora…](/media/fb/121.jpg)
+![Sabemos lo valioso que es tu tiempo, así que cada domingo te haremos perder una hora…](/media/fb/121.jpg)

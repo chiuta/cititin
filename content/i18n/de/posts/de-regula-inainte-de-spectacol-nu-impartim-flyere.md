@@ -16,9 +16,9 @@ Da[nke, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Normalerweise verteilen wir vor der Vorstellung keine Flyer…](/media/fb/198.jpg)
+![In der Regel verteilen wir vor der Vorstellung keine Flyer …](/media/fb/198.jpg)
 
-![Normalerweise verteilen wir vor der Vorstellung keine Flyer…](/media/fb/207.jpg)
+![In der Regel verteilen wir vor der Vorstellung keine Flyer …](/media/fb/207.jpg)
 
 
-![Normalerweise verteilen wir vor der Vorstellung keine Flyer…](/media/fb/209.jpg)
+![In der Regel verteilen wir vor der Vorstellung keine Flyer …](/media/fb/209.jpg)

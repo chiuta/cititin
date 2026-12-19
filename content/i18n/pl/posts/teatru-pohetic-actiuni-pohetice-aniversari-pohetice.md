@@ -18,7 +18,7 @@ Pana Gellu uczciliśmy w unteatru, jak umieliśmy: z kotką Lią, lekką migren�
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![teatr pohetyczny • akcje pohetyczne • urodziny pohetyczne](/media/fb/088.jpg)
+![teatr pohetycki • akcje pohetyckie • rocznice pohetyckie](/media/fb/088.jpg)
 
 
-![teatr pohetyczny • akcje pohetyczne • urodziny pohetyczne](/media/fb/087.jpg)
+![teatr pohetycki • akcje pohetyckie • rocznice pohetyckie](/media/fb/087.jpg)

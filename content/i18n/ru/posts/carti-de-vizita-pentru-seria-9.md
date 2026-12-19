@@ -6,4 +6,4 @@ summary: 12 лет лаборатории, и мы снова на старте 
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![визитные карточки для серии 9](/media/fb/084.jpg)
+![визитки для серии 9](/media/fb/084.jpg)

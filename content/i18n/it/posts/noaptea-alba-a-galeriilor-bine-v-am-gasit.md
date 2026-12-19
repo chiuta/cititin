@@ -10,13 +10,13 @@ Una performance di teatro po(h)etico immersivo di cui racconterete e non vi cred
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![La Notte Bianca delle Gallerie – Bene. Vi abbiamo trovati. Termini e condizioni.](/media/fb/032.jpg)
+![La Notte Bianca delle Gallerie – Bine. V-am găsit. Termini e condizioni.](/media/fb/032.jpg)
 
-![La Notte Bianca delle Gallerie – Bene. Vi abbiamo trovati. Termini e condizioni.](/media/fb/034.jpg)
+![La Notte Bianca delle Gallerie – Bine. V-am găsit. Termini e condizioni.](/media/fb/034.jpg)
 
 
-![La Notte Bianca delle Gallerie – Bene. Vi abbiamo trovati. Termini e condizioni.](/media/fb/008.jpg)
+![La Notte Bianca delle Gallerie – Bine. V-am găsit. Termini e condizioni.](/media/fb/008.jpg)
 
-![La Notte Bianca delle Gallerie – Bene. Vi abbiamo trovati. Termini e condizioni.](/media/fb/009.png)
+![La Notte Bianca delle Gallerie – Bine. V-am găsit. Termini e condizioni.](/media/fb/009.png)
 
-![La Notte Bianca delle Gallerie – Bene. Vi abbiamo trovati. Termini e condizioni.](/media/fb/031.jpg)
+![La Notte Bianca delle Gallerie – Bine. V-am găsit. Termini e condizioni.](/media/fb/031.jpg)

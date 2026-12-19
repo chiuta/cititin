@@ -1,14 +1,14 @@
 ---
-title: citit în liliana maria ursu
-summary: Absența devine obiect. Un obiect dur, ascuțit. Periculos.
+title: lu chez liliana maria ursu
+summary: L’absence devient objet. Un objet dur, aiguisé. Dangereux.
 ---
-Absența devine obiect. Un obiect dur, ascuțit. Periculos.
+L’absence devient objet. Un objet dur, aiguisé. Dangereux.
 
-Nu are nume, nici miros. Nu poate fi identificat
+Elle n’a ni nom ni odeur. Elle ne peut être identifiée
 
-și totuși, știi și tu prea bine, în cameră lasă
+et pourtant, tu le sais bien toi aussi, dans la chambre elle laisse
 
-o umbră subțire ce crește odată cu seara.
+une ombre fine qui grandit avec le soir.
 
 ![](/media/2023/02/1.-citit-in-fb-liliana-maria-ursu.jpg)
 

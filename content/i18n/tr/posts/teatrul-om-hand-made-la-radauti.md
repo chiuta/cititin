@@ -10,17 +10,17 @@ insanın eli ve hand-made tutkusu üzerine cumartesi Rădăuţi'da, bölgede ola
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![İNSAN Tiyatrosu. Rădăuţi'da el yapımı.](/media/fb/200.jpg)
+![OM Tiyatrosu. El yapımı, Rădăuţi'de.](/media/fb/200.jpg)
 
-![İNSAN Tiyatrosu. Rădăuţi'da el yapımı.](/media/fb/240.jpg)
+![OM Tiyatrosu. El yapımı, Rădăuţi'de.](/media/fb/240.jpg)
 
-![İNSAN Tiyatrosu. Rădăuţi'da el yapımı.](/media/fb/278.jpg)
+![OM Tiyatrosu. El yapımı, Rădăuţi'de.](/media/fb/278.jpg)
 
 
-![İNSAN Tiyatrosu. Rădăuţi'da el yapımı.](/media/fb/199.jpg)
+![OM Tiyatrosu. El yapımı, Rădăuţi'de.](/media/fb/199.jpg)
 
-![İNSAN Tiyatrosu. Rădăuţi'da el yapımı.](/media/fb/239.jpg)
+![OM Tiyatrosu. El yapımı, Rădăuţi'de.](/media/fb/239.jpg)
 
-![İNSAN Tiyatrosu. Rădăuţi'da el yapımı.](/media/fb/241.jpg)
+![OM Tiyatrosu. El yapımı, Rădăuţi'de.](/media/fb/241.jpg)
 
-![İNSAN Tiyatrosu. Rădăuţi'da el yapımı.](/media/fb/276.jpg)
+![OM Tiyatrosu. El yapımı, Rădăuţi'de.](/media/fb/276.jpg)

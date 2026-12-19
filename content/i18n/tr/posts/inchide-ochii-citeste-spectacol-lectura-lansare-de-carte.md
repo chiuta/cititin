@@ -10,43 +10,43 @@ Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean 
 
 etkinlik bağlantısı [burada](https://www.facebook.com/events/1626619507848985).
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/109.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/109.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/148.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/148.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/153.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/153.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/164.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/164.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/292.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/292.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/323.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/323.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/330.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/330.jpg)
 
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/150.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/150.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/149.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/149.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/152.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/152.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/154.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/154.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/155.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/155.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/319.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/319.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/320.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/320.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/321.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/321.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/322.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/322.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/326.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/326.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/327.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/327.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/328.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/328.jpg)
 
-![gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.](/media/fb/329.jpg)
+![gözlerini kapat. oku. okuma-gösteri. kitap lansmanı.](/media/fb/329.jpg)

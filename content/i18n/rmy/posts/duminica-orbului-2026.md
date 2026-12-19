@@ -8,24 +8,24 @@ Angle e kurke e Koreskri garavas amen e sombata rat thaj ćeras svetko e kurke p
 
 **Kaj:** Curtea Space Gallery, București
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/043.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/043.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/049.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/049.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/133.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/133.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/143.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/143.jpg)
 
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/044.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/044.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/045.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/045.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/046.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/046.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/047.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/047.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/048.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/048.jpg)
 
-![E kurke e Koreskri – teatro po(h)etikano](/media/fb/050.jpg)
+![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/050.jpg)
 

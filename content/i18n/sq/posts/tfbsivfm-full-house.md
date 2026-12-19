@@ -10,9 +10,9 @@ TFBdheVFM është një serial shfaqjesh imersive për vende e njerëz emblematik
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBdheVFM full house](/media/fb/176.jpg)
+![TFBșiVFM sallë plot](/media/fb/176.jpg)
 
 
-![TFBdheVFM full house](/media/fb/174.jpg)
+![TFBșiVFM sallë plot](/media/fb/174.jpg)
 
-![TFBdheVFM full house](/media/fb/175.jpg)
+![TFBșiVFM sallë plot](/media/fb/175.jpg)

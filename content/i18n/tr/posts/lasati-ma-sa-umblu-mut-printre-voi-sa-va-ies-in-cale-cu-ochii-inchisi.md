@@ -42,6 +42,6 @@ aranızda dilsiz dolaşayım,
 
 gözlerim kapalı karşınıza çıkayım.
 
-![“Bırakın aranızda dilsiz dolaşayım, gözlerim kapalı karşınıza çıkayım.”](/media/fb/060.jpg)
+![Bırakın aranızda sessizce dolaşayım, yolunuza gözlerim kapalı çıkayım.](/media/fb/060.jpg)
 
-![“Bırakın aranızda dilsiz dolaşayım, gözlerim kapalı karşınıza çıkayım.”](/media/fb/075.jpg)
+![Bırakın aranızda sessizce dolaşayım, yolunuza gözlerim kapalı çıkayım.](/media/fb/075.jpg)

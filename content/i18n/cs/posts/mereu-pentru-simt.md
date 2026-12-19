@@ -4,10 +4,10 @@ summary:
 ---
 ![Obrázek](/media/2012/10/gustari-senzoriale-3.jpg)
 
-![Vždy pro smysly](/media/fb/292.jpg)
+![Vždy pro smysl](/media/fb/292.jpg)
 
 
-![Vždy pro smysly](/media/fb/296.jpg)
+![Vždy pro smysl](/media/fb/296.jpg)
 
 ## Komentáře
 

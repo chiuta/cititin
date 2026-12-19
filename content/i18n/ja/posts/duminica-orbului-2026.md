@@ -8,23 +8,23 @@ summary: 盲人の日曜日を迎えるにあたり、土曜の夜に準備を�
 
 **場所:** Curtea Space Gallery, București
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/043.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/043.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/049.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/049.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/133.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/133.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/143.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/143.jpg)
 
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/044.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/044.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/045.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/045.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/046.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/046.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/047.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/047.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/048.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/048.jpg)
 
-![盲人の日曜日――詩的(po(h)etic)演劇](/media/fb/050.jpg)
+![盲人の日曜日 – 詩(ポ)的演劇](/media/fb/050.jpg)

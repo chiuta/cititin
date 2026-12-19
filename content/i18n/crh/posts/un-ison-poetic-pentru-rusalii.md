@@ -9,7 +9,7 @@ Rusalii arefesinde Curtea Space Gallery'de şiirli oyun.
 **Yer:** Curtea Space Gallery, Bükreş
 
 
-![şiirli bir ison (Rusalii içün)](/media/fb/042.jpg)
+![şiiriy ison (Rusalii içün)](/media/fb/042.jpg)
 
 
-![şiirli bir ison (Rusalii içün)](/media/fb/041.jpg)
+![şiiriy ison (Rusalii içün)](/media/fb/041.jpg)

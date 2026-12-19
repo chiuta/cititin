@@ -10,11 +10,11 @@ so zavretými očami, samozrejme, vidno oveľa viac.
 
 [Udalosť na FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7. mája, nedeľa dobrovoľného zaslepenia](/media/fb/108.jpg)
+![7. mája, nedeľa dobrovoľnej slepoty](/media/fb/108.jpg)
 
-![7. mája, nedeľa dobrovoľného zaslepenia](/media/fb/111.jpg)
+![7. mája, nedeľa dobrovoľnej slepoty](/media/fb/111.jpg)
 
 
-![7. mája, nedeľa dobrovoľného zaslepenia](/media/fb/112.jpg)
+![7. mája, nedeľa dobrovoľnej slepoty](/media/fb/112.jpg)
 
-![7. mája, nedeľa dobrovoľného zaslepenia](/media/fb/114.jpg)
+![7. mája, nedeľa dobrovoľnej slepoty](/media/fb/114.jpg)

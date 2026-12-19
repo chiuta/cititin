@@ -6,7 +6,7 @@ summary: Емінеску є парадокс, бо єго поетічна су
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![дотыкам тя Емінеску](/media/fb/161.jpg)
+![діткаю ся тебе Емінеску](/media/fb/161.jpg)
 
 
-![дотыкам тя Емінеску](/media/fb/160.jpg)
+![діткаю ся тебе Емінеску](/media/fb/160.jpg)

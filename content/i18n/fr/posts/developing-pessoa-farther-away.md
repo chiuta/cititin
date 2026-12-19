@@ -2,7 +2,7 @@
 title: Développer Pessoa (plus loin)
 summary: Aimer, c’est l’innocence éternelle, et la seule innocence est de ne pas penser…
 ---
-![Développer Pessoa (plus loin)](/media/2014/02/pessoa-cover-2.jpg)
+![Developing Pessoa (plus loin)](/media/2014/02/pessoa-cover-2.jpg)
 
 Aimer, c’est l’innocence éternelle, et la seule innocence est de ne pas penser…
 

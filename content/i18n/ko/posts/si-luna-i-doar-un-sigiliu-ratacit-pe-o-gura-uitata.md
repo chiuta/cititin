@@ -8,4 +8,4 @@ summary: 행사 링크
 
 [행사 링크](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![“그리고 달은 잊힌 입술 위에 / 길 잃고 놓인 봉인일 뿐”](/media/fb/126.jpg)
+![그리고 달은 잊힌 입술 위에 길 잃은 인장일 뿐](/media/fb/126.jpg)

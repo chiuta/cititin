@@ -6,9 +6,9 @@ summary: https://www.facebook.com/events/108692546250456/
 
 [https://www.facebook.com/events/108692546250456/](https://www.facebook.com/events/108692546250456/)
 
-![mikrofestiwal. muzyka widziana / teatr niewidziany](/media/fb/180.jpg)
+![mikrofestiwal. muzyka widziana / teatr niewidzialny](/media/fb/180.jpg)
 
-![mikrofestiwal. muzyka widziana / teatr niewidziany](/media/fb/181.jpg)
+![mikrofestiwal. muzyka widziana / teatr niewidzialny](/media/fb/181.jpg)
 
 
-![mikrofestiwal. muzyka widziana / teatr niewidziany](/media/fb/179.png)
+![mikrofestiwal. muzyka widziana / teatr niewidzialny](/media/fb/179.png)

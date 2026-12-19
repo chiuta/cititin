@@ -2,7 +2,7 @@
 title: Любов от Атлантика до Черно море. За поезията в нас
 summary: https://www.facebook.com/events/625050824211348
 ---
-![Любов от Атлантика до Черно море. За поезията в нас](/media/2014/02/cover-2.jpg)
+![Любов от Атлантика до Черно море. За поезията в нас ](/media/2014/02/cover-2.jpg)
 
 [https://www.facebook.com/events/625050824211348](https://www.facebook.com/events/625050824211348)
 

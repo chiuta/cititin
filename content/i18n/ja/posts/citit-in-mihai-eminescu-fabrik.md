@@ -8,11 +8,11 @@ summary: 「M・エミネスクとのデートに最も ロマンチックな場
 
 **場所：** Fabrik、Strada Ceremușului 3、București
 
-![Citit În ミハイ・エミネスク @ Fabrik](/media/fb/070.jpg)
+![Citit În ミハイ・エミネスク @ ファブリク](/media/fb/070.jpg)
 
-![Citit În ミハイ・エミネスク @ Fabrik](/media/fb/071.jpg)
+![Citit În ミハイ・エミネスク @ ファブリク](/media/fb/071.jpg)
 
-![Citit În ミハイ・エミネスク @ Fabrik](/media/fb/074.jpg)
+![Citit În ミハイ・エミネスク @ ファブリク](/media/fb/074.jpg)
 
 
-![Citit În ミハイ・エミネスク @ Fabrik](/media/fb/073.jpg)
+![Citit În ミハイ・エミネスク @ ファブリク](/media/fb/073.jpg)

@@ -2,7 +2,7 @@
 title: Hľadáme cítiacich spolupracovníkov v Cluji-Napoca
 summary: Ak sa chceš pridať k nám a spoločne vytvoriť zmyslové divadelné predstavenie-labyrint, tu je dobrá príležitosť:
 ---
-![Hľadáme cítiacich spolupracovníkov v Cluji-Napoca](/media/2013/05/flyer-13.jpg)
+![Hľadáme vnímavých spolupracovníkov v Cluj-Napoca](/media/2013/05/flyer-13.jpg)
 
 Ak sa chceš pridať k nám a spoločne vytvoriť zmyslové divadelné predstavenie-labyrint, tu je dobrá príležitosť:  
 

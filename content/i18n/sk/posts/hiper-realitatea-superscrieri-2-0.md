@@ -12,4 +12,4 @@ Podrobnosti a rezervácie v odkaze:
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![hyperrealita superscrieri 2.0](/media/fb/162.jpg)
+![hyperrealita superzápisy 2.0](/media/fb/162.jpg)

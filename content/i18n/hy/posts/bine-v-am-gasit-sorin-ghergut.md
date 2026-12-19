@@ -10,6 +10,6 @@ summary: Ոչ տեսողական պոետիկ թատերական ներկայա�
 
 Ամրագրումներ և մանրամասներ (WhatsApp)՝ 0721 831 160 · teatruimersiv@gmail.com
 
-![Բարի. Գտանք ձեզ։ Sorin Gherguț](/media/fb/021.jpg)
+![Bine. V-am găsit Սորին Գերգուտ](/media/fb/021.jpg)
 
-![Բարի. Գտանք ձեզ։ Sorin Gherguț](/media/fb/002.jpg)
+![Bine. V-am găsit Սորին Գերգուտ](/media/fb/002.jpg)

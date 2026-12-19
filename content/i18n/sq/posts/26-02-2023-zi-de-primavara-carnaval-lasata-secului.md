@@ -8,15 +8,15 @@ një ditë, një orë, një vend. poezi. lexojmë më mirë.
 
 [lidhja e ngjarjes](https://fb.me/e/5uaTArqwi), rezervime dhe detaje te cititin23@gmail.com
 
-![26.02.2023 – një ditë pranvere, karnaval, lăsata secului](/media/fb/140.jpg)
+![26.02.2023 – ditë pranvere, karnaval, e hëna e pastër](/media/fb/140.jpg)
 
-![26.02.2023 – një ditë pranvere, karnaval, lăsata secului](/media/fb/137.jpg)
+![26.02.2023 – ditë pranvere, karnaval, e hëna e pastër](/media/fb/137.jpg)
 
 
-![26.02.2023 – një ditë pranvere, karnaval, lăsata secului](/media/fb/134.jpg)
+![26.02.2023 – ditë pranvere, karnaval, e hëna e pastër](/media/fb/134.jpg)
 
-![26.02.2023 – një ditë pranvere, karnaval, lăsata secului](/media/fb/136.jpg)
+![26.02.2023 – ditë pranvere, karnaval, e hëna e pastër](/media/fb/136.jpg)
 
-![26.02.2023 – një ditë pranvere, karnaval, lăsata secului](/media/fb/135.jpg)
+![26.02.2023 – ditë pranvere, karnaval, e hëna e pastër](/media/fb/135.jpg)
 
-![26.02.2023 – një ditë pranvere, karnaval, lăsata secului](/media/fb/138.jpg)
+![26.02.2023 – ditë pranvere, karnaval, e hëna e pastër](/media/fb/138.jpg)

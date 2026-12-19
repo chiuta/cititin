@@ -10,43 +10,43 @@ Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean 
 
 tedbir bağlantısı [bu yerde](https://www.facebook.com/events/1626619507848985).
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/109.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/109.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/148.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/148.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/153.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/153.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/164.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/164.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/292.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/292.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/323.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/323.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/330.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/330.jpg)
 
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/150.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/150.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/149.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/149.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/152.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/152.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/154.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/154.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/155.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/155.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/319.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/319.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/320.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/320.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/321.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/321.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/322.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/322.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/326.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/326.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/327.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/327.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/328.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/328.jpg)
 
-![közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.](/media/fb/329.jpg)
+![közlerini yum. oqu. oqumaq-temaşa. kitap tanıtımı.](/media/fb/329.jpg)

@@ -10,9 +10,9 @@ TFBetVFM est series spectaculorum immersivorum de locis et hominibus urbis emble
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBetVFM full house](/media/fb/176.jpg)
+![TFBșiVFM aula plena](/media/fb/176.jpg)
 
 
-![TFBetVFM full house](/media/fb/174.jpg)
+![TFBșiVFM aula plena](/media/fb/174.jpg)
 
-![TFBetVFM full house](/media/fb/175.jpg)
+![TFBșiVFM aula plena](/media/fb/175.jpg)

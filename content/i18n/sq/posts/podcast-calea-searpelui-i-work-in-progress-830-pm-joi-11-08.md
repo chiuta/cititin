@@ -12,11 +12,11 @@ Pra, Rruga e Gjarprit I (work in progress) nga 8:30 deri në 9:30 këtu:
 
 këtu [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![podcast Rruga e Gjarprit I (work in progress) – 8:30 pasdite, e enjte 11.08](/media/fb/182.jpg)
+![podkast Calea Șearpelui I (work in progress) – ora 20:30, e enjte 11.08](/media/fb/182.jpg)
 
-![podcast Rruga e Gjarprit I (work in progress) – 8:30 pasdite, e enjte 11.08](/media/fb/186.jpg)
+![podkast Calea Șearpelui I (work in progress) – ora 20:30, e enjte 11.08](/media/fb/186.jpg)
 
 
-![podcast Rruga e Gjarprit I (work in progress) – 8:30 pasdite, e enjte 11.08](/media/fb/184.jpg)
+![podkast Calea Șearpelui I (work in progress) – ora 20:30, e enjte 11.08](/media/fb/184.jpg)
 
-![podcast Rruga e Gjarprit I (work in progress) – 8:30 pasdite, e enjte 11.08](/media/fb/185.jpg)
+![podkast Calea Șearpelui I (work in progress) – ora 20:30, e enjte 11.08](/media/fb/185.jpg)

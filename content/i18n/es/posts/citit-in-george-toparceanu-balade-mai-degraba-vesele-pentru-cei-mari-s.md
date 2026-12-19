@@ -22,9 +22,9 @@ Ha pasado el Rápido…”
 
 G. Topârceanu – El Rápido
 
-![Citit În George Topârceanu (baladas más bien alegres para mayores y pequeños)](/media/fb/107.jpg)
+![Citit În George Topârceanu (baladas más bien alegres para grandes y pequeños)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (baladas más bien alegres para mayores y pequeños)](/media/fb/103.jpg)
+![Citit În George Topârceanu (baladas más bien alegres para grandes y pequeños)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (baladas más bien alegres para mayores y pequeños)](/media/fb/106.jpg)
+![Citit În George Topârceanu (baladas más bien alegres para grandes y pequeños)](/media/fb/106.jpg)

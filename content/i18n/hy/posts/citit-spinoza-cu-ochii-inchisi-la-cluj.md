@@ -8,8 +8,8 @@ summary: Համբուրված Muzeului հրապարակ։ https://www.facebook.c
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 
-![Citit Spinoza փակ աչքերով Cluj-ում։](/media/fb/110.jpg)
+![Citit Սպինոզա փակ աչքերով Կլուժում։](/media/fb/110.jpg)
 
-![Citit Spinoza փակ աչքերով Cluj-ում։](/media/fb/195.jpg)
+![Citit Սպինոզա փակ աչքերով Կլուժում։](/media/fb/195.jpg)
 
-![Citit Spinoza փակ աչքերով Cluj-ում։](/media/fb/197.jpg)
+![Citit Սպինոզա փակ աչքերով Կլուժում։](/media/fb/197.jpg)

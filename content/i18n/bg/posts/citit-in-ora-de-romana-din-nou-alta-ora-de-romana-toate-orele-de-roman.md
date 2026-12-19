@@ -2,7 +2,7 @@
 title: Citit În Час по румънски. Отново. Друг час по румънски. Всички часове по румънски :)
 summary: По покана на преподавателя и добър приятел Victor Iacobescu от Colegiul Național Radu Greceanu Slatina излагаме една по-стара идея в нов формат. Театър и сетивна поезия в часа по румънски на
 ---
-![Citit În Час по румънски. Отново. Друг час по румънски. Всички часове по румънски :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Citit În Часът по румънски. Отново. Още един час по румънски. Всички часове по румънски :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 По покана на преподавателя и добър приятел Victor Iacobescu от Colegiul Național Radu Greceanu Slatina излагаме една по-стара идея в нов формат.
 

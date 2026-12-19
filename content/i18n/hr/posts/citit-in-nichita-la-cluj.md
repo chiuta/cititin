@@ -2,7 +2,7 @@
 title: Citit În Nichita u Cluju
 summary: Osjetilna predstava recitirane, milovane, aromatizirane poezije. Nichita Stănescu čitan zatvorenih očiju, onkraj oblika riječi. Pojedinosti o događaju ovdje: http://www.facebook.com/events/134755096695272
 ---
-![Citit În Nichita u Cluju](/media/2013/02/nichita-samsara.jpg)
+![Citit În Nichita u Clujju](/media/2013/02/nichita-samsara.jpg)
 
 Osjetilna predstava recitirane, milovane, aromatizirane poezije. Nichita Stănescu čitan zatvorenih očiju, onkraj oblika riječi.
 

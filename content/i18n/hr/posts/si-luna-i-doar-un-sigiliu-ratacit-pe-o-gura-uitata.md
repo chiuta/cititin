@@ -8,4 +8,4 @@ summary: Poveznica na događaj
 
 [Poveznica na događaj](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![i mjesec je tek pečat zalutao / na zaboravljenim ustima](/media/fb/126.jpg)
+![a i mjesec je tek zalutali pečat / na zaboravljenim ustima](/media/fb/126.jpg)

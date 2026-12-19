@@ -10,4 +10,4 @@ Telefonate al 0721.831.160 per prenotare l'avventura 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![quanto può essere avventurosa una lumaca?](/media/fb/188.jpg)
+![quanto può essere avventuroso una chiocciola?](/media/fb/188.jpg)

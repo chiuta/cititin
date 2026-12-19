@@ -10,4 +10,4 @@ summary: 大きな子も小さな子も楽しめるダダイスト・マチネ�
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![アポロダ!ダ!の大いなる本](/media/fb/015.jpg)
+![アポロドルの大きな本！](/media/fb/015.jpg)

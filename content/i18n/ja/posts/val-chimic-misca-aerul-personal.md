@@ -10,4 +10,4 @@ val chimic は稀有な詩的宇宙。あなたのための、心地よい荒野
 
 [イベントリンク](https://fb.me/e/4muvJeCJc)
 
-![val chimic が個人の空気を動かす](/media/fb/085.jpg)
+![化学の波が個人の空気を揺らす](/media/fb/085.jpg)

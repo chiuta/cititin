@@ -32,4 +32,4 @@ Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleș
 
 ![](/media/2018/11/img_4094.jpg)
 
-![](/media/fb/165.jpg)
+![се8тембр10 2018 (III)](/media/fb/165.jpg)

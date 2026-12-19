@@ -8,7 +8,7 @@ od 14:00 do 17:00 w Muzeum Etnograficznym w Klużu. Zapisy i szczegóły pod num
 
 ![12656226_1103495189681313_1795830022_o](/media/2016/02/12656226_1103495189681313_1795830022_o.jpg)
 
-![Uwolnij w sobie Harap-Albula!](/media/fb/192.jpg)
+![Uwolnij Harap-Albula w sobie!](/media/fb/192.jpg)
 
 
-![Uwolnij w sobie Harap-Albula!](/media/fb/189.jpg)
+![Uwolnij Harap-Albula w sobie!](/media/fb/189.jpg)

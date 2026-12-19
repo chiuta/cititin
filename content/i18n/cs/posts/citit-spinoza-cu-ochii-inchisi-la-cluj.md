@@ -8,9 +8,9 @@ Pusa Piața Muzeului.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 
-![Čteme Spinozu se zavřenýma očima v Kluži.](/media/fb/110.jpg)
+![Citit Spinoza se zavřenýma očima v Kluži.](/media/fb/110.jpg)
 
-![Čteme Spinozu se zavřenýma očima v Kluži.](/media/fb/195.jpg)
+![Citit Spinoza se zavřenýma očima v Kluži.](/media/fb/195.jpg)
 
 
-![Čteme Spinozu se zavřenýma očima v Kluži.](/media/fb/197.jpg)
+![Citit Spinoza se zavřenýma očima v Kluži.](/media/fb/197.jpg)

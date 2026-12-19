@@ -6,9 +6,9 @@ summary: https://www.facebook.com/events/108692546250456/
 
 [https://www.facebook.com/events/108692546250456/](https://www.facebook.com/events/108692546250456/)
 
-![mikro-festivalo. muzika dikhli / teatro na dikhlo](/media/fb/180.jpg)
+![mikro-festivalo. muzika dikhli / teatro na-dikhlo](/media/fb/180.jpg)
 
-![mikro-festivalo. muzika dikhli / teatro na dikhlo](/media/fb/181.jpg)
+![mikro-festivalo. muzika dikhli / teatro na-dikhlo](/media/fb/181.jpg)
 
 
-![mikro-festivalo. muzika dikhli / teatro na dikhlo](/media/fb/179.png)
+![mikro-festivalo. muzika dikhli / teatro na-dikhlo](/media/fb/179.png)

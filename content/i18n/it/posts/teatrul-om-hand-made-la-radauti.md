@@ -10,17 +10,17 @@ sulla mano dell'uomo e la sua passione per l'hand-made sabato a Rădăuţi, per 
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![Teatro UOMO. Fatto a mano a Rădăuţi.](/media/fb/200.jpg)
+![Il teatro OM. Fatto a mano a Rădăuţi.](/media/fb/200.jpg)
 
-![Teatro UOMO. Fatto a mano a Rădăuţi.](/media/fb/240.jpg)
+![Il teatro OM. Fatto a mano a Rădăuţi.](/media/fb/240.jpg)
 
-![Teatro UOMO. Fatto a mano a Rădăuţi.](/media/fb/278.jpg)
+![Il teatro OM. Fatto a mano a Rădăuţi.](/media/fb/278.jpg)
 
 
-![Teatro UOMO. Fatto a mano a Rădăuţi.](/media/fb/199.jpg)
+![Il teatro OM. Fatto a mano a Rădăuţi.](/media/fb/199.jpg)
 
-![Teatro UOMO. Fatto a mano a Rădăuţi.](/media/fb/239.jpg)
+![Il teatro OM. Fatto a mano a Rădăuţi.](/media/fb/239.jpg)
 
-![Teatro UOMO. Fatto a mano a Rădăuţi.](/media/fb/241.jpg)
+![Il teatro OM. Fatto a mano a Rădăuţi.](/media/fb/241.jpg)
 
-![Teatro UOMO. Fatto a mano a Rădăuţi.](/media/fb/276.jpg)
+![Il teatro OM. Fatto a mano a Rădăuţi.](/media/fb/276.jpg)

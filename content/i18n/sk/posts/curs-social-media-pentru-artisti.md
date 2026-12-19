@@ -8,7 +8,7 @@ Kurz pre začiatočníkov pre tých, ktorí pracujú v divadle alebo v umeleckej
 
 **Kde:** Strada Plantelor 4, Bukurešť
 
-![Kurz sociálnych médií pre umelcov](/media/fb/067.jpg)
+![Kurz sociálnych sietí pre umelcov](/media/fb/067.jpg)
 
 
-![Kurz sociálnych médií pre umelcov](/media/fb/072.jpg)
+![Kurz sociálnych sietí pre umelcov](/media/fb/072.jpg)

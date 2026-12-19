@@ -2,7 +2,7 @@
 title: Procuramos colaboradores sentidores em Cluj-Napoca
 summary: Se queres juntar-te a nós e criar em conjunto um espetáculo de teatro sensorial-labirinto, aqui está uma boa ocasião: de 20 a 26 de MAIO, no âmbito dos Dias de Cluj: a montagem e interpretação de um percurso sensorial
 ---
-![Procuramos colaboradores sentidores em Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Procuramos colaboradores sensíveis em Cluj-Napoca](/media/2013/05/flyer-13.jpg)
 
 Se queres juntar-te a nós e criar em conjunto um espetáculo de teatro sensorial-labirinto, aqui está uma boa ocasião:  
 

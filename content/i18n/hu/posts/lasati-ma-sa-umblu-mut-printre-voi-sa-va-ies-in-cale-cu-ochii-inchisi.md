@@ -42,6 +42,6 @@ némán közöttetek járni,
 
 hogy csukott szemmel lépjek elétek.
 
-![„Hagyjatok némán közöttetek járni, hogy csukott szemmel lépjek elétek.”](/media/fb/060.jpg)
+![Engedjétek, hogy némán járjak köztetek, csukott szemmel lépjek elétek.](/media/fb/060.jpg)
 
-![„Hagyjatok némán közöttetek járni, hogy csukott szemmel lépjek elétek.”](/media/fb/075.jpg)
+![Engedjétek, hogy némán járjak köztetek, csukott szemmel lépjek elétek.](/media/fb/075.jpg)

@@ -2,7 +2,7 @@
 title: единаесет рефлексивни песни (уште 77…)
 summary: сензорна поетска претстава во рамките на проектот No.88 во ArtYourself Gallery https://www.facebook.com/events/1784308445128329/ „го отворам прозорецот и сум дел од светот тукушто излегов од под тушот
 ---
-![афиша citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![плакат citit in рефлексивни 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 сензорна поетска претстава во рамките на проектот [No.88](http://bit.ly/1HYyZBE) во ArtYourself Gallery
 

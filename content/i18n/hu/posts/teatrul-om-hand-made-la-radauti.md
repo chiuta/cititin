@@ -10,17 +10,17 @@ az ember kezéről és a hand-made iránti szenvedélyéről szombaton Rădăuț
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![OM Színház. Kézzel készítve Rădăuțiban.](/media/fb/200.jpg)
+![Az OM Színház. Kézen fogva Rădăuțiban.](/media/fb/200.jpg)
 
-![OM Színház. Kézzel készítve Rădăuțiban.](/media/fb/240.jpg)
+![Az OM Színház. Kézen fogva Rădăuțiban.](/media/fb/240.jpg)
 
-![OM Színház. Kézzel készítve Rădăuțiban.](/media/fb/278.jpg)
+![Az OM Színház. Kézen fogva Rădăuțiban.](/media/fb/278.jpg)
 
 
-![OM Színház. Kézzel készítve Rădăuțiban.](/media/fb/199.jpg)
+![Az OM Színház. Kézen fogva Rădăuțiban.](/media/fb/199.jpg)
 
-![OM Színház. Kézzel készítve Rădăuțiban.](/media/fb/239.jpg)
+![Az OM Színház. Kézen fogva Rădăuțiban.](/media/fb/239.jpg)
 
-![OM Színház. Kézzel készítve Rădăuțiban.](/media/fb/241.jpg)
+![Az OM Színház. Kézen fogva Rădăuțiban.](/media/fb/241.jpg)
 
-![OM Színház. Kézzel készítve Rădăuțiban.](/media/fb/276.jpg)
+![Az OM Színház. Kézen fogva Rădăuțiban.](/media/fb/276.jpg)

@@ -8,13 +8,13 @@ Sinkretisma mergema koncerto en MINA – Muzeo de la Nova Mergema Arto, Bukareŝ
 
 **Kie:** MINA – Muzeo de la Nova Mergema Arto, Bukareŝto
 
-![Ultima piesă – sinkretisma mergema koncerto](/media/fb/001.png)
+![La lasta peco – sinkretisma mergiga koncerto](/media/fb/001.png)
 
-![Ultima piesă – sinkretisma mergema koncerto](/media/fb/006.jpg)
+![La lasta peco – sinkretisma mergiga koncerto](/media/fb/006.jpg)
 
-![Ultima piesă – sinkretisma mergema koncerto](/media/fb/055.jpg)
+![La lasta peco – sinkretisma mergiga koncerto](/media/fb/055.jpg)
 
 
-![Ultima piesă – sinkretisma mergema koncerto](/media/fb/007.jpg)
+![La lasta peco – sinkretisma mergiga koncerto](/media/fb/007.jpg)
 
-![Ultima piesă – sinkretisma mergema koncerto](/media/fb/017.jpg)
+![La lasta peco – sinkretisma mergiga koncerto](/media/fb/017.jpg)

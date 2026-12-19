@@ -6,4 +6,4 @@ Ad invitationem ICR Berolini, exercitia nostra caecitatis voluntariae, nunc etia
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum apud Literaturhaus, Berolini](/media/fb/171.jpg)
+![Citit În Gellu Naum in Literaturhaus, Berolini](/media/fb/171.jpg)

@@ -14,9 +14,9 @@ summary: Три глумца, једна виолина, Nichita Stănescu. Ти
 
 🙂
 
-![citit în cinci – понедељак, 19. новембар, Casa Carol 53, у 21:00](/media/fb/019.jpg)
+![citit în пет – понедељак, 19. новембар, Casa Carol 53, у 21:00](/media/fb/019.jpg)
 
-![citit în cinci – понедељак, 19. новембар, Casa Carol 53, у 21:00](/media/fb/324.jpg)
+![citit în пет – понедељак, 19. новембар, Casa Carol 53, у 21:00](/media/fb/324.jpg)
 
 
-![citit în cinci – понедељак, 19. новембар, Casa Carol 53, у 21:00](/media/fb/325.jpg)
+![citit în пет – понедељак, 19. новембар, Casa Carol 53, у 21:00](/media/fb/325.jpg)

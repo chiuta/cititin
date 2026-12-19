@@ -8,9 +8,9 @@ Piața Muzeului にキスを。
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 
-![目を閉じて読むスピノザ、クルージュで。](/media/fb/110.jpg)
+![クルージュで目を閉じてスピノザを読む。](/media/fb/110.jpg)
 
-![目を閉じて読むスピノザ、クルージュで。](/media/fb/195.jpg)
+![クルージュで目を閉じてスピノザを読む。](/media/fb/195.jpg)
 
 
-![目を閉じて読むスピノザ、クルージュで。](/media/fb/197.jpg)
+![クルージュで目を閉じてスピノザを読む。](/media/fb/197.jpg)

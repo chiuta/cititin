@@ -12,8 +12,8 @@ summary: 6月1日我们尽情地过了童年，因为我们5月28日在 Arthub �
 
 [Topîrceanu 2 活动链接](https://www.facebook.com/events/520864873442754)
 
-![两次 Topîrceanu，献给小朋友和大朋友](/media/fb/025.jpg)
+![托帕尔切亚努演两场,给小朋友和大朋友](/media/fb/025.jpg)
 
-![两次 Topîrceanu，献给小朋友和大朋友](/media/fb/028.jpg)
+![托帕尔切亚努演两场,给小朋友和大朋友](/media/fb/028.jpg)
 
-![两次 Topîrceanu，献给小朋友和大朋友](/media/fb/105.jpg)
+![托帕尔切亚努演两场,给小朋友和大朋友](/media/fb/105.jpg)

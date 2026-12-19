@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: DANS LA MAISON I, II, IIII
 summary: Un feuilleton performatif les 9, 10 et 11 octobre, en direct, une maison virtuelle où de vrais poètes, musiciens, compositeurs et acteurs se coupent la parole dans la cuisine à Bucarest, à Berlin et
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

@@ -2,7 +2,7 @@
 title: Beati naivi …
 summary: … quod eorum est poesis novissima, quam clausis oculis primi legere volunt. Singula eventus: https://www.facebook.com/events/149110281944753/ Gratias agimus, Vali Petridean, pro iure utendi
 ---
-![Beati naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Beati simplices ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … quod eorum est poesis novissima, quam clausis oculis primi legere volunt.
 

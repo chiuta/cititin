@@ -8,23 +8,23 @@ summary: 为迎接盲人星期日，我们星期六晚上做准备，星期日�
 
 **地点：** Curtea Space Gallery，布加勒斯特
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/043.jpg)
+![盲人星期天——诗意戏剧](/media/fb/043.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/049.jpg)
+![盲人星期天——诗意戏剧](/media/fb/049.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/133.jpg)
+![盲人星期天——诗意戏剧](/media/fb/133.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/143.jpg)
+![盲人星期天——诗意戏剧](/media/fb/143.jpg)
 
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/044.jpg)
+![盲人星期天——诗意戏剧](/media/fb/044.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/045.jpg)
+![盲人星期天——诗意戏剧](/media/fb/045.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/046.jpg)
+![盲人星期天——诗意戏剧](/media/fb/046.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/047.jpg)
+![盲人星期天——诗意戏剧](/media/fb/047.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/048.jpg)
+![盲人星期天——诗意戏剧](/media/fb/048.jpg)
 
-![盲人星期日——诗意（po(h)etic）剧场](/media/fb/050.jpg)
+![盲人星期天——诗意戏剧](/media/fb/050.jpg)

@@ -6,4 +6,4 @@ summary: На позив ICR-а у Berlinu, наше вежбе добровољ
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum у Literaturhaus-у, Berlin](/media/fb/171.jpg)
+![Citit În Гелу Наум у Literaturhaus, Берлин](/media/fb/171.jpg)

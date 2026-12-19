@@ -10,6 +10,6 @@ Koncert Nidala Ștefana Hamada Al-Essy na stacji Voyager I, z biletami przy wej�
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Kolędy z Kryształu” na Voyager I](/media/fb/013.jpg)
+![NIDAL „Kolędy kryształowe” na Voyagerze I](/media/fb/013.jpg)
 
-![NIDAL „Kolędy z Kryształu” na Voyager I](/media/fb/014.jpg)
+![NIDAL „Kolędy kryształowe” na Voyagerze I](/media/fb/014.jpg)

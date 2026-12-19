@@ -10,13 +10,13 @@ Un performance de teatro po(h)ético inmersivo del que contarán y no les creer�
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/032.jpg)
+![La Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/032.jpg)
 
-![Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/034.jpg)
+![La Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/034.jpg)
 
 
-![Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/008.jpg)
+![La Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/008.jpg)
 
-![Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/009.png)
+![La Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/009.png)
 
-![Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/031.jpg)
+![La Noche Blanca de las Galerías – Bine. V-am găsit. Términos y condiciones.](/media/fb/031.jpg)

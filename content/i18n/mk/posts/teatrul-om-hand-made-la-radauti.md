@@ -10,17 +10,17 @@ summary: Умот на човекот е сцена на која сите др�
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![AFIS-TEATRU-OM-MANA](/media/fb/200.jpg)
+![Театар ОМ. Рачно направен во Редауци.](/media/fb/200.jpg)
 
-![AFIS-TEATRU-OM-MANA](/media/fb/240.jpg)
+![Театар ОМ. Рачно направен во Редауци.](/media/fb/240.jpg)
 
-![AFIS-TEATRU-OM-MANA](/media/fb/278.jpg)
+![Театар ОМ. Рачно направен во Редауци.](/media/fb/278.jpg)
 
 
-![AFIS-TEATRU-OM-MANA](/media/fb/199.jpg)
+![Театар ОМ. Рачно направен во Редауци.](/media/fb/199.jpg)
 
-![AFIS-TEATRU-OM-MANA](/media/fb/239.jpg)
+![Театар ОМ. Рачно направен во Редауци.](/media/fb/239.jpg)
 
-![AFIS-TEATRU-OM-MANA](/media/fb/241.jpg)
+![Театар ОМ. Рачно направен во Редауци.](/media/fb/241.jpg)
 
-![AFIS-TEATRU-OM-MANA](/media/fb/276.jpg)
+![Театар ОМ. Рачно направен во Редауци.](/media/fb/276.jpg)

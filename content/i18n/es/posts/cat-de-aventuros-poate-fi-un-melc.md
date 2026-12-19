@@ -10,4 +10,4 @@ Llamad al 0721.831.160 para apuntaros a la aventura 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![¿cuán aventurero puede ser un caracol?](/media/fb/188.jpg)
+![¿qué tan aventurero puede ser un caracol?](/media/fb/188.jpg)

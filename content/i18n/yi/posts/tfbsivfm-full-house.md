@@ -10,8 +10,8 @@ TFBșiVFM איז אַ סעריע פֿון אימערסיװע פֿאָרשטעל�
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM אױסגעפֿאַרקױפֿט](/media/fb/176.jpg)
+![TFBșiVFM אַ פֿולער זאַל](/media/fb/176.jpg)
 
-![TFBșiVFM אױסגעפֿאַרקױפֿט](/media/fb/174.jpg)
+![TFBșiVFM אַ פֿולער זאַל](/media/fb/174.jpg)
 
-![TFBșiVFM אױסגעפֿאַרקױפֿט](/media/fb/175.jpg)
+![TFBșiVFM אַ פֿולער זאַל](/media/fb/175.jpg)

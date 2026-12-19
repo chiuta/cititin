@@ -13,8 +13,8 @@ summary: 1 iyün içün mümkün olğan qadar balalıq yaşadıq, çünki Arthub
 [Topîrceanu 2 tedbir bağlantısı](https://www.facebook.com/events/520864873442754)
 
 
-![Topîrceanu eki kere, kiçik ve büyük balalar içün](/media/fb/025.jpg)
+![Topîrceanu 2 kere, kiçik ve büyük balalar içün](/media/fb/025.jpg)
 
-![Topîrceanu eki kere, kiçik ve büyük balalar içün](/media/fb/028.jpg)
+![Topîrceanu 2 kere, kiçik ve büyük balalar içün](/media/fb/028.jpg)
 
-![Topîrceanu eki kere, kiçik ve büyük balalar içün](/media/fb/105.jpg)
+![Topîrceanu 2 kere, kiçik ve büyük balalar içün](/media/fb/105.jpg)

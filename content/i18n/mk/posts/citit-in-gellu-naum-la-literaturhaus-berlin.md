@@ -6,4 +6,4 @@ summary: По покана на ICR Berlin, нашите вежби на доб�
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum во Literaturhaus, Берлин](/media/fb/171.jpg)
+![Citit În Гелу Наум во Literaturhaus, Берлин](/media/fb/171.jpg)

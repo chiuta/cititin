@@ -2,7 +2,7 @@
 title: Citit În 韵律 vs. 流 于 Slatina
 summary: 6月16日星期日晚6点——感官戏剧与诗歌演出。嘻哈抒情诗(Norzeatic、Chimie、Haarpcord、Bean、Aforic、Bitză、Nimeni Altu’),由 Citit În 以感官方式演绎,Slatina 的学生们和 Victor Iacobescu 老师特别参与。
 ---
-![Citit În 韵律 vs. 流 于 Slatina](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Citit În 韵律对决节奏,斯拉蒂纳](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 6月16日星期日晚6点——感官戏剧与诗歌演出。  
 

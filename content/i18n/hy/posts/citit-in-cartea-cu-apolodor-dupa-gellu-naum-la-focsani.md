@@ -10,8 +10,8 @@ summary: Ամենամեծ ընթերցողը դարձյալ Apolodor-ն է։ htt
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Apolodor-ի գիրքը։ ըստ Gellu Naum-ի, Focșani-ում](/media/fb/012.jpg)
+![Citit În Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/012.jpg)
 
-![Citit În Apolodor-ի գիրքը։ ըստ Gellu Naum-ի, Focșani-ում](/media/fb/190.jpg)
+![Citit În Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/190.jpg)
 
-![Citit În Apolodor-ի գիրքը։ ըստ Gellu Naum-ի, Focșani-ում](/media/fb/011.jpg)
+![Citit În Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/011.jpg)

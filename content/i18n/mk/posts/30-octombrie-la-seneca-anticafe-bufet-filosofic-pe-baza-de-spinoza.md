@@ -8,7 +8,7 @@ summary: „Етика“ од Spinoza е темел на овој концеп�
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![30 октомври во Seneca Anticafe – филозофски бифе (врз основа на Spinoza)](/media/fb/193.jpg)
+![30 октомври во Seneca Anticafe – филозофски бифе (на тема Спиноза)](/media/fb/193.jpg)
 
 
-![30 октомври во Seneca Anticafe – филозофски бифе (врз основа на Spinoza)](/media/fb/191.jpg)
+![30 октомври во Seneca Anticafe – филозофски бифе (на тема Спиноза)](/media/fb/191.jpg)

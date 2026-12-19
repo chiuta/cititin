@@ -10,7 +10,7 @@ Kosmiczny spektakl próbny dla dużych i małych dzieci.
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim i ORB w przestrzeni ko(s)micznej](/media/fb/063.jpg)
+![Mim i ORB w ko(s)micznej przestrzeni](/media/fb/063.jpg)
 
 
-![Mim i ORB w przestrzeni ko(s)micznej](/media/fb/065.jpg)
+![Mim i ORB w ko(s)micznej przestrzeni](/media/fb/065.jpg)

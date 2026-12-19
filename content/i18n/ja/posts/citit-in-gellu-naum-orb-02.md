@@ -8,4 +8,4 @@ summary: Olga Berar をヴァイオリンごと捕まえて、夢の中でジェ
 
 **場所：** Louis Blanc 10番地のショールーム、政府庁舎の裏
 
-![Citit în ジェッル・ナウム](/media/fb/183.jpg)
+![Citit în ゲッル・ナウム](/media/fb/183.jpg)

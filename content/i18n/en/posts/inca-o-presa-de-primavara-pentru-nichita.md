@@ -1,12 +1,12 @@
 ---
 title: another spring press. for nichita.
-summary: ”Moare numai cel care se știe pe sine,
+summary: ”Only he who knows himself dies,
 ---
-”Moare numai cel care se știe pe sine,  
+”Only he who knows himself dies,  
 
-se naște numai cel care își este  
+only he who is to himself  
 
-sieși martor.”  
+his own witness is born.”  
 
 [https://www.facebook.com/events/1615937561996420/](https://www.facebook.com/events/1615937561996420/?ref=3&ref_newsfeed_story_type=regular&source=3&source_newsfeed_story_type=regular)
 

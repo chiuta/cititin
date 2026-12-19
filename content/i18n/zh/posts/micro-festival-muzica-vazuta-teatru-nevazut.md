@@ -6,8 +6,8 @@ summary: https://www.facebook.com/events/108692546250456/
 
 [https://www.facebook.com/events/108692546250456/](https://www.facebook.com/events/108692546250456/)
 
-![微型艺术节。看得见的音乐 / 看不见的戏剧](/media/fb/180.jpg)
+![微型音乐节。看得见的音乐 / 看不见的戏剧](/media/fb/180.jpg)
 
-![微型艺术节。看得见的音乐 / 看不见的戏剧](/media/fb/181.jpg)
+![微型音乐节。看得见的音乐 / 看不见的戏剧](/media/fb/181.jpg)
 
-![微型艺术节。看得见的音乐 / 看不见的戏剧](/media/fb/179.png)
+![微型音乐节。看得见的音乐 / 看不见的戏剧](/media/fb/179.png)

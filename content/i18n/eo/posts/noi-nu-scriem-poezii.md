@@ -8,6 +8,6 @@ summary: Ĉiumomente, ie en la Universo, iu ne verkas poemon. La situacio ne pov
 
 [https://www.facebook.com/events/1670342719909620/](https://www.facebook.com/events/1670342719909620/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
 
-![ni ne verkas poeziojn, ni legas poeziojn de agado (✨mircea cărtărescu)](/media/fb/128.jpg)
+![ni ne skribas poemojn, ni legas agajn poemojn (✨mircea cărtărescu)](/media/fb/128.jpg)
 
-![ni ne verkas poeziojn, ni legas poeziojn de agado (✨mircea cărtărescu)](/media/fb/187.jpg)
+![ni ne skribas poemojn, ni legas agajn poemojn (✨mircea cărtărescu)](/media/fb/187.jpg)

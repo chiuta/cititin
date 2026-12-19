@@ -10,9 +10,9 @@ TFBтаVFM — це серіал імерсивних вистав про зна
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBтаVFM full house](/media/fb/176.jpg)
+![TFBșiVFM аншлаг](/media/fb/176.jpg)
 
 
-![TFBтаVFM full house](/media/fb/174.jpg)
+![TFBșiVFM аншлаг](/media/fb/174.jpg)
 
-![TFBтаVFM full house](/media/fb/175.jpg)
+![TFBșiVFM аншлаг](/media/fb/175.jpg)

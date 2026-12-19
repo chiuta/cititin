@@ -10,11 +10,11 @@ me sytë mbyllur, natyrisht, shihet shumë më mirë.
 
 [Ngjarja në FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7 maji, e diela e verbërisë vullnetare](/media/fb/108.jpg)
+![7 maj, e diela e verbërisë vullnetare](/media/fb/108.jpg)
 
-![7 maji, e diela e verbërisë vullnetare](/media/fb/111.jpg)
+![7 maj, e diela e verbërisë vullnetare](/media/fb/111.jpg)
 
 
-![7 maji, e diela e verbërisë vullnetare](/media/fb/112.jpg)
+![7 maj, e diela e verbërisë vullnetare](/media/fb/112.jpg)
 
-![7 maji, e diela e verbërisë vullnetare](/media/fb/114.jpg)
+![7 maj, e diela e verbërisë vullnetare](/media/fb/114.jpg)

@@ -1,10 +1,10 @@
 ---
 title: S’il y a du Soleil, c’est Sorescu. Et il y a du soleil tout le temps.
-summary: “Mai bine m-aş face pescar de nori. Azi unul, mâine altul. Aş aduce repede potopul. Că la nori am noroc.”
+summary: « Je ferais mieux de me faire pêcheur de nuages. Un aujourd’hui, un autre demain. J’amènerais vite le déluge. Car avec les nuages j’ai de la chance. »
 ---
 ![S'il y a du Soleil, il y a Sorescu. Et il y a du soleil tout le temps.](/media/2013/06/citit-c3aen-sorescu.jpg)
 
-“Mai bine m-aş face pescar de nori. Azi unul, mâine altul. Aş aduce repede potopul. Că la nori am noroc.”
+« Je ferais mieux de me faire pêcheur de nuages. Un aujourd’hui, un autre demain. J’amènerais vite le déluge. Car avec les nuages j’ai de la chance. »
 
 Détails de l’événement :
 

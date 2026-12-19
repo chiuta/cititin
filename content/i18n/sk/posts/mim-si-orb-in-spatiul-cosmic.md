@@ -10,7 +10,7 @@ Skúšobné vesmírne predstavenie pre veľkých aj malých.
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim a ORB v ko(s)mickom priestore](/media/fb/063.jpg)
+![Mím a SLEPEC vo vesmírnom (ko)smickom priestore](/media/fb/063.jpg)
 
 
-![Mim a ORB v ko(s)mickom priestore](/media/fb/065.jpg)
+![Mím a SLEPEC vo vesmírnom (ko)smickom priestore](/media/fb/065.jpg)

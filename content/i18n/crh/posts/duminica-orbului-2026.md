@@ -8,23 +8,23 @@ Körniñ Pazarını qarşılamaq içün cumartesi akşamı azırlanamız ve paza
 
 **Yer:** Curtea Space Gallery, Bükreş
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/043.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/043.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/049.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/049.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/133.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/133.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/143.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/143.jpg)
 
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/044.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/044.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/045.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/045.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/046.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/046.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/047.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/047.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/048.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/048.jpg)
 
-![Körniñ Pazarı – po(h)etik tiyatro](/media/fb/050.jpg)
+![Körler Bazarı – po(h)etik tiyatro](/media/fb/050.jpg)

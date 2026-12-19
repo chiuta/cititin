@@ -8,4 +8,4 @@ summary: Etkinlik bağlantısı
 
 [Etkinlik bağlantısı](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![ve ay yalnızca bir mühür, unutulmuş bir ağıza / yanlışlıkla konmuş](/media/fb/126.jpg)
+![ve ay yalnızca kaybolmuş bir mühür / unutulmuş bir ağız üzerinde](/media/fb/126.jpg)

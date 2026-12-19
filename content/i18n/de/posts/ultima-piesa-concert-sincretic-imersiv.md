@@ -8,12 +8,12 @@ Synkretisches immersives Konzert im MINA – Museum der Neuen Immersiven Kunst, 
 
 **Wo:** MINA – Museum der Neuen Immersiven Kunst, București
 
-![Das letzte Stück – synkretisches immersives Konzert](/media/fb/001.png)
+![Das letzte Stück – immersives synkretisches Konzert](/media/fb/001.png)
 
-![Das letzte Stück – synkretisches immersives Konzert](/media/fb/006.jpg)
+![Das letzte Stück – immersives synkretisches Konzert](/media/fb/006.jpg)
 
-![Das letzte Stück – synkretisches immersives Konzert](/media/fb/055.jpg)
+![Das letzte Stück – immersives synkretisches Konzert](/media/fb/055.jpg)
 
-![Das letzte Stück – synkretisches immersives Konzert](/media/fb/007.jpg)
+![Das letzte Stück – immersives synkretisches Konzert](/media/fb/007.jpg)
 
-![Das letzte Stück – synkretisches immersives Konzert](/media/fb/017.jpg)
+![Das letzte Stück – immersives synkretisches Konzert](/media/fb/017.jpg)

@@ -10,9 +10,9 @@ TFBșiVFM은 도시의 상징적인 장소와 사람들을 다루는 몰입형 �
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM 만석](/media/fb/176.jpg)
+![TFB와 VFM 만원 관객](/media/fb/176.jpg)
 
 
-![TFBșiVFM 만석](/media/fb/174.jpg)
+![TFB와 VFM 만원 관객](/media/fb/174.jpg)
 
-![TFBșiVFM 만석](/media/fb/175.jpg)
+![TFB와 VFM 만원 관객](/media/fb/175.jpg)

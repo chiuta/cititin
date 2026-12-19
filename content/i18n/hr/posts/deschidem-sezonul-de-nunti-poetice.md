@@ -8,4 +8,4 @@ Ako vam je u ljetnom portfelju nedostajala pozivnica na vjenčanje nekih slavnih
 
  [poveznica na događaj](https://fb.me/e/XVvhAiCG)
 
-![otvaramo sezonu pjesničkih vjenčanja](/media/fb/101.jpg)
+![otvaramo sezonu poetskih vjenčanja](/media/fb/101.jpg)

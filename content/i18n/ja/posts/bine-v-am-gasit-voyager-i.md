@@ -10,4 +10,4 @@ summary: こんにちは、人間さん、hello、bienvenue！日曜日に1時�
 
 予約と詳細（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit――Voyager I ステーション歓迎プログラム](/media/fb/033.jpg)
+![Bine. V-am găsit – ボイジャー1号ステーション歓迎プログラム](/media/fb/033.jpg)

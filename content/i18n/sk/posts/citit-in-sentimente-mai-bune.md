@@ -8,4 +8,4 @@ Poetické divadlo. Slepé divadlo. Submerzívne divadlo.
 
 **Kde:** Strada Louis Blanc č. 10, Bukurešť
 
-![Citit în lepších pocitoch](/media/fb/255.jpg)
+![Citit în lepšie city](/media/fb/255.jpg)

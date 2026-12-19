@@ -8,7 +8,7 @@ summary: 斯宾诺莎的《伦理学》是这一感官演出构想的基础,它�
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![10月30日在 Seneca Anticafe——哲学自助餐(以斯宾诺莎为基础)](/media/fb/193.jpg)
+![10月30日在 Seneca Anticafe——哲学自助餐(以斯宾诺莎为主题)](/media/fb/193.jpg)
 
 
-![10月30日在 Seneca Anticafe——哲学自助餐(以斯宾诺莎为基础)](/media/fb/191.jpg)
+![10月30日在 Seneca Anticafe——哲学自助餐(以斯宾诺莎为主题)](/media/fb/191.jpg)

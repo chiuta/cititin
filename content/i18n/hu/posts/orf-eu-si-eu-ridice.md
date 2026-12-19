@@ -6,4 +6,4 @@ orf**én és én**eurüdiké, érzékszervi performansz a képet üldöző menek
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf én és én eurüdiké](/media/fb/172.jpg)
+![Orfeusz és én emeljük](/media/fb/172.jpg)

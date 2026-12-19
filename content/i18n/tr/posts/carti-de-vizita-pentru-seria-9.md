@@ -6,4 +6,4 @@ summary: 12 yıllık laboratuvarın ardından 9. seriyle yeniden başlangıçtay
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![9. seri için kartvizitler](/media/fb/084.jpg)
+![seri 9 için kartvizitler](/media/fb/084.jpg)

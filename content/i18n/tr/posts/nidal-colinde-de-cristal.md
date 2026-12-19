@@ -10,6 +10,6 @@ Nidal Ștefan Hamad Al-Essa ile Voyager I istasyonunda konser; girişte bilet sa
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Kristal Kolindalar” Voyager I'de](/media/fb/013.jpg)
+![NIDAL „Kristal Kolindalar”, Voyager I'de](/media/fb/013.jpg)
 
-![NIDAL „Kristal Kolindalar” Voyager I'de](/media/fb/014.jpg)
+![NIDAL „Kristal Kolindalar”, Voyager I'de](/media/fb/014.jpg)

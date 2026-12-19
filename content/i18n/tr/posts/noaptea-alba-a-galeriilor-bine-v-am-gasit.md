@@ -10,13 +10,13 @@ Anlatacağınız ama size inanılmayacak sürükleyici bir şiirsel(h) tiyatro p
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Galeriler Beyaz Gecesi – Tamam. Sizi bulduk. Şartlar ve koşullar.](/media/fb/032.jpg)
+![Galerilerin Beyaz Gecesi – Bine. V-am găsit. Şartlar ve koşullar.](/media/fb/032.jpg)
 
-![Galeriler Beyaz Gecesi – Tamam. Sizi bulduk. Şartlar ve koşullar.](/media/fb/034.jpg)
+![Galerilerin Beyaz Gecesi – Bine. V-am găsit. Şartlar ve koşullar.](/media/fb/034.jpg)
 
 
-![Galeriler Beyaz Gecesi – Tamam. Sizi bulduk. Şartlar ve koşullar.](/media/fb/008.jpg)
+![Galerilerin Beyaz Gecesi – Bine. V-am găsit. Şartlar ve koşullar.](/media/fb/008.jpg)
 
-![Galeriler Beyaz Gecesi – Tamam. Sizi bulduk. Şartlar ve koşullar.](/media/fb/009.png)
+![Galerilerin Beyaz Gecesi – Bine. V-am găsit. Şartlar ve koşullar.](/media/fb/009.png)
 
-![Galeriler Beyaz Gecesi – Tamam. Sizi bulduk. Şartlar ve koşullar.](/media/fb/031.jpg)
+![Galerilerin Beyaz Gecesi – Bine. V-am găsit. Şartlar ve koşullar.](/media/fb/031.jpg)

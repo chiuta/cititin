@@ -2,7 +2,7 @@
 title: “Meni arañızda lâl yürümege, közlerim yumuq alda çıqmağa qoyuñız.”
 summary: Citit În Lucian Blaga hissiy şiir oyunı. La Colivie! https://www.facebook.com/events/1546049528757067/ Bura meniñ evim. Ötesinde küneş ve arı qovanlı bağça. Siz yolda keçesiz, qapı parmaqlıqları arasından baqasız
 ---
-![afiş blaga](/media/2015/04/afis-blaga.jpg)
+![blaga afişası](/media/2015/04/afis-blaga.jpg)
 
 Citit În Lucian Blaga hissiy şiir oyunı. La Colivie!
 
@@ -42,6 +42,6 @@ lâl yürümege,
 
 közlerim yumuq alda çıqmağa qoyuñız.
 
-![“Meni arañızda lâl yürümege, közlerim yumuq alda çıqmağa qoyuñız.”](/media/fb/060.jpg)
+![Beni sizniñ arañızda lâl yürmege qoyuñız, közlerim yumuq yolıñızğa çıqmağa.](/media/fb/060.jpg)
 
-![“Meni arañızda lâl yürümege, közlerim yumuq alda çıqmağa qoyuñız.”](/media/fb/075.jpg)
+![Beni sizniñ arañızda lâl yürmege qoyuñız, közlerim yumuq yolıñızğa çıqmağa.](/media/fb/075.jpg)

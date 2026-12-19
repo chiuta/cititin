@@ -10,11 +10,11 @@ mit geschlossenen Augen sieht man natürlich viel besser.
 
 [FB-Veranstaltung](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7. Mai, Sonntag der freiwilligen Erblindung](/media/fb/108.jpg)
+![7. Mai, Sonntag der freiwilligen Blindheit](/media/fb/108.jpg)
 
-![7. Mai, Sonntag der freiwilligen Erblindung](/media/fb/111.jpg)
+![7. Mai, Sonntag der freiwilligen Blindheit](/media/fb/111.jpg)
 
 
-![7. Mai, Sonntag der freiwilligen Erblindung](/media/fb/112.jpg)
+![7. Mai, Sonntag der freiwilligen Blindheit](/media/fb/112.jpg)
 
-![7. Mai, Sonntag der freiwilligen Erblindung](/media/fb/114.jpg)
+![7. Mai, Sonntag der freiwilligen Blindheit](/media/fb/114.jpg)

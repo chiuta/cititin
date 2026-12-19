@@ -10,43 +10,43 @@ Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean 
 
 linko e evenimentosqo [kathe](https://www.facebook.com/events/1626619507848985).
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/109.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/109.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/148.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/148.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/153.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/153.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/164.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/164.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/292.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/292.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/323.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/323.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/330.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/330.jpg)
 
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/150.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/150.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/149.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/149.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/152.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/152.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/154.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/154.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/155.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/155.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/319.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/319.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/320.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/320.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/321.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/321.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/322.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/322.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/326.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/326.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/327.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/327.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/328.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/328.jpg)
 
-![phand e jakha. gen. predstava-genipe. putraripe e lilesqo.](/media/fb/329.jpg)
+![phandel o jakha. genel. spektakolo-genipe. lansarisaripe e lilesqo.](/media/fb/329.jpg)

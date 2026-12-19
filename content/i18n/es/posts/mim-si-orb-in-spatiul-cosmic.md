@@ -10,7 +10,7 @@ Espectáculo de prueba espacial para niños grandes y pequeños.
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mim y ORB en el espacio co(s)mico](/media/fb/063.jpg)
+![Mimo y CIEGO en el espacio co(s)mico](/media/fb/063.jpg)
 
 
-![Mim y ORB en el espacio co(s)mico](/media/fb/065.jpg)
+![Mimo y CIEGO en el espacio co(s)mico](/media/fb/065.jpg)

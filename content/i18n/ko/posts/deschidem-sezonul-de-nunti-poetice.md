@@ -8,4 +8,4 @@ summary: 여름 일정표에 유명 인사들의 결혼식 초대장이 없었�
 
  [행사 링크](https://fb.me/e/XVvhAiCG)
 
-![시적인 결혼식 시즌을 시작합니다](/media/fb/101.jpg)
+![시적 결혼식 시즌을 시작합니다](/media/fb/101.jpg)

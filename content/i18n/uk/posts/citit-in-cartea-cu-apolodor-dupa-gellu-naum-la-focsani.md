@@ -10,9 +10,9 @@ summary: Найбільший читач — це знову Apolodor. https://w
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Книга про Apolodor. за Gellu Naum у Focşani](/media/fb/012.jpg)
+![Citit În Книга про Аполодора. за Геллу Наумом у Фокшані](/media/fb/012.jpg)
 
-![Citit În Книга про Apolodor. за Gellu Naum у Focşani](/media/fb/190.jpg)
+![Citit În Книга про Аполодора. за Геллу Наумом у Фокшані](/media/fb/190.jpg)
 
 
-![Citit În Книга про Apolodor. за Gellu Naum у Focşani](/media/fb/011.jpg)
+![Citit În Книга про Аполодора. за Геллу Наумом у Фокшані](/media/fb/011.jpg)

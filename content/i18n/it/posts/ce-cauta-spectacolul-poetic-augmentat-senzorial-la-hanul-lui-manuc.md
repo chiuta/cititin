@@ -29,17 +29,17 @@ Ci siamo fatti il segno della croce davanti a Nichita e siamo entrati. Non nella
 
 [link all'evento](https://www.facebook.com/events/6009887935803396)
 
-![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, all'Hanul lui Manuc?](/media/fb/100.jpg)
+![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, alla Locanda di Manuc?](/media/fb/100.jpg)
 
-![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, all'Hanul lui Manuc?](/media/fb/125.jpg)
+![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, alla Locanda di Manuc?](/media/fb/125.jpg)
 
-![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, all'Hanul lui Manuc?](/media/fb/146.jpg)
+![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, alla Locanda di Manuc?](/media/fb/146.jpg)
 
-![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, all'Hanul lui Manuc?](/media/fb/163.jpg)
+![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, alla Locanda di Manuc?](/media/fb/163.jpg)
 
 
-![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, all'Hanul lui Manuc?](/media/fb/102.jpg)
+![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, alla Locanda di Manuc?](/media/fb/102.jpg)
 
-![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, all'Hanul lui Manuc?](/media/fb/124.jpg)
+![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, alla Locanda di Manuc?](/media/fb/124.jpg)
 
-![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, all'Hanul lui Manuc?](/media/fb/144.jpg)
+![che cosa cercava lo spettacolo poetico, aumentato sensorialmente, alla Locanda di Manuc?](/media/fb/144.jpg)

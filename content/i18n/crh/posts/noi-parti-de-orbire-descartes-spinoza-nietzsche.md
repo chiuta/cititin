@@ -8,8 +8,8 @@ summary: «camera obscura: körlikniñ yañı qısımları» seriyasınıñ Fels
 
 **Yer:** Felsefe Fakültesi, Bükreş Üniversiteti
 
-![körlikniñ yañı qısımları: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![yañı körlik taraflar: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
 
-![körlikniñ yañı qısımları: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![yañı körlik taraflar: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
 
-![körlikniñ yañı qısımları: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![yañı körlik taraflar: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)

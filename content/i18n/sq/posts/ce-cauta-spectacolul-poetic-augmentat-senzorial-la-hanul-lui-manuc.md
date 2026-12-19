@@ -29,17 +29,17 @@ U kryqëzuam para Nichitës dhe hymë. Jo në han vetë dhe as në tarracën e o
 
 [lidhja e ngjarjes](https://www.facebook.com/events/6009887935803396)
 
-![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?](/media/fb/100.jpg)
+![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanul lui Manuc?](/media/fb/100.jpg)
 
-![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?](/media/fb/125.jpg)
+![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanul lui Manuc?](/media/fb/125.jpg)
 
-![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?](/media/fb/146.jpg)
+![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanul lui Manuc?](/media/fb/146.jpg)
 
-![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?](/media/fb/163.jpg)
+![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanul lui Manuc?](/media/fb/163.jpg)
 
 
-![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?](/media/fb/102.jpg)
+![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanul lui Manuc?](/media/fb/102.jpg)
 
-![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?](/media/fb/124.jpg)
+![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanul lui Manuc?](/media/fb/124.jpg)
 
-![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?](/media/fb/144.jpg)
+![çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanul lui Manuc?](/media/fb/144.jpg)

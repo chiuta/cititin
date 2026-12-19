@@ -6,4 +6,4 @@ XII anni laboratorii et rursus ad initium sumus cum serie IX. loca nova et amici
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![tesserae nominales pro serie IX](/media/fb/084.jpg)
+![chartae negotiales pro serie 9](/media/fb/084.jpg)

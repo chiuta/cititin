@@ -2,7 +2,7 @@
 title: Citit În bu zaman ve mekânda (2)
 summary: Eşsiz şair = Mircea Cărtărescu'nun karesi – yine de, küp dersi daha fazla şiirsel kesir burada: https://www.facebook.com/events/1646234722269547/ Eminescu gücü!
 ---
-![citit in acest timp si spatiu afişi 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![citit in bu zaman ve mekân afiş 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 Eşsiz şair = Mircea Cărtărescu'nun karesi – yine de, küp dersi
 

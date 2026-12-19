@@ -2,7 +2,7 @@
 title: Citit În Rym vs. Flow w Slatinie
 summary: W niedzielę 16 czerwca o godz. 18 – spektakl teatru i poezji sensorycznej. Liryka hip-hopowa (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Interpretowana sensorycznie przez Citit În przy niezwykłym udziale uczniów ze Slatiny i profesora Victora Iacobescu.
 ---
-![Citit În Rym vs. Flow w Slatinie](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Citit În Rimă vs. Flow w Slatinie](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 W niedzielę 16 czerwca o godz. 18 – spektakl teatru i poezji sensorycznej.  
 

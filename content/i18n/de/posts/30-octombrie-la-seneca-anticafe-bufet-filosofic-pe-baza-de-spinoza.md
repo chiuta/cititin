@@ -8,7 +8,7 @@ Spinozas „Ethik“ bildet die Grundlage dieses Konzepts einer sinnlichen Auff�
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![30. Oktober im Seneca Anticafe – philosophisches Büfett (auf Spinoza-Basis)](/media/fb/193.jpg)
+![30. Oktober im Seneca Anticafe – philosophisches Buffet (auf Spinoza-Basis)](/media/fb/193.jpg)
 
 
-![30. Oktober im Seneca Anticafe – philosophisches Büfett (auf Spinoza-Basis)](/media/fb/191.jpg)
+![30. Oktober im Seneca Anticafe – philosophisches Buffet (auf Spinoza-Basis)](/media/fb/191.jpg)

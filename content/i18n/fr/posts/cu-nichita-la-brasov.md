@@ -6,37 +6,37 @@ summary: dans le beau lounge du salon de thé Open Heart nous soufflons sur les 
 
 dans le beau lounge du salon de thé Open Heart nous soufflons sur les ailes du poétique. Cela ne se voit pas.
 
-**Nod 14**
+**Nœud 14**
 
-– La ea nu se vede
+– Chez elle, ça ne se voit pas
 
-pentru că ea este timidă,
+parce qu’elle est timide,
 
-și se acoperă cu propria ei privire, –
+et se couvre de son propre regard, –
 
-și se ascunde.
+et se cache.
 
-– Nici la tine nu se vede,
+– Chez toi non plus, ça ne se voit pas,
 
-mi-a zis el.
+m’a-t-il dit.
 
-– Cum de nu se vede?
+– Comment ça, ça ne se voit pas ?
 
-– Păi nu se vede, mi-a mai zis el.
+– Eh bien, ça ne se voit pas, m’a-t-il dit encore.
 
-– Chiar nu se vede?
+– Vraiment pas ?
 
-– Nu se vede. Întreab-o pe ea
+– Non. Demande-le à elle
 
-dacă nu mă crezi, –
+si tu ne me crois pas, –
 
-și mai lăsați-mă în genere
+et laissez-moi en général
 
-amândoi în pace,
+tous les deux en paix,
 
-că am treabă, –
+car j’ai à faire, –
 
-și ce trebuie eu să fac
+et ce que je dois faire
 
-nu se vede.
+ne se voit pas.
 

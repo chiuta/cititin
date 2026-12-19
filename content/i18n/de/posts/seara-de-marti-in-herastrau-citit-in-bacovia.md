@@ -10,8 +10,8 @@ Details zur Veranstaltung und Anmeldung hier:
 
 [https://www.facebook.com/events/175223285964034/](https://www.facebook.com/events/175223285964034/)
 
-![Dienstagabend im Herăstrău. Citit În Bacovia](/media/fb/266.jpg)
+![wie man einen regnerischen Dienstagabend in einen schönen regnerischen Dienstagabend verwandelt. Citit În Bacovia](/media/fb/266.jpg)
 
-![Dienstagabend im Herăstrău. Citit În Bacovia](/media/fb/289.jpg)
+![wie man einen regnerischen Dienstagabend in einen schönen regnerischen Dienstagabend verwandelt. Citit În Bacovia](/media/fb/289.jpg)
 
-![Dienstagabend im Herăstrău. Citit În Bacovia](/media/fb/291.jpg)
+![wie man einen regnerischen Dienstagabend in einen schönen regnerischen Dienstagabend verwandelt. Citit În Bacovia](/media/fb/291.jpg)

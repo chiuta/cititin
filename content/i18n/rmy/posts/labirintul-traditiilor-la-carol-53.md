@@ -2,7 +2,7 @@
 title: O Labirinto e Tradicijenqo ko Carol 53
 summary: E Teatrosqi Kompanija Labirint thaj e Asocijacija A-Maze me! akharen tumen tajsa (paraštuj, 25 julio) katar e 6 pm ko Carol 53 ke jekh sikavipe e teatrosqo simturenqo-labirinto kaj e tema si e tradicije thaj sar on sikaven amen.
 ---
-![O Labirinto e Tradicijenqo ko Carol 53](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
+![O labirinto le tradicijengo ko Carol 53](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
 
 E Teatrosqi Kompanija Labirint thaj e Asocijacija A-Maze me! akharen tumen tajsa (paraštuj, 25 julio) katar e 6 pm ko Carol 53 ke jekh sikavipe e teatrosqo simturenqo-labirinto kaj e tema si e tradicije thaj sar on sikaven amen.
 

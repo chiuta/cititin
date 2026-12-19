@@ -8,8 +8,8 @@ summary: «camera obscura: կուրության նոր մասեր» շարքի �
 
 **Որտեղ.** Փիլիսոփայության ֆակուլտետ, Բուխարեստի համալսարան
 
-![կուրության նոր մասեր՝ Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![կուրության նոր մասեր՝ Դեկարտ, Սպինոզա, Նիցշե](/media/fb/051.jpg)
 
-![կուրության նոր մասեր՝ Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![կուրության նոր մասեր՝ Դեկարտ, Սպինոզա, Նիցշե](/media/fb/052.jpg)
 
-![կուրության նոր մասեր՝ Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![կուրության նոր մասեր՝ Դեկարտ, Սպինոզա, Նիցշե](/media/fb/054.jpg)

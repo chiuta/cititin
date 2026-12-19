@@ -8,7 +8,7 @@ summary: Со Alexandru Pribeagu и Adrian Ciglenean – влегуваме ди
 
 **Каде:** Show-room Louis Blanc бр. 10, зад Владата
 
-![Сонет за паркетот](/media/fb/069.jpg)
+![Сонет за паркет](/media/fb/069.jpg)
 
 
-![Сонет за паркетот](/media/fb/068.jpg)
+![Сонет за паркет](/media/fb/068.jpg)

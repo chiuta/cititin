@@ -8,4 +8,4 @@ summary: 活动链接
 
 [活动链接](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![“而月亮只是一枚迷失的印章 / 落在被遗忘的嘴上”](/media/fb/126.jpg)
+![月亮也不过是一枚遗落在被遗忘的唇上的印章](/media/fb/126.jpg)

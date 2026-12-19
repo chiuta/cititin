@@ -22,9 +22,9 @@ Transiit Accelerator… ”
 
 G.Topârceanu – Acceleratul
 
-![Citit În George Topârceanu (balatae potius hilares pro magnis et parvis)](/media/fb/107.jpg)
+![Citit În George Topârceanu (carmina narrativa potius hilaria maioribus et minoribus)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (balatae potius hilares pro magnis et parvis)](/media/fb/103.jpg)
+![Citit În George Topârceanu (carmina narrativa potius hilaria maioribus et minoribus)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (balatae potius hilares pro magnis et parvis)](/media/fb/106.jpg)
+![Citit În George Topârceanu (carmina narrativa potius hilaria maioribus et minoribus)](/media/fb/106.jpg)

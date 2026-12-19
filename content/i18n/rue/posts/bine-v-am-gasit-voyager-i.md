@@ -10,4 +10,4 @@ summary: Привіт, чоловіче, hello, bienvenue! Поетічно тя
 
 Резервації і детайлы (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Вітаме вас – Привітальна програма станції Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Програма привітаня Станції Вояджер I](/media/fb/033.jpg)

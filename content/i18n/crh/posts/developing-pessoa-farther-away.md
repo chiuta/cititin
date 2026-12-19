@@ -2,7 +2,7 @@
 title: Pessoa’nı inkişaf ettirüv (daa uzaqta)
 summary: Sevmek – ebediy masumiyettir, ve yeganesi masumiyet – oylamamaqtır…
 ---
-![Pessoa’nı inkişaf ettirüv (daa uzaqta)](/media/2014/02/pessoa-cover-2.jpg)
+![Pessoa'nı keliştirmek (daa uzaqta)](/media/2014/02/pessoa-cover-2.jpg)
 
 Sevmek – ebediy masumiyettir, ve yeganesi masumiyet – oylamamaqtır…
 

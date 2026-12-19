@@ -10,4 +10,4 @@ summary: 오프라인(비시각) 시 공연, Citit În 연구실 제작.
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![안녕하세요. 만났네요 Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit 니나 카시안](/media/fb/151.jpg)

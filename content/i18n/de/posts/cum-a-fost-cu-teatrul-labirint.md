@@ -8,17 +8,17 @@ summary: (neu) erzählt nach 10 Jahren von einem ewigen Jugendlichen. Bleibt am 
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![wie es war mit dem Labyrinth-Theater](/media/fb/215.jpg)
+![wie es mit dem Labyrinth-Theater war](/media/fb/215.jpg)
 
 
-![wie es war mit dem Labyrinth-Theater](/media/fb/208.jpg)
+![wie es mit dem Labyrinth-Theater war](/media/fb/208.jpg)
 
-![wie es war mit dem Labyrinth-Theater](/media/fb/211.jpg)
+![wie es mit dem Labyrinth-Theater war](/media/fb/211.jpg)
 
-![wie es war mit dem Labyrinth-Theater](/media/fb/212.jpg)
+![wie es mit dem Labyrinth-Theater war](/media/fb/212.jpg)
 
-![wie es war mit dem Labyrinth-Theater](/media/fb/213.jpg)
+![wie es mit dem Labyrinth-Theater war](/media/fb/213.jpg)
 
-![wie es war mit dem Labyrinth-Theater](/media/fb/214.jpg)
+![wie es mit dem Labyrinth-Theater war](/media/fb/214.jpg)
 
-![wie es war mit dem Labyrinth-Theater](/media/fb/210.jpg)
+![wie es mit dem Labyrinth-Theater war](/media/fb/210.jpg)

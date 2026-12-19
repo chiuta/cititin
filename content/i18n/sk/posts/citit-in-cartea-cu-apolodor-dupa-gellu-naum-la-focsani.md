@@ -10,9 +10,9 @@ je stále Apolodor.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Kniha o Apolodorovi. podľa Gellua Nauma vo Focșani](/media/fb/012.jpg)
+![Citit În Kniha o Apolodorovi. podľa Gellu Naum vo Focșani](/media/fb/012.jpg)
 
-![Citit În Kniha o Apolodorovi. podľa Gellua Nauma vo Focșani](/media/fb/190.jpg)
+![Citit În Kniha o Apolodorovi. podľa Gellu Naum vo Focșani](/media/fb/190.jpg)
 
 
-![Citit În Kniha o Apolodorovi. podľa Gellua Nauma vo Focșani](/media/fb/011.jpg)
+![Citit În Kniha o Apolodorovi. podľa Gellu Naum vo Focșani](/media/fb/011.jpg)

@@ -12,8 +12,8 @@ Detaloj pri la evento:
 
 [https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
 
-![Pri Vama Veche kaj aliaj doganoj de nia ekzisto](/media/fb/256.jpg)
+![Pri Vama Veche kaj aliaj limoj de nia ekzisto](/media/fb/256.jpg)
 
-![Pri Vama Veche kaj aliaj doganoj de nia ekzisto](/media/fb/258.jpg)
+![Pri Vama Veche kaj aliaj limoj de nia ekzisto](/media/fb/258.jpg)
 
-![Pri Vama Veche kaj aliaj doganoj de nia ekzisto](/media/fb/259.jpg)
+![Pri Vama Veche kaj aliaj limoj de nia ekzisto](/media/fb/259.jpg)

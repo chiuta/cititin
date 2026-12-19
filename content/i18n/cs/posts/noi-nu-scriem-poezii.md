@@ -8,6 +8,6 @@ V každém okamžiku někde ve Vesmíru někdo nepíše báseň. Tak to dál nej
 
 [https://www.facebook.com/events/1670342719909620/](https://www.facebook.com/events/1670342719909620/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
 
-![my básně nepíšeme, čteme básně činu (✨mircea cărtărescu)](/media/fb/128.jpg)
+![nepíšeme básně, čteme akční básně (✨mircea cărtărescu)](/media/fb/128.jpg)
 
-![my básně nepíšeme, čteme básně činu (✨mircea cărtărescu)](/media/fb/187.jpg)
+![nepíšeme básně, čteme akční básně (✨mircea cărtărescu)](/media/fb/187.jpg)

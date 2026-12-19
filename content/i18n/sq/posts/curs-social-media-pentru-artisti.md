@@ -8,7 +8,7 @@ Kurs i nivelit fillestar për ata që punojnë në teatër ose në fushën artis
 
 **Ku:** Rruga Plantelor 4, Bukuresht
 
-![Kurs Social Media për Artistë](/media/fb/067.jpg)
+![Kurs Social Media për artistë](/media/fb/067.jpg)
 
 
-![Kurs Social Media për Artistë](/media/fb/072.jpg)
+![Kurs Social Media për artistë](/media/fb/072.jpg)

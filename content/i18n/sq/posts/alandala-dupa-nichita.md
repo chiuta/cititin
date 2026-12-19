@@ -2,7 +2,7 @@
 title: alandala sipas Nichitës
 summary: e shtunë në ora 7 ”more fund nga mendja ime! kthehu në zemrën time!” https://www.facebook.com/events/774673355982902/
 ---
-![afishja alandala](/media/2015/05/afis-alandala.jpg)
+![afishe alandala](/media/2015/05/afis-alandala.jpg)
 
 e shtunë në ora 7  
 

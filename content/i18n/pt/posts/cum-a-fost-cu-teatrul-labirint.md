@@ -8,17 +8,17 @@ summary: (re)contado passados 10 anos por um eterno adolescente. Fiquem no fio, 
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![como foi com o teatro labirinto](/media/fb/215.jpg)
+![como foi o teatro labirinto](/media/fb/215.jpg)
 
 
-![como foi com o teatro labirinto](/media/fb/208.jpg)
+![como foi o teatro labirinto](/media/fb/208.jpg)
 
-![como foi com o teatro labirinto](/media/fb/211.jpg)
+![como foi o teatro labirinto](/media/fb/211.jpg)
 
-![como foi com o teatro labirinto](/media/fb/212.jpg)
+![como foi o teatro labirinto](/media/fb/212.jpg)
 
-![como foi com o teatro labirinto](/media/fb/213.jpg)
+![como foi o teatro labirinto](/media/fb/213.jpg)
 
-![como foi com o teatro labirinto](/media/fb/214.jpg)
+![como foi o teatro labirinto](/media/fb/214.jpg)
 
-![como foi com o teatro labirinto](/media/fb/210.jpg)
+![como foi o teatro labirinto](/media/fb/210.jpg)

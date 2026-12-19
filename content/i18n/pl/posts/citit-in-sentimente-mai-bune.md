@@ -8,4 +8,4 @@ Teatr poetycki. Teatr ślepy. Teatr submersyjny.
 
 **Gdzie:** Strada Louis Blanc nr 10, Bukareszt
 
-![Citit în lepszych uczuciach](/media/fb/255.jpg)
+![Citit în lepsze uczucia](/media/fb/255.jpg)

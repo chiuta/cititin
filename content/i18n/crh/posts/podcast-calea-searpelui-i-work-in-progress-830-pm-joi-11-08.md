@@ -13,11 +13,11 @@ Demek, Calea Șearpelui I (work in progress) 8:30'den 9:30'ge qadar bu yerde:
 bu yerde [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, persembe 11.08](/media/fb/182.jpg)
+![podcast Calea Șearpelui I (devam etken iş) – saat 20:30, persembe 11.08](/media/fb/182.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, persembe 11.08](/media/fb/186.jpg)
+![podcast Calea Șearpelui I (devam etken iş) – saat 20:30, persembe 11.08](/media/fb/186.jpg)
 
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, persembe 11.08](/media/fb/184.jpg)
+![podcast Calea Șearpelui I (devam etken iş) – saat 20:30, persembe 11.08](/media/fb/184.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, persembe 11.08](/media/fb/185.jpg)
+![podcast Calea Șearpelui I (devam etken iş) – saat 20:30, persembe 11.08](/media/fb/185.jpg)

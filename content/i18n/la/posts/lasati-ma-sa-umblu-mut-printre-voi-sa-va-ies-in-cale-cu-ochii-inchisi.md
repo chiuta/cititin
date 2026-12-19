@@ -42,6 +42,6 @@ mutum inter vos ambulare,
 
 ut vobis oculis clausis obviam eam.
 
-![Sinite me mutum inter vos ambulare, ut vobis oculis clausis obviam eam.](/media/fb/060.jpg)
+![Sinite me mutum inter vos ambulare, oculis clausis vobis occurrere.](/media/fb/060.jpg)
 
-![Sinite me mutum inter vos ambulare, ut vobis oculis clausis obviam eam.](/media/fb/075.jpg)
+![Sinite me mutum inter vos ambulare, oculis clausis vobis occurrere.](/media/fb/075.jpg)

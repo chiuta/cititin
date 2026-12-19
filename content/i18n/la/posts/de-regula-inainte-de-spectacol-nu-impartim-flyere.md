@@ -16,9 +16,9 @@ Gra[tias agimus, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![Plerumque ante spectaculum folia non distribuimus…](/media/fb/198.jpg)
+![Plerumque ante spectaculum paginas non distribuimus…](/media/fb/198.jpg)
 
-![Plerumque ante spectaculum folia non distribuimus…](/media/fb/207.jpg)
+![Plerumque ante spectaculum paginas non distribuimus…](/media/fb/207.jpg)
 
 
-![Plerumque ante spectaculum folia non distribuimus…](/media/fb/209.jpg)
+![Plerumque ante spectaculum paginas non distribuimus…](/media/fb/209.jpg)

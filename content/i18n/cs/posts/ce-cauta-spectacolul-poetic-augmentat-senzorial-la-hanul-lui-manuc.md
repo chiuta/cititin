@@ -29,17 +29,17 @@ Pokřižovali jsme se před Nichitou a vešli. Ne přímo do hostince ani na ter
 
 [odkaz na událost](https://www.facebook.com/events/6009887935803396)
 
-![co hledalo poetické, smyslově rozšířené představení v Manucově hostinci?](/media/fb/100.jpg)
+![co hledalo smyslově rozšířené poetické představení v Manucově hostinci?](/media/fb/100.jpg)
 
-![co hledalo poetické, smyslově rozšířené představení v Manucově hostinci?](/media/fb/125.jpg)
+![co hledalo smyslově rozšířené poetické představení v Manucově hostinci?](/media/fb/125.jpg)
 
-![co hledalo poetické, smyslově rozšířené představení v Manucově hostinci?](/media/fb/146.jpg)
+![co hledalo smyslově rozšířené poetické představení v Manucově hostinci?](/media/fb/146.jpg)
 
-![co hledalo poetické, smyslově rozšířené představení v Manucově hostinci?](/media/fb/163.jpg)
+![co hledalo smyslově rozšířené poetické představení v Manucově hostinci?](/media/fb/163.jpg)
 
 
-![co hledalo poetické, smyslově rozšířené představení v Manucově hostinci?](/media/fb/102.jpg)
+![co hledalo smyslově rozšířené poetické představení v Manucově hostinci?](/media/fb/102.jpg)
 
-![co hledalo poetické, smyslově rozšířené představení v Manucově hostinci?](/media/fb/124.jpg)
+![co hledalo smyslově rozšířené poetické představení v Manucově hostinci?](/media/fb/124.jpg)
 
-![co hledalo poetické, smyslově rozšířené představení v Manucově hostinci?](/media/fb/144.jpg)
+![co hledalo smyslově rozšířené poetické představení v Manucově hostinci?](/media/fb/144.jpg)

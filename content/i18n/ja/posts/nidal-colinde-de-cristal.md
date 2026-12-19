@@ -10,6 +10,6 @@ summary: ニダル・ステファン・ハマド・アル=エッサのコンサ�
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL「クリスタル・キャロル」ヴォイジャーIにて](/media/fb/013.jpg)
+![NIDAL「クリスタルのコリンダ」ボイジャー1号にて](/media/fb/013.jpg)
 
-![NIDAL「クリスタル・キャロル」ヴォイジャーIにて](/media/fb/014.jpg)
+![NIDAL「クリスタルのコリンダ」ボイジャー1号にて](/media/fb/014.jpg)

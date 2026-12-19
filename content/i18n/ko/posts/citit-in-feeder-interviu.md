@@ -6,7 +6,7 @@ summary: “저에게 공간은 일종의 현실 점검입니다. 더 잘 알수
 
 인터뷰 나머지는 [여기](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)에서
 
-![citit în feeder 인터뷰](/media/fb/178.jpg)
+![Citit în 피더 인터뷰](/media/fb/178.jpg)
 
 
-![citit în feeder 인터뷰](/media/fb/177.jpg)
+![Citit în 피더 인터뷰](/media/fb/177.jpg)

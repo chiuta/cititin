@@ -2,7 +2,7 @@
 title: “Më lini të ec i heshtur mes jush, t'ju dal përpara me sy të mbyllur.”
 summary: shfaqje poezie shqisore Citit În Lucian Blaga. Te Colivie! https://www.facebook.com/events/1546049528757067/ Këtu është shtëpia ime. Përtej, dielli dhe kopsht me koshere.
 ---
-![postera blaga](/media/2015/04/afis-blaga.jpg)
+![afishe blaga](/media/2015/04/afis-blaga.jpg)
 
 shfaqje poezie shqisore Citit În Lucian Blaga. Te Colivie!
 
@@ -42,6 +42,6 @@ të ec i heshtur mes jush,
 
 t'ju dal përpara me sy të mbyllur.
 
-![Lăsaţi-mă të ec i heshtur mes jush, t'ju dal përpara me sy të mbyllur.](/media/fb/060.jpg)
+![Më lini të eci i heshtur mes jush, t'ju dal përpara me sy mbyllur.](/media/fb/060.jpg)
 
-![Lăsaţi-mă të ec i heshtur mes jush, t'ju dal përpara me sy të mbyllur.](/media/fb/075.jpg)
+![Më lini të eci i heshtur mes jush, t'ju dal përpara me sy mbyllur.](/media/fb/075.jpg)

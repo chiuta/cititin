@@ -10,4 +10,4 @@ Spektaklo de nevida teatro kun Adina Iftime, Olga Berar kaj Adrian Ciglenean. �
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bone. Ni trovis vin. Poezia Agordo de la Festoj](/media/fb/010.jpg)
+![Bine. V-am găsit Poezia agordo de festotagoj](/media/fb/010.jpg)

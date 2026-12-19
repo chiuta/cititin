@@ -10,4 +10,4 @@ summary: 你好,人类,hello,bienvenue!我们将在周日把你诗意地劫走�
 
 预订和详情(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit——Voyager I 空间站欢迎节目](/media/fb/033.jpg)
+![Bine v-am găsit——旅行者一号空间站迎宾节目](/media/fb/033.jpg)

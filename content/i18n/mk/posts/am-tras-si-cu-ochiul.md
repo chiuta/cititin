@@ -10,7 +10,7 @@ summary: фото од mihai dudoiu @mihai_du2u
 - ![](/media/2024/10/6d93078f-affc-4a74-aeaa-dd05124efcde.jpg)
 - ![](/media/2024/10/whatsapp-image-2024-10-10-at-09.07.38.jpeg) **
 
-![намигнавме и ние](/media/fb/097.jpg)
+![погледнавме и со едно око](/media/fb/097.jpg)
 
 
-![намигнавме и ние](/media/fb/099.jpg)
+![погледнавме и со едно око](/media/fb/099.jpg)

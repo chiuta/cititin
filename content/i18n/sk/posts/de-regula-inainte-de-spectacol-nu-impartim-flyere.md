@@ -16,9 +16,9 @@ summary: …ale keď ich rozdávame, robíme to s radosťou. V Brašove, pre Nic
 
  ![7](/media/2015/08/7.jpg)
 
-![Zvyčajne pred predstavením letáky nerozdávame…](/media/fb/198.jpg)
+![Pred predstavením spravidla nerozdávame letáky…](/media/fb/198.jpg)
 
-![Zvyčajne pred predstavením letáky nerozdávame…](/media/fb/207.jpg)
+![Pred predstavením spravidla nerozdávame letáky…](/media/fb/207.jpg)
 
 
-![Zvyčajne pred predstavením letáky nerozdávame…](/media/fb/209.jpg)
+![Pred predstavením spravidla nerozdávame letáky…](/media/fb/209.jpg)

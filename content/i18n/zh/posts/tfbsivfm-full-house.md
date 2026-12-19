@@ -10,8 +10,8 @@ TFBșiVFM 是一系列关于城市中标志性地点和人物的沉浸式演出�
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM 满座](/media/fb/176.jpg)
+![TFB与VFM 座无虚席](/media/fb/176.jpg)
 
-![TFBșiVFM 满座](/media/fb/174.jpg)
+![TFB与VFM 座无虚席](/media/fb/174.jpg)
 
-![TFBșiVFM 满座](/media/fb/175.jpg)
+![TFB与VFM 座无虚席](/media/fb/175.jpg)

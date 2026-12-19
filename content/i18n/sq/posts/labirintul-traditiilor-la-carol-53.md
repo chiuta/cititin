@@ -2,7 +2,7 @@
 title: Labirinti i traditave te Carol 53
 summary: Kompania e Teatrit Labirint dhe Shoqata A-Maze me! ju ftojnë nesër (e enjte, 25 korrik) nga ora 6 pasdite te Carol 53 në një prezantim teatri shqisor-labirint me temë traditat dhe mënyrën si na përcaktojnë.
 ---
-![Labirinti i traditave te Carol 53](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
+![Labirinti i traditave në Carol 53](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
 
 Kompania e Teatrit Labirint dhe Shoqata A-Maze me! ju ftojnë nesër (e enjte, 25 korrik) nga ora 6 pasdite te Carol 53 në një prezantim teatri shqisor-labirint me temë traditat dhe mënyrën si na përcaktojnë.
 

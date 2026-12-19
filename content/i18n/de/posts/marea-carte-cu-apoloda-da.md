@@ -10,4 +10,4 @@ Dadaistische Matinee für große und kleine Kinder.
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![DAS GROSSE BUCH VON APOLODA!DA!](/media/fb/015.jpg)
+![DAS GROSSE BUCH MIT APOLODA!DA!](/media/fb/015.jpg)

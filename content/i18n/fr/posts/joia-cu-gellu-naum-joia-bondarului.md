@@ -1,10 +1,10 @@
 ---
 title: Jeudi avec Gellu Naum, le jeudi du bourdon
-summary: “Atunci a venit bondarul. Și cum zbura înveșmântat în minunatele lui dungi galbene-cafenii s-a năpustit deodată, zbârnâind, în geamul peretelui dinspre apus al verandei. Se căznea disperat să treacă
+summary: « Alors le bourdon est venu. Et tandis qu’il volait, vêtu de ses merveilleuses rayures jaune-brun, il s’est soudain précipité, en bourdonnant, contre la vitre du mur ouest de la véranda. Il s’efforçait désespérément de passer
 ---
-“Atunci a venit bondarul. Și cum zbura înveșmântat în minunatele lui dungi galbene-cafenii s-a năpustit deodată, zbârnâind, în geamul peretelui dinspre apus al verandei. Se căznea disperat să treacă prin el. Se agăța cu ghearele, se învârtea în loc, cădea… Dincolo de geamul ăla, pe orizontul aparent liber, plutea soarele înecat într-o lumină portocalie. acolo ținea morțiș să ajungă bondarul. Și se izbea atât de tare încât mi s-a făcut milă de el.
+« Alors le bourdon est venu. Et tandis qu’il volait, vêtu de ses merveilleuses rayures jaune-brun, il s’est soudain précipité, en bourdonnant, contre la vitre du mur ouest de la véranda. Il s’efforçait désespérément de la traverser. Il s’accrochait de ses griffes, tournait sur place, tombait… Au-delà de cette vitre, sur l’horizon apparemment libre, flottait le soleil noyé dans une lumière orange. C’est là que le bourdon tenait absolument à parvenir. Et il se cognait si fort que j’ai eu pitié de lui.
 
-“Tu, bondarule”, i-am spus, “nu vezi că în fața ta e un geam și că din cauza lui drumul pe care îl crezi liber e numai o iluzie? Pentru că vezi prin el, nu poți să vezi. Simplitatea erorii te împiedică și te doboară la pământ. Așa pățim și noi: ne poticnim, orbiți de transparențe. Încearcă șu tu mai la dreapta sau mai la stânga, pe unde ți se pare că n-ar fi nimic…”
+« Toi, bourdon », lui ai-je dit, « ne vois-tu pas qu’il y a une vitre devant toi et qu’à cause d’elle le chemin que tu crois libre n’est qu’une illusion ? Parce que tu vois à travers, tu ne peux pas voir. La simplicité de l’erreur t’arrête et t’abat au sol. Il nous arrive la même chose : nous trébuchons, aveuglés par les transparences. Essaie, toi aussi, un peu plus à droite ou plus à gauche, là où il te semble qu’il n’y aurait rien… »
 
 ![citit in naum copie](/media/2016/07/citit-in-naum-copy.jpg)
 

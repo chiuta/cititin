@@ -42,6 +42,6 @@ andar mudo entre vós,
 
 ir ao vosso encontro de olhos fechados.
 
-![Deixai-me andar mudo entre vós, ir ao vosso encontro de olhos fechados.](/media/fb/060.jpg)
+![Deixem-me andar mudo entre vós, ir ao vosso encontro de olhos fechados.](/media/fb/060.jpg)
 
-![Deixai-me andar mudo entre vós, ir ao vosso encontro de olhos fechados.](/media/fb/075.jpg)
+![Deixem-me andar mudo entre vós, ir ao vosso encontro de olhos fechados.](/media/fb/075.jpg)

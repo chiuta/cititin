@@ -12,4 +12,4 @@ Citit În 感官表演 @Zilele Superscrieri #2
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![超现实 超写 2.0](/media/fb/162.jpg)
+![超现实 重写 2.0](/media/fb/162.jpg)

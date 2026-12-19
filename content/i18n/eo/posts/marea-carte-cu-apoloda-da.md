@@ -10,4 +10,4 @@ Dadaisma matineo por grandaj kaj malgrandaj infanoj.
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![LA GRANDA LIBRO KUN APOLODA!DA!](/media/fb/015.jpg)
+![LA GRANDA LIBRO DE APOLODA!DA!](/media/fb/015.jpg)

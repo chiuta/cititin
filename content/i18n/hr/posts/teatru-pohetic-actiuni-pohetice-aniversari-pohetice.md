@@ -18,7 +18,7 @@ Proslavili smo gospodina Gellua u unteatru kako smo znali: s mačkom Liom, blago
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![po(h)etsko kazalište • po(h)etske akcije • po(h)etske obljetnice](/media/fb/088.jpg)
+![pohetično kazalište • pohetične akcije • pohetične obljetnice](/media/fb/088.jpg)
 
 
-![po(h)etsko kazalište • po(h)etske akcije • po(h)etske obljetnice](/media/fb/087.jpg)
+![pohetično kazalište • pohetične akcije • pohetične obljetnice](/media/fb/087.jpg)

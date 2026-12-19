@@ -12,9 +12,9 @@ summary: Песник без премца = Mircea Cărtărescu на квадр�
 
 Снага Eminescua!
 
-![Citit În у овом времену и простору (2)](/media/fb/232.jpg)
+![Citit În у ово време и простор (2)](/media/fb/232.jpg)
 
 
-![Citit În у овом времену и простору (2)](/media/fb/230.jpg)
+![Citit În у ово време и простор (2)](/media/fb/230.jpg)
 
-![Citit În у овом времену и простору (2)](/media/fb/231.jpg)
+![Citit În у ово време и простор (2)](/media/fb/231.jpg)

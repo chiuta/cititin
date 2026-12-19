@@ -10,17 +10,17 @@ summary: 「人の心は、他のすべての人が役者になる舞台であ�
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![人間の演劇(Teatrul OM)。ハンドメイド、ラドゥツィにて。](/media/fb/200.jpg)
+![OM劇場。ラダウツィでの手作り。](/media/fb/200.jpg)
 
-![人間の演劇(Teatrul OM)。ハンドメイド、ラドゥツィにて。](/media/fb/240.jpg)
+![OM劇場。ラダウツィでの手作り。](/media/fb/240.jpg)
 
-![人間の演劇(Teatrul OM)。ハンドメイド、ラドゥツィにて。](/media/fb/278.jpg)
+![OM劇場。ラダウツィでの手作り。](/media/fb/278.jpg)
 
 
-![人間の演劇(Teatrul OM)。ハンドメイド、ラドゥツィにて。](/media/fb/199.jpg)
+![OM劇場。ラダウツィでの手作り。](/media/fb/199.jpg)
 
-![人間の演劇(Teatrul OM)。ハンドメイド、ラドゥツィにて。](/media/fb/239.jpg)
+![OM劇場。ラダウツィでの手作り。](/media/fb/239.jpg)
 
-![人間の演劇(Teatrul OM)。ハンドメイド、ラドゥツィにて。](/media/fb/241.jpg)
+![OM劇場。ラダウツィでの手作り。](/media/fb/241.jpg)
 
-![人間の演劇(Teatrul OM)。ハンドメイド、ラドゥツィにて。](/media/fb/276.jpg)
+![OM劇場。ラダウツィでの手作り。](/media/fb/276.jpg)

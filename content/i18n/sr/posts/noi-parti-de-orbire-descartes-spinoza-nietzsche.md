@@ -8,8 +8,8 @@ summary: Наставак серије „camera obscura: нови делови 
 
 **Где:** Филозофски факултет, Универзитет у Букурешту
 
-![нови делови слепила: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![нови делови слепила: Декарт, Спиноза, Ниче](/media/fb/051.jpg)
 
-![нови делови слепила: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![нови делови слепила: Декарт, Спиноза, Ниче](/media/fb/052.jpg)
 
-![нови делови слепила: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![нови делови слепила: Декарт, Спиноза, Ниче](/media/fb/054.jpg)

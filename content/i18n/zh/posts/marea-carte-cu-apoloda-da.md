@@ -10,5 +10,5 @@ summary: 为大小朋友准备的达达主义早场演出。
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![APOLODA!DA! 大书](/media/fb/015.jpg)
+![阿波洛多尔大书!](/media/fb/015.jpg)
 

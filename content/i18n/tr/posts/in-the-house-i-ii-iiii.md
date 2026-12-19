@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: EVDE I, II, IIII
 summary: 9, 10 ve 11 Ekim'de canlı bir performans dizisi: gerçek şairlerin, müzisyenlerin, bestecilerin, oyuncuların Bükreş, Berlin ve San Francisco'daki mutfakta birbirinin lafını kestiği sanal bir ev
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

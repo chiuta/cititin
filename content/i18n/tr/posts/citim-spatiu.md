@@ -2,7 +2,7 @@
 title: mekânı okuyoruz
 summary: Kişisel mekân, hayali mekân, mimari mekân, boş mekân, şiirsel mekân Capitol. Fırsat için Save or Cancel'a teşekkürler, ayrıntılar ve rezervasyon (sınırlı yer) burada: https://www.fac
 ---
-![capitol afişi](/media/2016/09/afis-capitol.png)
+![afiş bölüm](/media/2016/09/afis-capitol.png)
 
   
 

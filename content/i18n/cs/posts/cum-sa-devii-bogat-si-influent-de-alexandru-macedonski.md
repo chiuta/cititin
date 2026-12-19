@@ -28,13 +28,13 @@ P.S. Navštivte i další představení značky divadelní laboratoře ´Citit �
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Jak zbohatnout a mít vliv. Scénář Alexandru Macedonského.](/media/fb/196.jpg)
+![Jak zbohatnout a získat vliv. Scénář Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Jak zbohatnout a mít vliv. Scénář Alexandru Macedonského.](/media/fb/223.jpg)
+![Jak zbohatnout a získat vliv. Scénář Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Jak zbohatnout a mít vliv. Scénář Alexandru Macedonského.](/media/fb/229.jpg)
+![Jak zbohatnout a získat vliv. Scénář Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Jak zbohatnout a mít vliv. Scénář Alexandru Macedonského.](/media/fb/225.jpg)
+![Jak zbohatnout a získat vliv. Scénář Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Jak zbohatnout a mít vliv. Scénář Alexandru Macedonského.](/media/fb/226.jpg)
+![Jak zbohatnout a získat vliv. Scénář Alexandru Macedonski.](/media/fb/226.jpg)

@@ -8,8 +8,8 @@ summary: … jöjjön el, érintsük meg mi őt 🙂 https://www.facebook.com/ev
 
 [https://www.facebook.com/events/682562581794320/](https://www.facebook.com/events/682562581794320/)
 
-![akit nem érintett meg Fernando Pessoa költészete …](/media/fb/062.jpg)
+![ki nem érintette meg Fernando Pessoa költészete …](/media/fb/062.jpg)
 
-![akit nem érintett meg Fernando Pessoa költészete …](/media/fb/098.jpg)
+![ki nem érintette meg Fernando Pessoa költészete …](/media/fb/098.jpg)
 
-![akit nem érintett meg Fernando Pessoa költészete …](/media/fb/142.jpg)
+![ki nem érintette meg Fernando Pessoa költészete …](/media/fb/142.jpg)

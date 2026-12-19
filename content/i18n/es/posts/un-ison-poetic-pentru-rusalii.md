@@ -8,7 +8,7 @@ Espectáculo poético en Curtea Space Gallery, en la víspera de Rusalii.
 
 **Dónde:** Curtea Space Gallery, Bucarest
 
-![un ison poético (para Rusalii)](/media/fb/042.jpg)
+![un isón poético (para Rusalii)](/media/fb/042.jpg)
 
 
-![un ison poético (para Rusalii)](/media/fb/041.jpg)
+![un isón poético (para Rusalii)](/media/fb/041.jpg)

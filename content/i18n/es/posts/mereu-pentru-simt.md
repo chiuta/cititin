@@ -4,10 +4,10 @@ summary:
 ---
 ![Imagen](/media/2012/10/gustari-senzoriale-3.jpg)
 
-![Siempre por el sentido](/media/fb/292.jpg)
+![Siempre para el sentido](/media/fb/292.jpg)
 
 
-![Siempre por el sentido](/media/fb/296.jpg)
+![Siempre para el sentido](/media/fb/296.jpg)
 
 ## Comentarios
 

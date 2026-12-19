@@ -6,9 +6,9 @@ summary: https://www.facebook.com/events/108692546250456/
 
 [https://www.facebook.com/events/108692546250456/](https://www.facebook.com/events/108692546250456/)
 
-![mikro-festival. körülgen musiqi / körünmegen tiyatro](/media/fb/180.jpg)
+![mikro-festival. körünğen musiqi / körünmegen tiyatro](/media/fb/180.jpg)
 
-![mikro-festival. körülgen musiqi / körünmegen tiyatro](/media/fb/181.jpg)
+![mikro-festival. körünğen musiqi / körünmegen tiyatro](/media/fb/181.jpg)
 
 
-![mikro-festival. körülgen musiqi / körünmegen tiyatro](/media/fb/179.png)
+![mikro-festival. körünğen musiqi / körünmegen tiyatro](/media/fb/179.png)

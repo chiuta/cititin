@@ -1,10 +1,10 @@
 ---
 title: If it’s Sun it’s Sorescu. And it’s sunny all the time.
-summary: “Mai bine m-aş face pescar de nori. Azi unul, mâine altul. Aş aduce repede potopul. Că la nori am noroc.”
+summary: “I’d rather become a cloud fisherman. One today, another tomorrow. I’d soon bring the flood. For I’m lucky with clouds.”
 ---
 ![If it's Sun, it's Sorescu. And it's sunny all the time.](/media/2013/06/citit-c3aen-sorescu.jpg)
 
-“Mai bine m-aş face pescar de nori. Azi unul, mâine altul. Aş aduce repede potopul. Că la nori am noroc.”
+“I’d rather become a cloud fisherman. One today, another tomorrow. I’d soon bring the flood. For I’m lucky with clouds.”
 
 Event details:
 

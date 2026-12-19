@@ -8,7 +8,7 @@ summary: “Ethica” Spinozae fundamentum est huius notionis spectaculi sensual
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![XXX Octobris apud Seneca Anticafe – convivium philosophicum (ex Spinoza)](/media/fb/193.jpg)
+![30 Octobris apud Seneca Anticafe – convivium philosophicum (ex Spinoza)](/media/fb/193.jpg)
 
 
-![XXX Octobris apud Seneca Anticafe – convivium philosophicum (ex Spinoza)](/media/fb/191.jpg)
+![30 Octobris apud Seneca Anticafe – convivium philosophicum (ex Spinoza)](/media/fb/191.jpg)

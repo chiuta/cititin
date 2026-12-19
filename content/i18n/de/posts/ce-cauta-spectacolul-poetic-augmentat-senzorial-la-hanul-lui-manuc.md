@@ -29,17 +29,17 @@ Wir haben bei Nichita ein Kreuz geschlagen und sind eingetreten. Nicht in die He
 
 [Link zur Veranstaltung](https://www.facebook.com/events/6009887935803396)
 
-![was suchte die sinnlich erweiterte poetische Aufführung im Hanul lui Manuc?](/media/fb/100.jpg)
+![Was suchte die poetische, sensorisch erweiterte Aufführung im Hanul lui Manuc?](/media/fb/100.jpg)
 
-![was suchte die sinnlich erweiterte poetische Aufführung im Hanul lui Manuc?](/media/fb/125.jpg)
+![Was suchte die poetische, sensorisch erweiterte Aufführung im Hanul lui Manuc?](/media/fb/125.jpg)
 
-![was suchte die sinnlich erweiterte poetische Aufführung im Hanul lui Manuc?](/media/fb/146.jpg)
+![Was suchte die poetische, sensorisch erweiterte Aufführung im Hanul lui Manuc?](/media/fb/146.jpg)
 
-![was suchte die sinnlich erweiterte poetische Aufführung im Hanul lui Manuc?](/media/fb/163.jpg)
+![Was suchte die poetische, sensorisch erweiterte Aufführung im Hanul lui Manuc?](/media/fb/163.jpg)
 
 
-![was suchte die sinnlich erweiterte poetische Aufführung im Hanul lui Manuc?](/media/fb/102.jpg)
+![Was suchte die poetische, sensorisch erweiterte Aufführung im Hanul lui Manuc?](/media/fb/102.jpg)
 
-![was suchte die sinnlich erweiterte poetische Aufführung im Hanul lui Manuc?](/media/fb/124.jpg)
+![Was suchte die poetische, sensorisch erweiterte Aufführung im Hanul lui Manuc?](/media/fb/124.jpg)
 
-![was suchte die sinnlich erweiterte poetische Aufführung im Hanul lui Manuc?](/media/fb/144.jpg)
+![Was suchte die poetische, sensorisch erweiterte Aufführung im Hanul lui Manuc?](/media/fb/144.jpg)

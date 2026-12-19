@@ -8,7 +8,7 @@ Corso di livello principiante per chi lavora nel teatro o nell'ambito artistico:
 
 **Dove:** Strada Plantelor 4, Bucarest
 
-![Corso di Social Media per Artisti](/media/fb/067.jpg)
+![Corso di social media per artisti](/media/fb/067.jpg)
 
 
-![Corso di Social Media per Artisti](/media/fb/072.jpg)
+![Corso di social media per artisti](/media/fb/072.jpg)

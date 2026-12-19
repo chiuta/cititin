@@ -8,4 +8,4 @@ summary: Nexus eventus
 
 [Nexus eventus](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![et luna est solum sigillum erraticum / in ore oblito](/media/fb/126.jpg)
+![et luna est tantum sigillum erraticum / in ore oblito](/media/fb/126.jpg)

@@ -1,10 +1,10 @@
 ---
 title: nœuds avec Nichita
-summary: “Nu curge din elceea ce vrei să curgă din el!Nu cade din elceea ce vrei să cadă din el!Nu moare în el ceea ce vrei să moară în el,împărate!” – Nod 2
+summary: « Ne coule de lui ce tu veux qu’il coule de lui ! Ne tombe de lui ce tu veux qu’il tombe de lui ! Ne meurt en lui ce tu veux qu’il meure en lui, empereur ! » – Nœud 2
 ---
 ![](/media/2024/11/1.-citit-in-nichita-jpg-qr.jpg)
 
-## “Nu curge din elceea ce vrei să curgă din el!Nu cade din elceea ce vrei să cadă din el!Nu moare în el ceea ce vrei să moară în el,împărate!” – Nod 2
+## « Ne coule de lui ce tu veux qu’il coule de lui ! Ne tombe de lui ce tu veux qu’il tombe de lui ! Ne meurt en lui ce tu veux qu’il meure en lui, empereur ! » – Nœud 2
 
 ![](/media/2024/11/dsc_6281.jpg)
 

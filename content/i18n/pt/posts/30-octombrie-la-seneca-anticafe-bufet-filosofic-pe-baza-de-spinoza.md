@@ -8,7 +8,7 @@ A «Ética» de Espinosa está na base deste conceito de espetáculo sensorial q
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![30 de outubro no Seneca Anticafe – bufê filosófico (à base de Espinosa)](/media/fb/193.jpg)
+![30 de outubro no Seneca Anticafe – bufê filosófico (à base de Spinoza)](/media/fb/193.jpg)
 
 
-![30 de outubro no Seneca Anticafe – bufê filosófico (à base de Espinosa)](/media/fb/191.jpg)
+![30 de outubro no Seneca Anticafe – bufê filosófico (à base de Spinoza)](/media/fb/191.jpg)

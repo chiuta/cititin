@@ -8,13 +8,13 @@ MINA – Yeni Sürükleyici Sanat Müzesi'nde, Bükreş'te sürükleyici sinkret
 
 **Nerede:** MINA – Yeni Sürükleyici Sanat Müzesi, Bükreş
 
-![Son parça – sürükleyici sinkretik konser](/media/fb/001.png)
+![Son parça – sinkretik sürükleyici konser](/media/fb/001.png)
 
-![Son parça – sürükleyici sinkretik konser](/media/fb/006.jpg)
+![Son parça – sinkretik sürükleyici konser](/media/fb/006.jpg)
 
-![Son parça – sürükleyici sinkretik konser](/media/fb/055.jpg)
+![Son parça – sinkretik sürükleyici konser](/media/fb/055.jpg)
 
 
-![Son parça – sürükleyici sinkretik konser](/media/fb/007.jpg)
+![Son parça – sinkretik sürükleyici konser](/media/fb/007.jpg)
 
-![Son parça – sürükleyici sinkretik konser](/media/fb/017.jpg)
+![Son parça – sinkretik sürükleyici konser](/media/fb/017.jpg)

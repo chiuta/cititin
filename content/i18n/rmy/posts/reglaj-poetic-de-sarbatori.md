@@ -10,4 +10,4 @@ Predstava e na-dikhle teatrosqi le Adina Iftime, Olga Berar thaj Adrian Ciglenea
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Poetikano Reglaj e Svetkenqo](/media/fb/010.jpg)
+![Bine. V-am găsit Poetikano Reglaj vaš e Baraja](/media/fb/010.jpg)

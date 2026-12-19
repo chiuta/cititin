@@ -10,9 +10,9 @@ TFBиVFM е серија имерзивни претстави за емблем
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBиVFM со распродадена сала](/media/fb/176.jpg)
+![TFB и VFM аншлаг](/media/fb/176.jpg)
 
 
-![TFBиVFM со распродадена сала](/media/fb/174.jpg)
+![TFB и VFM аншлаг](/media/fb/174.jpg)
 
-![TFBиVFM со распродадена сала](/media/fb/175.jpg)
+![TFB и VFM аншлаг](/media/fb/175.jpg)

@@ -6,4 +6,4 @@ summary: 12 години лабораторија и повторно сме н�
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![визит-карти за сезоната 9](/media/fb/084.jpg)
+![визит-карти за серијата 9](/media/fb/084.jpg)

@@ -8,7 +8,7 @@ summary: スピノザの『エチカ』を土台にした感覚的な公演の�
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![10月30日 Seneca Anticafeにて――哲学ビュッフェ（スピノザに基づく）](/media/fb/193.jpg)
+![10月30日 セネカ・アンティカフェにて – 哲学ビュッフェ(スピノザをベースに)](/media/fb/193.jpg)
 
 
-![10月30日 Seneca Anticafeにて――哲学ビュッフェ（スピノザに基づく）](/media/fb/191.jpg)
+![10月30日 セネカ・アンティカフェにて – 哲学ビュッフェ(スピノザをベースに)](/media/fb/191.jpg)

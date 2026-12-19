@@ -9,4 +9,4 @@ summary: Tedbir bağlantısı
 [Tedbir bağlantısı](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
 
-![“ve ay yalıñız unutılğan bir ağızda adaşqan mühür”](/media/fb/126.jpg)
+![ve ay da sadece unutılğan bir ağızda / adaşqan mühürdir](/media/fb/126.jpg)

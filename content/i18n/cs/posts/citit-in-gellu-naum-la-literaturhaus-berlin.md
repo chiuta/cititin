@@ -6,4 +6,4 @@ Na pozvání ICR Berlín naše cvičení dobrovolného zaslepení, nyní i v ně
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum v Literaturhausu, Berlín](/media/fb/171.jpg)
+![Citit În Gellu Naum v Literaturhaus, Berlín](/media/fb/171.jpg)

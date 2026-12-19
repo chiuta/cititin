@@ -10,7 +10,7 @@ Shfaqje provë hapësinore për fëmijë të mëdhenj e të vegjël.
 
 Rezervime dhe detaje (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Mimi dhe ORB në hapësirën ko(s)mike](/media/fb/063.jpg)
+![Mimi dhe I VERBRI në hapësirën ko(s)mike](/media/fb/063.jpg)
 
 
-![Mimi dhe ORB në hapësirën ko(s)mike](/media/fb/065.jpg)
+![Mimi dhe I VERBRI në hapësirën ko(s)mike](/media/fb/065.jpg)

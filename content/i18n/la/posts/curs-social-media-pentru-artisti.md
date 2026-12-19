@@ -8,7 +8,7 @@ Cursus gradus incipientis pro iis, qui in theatro aut in arte laborant: quomodo 
 
 **Ubi:** Via Plantelor 4, Bucarestiae
 
-![Cursus Mediorum Socialium pro Artificibus](/media/fb/067.jpg)
+![Cursus de Mediis Socialibus pro Artificibus](/media/fb/067.jpg)
 
 
-![Cursus Mediorum Socialium pro Artificibus](/media/fb/072.jpg)
+![Cursus de Mediis Socialibus pro Artificibus](/media/fb/072.jpg)

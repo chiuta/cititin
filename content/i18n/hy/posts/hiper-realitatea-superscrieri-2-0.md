@@ -12,4 +12,4 @@ Friends for Friends հիմնադրամ, շնորհակալություն։
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![գերիրականություն superscrieri 2.0](/media/fb/162.jpg)
+![հիպերիրականություն՝ գերգրություններ 2.0](/media/fb/162.jpg)

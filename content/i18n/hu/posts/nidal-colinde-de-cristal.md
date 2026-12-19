@@ -10,6 +10,6 @@ Koncert Nidal Ștefan Hamad Al-Essával a Voyager I állomáson, belépőjegyekk
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Kristálykoledák” a Voyager I-en](/media/fb/013.jpg)
+![NIDAL „Kristályos kolindák” a Voyager I-en](/media/fb/013.jpg)
 
-![NIDAL „Kristálykoledák” a Voyager I-en](/media/fb/014.jpg)
+![NIDAL „Kristályos kolindák” a Voyager I-en](/media/fb/014.jpg)

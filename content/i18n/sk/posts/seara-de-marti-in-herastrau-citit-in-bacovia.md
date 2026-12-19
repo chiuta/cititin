@@ -10,8 +10,8 @@ podrobnosti o udalosti a rezervácie tu:
 
 [https://www.facebook.com/events/175223285964034/](https://www.facebook.com/events/175223285964034/)
 
-![ako premeniť daždivý utorkový večer na krásny daždivý utorkový večer. Citit În Bacovia](/media/fb/266.jpg)
+![ako premeniť upršaný utorkový večer na krásny upršaný utorkový večer. Citit În Bacovia](/media/fb/266.jpg)
 
-![ako premeniť daždivý utorkový večer na krásny daždivý utorkový večer. Citit În Bacovia](/media/fb/289.jpg)
+![ako premeniť upršaný utorkový večer na krásny upršaný utorkový večer. Citit În Bacovia](/media/fb/289.jpg)
 
-![ako premeniť daždivý utorkový večer na krásny daždivý utorkový večer. Citit În Bacovia](/media/fb/291.jpg)
+![ako premeniť upršaný utorkový večer na krásny upršaný utorkový večer. Citit În Bacovia](/media/fb/291.jpg)

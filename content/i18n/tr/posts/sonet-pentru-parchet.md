@@ -8,7 +8,7 @@ Alexandru Pribeagu ve Adrian Ciglenean ile – doğrudan parkeye giriyoruz.
 
 **Nerede:** Louis Blanc No. 10 Show-room, Hükûmet binasının arkasında
 
-![Parke için Sone](/media/fb/069.jpg)
+![Parke için sone](/media/fb/069.jpg)
 
 
-![Parke için Sone](/media/fb/068.jpg)
+![Parke için sone](/media/fb/068.jpg)

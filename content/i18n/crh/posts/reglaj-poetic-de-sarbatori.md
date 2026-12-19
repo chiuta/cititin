@@ -11,4 +11,4 @@ Adina Iftime, Olga Berar ve Adrian Ciglenean ile körünmegen tiyatro oyunı. «
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
 
-![Yahşı. Sizni tapqanmız. Bayram Şiirli Ayarı](/media/fb/010.jpg)
+![Bine. V-am găsit Bayramlar içün Şiiriy Sazlama](/media/fb/010.jpg)

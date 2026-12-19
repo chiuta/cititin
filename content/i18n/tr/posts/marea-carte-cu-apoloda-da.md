@@ -10,4 +10,4 @@ Büyük ve küçük çocuklar için dadaist matine.
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![APOLODA!DA! İLE BÜYÜK KİTAP](/media/fb/015.jpg)
+![APOLODA!DA! BÜYÜK KİTABI](/media/fb/015.jpg)

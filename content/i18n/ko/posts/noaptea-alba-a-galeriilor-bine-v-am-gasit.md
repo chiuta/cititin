@@ -10,13 +10,13 @@ summary: 이야기해도 믿어 주지 않을 몰입형 시적(po(h)etic) 연극
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![갤러리 하얀 밤 – Bine. V-am găsit. 이용 약관.](/media/fb/032.jpg)
+![갤러리의 하얀 밤 – Bine. V-am găsit. 이용약관.](/media/fb/032.jpg)
 
-![갤러리 하얀 밤 – Bine. V-am găsit. 이용 약관.](/media/fb/034.jpg)
+![갤러리의 하얀 밤 – Bine. V-am găsit. 이용약관.](/media/fb/034.jpg)
 
 
-![갤러리 하얀 밤 – Bine. V-am găsit. 이용 약관.](/media/fb/008.jpg)
+![갤러리의 하얀 밤 – Bine. V-am găsit. 이용약관.](/media/fb/008.jpg)
 
-![갤러리 하얀 밤 – Bine. V-am găsit. 이용 약관.](/media/fb/009.png)
+![갤러리의 하얀 밤 – Bine. V-am găsit. 이용약관.](/media/fb/009.png)
 
-![갤러리 하얀 밤 – Bine. V-am găsit. 이용 약관.](/media/fb/031.jpg)
+![갤러리의 하얀 밤 – Bine. V-am găsit. 이용약관.](/media/fb/031.jpg)

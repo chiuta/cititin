@@ -6,4 +6,4 @@ summary: אָרפֿעאו און עװרידיצע, אַ סענזאָרישער �
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![אָרפֿ איך און איך־רידיצע](/media/fb/172.jpg)
+![אָרפֿעוס, איך, און איך הײב אױף](/media/fb/172.jpg)

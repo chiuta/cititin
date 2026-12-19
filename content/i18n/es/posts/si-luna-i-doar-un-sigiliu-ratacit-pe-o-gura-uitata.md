@@ -8,4 +8,4 @@ summary: Enlace del evento
 
 [Enlace del evento](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![y la luna es solo un sello extraviado / en una boca olvidada](/media/fb/126.jpg)
+![y la luna es solo un sello perdido / sobre una boca olvidada](/media/fb/126.jpg)

@@ -10,6 +10,6 @@ summary:
 >
 > 总之，尽可能久吧
 
-![永远为了感官](/media/fb/292.jpg)
+![始终为了感官](/media/fb/292.jpg)
 
-![永远为了感官](/media/fb/296.jpg)
+![始终为了感官](/media/fb/296.jpg)

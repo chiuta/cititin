@@ -6,6 +6,6 @@ Eminescu ist ein Paradox, weil seine poetische Substanz oft vom Streit um sein B
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![ich berühre dich, eminescu](/media/fb/161.jpg)
+![ich berühre dich, Eminescu](/media/fb/161.jpg)
 
-![ich berühre dich, eminescu](/media/fb/160.jpg)
+![ich berühre dich, Eminescu](/media/fb/160.jpg)

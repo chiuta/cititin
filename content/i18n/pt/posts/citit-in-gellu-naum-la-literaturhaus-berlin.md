@@ -6,4 +6,4 @@ A convite do ICR Berlim, os nossos exercícios de cegueira voluntária, agora ta
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum no Literaturhaus, Berlim](/media/fb/171.jpg)
+![Citit În Gellu Naum na Literaturhaus, Berlim](/media/fb/171.jpg)

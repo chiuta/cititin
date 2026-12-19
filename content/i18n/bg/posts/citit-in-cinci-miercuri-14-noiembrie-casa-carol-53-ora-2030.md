@@ -14,9 +14,9 @@ summary: Трима актьори, една цигулка, Nichita Stănescu. 
 
 🙂
 
-![citit în cinci – понеделник, 19 ноември, Casa Carol 53, 21:00 ч.](/media/fb/019.jpg)
+![citit în пет – понеделник, 19 ноември, Casa Carol 53, 21:00 ч.](/media/fb/019.jpg)
 
-![citit în cinci – понеделник, 19 ноември, Casa Carol 53, 21:00 ч.](/media/fb/324.jpg)
+![citit în пет – понеделник, 19 ноември, Casa Carol 53, 21:00 ч.](/media/fb/324.jpg)
 
 
-![citit în cinci – понеделник, 19 ноември, Casa Carol 53, 21:00 ч.](/media/fb/325.jpg)
+![citit în пет – понеделник, 19 ноември, Casa Carol 53, 21:00 ч.](/media/fb/325.jpg)

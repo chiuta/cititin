@@ -10,11 +10,11 @@ oculis clausis, scilicet, multo melius videtur.
 
 [Eventus FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![VII Maii, dominica caecitatis voluntariae](/media/fb/108.jpg)
+![7 Maii, dominica caecitatis voluntariae](/media/fb/108.jpg)
 
-![VII Maii, dominica caecitatis voluntariae](/media/fb/111.jpg)
+![7 Maii, dominica caecitatis voluntariae](/media/fb/111.jpg)
 
 
-![VII Maii, dominica caecitatis voluntariae](/media/fb/112.jpg)
+![7 Maii, dominica caecitatis voluntariae](/media/fb/112.jpg)
 
-![VII Maii, dominica caecitatis voluntariae](/media/fb/114.jpg)
+![7 Maii, dominica caecitatis voluntariae](/media/fb/114.jpg)

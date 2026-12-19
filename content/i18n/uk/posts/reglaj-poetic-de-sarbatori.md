@@ -10,4 +10,4 @@ summary: Вистава невізуального театру з Адіною 
 
 Бронювання та подробиці (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit. Поетичне налаштування до свят](/media/fb/010.jpg)
+![Bine. V-am găsit Святкове поетичне налаштування](/media/fb/010.jpg)

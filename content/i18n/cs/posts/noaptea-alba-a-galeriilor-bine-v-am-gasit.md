@@ -10,13 +10,13 @@ Imerzivní po(h)etický divadelní performance, o kterém budete vyprávět a ne
 
 Rezervace a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bílá noc galerií – Dobře. Našli jsme vás. Podmínky.](/media/fb/032.jpg)
+![Bílá noc galerií – Bine. V-am găsit. Smluvní podmínky.](/media/fb/032.jpg)
 
-![Bílá noc galerií – Dobře. Našli jsme vás. Podmínky.](/media/fb/034.jpg)
+![Bílá noc galerií – Bine. V-am găsit. Smluvní podmínky.](/media/fb/034.jpg)
 
 
-![Bílá noc galerií – Dobře. Našli jsme vás. Podmínky.](/media/fb/008.jpg)
+![Bílá noc galerií – Bine. V-am găsit. Smluvní podmínky.](/media/fb/008.jpg)
 
-![Bílá noc galerií – Dobře. Našli jsme vás. Podmínky.](/media/fb/009.png)
+![Bílá noc galerií – Bine. V-am găsit. Smluvní podmínky.](/media/fb/009.png)
 
-![Bílá noc galerií – Dobře. Našli jsme vás. Podmínky.](/media/fb/031.jpg)
+![Bílá noc galerií – Bine. V-am găsit. Smluvní podmínky.](/media/fb/031.jpg)

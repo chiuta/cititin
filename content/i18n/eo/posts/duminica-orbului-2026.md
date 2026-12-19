@@ -8,23 +8,23 @@ Renkonte al la Dimanĉo de la Blindulo ni pretiĝas sabate vespere kaj festas di
 
 **Kie:** Curtea Space Gallery, Bukareŝto
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/043.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/043.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/049.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/049.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/133.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/133.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/143.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/143.jpg)
 
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/044.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/044.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/045.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/045.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/046.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/046.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/047.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/047.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/048.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/048.jpg)
 
-![Dimanĉo de la Blindulo – po(h)ezia teatro](/media/fb/050.jpg)
+![Dimanĉo de la Blindulo – po(h)eta teatro](/media/fb/050.jpg)

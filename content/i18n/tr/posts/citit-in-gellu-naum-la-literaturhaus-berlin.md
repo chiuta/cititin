@@ -6,4 +6,4 @@ ICR Berlin'in daveti üzerine, gönüllü körlük alıştırmalarımız artık 
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum, Literaturhaus'ta, Berlin](/media/fb/171.jpg)
+![Citit În Gellu Naum, Berlin'deki Literaturhaus'ta](/media/fb/171.jpg)

@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, retrato performativo, aumentado sensorialmente – 
 
 [enlace del evento](https://fb.me/e/xPwRvKJ9)
 
-![y me daban pena las cosas porque existían, y las amaba, y habría querido defenderlas](/media/fb/127.jpg)
+![y me daban lástima las cosas por existir, y las amaba, y habría querido protegerlas](/media/fb/127.jpg)

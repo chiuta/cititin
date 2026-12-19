@@ -6,4 +6,4 @@ orf**eu dhe eu**ridice, një performancë shqisore për ikjen pas imazhit dhe ma
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu dhe eu ridice](/media/fb/172.jpg)
+![orf unë dhe unë ngrihem](/media/fb/172.jpg)

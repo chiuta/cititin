@@ -11,4 +11,4 @@ val chimic nadir bir şiirli kâinattır. sizniñ içün yahşılıqnıñ bir ç
 [tedbir bağlantısı](https://fb.me/e/4muvJeCJc)
 
 
-![val chimic şahsiy avanı areketlendire](/media/fb/085.jpg)
+![kimyaviy dalğa şahsiy havanı oynata](/media/fb/085.jpg)

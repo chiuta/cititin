@@ -8,17 +8,17 @@ summary: (ri)treguar pas 10 vitesh nga një adoleshent i përjetshëm. Qëndroni
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![si ishte me teatrin labirint](/media/fb/215.jpg)
+![si shkoi me teatrin labirint](/media/fb/215.jpg)
 
 
-![si ishte me teatrin labirint](/media/fb/208.jpg)
+![si shkoi me teatrin labirint](/media/fb/208.jpg)
 
-![si ishte me teatrin labirint](/media/fb/211.jpg)
+![si shkoi me teatrin labirint](/media/fb/211.jpg)
 
-![si ishte me teatrin labirint](/media/fb/212.jpg)
+![si shkoi me teatrin labirint](/media/fb/212.jpg)
 
-![si ishte me teatrin labirint](/media/fb/213.jpg)
+![si shkoi me teatrin labirint](/media/fb/213.jpg)
 
-![si ishte me teatrin labirint](/media/fb/214.jpg)
+![si shkoi me teatrin labirint](/media/fb/214.jpg)
 
-![si ishte me teatrin labirint](/media/fb/210.jpg)
+![si shkoi me teatrin labirint](/media/fb/210.jpg)

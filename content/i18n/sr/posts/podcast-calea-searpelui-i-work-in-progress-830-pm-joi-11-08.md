@@ -12,11 +12,11 @@ summary: Вечерас Citit În постаје Слушано У. Налази
 
 овде [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвртак 11.08](/media/fb/182.jpg)
+![подкаст Пут змије I (у изради) – 20:30, четвртак 11.08](/media/fb/182.jpg)
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвртак 11.08](/media/fb/186.jpg)
+![подкаст Пут змије I (у изради) – 20:30, четвртак 11.08](/media/fb/186.jpg)
 
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвртак 11.08](/media/fb/184.jpg)
+![подкаст Пут змије I (у изради) – 20:30, четвртак 11.08](/media/fb/184.jpg)
 
-![подкаст Calea Șearpelui I (work in progress) – 20:30, четвртак 11.08](/media/fb/185.jpg)
+![подкаст Пут змије I (у изради) – 20:30, четвртак 11.08](/media/fb/185.jpg)

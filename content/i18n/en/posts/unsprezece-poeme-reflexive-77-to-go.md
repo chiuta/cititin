@@ -8,16 +8,16 @@ a sensory poetry performance within the project [No.88](http://bit.ly/1HYyZBE) a
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 
-”deschid fereastra și fac parte din lume  
+”I open the window and I’m part of the world  
 
-de‑abia am ieșit de sub duș cu corpul intact  
+I’ve barely stepped out of the shower with my body intact  
 
-și de data asta  
+and this time too  
 
-motorașul a transformat spaima în spaime mai mici  
+the little motor turned the fear into smaller fears  
 
-pe pat e același corp poate că îmi aparține  
+on the bed lies the same body maybe it belongs to me  
 
-îl iubesc, asta mă convinge că nu e al meu”
+I love it, which convinces me it isn’t mine”
 
 Val Chimic

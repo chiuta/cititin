@@ -28,13 +28,13 @@ P.S. Andate anche agli altri spettacoli targati laboratorio di teatro ´Citit Î
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Come diventare ricchi e influenti. Scenario di Alexandru Macedonski.](/media/fb/196.jpg)
+![Come diventare ricchi e influenti. Sceneggiatura di Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Come diventare ricchi e influenti. Scenario di Alexandru Macedonski.](/media/fb/223.jpg)
+![Come diventare ricchi e influenti. Sceneggiatura di Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Come diventare ricchi e influenti. Scenario di Alexandru Macedonski.](/media/fb/229.jpg)
+![Come diventare ricchi e influenti. Sceneggiatura di Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Come diventare ricchi e influenti. Scenario di Alexandru Macedonski.](/media/fb/225.jpg)
+![Come diventare ricchi e influenti. Sceneggiatura di Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Come diventare ricchi e influenti. Scenario di Alexandru Macedonski.](/media/fb/226.jpg)
+![Come diventare ricchi e influenti. Sceneggiatura di Alexandru Macedonski.](/media/fb/226.jpg)

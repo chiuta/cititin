@@ -8,13 +8,13 @@ Avka, “Ćer e derav e paješ e deravesqe” ando Parko Herăstrău ko 10, 11 t
 
 Vaš rezervacije, šaj te kontaktirinen amen ko adresa cititin@gmail.com vaj ko numero e telefonosqo 0722.648.969
 
-![Ćer e derav e paješ e deravesqe](/media/fb/123.jpg)
+![Ćhin e derya e paniyasa le deryako](/media/fb/123.jpg)
 
-![Ćer e derav e paješ e deravesqe](/media/fb/331.jpg)
+![Ćhin e derya e paniyasa le deryako](/media/fb/331.jpg)
 
-![Ćer e derav e paješ e deravesqe](/media/fb/332.jpg)
+![Ćhin e derya e paniyasa le deryako](/media/fb/332.jpg)
 
 
-![Ćer e derav e paješ e deravesqe](/media/fb/120.jpg)
+![Ćhin e derya e paniyasa le deryako](/media/fb/120.jpg)
 
-![Ćer e derav e paješ e deravesqe](/media/fb/122.jpg)
+![Ćhin e derya e paniyasa le deryako](/media/fb/122.jpg)

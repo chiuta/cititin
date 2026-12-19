@@ -8,6 +8,6 @@ summary: «Էթիկան» Spinoza-ի՝ զգայական ներկայացման �
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![Հոկտեմբերի 30-ին՝ Seneca Anticafe-ում – փիլիսոփայական բուֆետ (Spinoza-ի հիման վրա)](/media/fb/193.jpg)
+![Հոկտեմբերի 30, Seneca Anticafe-ում՝ փիլիսոփայական բուֆետ (Սպինոզայի հիման վրա)](/media/fb/193.jpg)
 
-![Հոկտեմբերի 30-ին՝ Seneca Anticafe-ում – փիլիսոփայական բուֆետ (Spinoza-ի հիման վրա)](/media/fb/191.jpg)
+![Հոկտեմբերի 30, Seneca Anticafe-ում՝ փիլիսոփայական բուֆետ (Սպինոզայի հիման վրա)](/media/fb/191.jpg)

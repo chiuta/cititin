@@ -10,4 +10,4 @@ summary: Дадаистичка матине представа за велик�
 
 Резервације и детаљи (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![ВЕЛИКА КЊИГА СА APOLODA!DA!](/media/fb/015.jpg)
+![ВЕЛИКА КЊИГА О АПОЛОДА!ДА!](/media/fb/015.jpg)

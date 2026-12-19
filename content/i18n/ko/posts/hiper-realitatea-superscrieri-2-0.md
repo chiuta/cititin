@@ -12,4 +12,4 @@ Friends for Friends 재단, 감사합니다!
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![초현실 슈퍼스크리에리 2.0](/media/fb/162.jpg)
+![초현실성 중첩 쓰기 2.0](/media/fb/162.jpg)

@@ -8,7 +8,7 @@ summary: 스피노자의 『에티카』를 바탕으로 한 이 감각 공연 �
 
 [https://www.facebook.com/events/180110862327060/](https://www.facebook.com/events/180110862327060/)
 
-![10월 30일 Seneca Anticafe에서 – 철학 뷔페 (스피노자 편)](/media/fb/193.jpg)
+![10월 30일 세네카 안티카페에서 – 철학 뷔페 (스피노자 기반)](/media/fb/193.jpg)
 
 
-![10월 30일 Seneca Anticafe에서 – 철학 뷔페 (스피노자 편)](/media/fb/191.jpg)
+![10월 30일 세네카 안티카페에서 – 철학 뷔페 (스피노자 기반)](/media/fb/191.jpg)

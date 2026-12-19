@@ -10,6 +10,6 @@ summary: Концерт Nidal Ștefan Hamad Al-Essa на станции Voyager 
 
 Бронирование и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL «Хрустальные колядки» на Voyager I](/media/fb/013.jpg)
+![NIDAL «Хрустальные колядки» на «Вояджере-1»](/media/fb/013.jpg)
 
-![NIDAL «Хрустальные колядки» на Voyager I](/media/fb/014.jpg)
+![NIDAL «Хрустальные колядки» на «Вояджере-1»](/media/fb/014.jpg)

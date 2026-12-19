@@ -10,9 +10,9 @@ summary: דער גרעסטער לייענער איז אויך Apolodor. https://
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Cartea cu Apolodor. לויט Gellu Naum אין Focșani](/media/fb/012.jpg)
+![Citit În דאָס בוך מיט אַפּאָלאָדאָר. לויט געלו נאַום אין פֿאָקשאַן](/media/fb/012.jpg)
 
-![Citit În Cartea cu Apolodor. לויט Gellu Naum אין Focșani](/media/fb/190.jpg)
+![Citit În דאָס בוך מיט אַפּאָלאָדאָר. לויט געלו נאַום אין פֿאָקשאַן](/media/fb/190.jpg)
 
 
-![Citit În Cartea cu Apolodor. לויט Gellu Naum אין Focșani](/media/fb/011.jpg)
+![Citit În דאָס בוך מיט אַפּאָלאָדאָר. לויט געלו נאַום אין פֿאָקשאַן](/media/fb/011.jpg)

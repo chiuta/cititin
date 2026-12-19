@@ -8,7 +8,7 @@ Poetické představení v Curtea Space Gallery v předvečer Rusalií.
 
 **Kde:** Curtea Space Gallery, Bukurešť
 
-![poetické ison (pro Rusalii)](/media/fb/042.jpg)
+![poetické ison (pro Letnice)](/media/fb/042.jpg)
 
 
-![poetické ison (pro Rusalii)](/media/fb/041.jpg)
+![poetické ison (pro Letnice)](/media/fb/041.jpg)

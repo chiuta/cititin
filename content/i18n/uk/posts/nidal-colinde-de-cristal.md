@@ -10,6 +10,6 @@ summary: Концерт Нідаля Штефана Хамада Аль-Есси
 
 Бронювання та подробиці (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL «Кришталеві колядки» на Voyager I](/media/fb/013.jpg)
+![NIDAL «Кришталеві колядки» на «Вояджері-1»](/media/fb/013.jpg)
 
-![NIDAL «Кришталеві колядки» на Voyager I](/media/fb/014.jpg)
+![NIDAL «Кришталеві колядки» на «Вояджері-1»](/media/fb/014.jpg)

@@ -4,10 +4,10 @@ summary:
 ---
 ![Образ](/media/2012/10/gustari-senzoriale-3.jpg)
 
-![Все про чуття](/media/fb/292.jpg)
+![Все про чутя](/media/fb/292.jpg)
 
 
-![Все про чуття](/media/fb/296.jpg)
+![Все про чутя](/media/fb/296.jpg)
 
 ## Коментарі
 

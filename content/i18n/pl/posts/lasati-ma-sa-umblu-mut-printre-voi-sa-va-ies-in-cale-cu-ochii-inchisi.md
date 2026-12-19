@@ -2,7 +2,7 @@
 title: „Pozwólcie mi chodzić niemym pośród was, wychodzić wam naprzeciw z zamkniętymi oczami.”
 summary: spektakl poezji sensorycznej Citit În Lucian Blaga. W Klatce! https://www.facebook.com/events/1546049528757067/ Tu jest mój dom. Dalej słońce i ogród z ulami. Wy idziecie drogą, patrzycie przez kraty bramy
 ---
-![plakat blaga](/media/2015/04/afis-blaga.jpg)
+![plakat Blaga](/media/2015/04/afis-blaga.jpg)
 
 spektakl poezji sensorycznej Citit În Lucian Blaga. W Klatce!
 
@@ -42,6 +42,6 @@ chodzić niemym pośród was,
 
 wychodzić wam naprzeciw z zamkniętymi oczami.
 
-![Pozwólcie mi chodzić niemym pośród was, wychodzić wam naprzeciw z zamkniętymi oczami.](/media/fb/060.jpg)
+![Pozwólcie mi chodzić wśród was w milczeniu, wychodzić wam naprzeciw z zamkniętymi oczami.](/media/fb/060.jpg)
 
-![Pozwólcie mi chodzić niemym pośród was, wychodzić wam naprzeciw z zamkniętymi oczami.](/media/fb/075.jpg)
+![Pozwólcie mi chodzić wśród was w milczeniu, wychodzić wam naprzeciw z zamkniętymi oczami.](/media/fb/075.jpg)

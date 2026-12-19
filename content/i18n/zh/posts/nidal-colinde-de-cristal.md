@@ -10,7 +10,7 @@ Nidal Ștefan Hamad Al-Essa 在旅行者1号站的音乐会，现场售票，也
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL“水晶colinde”在旅行者1号上](/media/fb/013.jpg)
+![NIDAL《水晶颂歌》在旅行者一号](/media/fb/013.jpg)
 
-![NIDAL“水晶colinde”在旅行者1号上](/media/fb/014.jpg)
+![NIDAL《水晶颂歌》在旅行者一号](/media/fb/014.jpg)
 

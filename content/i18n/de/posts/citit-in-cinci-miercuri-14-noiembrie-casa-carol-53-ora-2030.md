@@ -14,9 +14,9 @@ Selbstverständlich nehmen wir Spenden an!
 
 🙂
 
-![citit în cinci – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/019.jpg)
+![citit în fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/019.jpg)
 
-![citit în cinci – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/324.jpg)
+![citit în fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/324.jpg)
 
 
-![citit în cinci – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/325.jpg)
+![citit în fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/325.jpg)

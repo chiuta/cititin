@@ -2,7 +2,7 @@
 title: чітаме вас, де стоїме
 summary: чітаме 16 людей на краю міста в четвер од 8, а потім їх пущаме на магістралю IMGB-Pipera просто з метра Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276135035048/
 ---
-![афіша citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in де стоїме a4 фінал](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 чітаме 16 людей на краю міста в четвер од 8, а потім їх пущаме на магістралю IMGB-Pipera просто з метра Dimitrie Leonida.  
 

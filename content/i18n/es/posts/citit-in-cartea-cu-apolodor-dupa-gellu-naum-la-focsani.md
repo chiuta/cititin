@@ -10,9 +10,9 @@ es también Apolodor.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În El libro de Apolodor, según Gellu Naum, en Focşani](/media/fb/012.jpg)
+![Citit În El libro de Apolodor, según Gellu Naum, en Focșani](/media/fb/012.jpg)
 
-![Citit În El libro de Apolodor, según Gellu Naum, en Focşani](/media/fb/190.jpg)
+![Citit În El libro de Apolodor, según Gellu Naum, en Focșani](/media/fb/190.jpg)
 
 
-![Citit În El libro de Apolodor, según Gellu Naum, en Focşani](/media/fb/011.jpg)
+![Citit În El libro de Apolodor, según Gellu Naum, en Focșani](/media/fb/011.jpg)

@@ -14,9 +14,9 @@ summary: 배우 세 명, 바이올린 한 대, Nichita Stănescu. 당신은 눈�
 
 🙂
 
-![citit în 다섯 – 11월 19일 월요일, Casa Carol 53, 21:00](/media/fb/019.jpg)
+![Citit în 다섯 – 11월 19일 월요일, 카사 카롤 53, 21:00](/media/fb/019.jpg)
 
-![citit în 다섯 – 11월 19일 월요일, Casa Carol 53, 21:00](/media/fb/324.jpg)
+![Citit în 다섯 – 11월 19일 월요일, 카사 카롤 53, 21:00](/media/fb/324.jpg)
 
 
-![citit în 다섯 – 11월 19일 월요일, Casa Carol 53, 21:00](/media/fb/325.jpg)
+![Citit în 다섯 – 11월 19일 월요일, 카사 카롤 53, 21:00](/media/fb/325.jpg)

@@ -10,4 +10,4 @@ Matinée dadaistica pro pueris magnis et parvis.
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![MAGNUS LIBER CUM APOLODA!DA!](/media/fb/015.jpg)
+![MAGNUS LIBER DE APOLODA!DA!](/media/fb/015.jpg)

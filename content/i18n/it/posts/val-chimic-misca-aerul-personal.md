@@ -10,4 +10,4 @@ val chimic è un universo poetico raro. un deserto di bene per voi
 
 [link all'evento](https://fb.me/e/4muvJeCJc)
 
-![val chimic muove l'aria personale](/media/fb/085.jpg)
+![un'onda chimica muove l'aria personale](/media/fb/085.jpg)

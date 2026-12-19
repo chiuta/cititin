@@ -12,8 +12,8 @@ június 1-jén addig gyerekeskedtünk, amíg lehetett, mert május 28-án kinyit
 
 [Topîrceanu 2 esemény linkje](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu kétszer, kis és nagy gyerekeknek](/media/fb/025.jpg)
+![Topîrceanu kétszer, kicsiknek és nagyoknak](/media/fb/025.jpg)
 
-![Topîrceanu kétszer, kis és nagy gyerekeknek](/media/fb/028.jpg)
+![Topîrceanu kétszer, kicsiknek és nagyoknak](/media/fb/028.jpg)
 
-![Topîrceanu kétszer, kis és nagy gyerekeknek](/media/fb/105.jpg)
+![Topîrceanu kétszer, kicsiknek és nagyoknak](/media/fb/105.jpg)

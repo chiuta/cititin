@@ -12,8 +12,8 @@ Pojedinosti o događaju:
 
 [https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
 
-![O Vami Veche i drugim carinama našeg postojanja](/media/fb/256.jpg)
+![O Vama Veche i drugim carinama našeg postojanja](/media/fb/256.jpg)
 
-![O Vami Veche i drugim carinama našeg postojanja](/media/fb/258.jpg)
+![O Vama Veche i drugim carinama našeg postojanja](/media/fb/258.jpg)
 
-![O Vami Veche i drugim carinama našeg postojanja](/media/fb/259.jpg)
+![O Vama Veche i drugim carinama našeg postojanja](/media/fb/259.jpg)

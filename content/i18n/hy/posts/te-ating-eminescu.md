@@ -6,7 +6,7 @@ Eminescu-ն պարադոքս է, որովհետև նրա պոետիկ էությ
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![դիպչում եմ քեզ, Eminescu](/media/fb/161.jpg)
+![դիպչում եմ քեզ, Էմինեսկու](/media/fb/161.jpg)
 
 
-![դիպչում եմ քեզ, Eminescu](/media/fb/160.jpg)
+![դիպչում եմ քեզ, Էմինեսկու](/media/fb/160.jpg)

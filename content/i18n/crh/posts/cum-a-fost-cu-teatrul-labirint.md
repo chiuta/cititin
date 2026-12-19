@@ -8,17 +8,17 @@ summary: 10 yıldan soñ ebediy bir yaşösmir tarafından (yañıdan) aytılğa
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![labirint teatrı nasıl keçti](/media/fb/215.jpg)
+![labirint tiyatrosı nasıl keçti](/media/fb/215.jpg)
 
 
-![labirint teatrı nasıl keçti](/media/fb/208.jpg)
+![labirint tiyatrosı nasıl keçti](/media/fb/208.jpg)
 
-![labirint teatrı nasıl keçti](/media/fb/211.jpg)
+![labirint tiyatrosı nasıl keçti](/media/fb/211.jpg)
 
-![labirint teatrı nasıl keçti](/media/fb/212.jpg)
+![labirint tiyatrosı nasıl keçti](/media/fb/212.jpg)
 
-![labirint teatrı nasıl keçti](/media/fb/213.jpg)
+![labirint tiyatrosı nasıl keçti](/media/fb/213.jpg)
 
-![labirint teatrı nasıl keçti](/media/fb/214.jpg)
+![labirint tiyatrosı nasıl keçti](/media/fb/214.jpg)
 
-![labirint teatrı nasıl keçti](/media/fb/210.jpg)
+![labirint tiyatrosı nasıl keçti](/media/fb/210.jpg)

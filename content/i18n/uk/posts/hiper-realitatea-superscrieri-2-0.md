@@ -12,4 +12,4 @@ summary: сенсорний перформанс Citit În @Zilele Superscrieri 
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![гіперреальність superscrieri 2.0](/media/fb/162.jpg)
+![гіперреальність надписи 2.0](/media/fb/162.jpg)

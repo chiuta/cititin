@@ -8,4 +8,4 @@ summary: Az esemény linkje
 
 [Az esemény linkje](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![„és a hold csak egy eltévedt pecsét / egy elfeledett szájon”](/media/fb/126.jpg)
+![és a hold is csak egy elkallódott pecsét / egy elfeledett szájon](/media/fb/126.jpg)

@@ -12,11 +12,11 @@ summary: Нинька вечер Citit În стає Ascultat În. Найдете
 
 тут [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![подкаст Calea Șearpelui I (work in progress) – 8:30 pm, четвер 11.08](/media/fb/182.jpg)
+![подкаст Калея Шарпелуй I (в роботі) – 8:30 pm, четверь 11.08](/media/fb/182.jpg)
 
-![подкаст Calea Șearpelui I (work in progress) – 8:30 pm, четвер 11.08](/media/fb/186.jpg)
+![подкаст Калея Шарпелуй I (в роботі) – 8:30 pm, четверь 11.08](/media/fb/186.jpg)
 
 
-![подкаст Calea Șearpelui I (work in progress) – 8:30 pm, четвер 11.08](/media/fb/184.jpg)
+![подкаст Калея Шарпелуй I (в роботі) – 8:30 pm, четверь 11.08](/media/fb/184.jpg)
 
-![подкаст Calea Șearpelui I (work in progress) – 8:30 pm, четвер 11.08](/media/fb/185.jpg)
+![подкаст Калея Шарпелуй I (в роботі) – 8:30 pm, четверь 11.08](/media/fb/185.jpg)

@@ -8,4 +8,4 @@ Teatro poético. Teatro cego. Teatro submersivo.
 
 **Onde:** Strada Louis Blanc nr. 10, Bucareste
 
-![Citit în melhores sentimentos](/media/fb/255.jpg)
+![Citit în sentimentos melhores](/media/fb/255.jpg)

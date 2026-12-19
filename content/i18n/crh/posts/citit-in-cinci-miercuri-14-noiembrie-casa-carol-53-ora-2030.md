@@ -14,9 +14,9 @@ Tabiiy ki, ianelerni qabul etemiz!
 
 🙂
 
-![citit în beş – bazarertesi, 19 noyabr, Casa Carol 53, saat 21:00](/media/fb/019.jpg)
+![citit în beş – pazartesi, 19 noyabr, Carol 53 Evi, saat 21:00](/media/fb/019.jpg)
 
-![citit în beş – bazarertesi, 19 noyabr, Casa Carol 53, saat 21:00](/media/fb/324.jpg)
+![citit în beş – pazartesi, 19 noyabr, Carol 53 Evi, saat 21:00](/media/fb/324.jpg)
 
 
-![citit în beş – bazarertesi, 19 noyabr, Casa Carol 53, saat 21:00](/media/fb/325.jpg)
+![citit în beş – pazartesi, 19 noyabr, Carol 53 Evi, saat 21:00](/media/fb/325.jpg)

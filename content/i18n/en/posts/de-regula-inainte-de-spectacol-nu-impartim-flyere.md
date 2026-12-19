@@ -4,7 +4,7 @@ summary: …but when we do, we do it with love. In Brașov, for the love of Nich
 ---
 …but when we do, we do it with love. In Brașov, for the love of Nichita.
 
-Mu[lţumim, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+Thank you, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
 ![2](/media/2015/08/2.jpg)](https://cititin.wordpress.com/wp-content/uploads/2015/08/2.jpg) ![3](/media/2015/08/3.jpg)
 

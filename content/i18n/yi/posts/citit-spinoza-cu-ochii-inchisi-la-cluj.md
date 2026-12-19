@@ -8,9 +8,9 @@ summary: געקושט Piața Muzeului. https://www.facebook.com/events/149893872
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 
-![Spinoza געלייענט מיט פֿאַרמאַכטע אויגן אין Cluj.](/media/fb/110.jpg)
+![Citit ספּינאָזאַ מיט פֿאַרמאַכטע אויגן אין קלוזש.](/media/fb/110.jpg)
 
-![Spinoza געלייענט מיט פֿאַרמאַכטע אויגן אין Cluj.](/media/fb/195.jpg)
+![Citit ספּינאָזאַ מיט פֿאַרמאַכטע אויגן אין קלוזש.](/media/fb/195.jpg)
 
 
-![Spinoza געלייענט מיט פֿאַרמאַכטע אויגן אין Cluj.](/media/fb/197.jpg)
+![Citit ספּינאָזאַ מיט פֿאַרמאַכטע אויגן אין קלוזש.](/media/fb/197.jpg)

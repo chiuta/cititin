@@ -28,13 +28,13 @@ P.S. Chodźcie także na inne spektakle sygnowane przez laboratorium teatralne �
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Jak stać się bogatym i wpływowym. Scenario Alexandra Macedonskiego.](/media/fb/196.jpg)
+![Jak stać się bogatym i wpływowym. Scenariusz Alexandru Macedonskiego.](/media/fb/196.jpg)
 
-![Jak stać się bogatym i wpływowym. Scenario Alexandra Macedonskiego.](/media/fb/223.jpg)
+![Jak stać się bogatym i wpływowym. Scenariusz Alexandru Macedonskiego.](/media/fb/223.jpg)
 
-![Jak stać się bogatym i wpływowym. Scenario Alexandra Macedonskiego.](/media/fb/229.jpg)
+![Jak stać się bogatym i wpływowym. Scenariusz Alexandru Macedonskiego.](/media/fb/229.jpg)
 
 
-![Jak stać się bogatym i wpływowym. Scenario Alexandra Macedonskiego.](/media/fb/225.jpg)
+![Jak stać się bogatym i wpływowym. Scenariusz Alexandru Macedonskiego.](/media/fb/225.jpg)
 
-![Jak stać się bogatym i wpływowym. Scenario Alexandra Macedonskiego.](/media/fb/226.jpg)
+![Jak stać się bogatym i wpływowym. Scenariusz Alexandru Macedonskiego.](/media/fb/226.jpg)

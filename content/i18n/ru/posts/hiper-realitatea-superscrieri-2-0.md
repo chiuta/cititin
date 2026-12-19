@@ -12,4 +12,4 @@ Fundatia Friends for Friends, спасибо!
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![гипер-реальность superscrieri 2.0](/media/fb/162.jpg)
+![гиперреальность суперзаписи 2.0](/media/fb/162.jpg)

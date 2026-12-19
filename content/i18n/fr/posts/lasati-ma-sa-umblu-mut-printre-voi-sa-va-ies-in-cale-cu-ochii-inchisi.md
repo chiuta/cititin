@@ -8,39 +8,39 @@ spectacle de poésie sensorielle Citit În Lucian Blaga. À La Colivie !
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 
-Aici e casa mea. Dincolo soarele şi grădină cu stupi.  
+Ici est ma maison. Au-delà, le soleil et un jardin aux ruches.  
 
-Voi treceţi pe drum, vă uitaţi printre gratii de poartă  
+Vous passez sur la route, vous regardez entre les barreaux du portail  
 
-şi aşteptaţi să vorbesc. – De unde să-ncep?  
+et vous attendez que je parle. – Par où commencer ?  
 
-Credeţi-mă, credeţi-mă,  
+Croyez-moi, croyez-moi,  
 
-despre orişice poţi să vorbeşti cât vrei:  
+de n’importe quoi on peut parler à volonté :  
 
-despre soartă şi despre şarpele binelui,  
+du destin et du serpent du bien,  
 
-despre arhanghelii cari ară cu plugul  
+des archanges qui labourent avec la charrue  
 
-gradinile omului,  
+les jardins de l’homme,  
 
-despre cerul spre care creştem,  
+du ciel vers lequel nous grandissons,  
 
-despre ură şi cădere, tristeţe şi răstigniri  
+de la haine et de la chute, de la tristesse et des crucifixions  
 
-şi înainte de toate despre marea trecere.  
+et avant tout de la grande traversée.  
 
-Dar cuvintele sunt lacrimile celor ce ar fi voit  
+Mais les mots sont les larmes de ceux qui auraient voulu  
 
-aşa de mult să plânga şi n-au putut.  
+tant pleurer et n’ont pas pu.  
 
-Amare foarte sunt toate cuvintele,  
+Très amers sont tous les mots,  
 
-de-aceea – lăsaţi-mă  
+c’est pourquoi – laissez-moi  
 
-să umblu mut printre voi,  
+marcher muet parmi vous,  
 
-să vă ies în cale cu ochii închişi.
+venir à votre rencontre les yeux fermés.
 
 ![Laissez-moi marcher muet parmi vous, venir à votre rencontre les yeux fermés.](/media/fb/060.jpg)
 

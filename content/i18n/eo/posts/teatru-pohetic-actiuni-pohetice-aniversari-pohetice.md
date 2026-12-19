@@ -18,7 +18,7 @@ Ni festis sinjoron Gellu en unteatru kiel ni sciis: kun la kato Lia, malpeza mig
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![po(h)ezia teatro • po(h)ezia agoj • po(h)ezia datrevenoj](/media/fb/088.jpg)
+![poheta teatro • poheta agoj • poheta datrevenoj](/media/fb/088.jpg)
 
 
-![po(h)ezia teatro • po(h)ezia agoj • po(h)ezia datrevenoj](/media/fb/087.jpg)
+![poheta teatro • poheta agoj • poheta datrevenoj](/media/fb/087.jpg)

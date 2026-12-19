@@ -10,9 +10,9 @@ TFBиVFM е сериал от имерсивни спектакли за емб�
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBиVFM пълна зала](/media/fb/176.jpg)
+![TFB и VFM пълна зала](/media/fb/176.jpg)
 
 
-![TFBиVFM пълна зала](/media/fb/174.jpg)
+![TFB и VFM пълна зала](/media/fb/174.jpg)
 
-![TFBиVFM пълна зала](/media/fb/175.jpg)
+![TFB и VFM пълна зала](/media/fb/175.jpg)

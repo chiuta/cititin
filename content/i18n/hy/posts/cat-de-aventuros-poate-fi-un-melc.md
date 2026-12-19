@@ -10,4 +10,4 @@ summary: Դժվար է հավատալ, որ գոյություն ունի Costel
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![որքան արկածախնդիր կարող է լինել խխունջը։](/media/fb/188.jpg)
+![որքա՞ն արկածային կարող է լինել խխունջը։](/media/fb/188.jpg)

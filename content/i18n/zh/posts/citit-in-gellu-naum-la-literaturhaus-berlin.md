@@ -6,4 +6,4 @@ summary: 应柏林罗马尼亚文化学院(ICR Berlin)邀请,我们的自愿失�
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum 于柏林文学之家 (Literaturhaus)](/media/fb/171.jpg)
+![Citit În 盖卢·瑙姆,柏林文学之家](/media/fb/171.jpg)

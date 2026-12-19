@@ -8,23 +8,23 @@ Aspettando la Domenica del Cieco ci prepariamo sabato sera e festeggiamo domenic
 
 **Dove:** Curtea Space Gallery, Bucarest
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/043.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/043.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/049.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/049.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/133.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/133.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/143.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/143.jpg)
 
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/044.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/044.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/045.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/045.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/046.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/046.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/047.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/047.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/048.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/048.jpg)
 
-![La Domenica del Cieco – teatro po(h)etico](/media/fb/050.jpg)
+![La domenica del cieco – teatro po(h)etico](/media/fb/050.jpg)

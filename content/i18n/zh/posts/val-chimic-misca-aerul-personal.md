@@ -10,4 +10,4 @@ val chimic 是一个罕见的诗意宇宙。献给您的一片美好荒漠
 
 [活动链接](https://fb.me/e/4muvJeCJc)
 
-![val chimic 搅动私人空气](/media/fb/085.jpg)
+![化学浪潮搅动私人空气](/media/fb/085.jpg)

@@ -8,4 +8,4 @@ Poetik teatr. Kör teatr. Suvaltı teatr.
 
 **Yer:** Louis Blanc sokağı 10 No., București
 
-![Citit în daa yahşı duyğularda](/media/fb/255.jpg)
+![Citit în daa yahşı duyğular](/media/fb/255.jpg)

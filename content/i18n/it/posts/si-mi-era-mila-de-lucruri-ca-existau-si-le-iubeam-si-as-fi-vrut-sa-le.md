@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, ritratto performativo, aumentato sensorialmente –
 
 [link all'evento](https://fb.me/e/xPwRvKJ9)
 
-![e avevo pietà delle cose perché esistevano, e le amavo, e avrei voluto difenderle](/media/fb/127.jpg)
+![e mi facevano pena le cose perché esistevano, e le amavo, e avrei voluto difenderle](/media/fb/127.jpg)

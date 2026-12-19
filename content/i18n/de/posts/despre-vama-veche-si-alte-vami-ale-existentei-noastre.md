@@ -2,7 +2,7 @@
 title: Über Vama Veche und andere Zollstationen unserer Existenz
 summary: Sensorisches Labyrinth-Theater in Vama Veche vom 29. Juli bis 4. August. An jedem vom Meer gesegneten Tag. Wir danken Papa la Şoni, Incubator 107, Drumul Ceaiului und La Pescărie für die Unterstützung.
 ---
-![Plakat Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![Plakat Großes Labyrinth, Endfassung](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Sensorisches Labyrinth-Theater in Vama Veche vom 29. Juli bis 4. August. An jedem vom Meer gesegneten Tag.
 
