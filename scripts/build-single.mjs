@@ -48,11 +48,11 @@ async function load_unused(dir) {
   return out;
 }
 
-const ALL_LANGS = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'de', 'hu', 'uk', 'ru', 'bg', 'sr', 'mk', 'pl', 'cs', 'sk', 'hr', 'sq', 'el', 'hy', 'tr', 'crh', 'rmy', 'rue', 'yi', 'eo', 'la'];
+const ALL_LANGS = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'de', 'hu', 'uk', 'ru', 'bg', 'sr', 'mk', 'pl', 'cs', 'sk', 'hr', 'sq', 'el', 'hy', 'tr', 'crh', 'rmy', 'rue', 'yi', 'eo', 'la', 'ja', 'ko', 'zh'];
 // o limbă apare pe site doar când dicționarul ei de interfață există (single/i18n/<cod>.json)
 const LANGS = ALL_LANGS.filter(l => l === 'ro' || (existsSync(join(ROOT, `single/i18n/${l}.json`)) && (process.argv.includes('--site') || ['en', 'fr'].includes(l))));
 const RTL = new Set(['yi']);
-const LNAME = { ro: 'Română', en: 'English', fr: 'Français', it: 'Italiano', es: 'Español', pt: 'Português', de: 'Deutsch', hu: 'Magyar', uk: 'Українська', ru: 'Русский', bg: 'Български', sr: 'Српски', mk: 'Македонски', pl: 'Polski', cs: 'Čeština', sk: 'Slovenčina', hr: 'Hrvatski', sq: 'Shqip', el: 'Ελληνικά', hy: 'Հայերեն', tr: 'Türkçe', crh: 'Qırımtatarca', rmy: 'Romani čhib', rue: 'Русиньскый', yi: 'ייִדיש', eo: 'Esperanto', la: 'Latina' };
+const LNAME = { ro: 'Română', en: 'English', fr: 'Français', it: 'Italiano', es: 'Español', pt: 'Português', de: 'Deutsch', hu: 'Magyar', uk: 'Українська', ru: 'Русский', bg: 'Български', sr: 'Српски', mk: 'Македонски', pl: 'Polski', cs: 'Čeština', sk: 'Slovenčina', hr: 'Hrvatski', sq: 'Shqip', el: 'Ελληνικά', hy: 'Հայերեն', tr: 'Türkçe', crh: 'Qırımtatarca', rmy: 'Romani čhib', rue: 'Русиньскый', yi: 'ייִדיש', eo: 'Esperanto', la: 'Latina', ja: '日本語', ko: '한국어', zh: '中文' };
 const I18N = { ro: null };
 for (const l of LANGS.slice(1)) I18N[l] = JSON.parse(await readFile(join(ROOT, `single/i18n/${l}.json`), 'utf8'));
 const BASE = Object.fromEntries(ALL_LANGS.map(l => [l, l === 'ro' ? '' : '/' + l]));
