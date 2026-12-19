@@ -1,10 +1,10 @@
 ---
 title: podcast Rruga e Gjarprit I (work in progress) – 8:30 pasdite, e enjte 11.08
-summary: Sonte Citit În bëhet Dëgjuar Në. Na gjeni online me një podcast live me dhe për Rruga e Gjarprit të Gellu Naum. Pra, Rruga e Gjarprit I (work in progress) nga 8:30 deri në 9:30 këtu: këtu
+summary: Sonte Lexuar Në bëhet Dëgjuar Në. Na gjeni online me një podcast live me dhe për Rruga e Gjarprit të Gellu Naum. Pra, Rruga e Gjarprit I (work in progress) nga 8:30 deri në 9:30 këtu: këtu
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Sonte Citit În bëhet Dëgjuar Në.  
+Sonte Lexuar Në bëhet Dëgjuar Në.  
 
 Na gjeni online me një podcast live me dhe për Rruga e Gjarprit të Gellu Naum.  
 

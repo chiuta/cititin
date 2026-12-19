@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit AER CU DIAMANTE
-summary: Nevizualna poetska predstava laboratorija Citit În.
+title: Dobro. Našli smo vas AER CU DIAMANTE
+summary: Nevizualna poetska predstava laboratorija Čitano u.
 ---
-Nevizualna poetska predstava laboratorija Citit În.
+Nevizualna poetska predstava laboratorija Čitano u.
 
 **Kada:** 25. listopada 2026., 17:00
 

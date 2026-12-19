@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Nicht-visuelle poetische Aufführung des Labors Citit În.
+title: Gut. Hab euch gefunden Gellu Naum
+summary: Nicht-visuelle poetische Aufführung des Labors Gelesen In.
 ---
-Nicht-visuelle poetische Aufführung des Labors Citit În.
+Nicht-visuelle poetische Aufführung des Labors Gelesen In.
 
 **Wann:** 11. Oktober 2026, 17:00 Uhr
 

@@ -1,8 +1,8 @@
 ---
-title: Citit În 韵律 vs. 流 2
+title: 沉浸阅读 韵律 vs. 流 2
 summary: 在工厂里。克卢日的前 Flacăra 工厂——不插电的嘻哈抒情诗 🙂 活动详情见这里:
 ---
-![Citit În 韵律对决节奏 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![沉浸阅读 韵律对决节奏 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
 在工厂里。克卢日的前 Flacăra 工厂——不插电的嘻哈抒情诗 🙂  
 

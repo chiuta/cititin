@@ -1,5 +1,5 @@
 ---
-title: citit în liliana maria ursu
+title: czytane w liliana maria ursu
 summary: Nieobecność staje się przedmiotem. Przedmiotem twardym, ostrym. Niebezpiecznym. Nie ma imienia ani zapachu. Nie da się go zidentyfikować a jednak, sam dobrze wiesz, zostawia w pokoju cienki cień, który rośnie wraz z wieczorem.
 ---
 Nieobecność staje się przedmiotem. Przedmiotem twardym, ostrym. Niebezpiecznym.

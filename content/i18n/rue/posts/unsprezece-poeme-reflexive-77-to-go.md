@@ -1,10 +1,10 @@
 ---
 title: єденадцять рефлексівных поем (77 to go…)
-summary: представліня сензоріальной поезії в рамках проєкту No.88 в ArtYourself Gallery https://www.facebook.com/events/1784308445128329/
+summary: представліня сензоріальной поезії в рамках проєкту No.88 в Артйоурселф Ґалерй https://www.facebook.com/events/1784308445128329/
 ---
-![афіша citit in рефлексівны 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![афіша чітане в рефлексівны 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-представліня сензоріальной поезії в рамках проєкту [No.88](http://bit.ly/1HYyZBE) в ArtYourself Gallery
+представліня сензоріальной поезії в рамках проєкту [No.88](http://bit.ly/1HYyZBE) в Артйоурселф Ґалерй
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 
@@ -20,4 +20,4 @@ summary: представліня сензоріальной поезії в р�
 
 люблю го, то мя переконує, же не є моє”
 
-Val Chimic
+Хімічна Долина

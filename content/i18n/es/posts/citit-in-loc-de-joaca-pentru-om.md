@@ -1,5 +1,5 @@
 ---
-title: Citit În – parque infantil para el ser humano
+title: Leído en – parque infantil para el ser humano
 summary: Sesión abierta de laboratorio.
 ---
 Sesión abierta de laboratorio.

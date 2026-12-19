@@ -1,8 +1,8 @@
 ---
 title: 👀
-summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYourself Gallery 2016
+summary: פֿאָטאָגראַפֿירט דורך ניקאָלאַע בורקע אין אַרט־יאָרסעלף־גאַלעריע 2016
 ---
-פֿאָטאָגראַפֿירט דורך [Nicolae Burcă](http://www.ginphoto.ro) אין ArtYourself Gallery 2016
+פֿאָטאָגראַפֿירט דורך [ניקאָלאַע בורקע](http://www.ginphoto.ro) אין אַרט־יאָרסעלף־גאַלעריע 2016
 
 ![3](/media/2018/02/3.jpg)
 
@@ -12,7 +12,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![2](/media/2018/02/2.jpg)
 
-סענסאָרישע לידער 2011 אין Carol 53
+סענסאָרישע לידער 2011 אין קאַראָל 53
 
 ![2](/media/2012/07/2.jpg)
 
@@ -32,7 +32,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![](/media/2012/07/anatomy.jpg)
 
-מאָנטיק, 06.08.2012 – „distanțe improbabile“, Cristina Ivan (בוקאַרעשט) און Răzvan Ropotan (פּאַריז)
+מאָנטיק, 06.08.2012 – „אומװאַרשיינלעכע דיסטאַנצן“, קריסטינאַ יװאַן (בוקאַרעשט) און רעזװאַן ראָפּאָטאַן (פּאַריז)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![](/media/2012/07/luni3.jpg)
 
-זונטיק, 05.08.2012 –  „distanțe improbabile“, Cristina Ivan (בוקאַרעשט) און Răzvan Ropotan (פּאַריז)
+זונטיק, 05.08.2012 –  „אומװאַרשיינלעכע דיסטאַנצן“, קריסטינאַ יװאַן (בוקאַרעשט) און רעזװאַן ראָפּאָטאַן (פּאַריז)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![](/media/2012/07/duminica3.jpg)
 
-שבת, 4.08.2012 – „distanțe improbabile“, Cristina Ivan (בוקאַרעשט) און Răzvan Ropotan (פּאַריז)
+שבת, 4.08.2012 – „אומװאַרשיינלעכע דיסטאַנצן“, קריסטינאַ יװאַן (בוקאַרעשט) און רעזװאַן ראָפּאָטאַן (פּאַריז)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![](/media/2012/07/sambata3.jpg)
 
-פֿרײַטיק, 03.08.2012 – „distanțe improbabile“, Cristina Ivan (בוקאַרעשט) און Răzvan Ropotan (פּאַריז)
+פֿרײַטיק, 03.08.2012 – „אומװאַרשיינלעכע דיסטאַנצן“, קריסטינאַ יװאַן (בוקאַרעשט) און רעזװאַן ראָפּאָטאַן (פּאַריז)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![](/media/2012/07/vineri3.jpg)
 
-דאָנערשטיק, 02.08.2012 – „distanțe improbabile“, Cristina Ivan (בוקאַרעשט) און Răzvan Ropotan (פּאַריז)
+דאָנערשטיק, 02.08.2012 – „אומװאַרשיינלעכע דיסטאַנצן“, קריסטינאַ יװאַן (בוקאַרעשט) און רעזװאַן ראָפּאָטאַן (פּאַריז)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![](/media/2012/07/joi3.jpg)
 
-מיטוואָך, 01.08.2012 – „distanțe improbabile“, Cristina Ivan (בוקאַרעשט) און Răzvan Ropotan (פּאַריז)
+מיטוואָך, 01.08.2012 – „אומװאַרשיינלעכע דיסטאַנצן“, קריסטינאַ יװאַן (בוקאַרעשט) און רעזװאַן ראָפּאָטאַן (פּאַריז)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ summary: פֿאָטאָגראַפֿירט דורך Nicolae Burcă אין ArtYour
 
 ![](/media/2012/07/miercuri3.jpg)
 
-דינסטיק, 31.07.2012 – „distanțe improbabile“, Cristina Ivan (בוקאַרעשט) און Răzvan Ropotan (פּאַריז)
+דינסטיק, 31.07.2012 – „אומװאַרשיינלעכע דיסטאַנצן“, קריסטינאַ יװאַן (בוקאַרעשט) און רעזװאַן ראָפּאָטאַן (פּאַריז)
 
 ![](/media/2012/07/marti3.jpg)
 

@@ -1,10 +1,10 @@
 ---
 title: Eczanede Sansasyon!
-summary: Cluj-Napoca! Citit În ve Topluluk Kaynak Merkezi, Ulusal Transilvanya Tarihi Müzesi'nin desteğiyle 10–18 Kasım tarihleri arasında Eczacılık Müzesi'nde bir giriş niteliğinde duyusal-labirent tiyatro atölyesi düzenliyor.
+summary: Cluj-Napoca! Okundu ve Topluluk Kaynak Merkezi, Ulusal Transilvanya Tarihi Müzesi'nin desteğiyle 10–18 Kasım tarihleri arasında Eczacılık Müzesi'nde bir giriş niteliğinde duyusal-labirent tiyatro atölyesi düzenliyor.
 ---
 ![Görsel](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În ve Topluluk Kaynak Merkezi, Ulusal Transilvanya Tarihi Müzesi'nin desteğiyle 10–18 Kasım tarihleri arasında Eczacılık Müzesi'nde bir **giriş niteliğinde duyusal-labirent tiyatro atölyesi** düzenliyor.
+Cluj-Napoca! Okundu ve Topluluk Kaynak Merkezi, Ulusal Transilvanya Tarihi Müzesi'nin desteğiyle 10–18 Kasım tarihleri arasında Eczacılık Müzesi'nde bir **giriş niteliğinde duyusal-labirent tiyatro atölyesi** düzenliyor.
 
 katılım ücreti: 80 RON Kayıt ve ayrıntılar için Laura 0744.185.949 ve e-posta: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ eğitmen ve yöntem hakkında ayrıntılar için aşağıdaki yorumlara bakın.
 >
 > Eğitmen hakkında:
 > 
-> Adrian Ciglenean, duyusal-labirent tiyatro topluluğu Citit În'in (https://cititin.wordpress.com/) bir üyesidir
+> Adrian Ciglenean, duyusal-labirent tiyatro topluluğu Okundu'nun (https://cititin.wordpress.com/) bir üyesidir
 > 
 > ve Romanya'da duyusal-labirent tiyatro hareketinin başlatıcısıdır.
 > 

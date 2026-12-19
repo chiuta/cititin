@@ -1,10 +1,10 @@
 ---
 title: “말없이 당신들 사이를 거닐게 해 주세요, 눈을 감은 채 당신들 앞에 나서게 해 주세요.”
-summary: 감각 시 공연 Citit În Lucian Blaga. 새장에서! https://www.facebook.com/events/1546049528757067/ 여기가 내 집입니다. 저 너머에는 해와 벌통이 있는 정원이 있습니다. 당신들은 길을 지나며 대문 창살 사이로 들여다보고
+summary: 감각 시 공연 속 읽기 루치안 블라가. 새장에서! https://www.facebook.com/events/1546049528757067/ 여기가 내 집입니다. 저 너머에는 해와 벌통이 있는 정원이 있습니다. 당신들은 길을 지나며 대문 창살 사이로 들여다보고
 ---
 ![블라가 포스터](/media/2015/04/afis-blaga.jpg)
 
-감각 시 공연 Citit În Lucian Blaga. 새장에서!
+감각 시 공연 속 읽기 루치안 블라가. 새장에서!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

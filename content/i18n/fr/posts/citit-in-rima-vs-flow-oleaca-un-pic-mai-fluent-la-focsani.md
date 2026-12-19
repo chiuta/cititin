@@ -1,8 +1,8 @@
 ---
-title: Citit În Rime vs Flow. Un peu / un tantinet plus fluide à Focșani
+title: Lu Dans Rime vs Flow. Un peu / un tantinet plus fluide à Focșani
 summary: Certains aiment le Festival du vin.
 ---
-![Citit În Rimă vs. Flow. Un peu plus fluide à Focșani](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
+![Lu Dans Rimă vs. Flow. Un peu plus fluide à Focșani](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
 
 Certains aiment le Festival du vin.
 

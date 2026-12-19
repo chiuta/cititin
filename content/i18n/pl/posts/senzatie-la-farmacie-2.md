@@ -1,10 +1,10 @@
 ---
 title: Sensacja w Aptece!
-summary: Cluj-Napoca! Citit În i Centrul de Resurse pentru Comunitate organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, wprowadzające warsztaty teatru sensorycznego-labiryntu.
+summary: Cluj-Napoca! Czytane w i Centrul de Resurse pentru Comunitate organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, wprowadzające warsztaty teatru sensorycznego-labiryntu.
 ---
 ![Obraz](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În i Centrul de Resurse pentru Comunitate organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, **wprowadzające warsztaty teatru sensorycznego-labiryntu.**
+Cluj-Napoca! Czytane w i Centrul de Resurse pentru Comunitate organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, **wprowadzające warsztaty teatru sensorycznego-labiryntu.**
 
 opłata za udział: 80 RON. Zapisy i szczegóły u Laury, 0744.185.949, oraz e-mail: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ zobacz poniżej, w komentarzach, szczegóły o trenerze i metodzie.
 >
 > O trenerze:
 > 
-> Adrian Ciglenean jest członkiem zespołu teatru sensorycznego-labiryntu Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean jest członkiem zespołu teatru sensorycznego-labiryntu Czytane w (https://cititin.wordpress.com/)
 > 
 > i jest inicjatorem ruchu teatru sensorycznego-labiryntu w Rumunii.
 > 

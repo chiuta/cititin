@@ -1,5 +1,5 @@
 ---
-title: citit în cinci – Montag, 19. November, Casa Carol 53, 21:00 Uhr
+title: gelesen in cinci – Montag, 19. November, Casa Carol 53, 21:00 Uhr
 summary: Drei Schauspieler, eine Geige, Nichita Stănescu. Du schließt nur die Augen und liest. Nicht nach außen, sondern in dein Inneres. Diesmal bitten wir um eine Reservierung unter 0722.748.668 oder über cititin@gmail.com
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)
@@ -14,9 +14,9 @@ Selbstverständlich nehmen wir Spenden an!
 
 🙂
 
-![citit în fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/019.jpg)
+![gelesen in fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/019.jpg)
 
-![citit în fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/324.jpg)
+![gelesen in fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/324.jpg)
 
 
-![citit în fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/325.jpg)
+![gelesen in fünf – Montag, 19. November, Casa Carol 53, 21:00 Uhr](/media/fb/325.jpg)

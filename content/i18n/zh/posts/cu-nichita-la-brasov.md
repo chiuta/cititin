@@ -1,5 +1,5 @@
 ---
-title: 与 Nichita 在 Brașov
+title: 与 尼基塔 在 布拉索夫
 summary: 在 Open Heart 茶馆美丽的休息厅里,我们向诗意吹进翅膀。看不见。
 ---
 ![](/media/2015/08/img_3415.jpg)

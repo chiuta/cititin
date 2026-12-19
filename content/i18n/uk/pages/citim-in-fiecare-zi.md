@@ -1,8 +1,8 @@
 ---
 title: 👀
-summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
+summary: сфотографував Ніколає Бурке в Галерея ArtYourself 2016
 ---
-сфотографував [Nicolae Burcă](http://www.ginphoto.ro) в ArtYourself Gallery 2016
+сфотографував [Ніколає Бурке](http://www.ginphoto.ro) в Галерея ArtYourself 2016
 
 ![3](/media/2018/02/3.jpg)
 
@@ -12,7 +12,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![2](/media/2018/02/2.jpg)
 
-сенсорні вірші 2011 у Carol 53
+сенсорні вірші 2011 у Карол 53
 
 ![2](/media/2012/07/2.jpg)
 
@@ -32,7 +32,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![](/media/2012/07/anatomy.jpg)
 
-понеділок, 06.08.2012 – «distanțe improbabile», Cristina Ivan (București) і Răzvan Ropotan (Paris)
+понеділок, 06.08.2012 – «distanțe improbabile», Крістіна Іван (Бухарест) і Резван Ропотан (Париж)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![](/media/2012/07/luni3.jpg)
 
-неділя, 05.08.2012 –  «distanțe improbabile», Cristina Ivan (București) і Răzvan Ropotan (Paris)
+неділя, 05.08.2012 –  «distanțe improbabile», Крістіна Іван (Бухарест) і Резван Ропотан (Париж)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![](/media/2012/07/duminica3.jpg)
 
-субота, 4.08.2012 – «distanțe improbabile», Cristina Ivan (București) і Răzvan Ropotan (Paris)
+субота, 4.08.2012 – «distanțe improbabile», Крістіна Іван (Бухарест) і Резван Ропотан (Париж)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![](/media/2012/07/sambata3.jpg)
 
-п’ятниця, 03.08.2012 – «distanțe improbabile», Cristina Ivan (București) і Răzvan Ropotan (Paris)
+п’ятниця, 03.08.2012 – «distanțe improbabile», Крістіна Іван (Бухарест) і Резван Ропотан (Париж)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![](/media/2012/07/vineri3.jpg)
 
-четвер, 02.08.2012 – «distanțe improbabile», Cristina Ivan (București) і Răzvan Ropotan (Paris)
+четвер, 02.08.2012 – «distanțe improbabile», Крістіна Іван (Бухарест) і Резван Ропотан (Париж)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![](/media/2012/07/joi3.jpg)
 
-середа, 01.08.2012 – «distanțe improbabile», Cristina Ivan (București) і Răzvan Ropotan (Paris)
+середа, 01.08.2012 – «distanțe improbabile», Крістіна Іван (Бухарест) і Резван Ропотан (Париж)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ summary: сфотографував Nicolae Burcă в ArtYourself Gallery 2016
 
 ![](/media/2012/07/miercuri3.jpg)
 
-вівторок, 31.07.2012 – «distanțe improbabile», Cristina Ivan (București) і Răzvan Ropotan (Paris)
+вівторок, 31.07.2012 – «distanțe improbabile», Крістіна Іван (Бухарест) і Резван Ропотан (Париж)
 
 ![](/media/2012/07/marti3.jpg)
 

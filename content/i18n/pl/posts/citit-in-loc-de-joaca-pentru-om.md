@@ -1,5 +1,5 @@
 ---
-title: Citit În – plac zabaw dla człowieka
+title: Czytane w – plac zabaw dla człowieka
 summary: Otwarta sesja laboratoryjna.
 ---
 Otwarta sesja laboratoryjna.

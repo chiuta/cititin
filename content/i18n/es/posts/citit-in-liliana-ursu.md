@@ -1,5 +1,5 @@
 ---
-title: citit en liliana ursu
+title: leído en liliana ursu
 summary: Espectáculo de teatro-laboratorio al estilo grotowskiano, de teatro po(h)ético en espíritu naumiano y de teatro radiofónico en el sentido de que tú llegas con tu aparato ambulante y nosotros te enchufamos a la poesía. En la calle Carol Davila nr. 21
 ---
 ![](/media/2024/10/1.-jpeg-citit-in-liliana-ursu.jpg)

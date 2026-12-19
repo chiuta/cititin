@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit HOTEL COSMOS
+title: Yahşı. Sizni tapqanmen KOSMOS OTELİ
 summary: Rumıniya şiirleriniñ ilm-hayalî antologiyası “Hotel Cosmos” esasında körmeksiz teatr temaşası; Fractalia’da neşir etilgen ve Vasile Leac tarafından koordine etilgen. Yıldız istasyonı fezasında büyüleyici bazarlar.
 ---
 Rumıniya şiirleriniñ ilm-hayalî antologiyası “Hotel Cosmos” esasında körmeksiz teatr temaşası; Fractalia’da neşir etilgen ve Vasile Leac tarafından koordine etilgen. Yıldız istasyonı fezasında büyüleyici bazarlar.
@@ -10,9 +10,9 @@ Rumıniya şiirleriniñ ilm-hayalî antologiyası “Hotel Cosmos” esasında k
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Yahşı. Sizni tapqanmen KOSMOS OTELİ](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Yahşı. Sizni tapqanmen KOSMOS OTELİ](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Yahşı. Sizni tapqanmen KOSMOS OTELİ](/media/fb/310.jpg)

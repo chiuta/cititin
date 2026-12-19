@@ -1,8 +1,8 @@
 ---
-title: Citit În Nichita à Cluj
+title: Lu Dans Nichita à Cluj
 summary: Spectacle sensoriel de poésie récitée, caressée, parfumée. Nichita Stănescu lu les yeux fermés, au-delà de la forme des mots.
 ---
-![Citit În Nichita à Cluj](/media/2013/02/nichita-samsara.jpg)
+![Lu Dans Nichita à Cluj](/media/2013/02/nichita-samsara.jpg)
 
 Spectacle sensoriel de poésie récitée, caressée, parfumée. Nichita Stănescu lu les yeux fermés, au-delà de la forme des mots.
 

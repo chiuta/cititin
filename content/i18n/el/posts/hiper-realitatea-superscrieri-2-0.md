@@ -1,12 +1,12 @@
 ---
 title: υπερ-πραγματικότητα superscrieri 2.0
-summary: αισθητηριακό performance Citit În @Zilele Superscrieri #2 με τους Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu και Alexandra Scânteianu. Ευχαριστούμε το Ίδρυμα Friends for Friends!
+summary: αισθητηριακό performance Διαβάζεται Σε @Ημέρες Υπερ-Γραφής #2 με τους Όλγα Μπεράρ, Βαλεντίνα Κιρίτσα, Αντριάν Τσιγκλενιάν, Σεμπαστιάν Ντιαμάντι, Άντα Μοκάνου και Αλεξάντρα Σκιντεάνου. Ευχαριστούμε το Ίδρυμα Φίλοι για Φίλους!
 ---
-αισθητηριακό performance Citit În @Zilele Superscrieri #2
+αισθητηριακό performance Διαβάζεται Σε @Ημέρες Υπερ-Γραφής #2
 
-με τους Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu και Alexandra Scânteianu.
+με τους Όλγα Μπεράρ, Βαλεντίνα Κιρίτσα, Αντριάν Τσιγκλενιάν, Σεμπαστιάν Ντιαμάντι, Άντα Μοκάνου και Αλεξάντρα Σκιντεάνου.
 
-Ευχαριστούμε το Ίδρυμα Friends for Friends!
+Ευχαριστούμε το Ίδρυμα Φίλοι για Φίλους!
 
 Λεπτομέρειες και κρατήσεις στον σύνδεσμο:
 

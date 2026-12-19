@@ -10,4 +10,4 @@ Ahoj, človeče, hello, bienvenue! Poeticky ťa unesieme na hodinu v nedeľu na 
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Uvítací program stanice Voyager I](/media/fb/033.jpg)
+![Dobre. Našiel som vás – Uvítací program stanice Voyager I](/media/fb/033.jpg)

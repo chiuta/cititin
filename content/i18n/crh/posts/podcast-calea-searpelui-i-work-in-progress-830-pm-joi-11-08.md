@@ -1,10 +1,10 @@
 ---
 title: podcast Calea Șearpelui I (work in progress) – 8:30 pm, persembe 11.08
-summary: Bu akşam Citit În Dinlengen În ola. Bizni Gellu Naum'nıñ Calea Șearpelui eseri ile ve onıñ aqqında canlı bir podcast ile onlaynda tapa bilesiñiz. Demek, Calea Șearpelui I (work in progress) 8:30'den 9:30'ge qadar bu yerde: bu yerde
+summary: Bu akşam Oqu İçinde Dinlengen İçinde ola. Bizni Gellu Naum'nıñ Calea Șearpelui eseri ile ve onıñ aqqında canlı bir podcast ile onlaynda tapa bilesiñiz. Demek, Calea Șearpelui I (work in progress) 8:30'den 9:30'ge qadar bu yerde: bu yerde
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Bu akşam Citit În Dinlengen În ola.  
+Bu akşam Oqu İçinde Dinlengen İçinde ola.  
 
 Bizni Gellu Naum'nıñ Calea Șearpelui eseri ile ve onıñ aqqında canlı bir podcast ile onlaynda tapa bilesiñiz.  
 

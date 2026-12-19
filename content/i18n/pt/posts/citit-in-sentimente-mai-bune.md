@@ -1,5 +1,5 @@
 ---
-title: Citit în melhores sentimentos
+title: Lido em melhores sentimentos
 summary: Teatro poético. Teatro cego. Teatro submersivo.
 ---
 Teatro poético. Teatro cego. Teatro submersivo.
@@ -8,4 +8,4 @@ Teatro poético. Teatro cego. Teatro submersivo.
 
 **Onde:** Strada Louis Blanc nr. 10, Bucareste
 
-![Citit în sentimentos melhores](/media/fb/255.jpg)
+![Lido em sentimentos melhores](/media/fb/255.jpg)

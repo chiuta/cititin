@@ -1,8 +1,8 @@
 ---
 title: hyperrealita superscrieri 2.0
-summary: smyslový performance Citit În @Zilele Superscrieri #2 s Olgou Berar, Valentinou Chiriță, Adrianem Ciglenean, Sebastianem Diamandi, Adou Mocanu a Alexandrou Scânteianu. Nadace Friends for Friends, děkujeme!
+summary: smyslový performance Čteno v @Zilele Superscrieri #2 s Olgou Berar, Valentinou Chiriță, Adrianem Ciglenean, Sebastianem Diamandi, Adou Mocanu a Alexandrou Scânteianu. Nadace Friends for Friends, děkujeme!
 ---
-smyslový performance Citit În @Zilele Superscrieri #2
+smyslový performance Čteno v @Zilele Superscrieri #2
 
 s Olgou Berar, Valentinou Chiriță, Adrianem Ciglenean, Sebastianem Diamandi, Adou Mocanu a Alexandrou Scânteianu.
 

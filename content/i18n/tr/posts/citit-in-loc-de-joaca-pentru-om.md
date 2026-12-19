@@ -1,5 +1,5 @@
 ---
-title: Citit În – insan için bir oyun alanı
+title: Okundu – insan için bir oyun alanı
 summary: Açık laboratuvar oturumu.
 ---
 Açık laboratuvar oturumu.

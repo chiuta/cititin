@@ -1,14 +1,14 @@
 ---
-title: Citit În Rima vs. Flow u Slatini
-summary: U nedjelju 16. lipnja u 6 – predstava kazališta i osjetilne poezije. Hip-hop lirika (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) . Osjetilno interpretirana od Citit În uz izvanredno sudjelovanje
+title: Čitano u Rima vs. Flow u Slatini
+summary: U nedjelju 16. lipnja u 6 – predstava kazališta i osjetilne poezije. Hip-hop lirika (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) . Osjetilno interpretirana od Čitano u uz izvanredno sudjelovanje
 ---
-![Citit În Rima vs. Flow u Slatini](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Čitano u Rima vs. Flow u Slatini](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 U nedjelju 16. lipnja u 6 – predstava kazališta i osjetilne poezije.  
 
 Hip-hop lirika (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) .  
 
-Osjetilno interpretirana od Citit În uz izvanredno sudjelovanje učenika iz Slatine i profesora Victora Iacobescua.
+Osjetilno interpretirana od Čitano u uz izvanredno sudjelovanje učenika iz Slatine i profesora Victora Iacobescua.
 
 Pojedinosti o događaju:  
 

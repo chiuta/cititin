@@ -6,6 +6,6 @@ summary: “Tada je došao bumbar. I dok je letio odjeven u svoje divne žuto-ka
 
 “Ti, bumbaru”, rekao sam mu, “zar ne vidiš da je pred tobom staklo i da je zbog njega put koji držiš slobodnim tek iluzija? Jer vidiš kroz njega, ne možeš vidjeti. Jednostavnost pogreške priječi te i obara na tlo. Tako i nama biva: posrćemo, zaslijepljeni prozirnostima. Pokušaj i ti malo više udesno ili ulijevo, gdje ti se čini da ničega ne bi bilo…”
 
-![citit in naum kopija](/media/2016/07/citit-in-naum-copy.jpg)
+![Čitano u naum kopija](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

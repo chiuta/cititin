@@ -6,7 +6,7 @@ La représentation de demain, 2 juillet, du spectacle immersif Jeunesse sans vie
 
 Merci à l’ARCUB d’avoir inclus le spectacle dans le programme pilote #BucurestiReImaginat – Bourses d’idées pour projets culturels, et à nos partenaires pour leur soutien : Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBetVFM est une série de spectacles immersifs sur des lieux et des personnes emblématiques de l’urbain. Le premier épisode, Victoriei/Pipera, est produit par Citit În pour le Teatrul Apropo.
+TFBetVFM est une série de spectacles immersifs sur des lieux et des personnes emblématiques de l’urbain. Le premier épisode, Victoriei/Pipera, est produit par Lu Dans pour le Teatrul Apropo.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

@@ -1,10 +1,10 @@
 ---
-title: Citit În Minulescu
-summary: 5월 11일, Slatina. 나는 강에게 파충류의 우아함을 주고, 바다에게 인광 같은 눈빛을 주며, 먼 산에게는 고릴라의 모습을, 비탈의 전나무에게는 음란한 자세를 준다. 자세한 내용: https://www.facebook.
+title: 속 읽기 미눌레스쿠
+summary: 5월 11일, 슬라티나. 나는 강에게 파충류의 우아함을 주고, 바다에게 인광 같은 눈빛을 주며, 먼 산에게는 고릴라의 모습을, 비탈의 전나무에게는 음란한 자세를 준다. 자세한 내용: https://www.facebook.
 ---
-![Citit În 미눌레스쿠](/media/2013/05/minulescu-slatina.jpg)
+![속 읽기 미눌레스쿠](/media/2013/05/minulescu-slatina.jpg)
 
-5월 11일, Slatina.  
+5월 11일, 슬라티나.  
 
 나는 강에게 파충류의 우아함을 주고,  
 
@@ -18,4 +18,4 @@ summary: 5월 11일, Slatina. 나는 강에게 파충류의 우아함을 주고,
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În 미눌레스쿠](/media/fb/282.jpg)
+![속 읽기 미눌레스쿠](/media/fb/282.jpg)

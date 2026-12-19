@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit AER CU DIAMANTE
-summary: Espectáculo poético no visual del laboratorio Citit În.
+title: Qué bien encontraros AER CU DIAMANTE
+summary: Espectáculo poético no visual del laboratorio Leído en.
 ---
-Espectáculo poético no visual del laboratorio Citit În.
+Espectáculo poético no visual del laboratorio Leído en.
 
 **Cuándo:** 25 de octubre de 2026, 17:00
 

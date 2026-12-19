@@ -1,5 +1,5 @@
 ---
-title: citit în nina cassian
+title: Čitano u nina cassian
 summary: “Bili smo fanatici Mallarméa (…). Bili smo avangardisti u umjetnosti, poput toliko drugih oko nas, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, drugi s drugih meridijana
 ---
 “Bili smo fanatici Mallarméa (…). Bili smo avangardisti u umjetnosti, poput toliko drugih oko nas, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, drugi s drugih meridijana, Tristan Tzara, Éluard, Breton, Jarry, oduševljavale su nas slike iz *Minotaure*, Kandinsky, pjesme Majakovskog i svi oblici inovacija.”

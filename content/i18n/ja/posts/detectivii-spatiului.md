@@ -6,7 +6,7 @@ summary: アドリアン・バニュツァとのワークショップ、科学&�
 
 **日時:** 2026年11月14日 12:00
 
-**場所:** Strada Grigore Alexandrescu 14, București
+**場所:** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: A Citit În laboratórium nem vizuális költői előadása.
+title: Jó, hogy rátok találtam Gellu Naum
+summary: A Olvas Be laboratórium nem vizuális költői előadása.
 ---
-A Citit În laboratórium nem vizuális költői előadása.
+A Olvas Be laboratórium nem vizuális költői előadása.
 
 **Mikor:** 2026. október 11., 17:00
 

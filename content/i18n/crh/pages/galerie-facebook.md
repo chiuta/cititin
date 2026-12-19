@@ -1,9 +1,9 @@
 ---
 title: Facebook galereyası
-summary: Voyager I • Citit În • orb.ro Facebook saifesiniñ arhivinden resimler, 2012–2026.
+summary: Voyager I • Oqu İçinde • orb.ro Facebook saifesiniñ arhivinden resimler, 2012–2026.
 source: https://www.facebook.com/voyageri.cititin.orb
 ---
-Voyager I • Citit În • orb.ro Facebook saifesiniñ arhivinden resimler, 2012–2026.
+Voyager I • Oqu İçinde • orb.ro Facebook saifesiniñ arhivinden resimler, 2012–2026.
 
 ![Facebook galereyası](/media/fb/020.png)
 

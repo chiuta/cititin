@@ -16,4 +16,4 @@ Aby si nás presvedčil o vážnosti svojich úmyslov, pošli svoje meno a telef
 
 2) aký bol posledný vydarený darček, ktorý si urobil sám sebe?  
 
-Potom príď 20. MÁJA o 19:00 na stretnutie Citit În Dobrovoľníci, ktoré sa uskutoční na ulici Baba Novac č. 16 v Drumul Ceaiului, aby sme položili základný kameň
+Potom príď 20. MÁJA o 19:00 na stretnutie Čítané v Dobrovoľníci, ktoré sa uskutoční na ulici Baba Novac č. 16 v Drumul Ceaiului, aby sme položili základný kameň

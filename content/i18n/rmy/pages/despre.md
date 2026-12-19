@@ -1,8 +1,8 @@
 ---
 title: Pal ORB
-summary: Pal Citit În, o laboratori le poeziaki e kerimaskiri, thaj pal kado sajto.
+summary: Pal Ćitino Ande, o laboratori le poeziaki e kerimaskiri, thaj pal kado sajto.
 ---
-**ORB** ćhidel ando jekh than e articolen le blogoskere **Citit În** — jekh transdisciplinaro laboratori le poeziaki e kerimaskiri, le imersivone poetikone evenimentenca, kaj o publiko genel thaj šunel le jakhenca phandle.
+**ORB** ćhidel ando jekh than e articolen le blogoskere **Ćitino Ande** — jekh transdisciplinaro laboratori le poeziaki e kerimaskiri, le imersivone poetikone evenimentenca, kaj o publiko genel thaj šunel le jakhenca phandle.
 
 ## E arhiva
 
@@ -16,7 +16,7 @@ Kontakto: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## Pal orb.ro
 
-orb.ro si jekh unikalo brando ando bazari le kulturalone evenimenturengo, kerdo pe e eksperienca le buteder sar 15 berša rodipeskere thaj kerimaskere le imersivone spektaklengere le artistikane interdisciplinare laboratorieskere Citit În. Vaj si vorba pal teatralo spektakle, pal lansaripe le kenvengere vaj pal imersivone vizitkarte vaš komercialone brandura, orb.ro rodel sa e eksperienca le poetikoneskoro ando teatro thaj e poezia ando kerimos. O semno amare evenimenturengo si o mirimos le senzorialone dikhipengoro le realoneskoro pal o maski le realiteta.
+orb.ro si jekh unikalo brando ando bazari le kulturalone evenimenturengo, kerdo pe e eksperienca le buteder sar 15 berša rodipeskere thaj kerimaskere le imersivone spektaklengere le artistikane interdisciplinare laboratorieskere Ćitino Ande. Vaj si vorba pal teatralo spektakle, pal lansaripe le kenvengere vaj pal imersivone vizitkarte vaš komercialone brandura, orb.ro rodel sa e eksperienca le poetikoneskoro ando teatro thaj e poezia ando kerimos. O semno amare evenimenturengo si o mirimos le senzorialone dikhipengoro le realoneskoro pal o maski le realiteta.
 
 > „Ernesto Sábato thaj Gellu Naum len e koripe sar šajipe te džal andre ando bilačhipe e duxoskoro, ali jekh aver bilačhipe teoretizimo sar kodo le Jungoskoro. O koripe ovel le Gellu Naumeske jekh andar e alkimikane droma so „thovel” e manuš katar e tunjarimos.” — Dana Pârvan-Jenaru ([gin buteder](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro si jekh unikalo brando ando bazari le kulturalone evenimenturengo, kerdo 
 
 ## O Nevidimo Manuš
 
-O Nevidimo Manuš si jekh serialo le imersivone teatroskoro so sikavel manušen thaj thana emblematikane andar e kvartalura le Bukureštiskere. Inspirimo andar e romanura jekhe-navenca le H.G. Wells thaj le Ralph Ellison, o serialo lel e fațete le nevidimaskere e voljaha, katar e sociali diskriminacia dži ki aver forme le korkore-phagipeskere. O Episodo 1 – „Cotrocirea” sas jekh aplikacia le publikoha le atelieroskoro „O Nevidimo Aktoro” (novembri 2024, Kultur 21, Cotroceni).
+O Nevidimo Manuš si jekh serialo le imersivone teatroskoro so sikavel manušen thaj thana emblematikane andar e kvartalura le Bukureštiskere. Inspirimo andar e romanura jekhe-navenca le H.G. Wells thaj le Ralph Ellison, o serialo lel e fațete le nevidimaskere e voljaha, katar e sociali diskriminacia dži ki aver forme le korkore-phagipeskere. O Episodo 1 – „O Phirdipe” sas jekh aplikacia le publikoha le atelieroskoro „O Nevidimo Aktoro” (novembri 2024, Kultur 21, Cotroceni).
 
 ## Stacija Voyager I
 

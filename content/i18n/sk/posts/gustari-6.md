@@ -1,8 +1,8 @@
 ---
 title: Senzorické desiaty II
-summary: V sobotu a v nedeľu (28., 29. júla) hostila Tete-a-Tete v parku Herăstrău druhý senzorický piknik Citit În. Čo môže byť krajšie ako jednoduchá a nezabudnuteľná desiata?
+summary: V sobotu a v nedeľu (28., 29. júla) hostila Tete-a-Tete v parku Herăstrău druhý senzorický piknik Čítané v. Čo môže byť krajšie ako jednoduchá a nezabudnuteľná desiata?
 ---
-V sobotu a v nedeľu (28., 29. júla) hostila Tete-a-Tete v parku Herăstrău druhý senzorický piknik Citit În.
+V sobotu a v nedeľu (28., 29. júla) hostila Tete-a-Tete v parku Herăstrău druhý senzorický piknik Čítané v.
 
 Čo môže byť krajšie ako jednoduchá a nezabudnuteľná desiata? (Bohatý obed s priateľmi v polovici augusta :))
 

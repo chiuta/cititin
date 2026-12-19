@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Lexuar Në Vasile Leac
 summary: „Filmi i brendshëm” të mërkurën nga ora 20:00 te A46 Venue. Me kërkesë të publikut, poezia e veprimit kthehet.
 ---
 „Filmi i brendshëm” të mërkurën nga ora 20:00 te A46 Venue. Me kërkesë të publikut, poezia e veprimit kthehet.
@@ -8,6 +8,6 @@ summary: „Filmi i brendshëm” të mërkurën nga ora 20:00 te A46 Venue. Me 
 
 **Ku:** A46 Venue, Bukuresht
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Lexuar Në Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Lexuar Në Vasile Leac](/media/fb/086.jpg)

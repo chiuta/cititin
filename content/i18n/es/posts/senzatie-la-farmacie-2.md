@@ -1,10 +1,10 @@
 ---
 title: ¡Sensación en la Farmacia!
-summary: ¡Cluj-Napoca! Citit În y el Centro de Recursos para la Comunidad organizan del 10 al 18 de noviembre en el Museo de la Farmacia, con el apoyo del Museo Nacional de Historia de Transilvania, un taller introductorio
+summary: ¡Cluj-Napoca! Leído en y el Centro de Recursos para la Comunidad organizan del 10 al 18 de noviembre en el Museo de la Farmacia, con el apoyo del Museo Nacional de Historia de Transilvania, un taller introductorio
 ---
 ![Imagen](/media/2012/11/pharmacy-mic1.jpg)
 
-¡Cluj-Napoca! Citit În y el Centro de Recursos para la Comunidad organizan del 10 al 18 de noviembre en el Museo de la Farmacia, con el apoyo del Museo Nacional de Historia de Transilvania, un **taller introductorio de teatro sensorial-laberinto.**
+¡Cluj-Napoca! Leído en y el Centro de Recursos para la Comunidad organizan del 10 al 18 de noviembre en el Museo de la Farmacia, con el apoyo del Museo Nacional de Historia de Transilvania, un **taller introductorio de teatro sensorial-laberinto.**
 
 cuota de participación: 80 RON Inscripción y detalles con Laura 0744.185.949 y correo electrónico: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ vean más abajo, en los comentarios, detalles sobre el formador y el método.
 >
 > Sobre el formador:
 > 
-> Adrian Ciglenean forma parte de la compañía de teatro sensorial-laberinto Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean forma parte de la compañía de teatro sensorial-laberinto Leído en (https://cititin.wordpress.com/)
 > 
 > y es el iniciador del movimiento de teatro sensorial-laberinto en Rumanía.
 > 

@@ -1,5 +1,5 @@
 ---
-title: citit în nina cassian
+title: gelesen in nina cassian
 summary: „Wir waren Mallarmé-Fanatiker (…). Wir waren Avantgardisten in der Kunst, wie so viele um uns herum, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, andere von anderen Gestaden, Tristan Tzara, Éluard, Breton, Jarry, uns entzückten die Bilder aus *Minotaure*, Kandinsky, Majakowskis Poeme und alle Formen der Innovation.“
 ---
 „Wir waren Mallarmé-Fanatiker (…). Wir waren Avantgardisten in der Kunst, wie so viele um uns herum, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, andere von anderen Gestaden, Tristan Tzara, Éluard, Breton, Jarry, uns entzückten die Bilder aus *Minotaure*, Kandinsky, Majakowskis Poeme und alle Formen der Innovation.“

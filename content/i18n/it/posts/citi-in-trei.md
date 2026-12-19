@@ -1,5 +1,5 @@
 ---
-title: Citit În Tre
+title: Letto In Tre
 summary: Lunedì 5 novembre, Casa Carol 53. Ore 21. Invitiamo, respiriamo, chiudiamo gli occhi e leggiamo.
 ---
 **Lunedì 5 novembre, Casa Carol 53. Ore 21. Invitiamo, respiriamo, chiudiamo gli occhi e leggiamo.**

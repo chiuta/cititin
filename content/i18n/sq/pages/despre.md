@@ -1,8 +1,8 @@
 ---
 title: Rreth ORB
-summary: Rreth Citit În, laboratorit të poezisë së veprimit, dhe rreth kësaj faqeje.
+summary: Rreth Lexuar Në, laboratorit të poezisë së veprimit, dhe rreth kësaj faqeje.
 ---
-**ORB** bashkon në një vend artikujt e blogut **Citit În** — një laborator ndërdisiplinor i poezisë së veprimit, me evente poetike zhytëse, ku publiku lexon dhe dëgjon me sy mbyllur.
+**ORB** bashkon në një vend artikujt e blogut **Lexuar Në** — një laborator ndërdisiplinor i poezisë së veprimit, me evente poetike zhytëse, ku publiku lexon dhe dëgjon me sy mbyllur.
 
 ## Arkivi
 
@@ -16,7 +16,7 @@ Kontakt: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## Rreth orb.ro
 
-orb.ro është një markë e vetme në tregun e eventeve kulturore, e bazuar në përvojën e mbi 15 viteve kërkim dhe prodhim shfaqjesh zhytëse të laboratorit artistik ndërdisiplinor Citit În. Qoftë shfaqje teatrore, prezantime librash apo karta vizite zhytëse për marka tregtare, orb.ro kërkon vazhdimisht përvojën e poetikes në teatër dhe poezinë në veprim. Vula e eventeve tona është pajtimi i perceptimeve shqisore të reales përtej maskave të realitetit.
+orb.ro është një markë e vetme në tregun e eventeve kulturore, e bazuar në përvojën e mbi 15 viteve kërkim dhe prodhim shfaqjesh zhytëse të laboratorit artistik ndërdisiplinor Lexuar Në. Qoftë shfaqje teatrore, prezantime librash apo karta vizite zhytëse për marka tregtare, orb.ro kërkon vazhdimisht përvojën e poetikes në teatër dhe poezinë në veprim. Vula e eventeve tona është pajtimi i perceptimeve shqisore të reales përtej maskave të realitetit.
 
 > „Ernesto Sábato dhe Gellu Naum e trajtojnë verbërinë si mundësi për të depërtuar në nënndërgjegje, por një nënndërgjegje ndryshe nga ajo e teorizuar nga Jung. Verbëria bëhet për Gellu Naum një nga rrugët alkimike që e «pastrojnë» njeriun nga errësira.” — Dana Pârvan-Jenaru ([lexo më shumë](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro është një markë e vetme në tregun e eventeve kulturore, e bazuar në
 
 ## Njeriu i Padukshëm
 
-Njeriu i Padukshëm është një serial teatri zhytës që portretizon njerëz dhe vende emblematike të lagjeve të Bukureshtit. I frymëzuar nga romanet me të njëjtin titull të H.G. Wells dhe Ralph Ellison, seriali trajton lirshëm faqet e padukshmërisë, nga diskriminimi shoqëror te format e ndryshme të vetësabotimit. Episodi 1 – „Cotrocirea” ishte një aplikim me publik i punishtes „Aktori i Padukshëm” (nëntor 2024, Kultur 21, Cotroceni).
+Njeriu i Padukshëm është një serial teatri zhytës që portretizon njerëz dhe vende emblematike të lagjeve të Bukureshtit. I frymëzuar nga romanet me të njëjtin titull të H.G. Wells dhe Ralph Ellison, seriali trajton lirshëm faqet e padukshmërisë, nga diskriminimi shoqëror te format e ndryshme të vetësabotimit. Episodi 1 – „Rrëmimi” ishte një aplikim me publik i punishtes „Aktori i Padukshëm” (nëntor 2024, Kultur 21, Cotroceni).
 
 ## Stacioni Voyager I
 

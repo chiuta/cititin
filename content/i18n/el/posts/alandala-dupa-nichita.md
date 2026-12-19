@@ -1,5 +1,5 @@
 ---
-title: alandala σύμφωνα με τον Nichita
+title: alandala σύμφωνα με τον Νιχίτα
 summary: Σάββατο στις 7 «χάθηκες από το μυαλό μου! γύρνα στην καρδιά μου!» https://www.facebook.com/events/774673355982902/
 ---
 ![αφίσα alandala](/media/2015/05/afis-alandala.jpg)

@@ -1,10 +1,10 @@
 ---
-title: Spinoza читан со затворени очи во Cluj.
-summary: Бакнато Piața Muzeului. https://www.facebook.com/events/1498938723761951/
+title: Спиноза читан со затворени очи во Клуж.
+summary: Бакнато Пиаца Музеулуи. https://www.facebook.com/events/1498938723761951/
 ---
 ![плакат Спиноза](/media/2015/10/afis-spinoza.jpg)
 
-Бакнато Piața Muzeului.
+Бакнато Пиаца Музеулуи.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 

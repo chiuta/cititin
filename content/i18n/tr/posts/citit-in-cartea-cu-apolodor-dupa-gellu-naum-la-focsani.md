@@ -1,5 +1,5 @@
 ---
-title: Citit În Apolodor Kitabı. Gellu Naum'dan uyarlama, Focşani'de
+title: Okundu Apolodor Kitabı. Gellu Naum'dan uyarlama, Focşani'de
 summary: En büyük okur yine Apolodor'dur. https://www.facebook.com/events/637498596352641/
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
@@ -10,9 +10,9 @@ yine Apolodor'dur.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Apolodor'un Kitabı. Gellu Naum'dan uyarlama, Focşani'de](/media/fb/012.jpg)
+![Okundu Apolodor'un Kitabı. Gellu Naum'dan uyarlama, Focşani'de](/media/fb/012.jpg)
 
-![Citit În Apolodor'un Kitabı. Gellu Naum'dan uyarlama, Focşani'de](/media/fb/190.jpg)
+![Okundu Apolodor'un Kitabı. Gellu Naum'dan uyarlama, Focşani'de](/media/fb/190.jpg)
 
 
-![Citit În Apolodor'un Kitabı. Gellu Naum'dan uyarlama, Focşani'de](/media/fb/011.jpg)
+![Okundu Apolodor'un Kitabı. Gellu Naum'dan uyarlama, Focşani'de](/media/fb/011.jpg)

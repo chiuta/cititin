@@ -1,10 +1,10 @@
 ---
 title: „Lasst mich stumm unter euch wandeln, euch mit geschlossenen Augen entgegentreten.“
-summary: Sensorische Poesie-Aufführung Citit În Lucian Blaga. Im Vogelkäfig (La Colivie)! https://www.facebook.com/events/1546049528757067/
+summary: Sensorische Poesie-Aufführung Gelesen In Lucian Blaga. Im Vogelkäfig (La Colivie)! https://www.facebook.com/events/1546049528757067/
 ---
 ![Plakat Blaga](/media/2015/04/afis-blaga.jpg)
 
-sensorische Poesie-Aufführung Citit În Lucian Blaga. La Colivie!
+sensorische Poesie-Aufführung Gelesen In Lucian Blaga. La Colivie!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

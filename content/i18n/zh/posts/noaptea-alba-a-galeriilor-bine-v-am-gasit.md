@@ -6,17 +6,17 @@ summary: 一场沉浸式诗意（po(h)etic）戏剧表演，你们讲出来也�
 
 **时间：** 2026年10月2日和4日
 
-**地点：** Strada Grigore Alexandrescu 14，布加勒斯特
+**地点：** 格里高雷·亚历山德雷斯库街 14，布加勒斯特
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/032.jpg)
+![画廊白夜——好，找到你们了。条款与条件。](/media/fb/032.jpg)
 
-![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/034.jpg)
+![画廊白夜——好，找到你们了。条款与条件。](/media/fb/034.jpg)
 
-![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/008.jpg)
+![画廊白夜——好，找到你们了。条款与条件。](/media/fb/008.jpg)
 
-![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/009.png)
+![画廊白夜——好，找到你们了。条款与条件。](/media/fb/009.png)
 
-![画廊白夜——Bine. V-am găsit。条款与条件。](/media/fb/031.jpg)
+![画廊白夜——好，找到你们了。条款与条件。](/media/fb/031.jpg)
 

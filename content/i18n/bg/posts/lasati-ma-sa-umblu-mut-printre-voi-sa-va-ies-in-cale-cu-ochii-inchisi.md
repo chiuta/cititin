@@ -1,10 +1,10 @@
 ---
 title: „Оставете ме да вървя ням сред вас, да ви срещам със затворени очи.“
-summary: спектакъл на сензорна поезия Citit În Lucian Blaga. В Colivie! https://www.facebook.com/events/1546049528757067/ Тук е моят дом. Отвъд – слънцето и градина с кошери.
+summary: спектакъл на сензорна поезия Четено в Лучиан Блага. В Colivie! https://www.facebook.com/events/1546049528757067/ Тук е моят дом. Отвъд – слънцето и градина с кошери.
 ---
 ![афиш Блага](/media/2015/04/afis-blaga.jpg)
 
-спектакъл на сензорна поезия Citit În Lucian Blaga. В Colivie!
+спектакъл на сензорна поезия Четено в Лучиан Блага. В Colivie!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

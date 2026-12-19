@@ -2,7 +2,7 @@
 title: czytamy was tam, gdzie mieszkamy
 summary: czytamy 16 osób na skraju miasta w czwartek od 20:00, a potem puszczamy je magistralą IMGB-Pipera prosto ze stacji metra Dimitrie Leonida. Should be fun for everyone
 ---
-![citit in unde stam a4 finał](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![czytane w unde stam a4 finał](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 czytamy 16 osób na skraju miasta w czwartek od 20:00, a potem puszczamy je magistralą IMGB-Pipera prosto ze stacji metra Dimitrie Leonida.  
 

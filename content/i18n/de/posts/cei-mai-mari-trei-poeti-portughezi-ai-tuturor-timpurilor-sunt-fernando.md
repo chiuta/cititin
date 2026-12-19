@@ -4,6 +4,6 @@ summary: Poetische, zweisprachige (rum./engl.), sinnlich erweiterte Aufführung 
 ---
 ![](/media/2023/02/4.-citit-in-pessoa-fb-cover-2.png)
 
-Poetische, zweisprachige (rum./engl.), sinnlich erweiterte Aufführung mit immersivem Einschlag. Brunch, zubereitet von den „Aktionsdichtern“ Sidonia Doica, Valentina Chiriță, Mara Țibuleac, Sabina Lisievici und Adrian Ciglenean.  Die Visitenkarte des interdisziplinären Kunstlabors Citit În.
+Poetische, zweisprachige (rum./engl.), sinnlich erweiterte Aufführung mit immersivem Einschlag. Brunch, zubereitet von den „Aktionsdichtern“ Sidonia Doica, Valentina Chiriță, Mara Țibuleac, Sabina Lisievici und Adrian Ciglenean.  Die Visitenkarte des interdisziplinären Kunstlabors Gelesen In.
 
 [Link zur Veranstaltung](https://fb.me/e/3obsYbTp8), Details und Reservierungen: cititin23@gmail.com

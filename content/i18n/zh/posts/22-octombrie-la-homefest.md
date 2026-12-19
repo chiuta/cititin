@@ -1,7 +1,7 @@
 ---
-title: 10月22日在 Homefest
-summary: 下周四晚8点起,在 Homefest 期间上演一场 Citit În 演出,改编自 Macedonski 1911 年写的一部默片剧本。演出者:Razvan Valentin Ropotan​、Olga Berar、Ruxandra Coman 和 Adrian Ciglenean
+title: 10月22日在 家园节
+summary: 下周四晚8点起,在 家园节 期间上演一场 沉浸阅读 演出,改编自 马切敦斯基 1911 年写的一部默片剧本。演出者:拉兹万·瓦伦丁·罗波坦​、奥尔加·贝拉尔、鲁克桑德拉·科曼 和 阿德里安·奇格莱尼安
 ---
 ![AFIS-HOMEFEST](/media/2015/10/afis-homefest.jpg)
 
-下周四晚8点起,在 Homefest 期间上演一场 Citit În​ 演出,改编自 Macedonski 1911 年写的一部默片剧本。演出者: Razvan Valentin Ropotan​,Olga Berar、Ruxandra Coman 和 Adrian Ciglenean​
+下周四晚8点起,在 家园节 期间上演一场 沉浸阅读​ 演出,改编自 马切敦斯基 1911 年写的一部默片剧本。演出者: 拉兹万·瓦伦丁·罗波坦​,奥尔加·贝拉尔、鲁克桑德拉·科曼 和 阿德里安·奇格莱尼安​

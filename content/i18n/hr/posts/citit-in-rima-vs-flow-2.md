@@ -1,8 +1,8 @@
 ---
-title: Citit În Rima vs. Flow 2
+title: Čitano u Rima vs. Flow 2
 summary: u tvornici. Bivša tvornica Flacăra u Cluju – hiphop lirika unplugged 🙂 Pojedinosti o događaju ovdje: http://www.facebook.com/events/158849910936944/ Foto Cristina Ropotan Photography: http://www.facebook.c
 ---
-![Citit În Rima vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![Čitano u Rima vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
 u tvornici. Bivša tvornica Flacăra u Cluju – hiphop lirika unplugged 🙂  
 

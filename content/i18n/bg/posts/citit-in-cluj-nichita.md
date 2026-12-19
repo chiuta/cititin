@@ -1,10 +1,10 @@
 ---
-title: Citit În Cluj: Nichita.
-summary: в неделя в Cluj Napoca, в Piano Cazola. подробности за събитието тук: http://www.facebook.com/events/514805235238184/
+title: Четено в Клуж: Никита.
+summary: в неделя в Клуж-Напока, в Piano Cazola. подробности за събитието тук: http://www.facebook.com/events/514805235238184/
 ---
-![Citit În Клуж: Нікита.](/media/2013/02/nichita-stanescu-4.jpg)
+![Четено в Клуж: Никита.](/media/2013/02/nichita-stanescu-4.jpg)
 
-в неделя в Cluj Napoca, в Piano Cazola.  
+в неделя в Клуж-Напока, в Piano Cazola.  
 
 подробности за събитието тук:  
 

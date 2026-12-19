@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit BALVAL DIAMANTENCA
-summary: Poetikano na-dikhlo spektakolo le laboratoriumosko Citit În.
+title: Mišto sas. Arakhlem tumen BALVAL DIAMANTENCA
+summary: Poetikano na-dikhlo spektakolo le laboratoriumosko Ćitino Ande.
 ---
-Poetikano na-dikhlo spektakolo le laboratoriumosko Citit În.
+Poetikano na-dikhlo spektakolo le laboratoriumosko Ćitino Ande.
 
 **Kana:** 25 oktombro 2026, 17:00
 

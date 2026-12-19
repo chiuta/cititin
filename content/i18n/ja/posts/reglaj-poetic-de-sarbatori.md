@@ -6,8 +6,8 @@ summary: アディナ・イフティメ、オルガ・ベラル、アドリア�
 
 **日時:** 2026年12月13日 17:00
 
-**場所:** Strada Grigore Alexandrescu 14, București
+**場所:** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit 祝祭の詩的チューニング](/media/fb/010.jpg)
+![ようこそ、見つけました 祝祭の詩的チューニング](/media/fb/010.jpg)

@@ -1,8 +1,8 @@
 ---
 title: hiper-hakiqat superscrieri 2.0
-summary: Citit În hissiy performansı @Zilele Superscrieri #2, Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu ve Alexandra Scânteianu ile. Friends for Friends Fondu, teşekkür etemiz!
+summary: Oqu İçinde hissiy performansı @Zilele Superscrieri #2, Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu ve Alexandra Scânteianu ile. Friends for Friends Fondu, teşekkür etemiz!
 ---
-Citit În hissiy performansı @Zilele Superscrieri #2
+Oqu İçinde hissiy performansı @Zilele Superscrieri #2
 
 Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu ve Alexandra Scânteianu ile.
 

@@ -1,8 +1,8 @@
 ---
 title: Facebook Galerisi
-summary: Voyager I • Citit În • orb.ro Facebook sayfasının arşivinden görseller, 2012–2026.
+summary: Voyager I • Okundu • orb.ro Facebook sayfasının arşivinden görseller, 2012–2026.
 ---
-Voyager I • Citit În • orb.ro Facebook sayfasının arşivinden görseller, 2012–2026.
+Voyager I • Okundu • orb.ro Facebook sayfasının arşivinden görseller, 2012–2026.
 
 ![Facebook Galerisi](/media/fb/020.png)
 

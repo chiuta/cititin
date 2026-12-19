@@ -1,10 +1,10 @@
 ---
 title: podcast Calea Șearpelui I (work in progress) – 20:30, štvrtok 11.08
-summary: Dnes večer sa Citit În stáva Ascultat În. Nájdete nás online s podcastom naživo s Calea Șearpelui od Gellu Nauma a o nej. Calea Șearpelui I (work in progress) od 20:30 do 21:30 tu
+summary: Dnes večer sa Čítané v stáva Ascultat În. Nájdete nás online s podcastom naživo s Calea Șearpelui od Gellu Nauma a o nej. Calea Șearpelui I (work in progress) od 20:30 do 21:30 tu
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Dnes večer sa Citit În stáva Ascultat În.  
+Dnes večer sa Čítané v stáva Ascultat În.  
 
 Nájdete nás online s podcastom naživo s Calea Șearpelui od Gellu Nauma a o nej.  
 

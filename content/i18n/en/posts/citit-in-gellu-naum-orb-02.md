@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Read In gellu naum
 summary: We catch Olga Berar by the violin and pay Mr Gellu a visit in his dream.
 ---
 We catch Olga Berar by the violin and pay Mr Gellu a visit in his dream.
@@ -8,4 +8,4 @@ We catch Olga Berar by the violin and pay Mr Gellu a visit in his dream.
 
 **Where:** Louis Blanc Show-room no. 10, behind the Government building
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Read In gellu naum](/media/fb/183.jpg)

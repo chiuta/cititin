@@ -1,8 +1,8 @@
 ---
 title: O ORB
-summary: O Citit În, laboratóriu akčnej poézie, a o tejto stránke.
+summary: O Čítané v, laboratóriu akčnej poézie, a o tejto stránke.
 ---
-**ORB** zhromažďuje na jednom mieste články blogu **Citit În** — transdisciplinárneho laboratória akčnej poézie s imerzívnymi poetickými udalosťami, na ktorých publikum číta a počúva so zavretými očami.
+**ORB** zhromažďuje na jednom mieste články blogu **Čítané v** — transdisciplinárneho laboratória akčnej poézie s imerzívnymi poetickými udalosťami, na ktorých publikum číta a počúva so zavretými očami.
 
 ## Archív
 
@@ -16,7 +16,7 @@ Kontakt: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## O orb.ro
 
-orb.ro je jedinečná značka na trhu kultúrnych podujatí, založená na viac ako 15-ročných skúsenostiach z výskumu a produkcie imerzívnych predstavení medziodborového umeleckého laboratória Citit În. Či už ide o divadelné predstavenia, uvedenia kníh alebo imerzívne vizitky pre komerčné značky, orb.ro neustále hľadá zážitok poetického v divadle a poéziu v akcii. Poznávacím znamením našich podujatí je zmierenie zmyslových vnemov reálneho za maskami reality.
+orb.ro je jedinečná značka na trhu kultúrnych podujatí, založená na viac ako 15-ročných skúsenostiach z výskumu a produkcie imerzívnych predstavení medziodborového umeleckého laboratória Čítané v. Či už ide o divadelné predstavenia, uvedenia kníh alebo imerzívne vizitky pre komerčné značky, orb.ro neustále hľadá zážitok poetického v divadle a poéziu v akcii. Poznávacím znamením našich podujatí je zmierenie zmyslových vnemov reálneho za maskami reality.
 
 > „Ernesto Sábato a Gellu Naum pristupujú k slepote ako k možnosti preniknúť do podvedomia, no do iného podvedomia, než aké teoreticky opísal Jung. Slepota sa pre Gellua Nauma stáva jednou z alchymistických ciest, ktoré človeka „umývajú“ od tmy.“ — Dana Pârvan-Jenaru ([čítať viac](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro je jedinečná značka na trhu kultúrnych podujatí, založená na viac 
 
 ## Neviditeľný človek
 
-Neviditeľný človek je seriál imerzívneho divadla, ktorý približuje ľudí a emblematické miesta bukureštských štvrtí. Inšpirovaný rovnomennými románmi H. G. Wellsa a Ralpha Ellisona, seriál voľne skúma podoby neviditeľnosti, od spoločenskej diskriminácie až po rôzne formy sebasabotáže. Epizóda 1 – „Cotrocirea“ bola predstavením pre publikum vyplývajúcim z workshopu „Neviditeľný herec“ (november 2024, Kultur 21, Cotroceni).
+Neviditeľný človek je seriál imerzívneho divadla, ktorý približuje ľudí a emblematické miesta bukureštských štvrtí. Inšpirovaný rovnomennými románmi H. G. Wellsa a Ralpha Ellisona, seriál voľne skúma podoby neviditeľnosti, od spoločenskej diskriminácie až po rôzne formy sebasabotáže. Epizóda 1 – „Prehľadanie“ bola predstavením pre publikum vyplývajúcim z workshopu „Neviditeľný herec“ (november 2024, Kultur 21, Cotroceni).
 
 ## Stanica Voyager I
 

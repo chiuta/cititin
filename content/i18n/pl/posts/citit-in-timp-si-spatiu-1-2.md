@@ -1,5 +1,5 @@
 ---
-title: Citit În czas i przestrzeń (1)
+title: Czytane w czas i przestrzeń (1)
 summary: „Żyj, mówisz, w teraźniejszości; żyj tylko w teraźniejszości. Ale ja nie chcę teraźniejszości, chcę rzeczywistości; chcę rzeczy istniejących, nie czasu, który mierzy rzeczy. Czym jest teraźniejszość? Czymś względnym wobec przeszłości i przyszłości.
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

@@ -1,10 +1,10 @@
 ---
 title: « Laissez-moi marcher muet parmi vous, laissez-moi venir à votre rencontre les yeux fermés. »
-summary: spectacle de poésie sensorielle Citit În Lucian Blaga. À La Colivie !
+summary: spectacle de poésie sensorielle Lu Dans Lucian Blaga. À La Colivie !
 ---
 ![affiche Blaga](/media/2015/04/afis-blaga.jpg)
 
-spectacle de poésie sensorielle Citit În Lucian Blaga. À La Colivie !
+spectacle de poésie sensorielle Lu Dans Lucian Blaga. À La Colivie !
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

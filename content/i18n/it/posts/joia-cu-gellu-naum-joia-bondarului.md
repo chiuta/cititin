@@ -6,6 +6,6 @@ summary: «Allora venne il calabrone. E mentre volava rivestito delle sue meravi
 
 «Tu, calabrone», gli dissi, «non vedi che davanti a te c'è un vetro e che a causa sua la strada che credi libera è solo un'illusione? Perché vedi attraverso di esso, non puoi vedere. La semplicità dell'errore ti ostacola e ti abbatte al suolo. Così capita anche a noi: inciampiamo, accecati dalle trasparenze. Prova anche tu più a destra o più a sinistra, dove ti pare che non ci sia nulla…»
 
-![citit in naum copia](/media/2016/07/citit-in-naum-copy.jpg)
+![letto in naum copia](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

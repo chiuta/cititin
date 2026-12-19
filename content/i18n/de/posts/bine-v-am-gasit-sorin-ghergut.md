@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: Gut. Hab euch gefunden Sorin Gherguț
 summary: Nicht-visuelle poetische Theateraufführung.
 ---
 Nicht-visuelle poetische Theateraufführung.
@@ -10,7 +10,7 @@ Nicht-visuelle poetische Theateraufführung.
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Gut. Hab euch gefunden Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Gut. Hab euch gefunden Sorin Gherguț](/media/fb/002.jpg)

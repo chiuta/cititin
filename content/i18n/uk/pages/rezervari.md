@@ -1,12 +1,12 @@
 ---
 title: Бронювання
-summary: Забронюйте місце на станції Voyager I: програма, адреса та карта.
+summary: Забронюйте місце на станції Вояджер I: програма, адреса та карта.
 ---
-![Програма зустрічі станції Voyager I](/media/orb/voyager11nov26.jpg)
+![Програма зустрічі станції Вояджер I](/media/orb/voyager11nov26.jpg)
 
-## Програма зустрічі станції Voyager I
+## Програма зустрічі станції Вояджер I
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[вулиця Григоре Александреску 14, Бухарест](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Для бронювання можна надіслати повідомлення на [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) або в [WhatsApp](https://wa.me/40721831160).
 

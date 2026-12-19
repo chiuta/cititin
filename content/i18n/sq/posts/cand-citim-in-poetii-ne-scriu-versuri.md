@@ -1,8 +1,8 @@
 ---
 title: kur lexojmë (në), poetët na shkruajnë vargje
-summary: Për Citit În Iv Naivi kemi: • Poezi të palexuar kurrë më parë • 4 performerë, 35 karrige dhe një poet (vetë Iv) 💫 lidhja e ngjarjes
+summary: Për Lexuar Në Iv Naivi kemi: • Poezi të palexuar kurrë më parë • 4 performerë, 35 karrige dhe një poet (vetë Iv) 💫 lidhja e ngjarjes
 ---
-Për Citit În Iv Naivi kemi:
+Për Lexuar Në Iv Naivi kemi:
 
 • Poezi e palexuar kurrë më parë
 

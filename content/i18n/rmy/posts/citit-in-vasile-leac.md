@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Ćitino Ande Vasile Leac
 summary: „O andruno film” ko sereda katar e 20:00 ko A46 Venue. Pe e rodipen le publikako, e poezija le akcijakiri boldel-pe pale.
 ---
 „O andruno film” ko sereda katar e 20:00 ko A46 Venue. Pe e rodipen le publikako, e poezija le akcijakiri boldel-pe pale.
@@ -8,6 +8,6 @@ summary: „O andruno film” ko sereda katar e 20:00 ko A46 Venue. Pe e rodipen
 
 **Kaj:** A46 Venue, Bukurešti
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Ćitino Ande Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Ćitino Ande Vasile Leac](/media/fb/086.jpg)

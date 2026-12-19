@@ -1,8 +1,8 @@
 ---
-title: Citit În ce temps et cet espace (2)
+title: Lu Dans ce temps et cet espace (2)
 summary: Le poète sans pareil = Mircea Cărtărescu au carré – et pourtant, la leçon sur le cube
 ---
-![Citit în ce temps et espace affiche 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![Lu dans ce temps et espace affiche 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 Le poète sans pareil = Mircea Cărtărescu au carré – et pourtant, la leçon sur le cube
 
@@ -12,9 +12,9 @@ plus de fractions poétiques ici :
 
 Vive la force d’Eminescu !
 
-![Citit În en ce temps et cet espace (2)](/media/fb/232.jpg)
+![Lu Dans en ce temps et cet espace (2)](/media/fb/232.jpg)
 
 
-![Citit În en ce temps et cet espace (2)](/media/fb/230.jpg)
+![Lu Dans en ce temps et cet espace (2)](/media/fb/230.jpg)
 
-![Citit În en ce temps et cet espace (2)](/media/fb/231.jpg)
+![Lu Dans en ce temps et cet espace (2)](/media/fb/231.jpg)

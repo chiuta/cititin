@@ -1,10 +1,10 @@
 ---
-title: Citit în Nichita. Slatina의 Eugen Ionescu 문화센터에서
-summary: 3월 17일 일요일 17:30, Slatina의 “Eugen Ionescu” 문화센터에서. 예약 0722.648.969. 행사 자세히 보기: http://www.facebook.com/events/139643936210273/
+title: 속 읽기 니키타. 슬라티나의 오이겐 이오네스쿠 문화센터에서
+summary: 3월 17일 일요일 17:30, 슬라티나의 “오이겐 이오네스쿠” 문화센터에서. 예약 0722.648.969. 행사 자세히 보기: http://www.facebook.com/events/139643936210273/
 ---
-![Citit în 니키타. 슬라티나의 으젠 이오네스코 문화센터에서](/media/2013/03/1-nichita-slatina.jpg)
+![속 읽기 니키타. 슬라티나의 으젠 이오네스코 문화센터에서](/media/2013/03/1-nichita-slatina.jpg)
 
-3월 17일 일요일 17:30, Slatina의 “Eugen Ionescu” 문화센터에서.
+3월 17일 일요일 17:30, 슬라티나의 “오이겐 이오네스쿠” 문화센터에서.
 
 예약 0722.648.969.  
 
@@ -12,4 +12,4 @@ summary: 3월 17일 일요일 17:30, Slatina의 “Eugen Ionescu” 문화센터
 
 [http://www.facebook.com/events/139643936210273/](http://www.facebook.com/events/139643936210273/)
 
-![Citit în 니키타. 슬라티나의 으젠 이오네스코 문화센터에서](/media/fb/284.jpg)
+![속 읽기 니키타. 슬라티나의 으젠 이오네스코 문화센터에서](/media/fb/284.jpg)

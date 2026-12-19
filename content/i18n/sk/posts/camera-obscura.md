@@ -9,7 +9,7 @@ Filozofická fakulta, Splaiul Independenței č. 204, Bukurešť
 
 - Básnici: Kira Valentina, Cosmina Moroșan, Mircea Andrei Florea
 - Maliari: BenTereZ, Radu Carp, Danny Greenhalgh
-- Citit în / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
+- Čítané v / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
 - 1001 umení: Victor Briceag, Cristian Cojanu
 
 [Rezervuj si miesto](mailto:teatruimersiv@gmail.com?subject=Rezervare%20Camera%20Obscura)

@@ -6,7 +6,7 @@ summary: telefono / SMS, retpoŝto, WhatsApp, adreso, informilo kaj donacoj.
 
 **Retpoŝto por rezervoj kaj Stacio Voyager I:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**Retpoŝto de Citit În:** cititin23@gmail.com
+**Retpoŝto de Legita En:** cititin23@gmail.com
 
 **Adreso:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([mapo](#/pagina/rezervari))
 

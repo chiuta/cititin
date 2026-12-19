@@ -1,11 +1,11 @@
 ---
-title: citit în gellu naum
-summary: Olga Berar를 바이올린째로 붙잡아 꿈속에서 Gellu 선생님을 찾아뵙니다.
+title: 속 읽기 옐루 나움
+summary: 올가 베라르를 바이올린째로 붙잡아 꿈속에서 옐루 선생님을 찾아뵙니다.
 ---
-Olga Berar를 바이올린째로 붙잡아 꿈속에서 Gellu 선생님을 찾아뵙니다.
+올가 베라르를 바이올린째로 붙잡아 꿈속에서 옐루 선생님을 찾아뵙니다.
 
 **일시:** 2025년 7월 9일
 
-**장소:** Show-room Louis Blanc nr. 10, 정부 청사 뒤편
+**장소:** 루이 블랑 쇼룸 10번지, 정부 청사 뒤편
 
-![Citit în 옐루 나움](/media/fb/183.jpg)
+![속 읽기 옐루 나움](/media/fb/183.jpg)

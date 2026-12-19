@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Spettacolo poetico non visivo del laboratorio Citit În.
+title: Bene. Vi abbiamo trovati Nina Cassian
+summary: Spettacolo poetico non visivo del laboratorio Letto In.
 ---
-Spettacolo poetico non visivo del laboratorio Citit În.
+Spettacolo poetico non visivo del laboratorio Letto In.
 
 **Quando:** 18 ottobre 2026, 17:00
 
@@ -10,4 +10,4 @@ Spettacolo poetico non visivo del laboratorio Citit În.
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bene. Vi abbiamo trovati Nina Cassian](/media/fb/151.jpg)

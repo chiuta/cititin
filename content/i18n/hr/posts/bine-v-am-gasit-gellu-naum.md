@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Nevizualna poetska predstava laboratorija Citit În.
+title: Dobro. Našli smo vas Gellu Naum
+summary: Nevizualna poetska predstava laboratorija Čitano u.
 ---
-Nevizualna poetska predstava laboratorija Citit În.
+Nevizualna poetska predstava laboratorija Čitano u.
 
 **Kada:** 11. listopada 2026., 17:00
 

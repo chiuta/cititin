@@ -1,5 +1,5 @@
 ---
-title: 暗闇の詩――Alchemiaにて
+title: 暗闇の詩――アルケミアにて
 summary: イベントの詳細: http://www.facebook.com/events/156236027863394/
 ---
 ![アルケミアでの暗闇の詩](/media/2013/02/poeme-pe-intuneric.jpg)

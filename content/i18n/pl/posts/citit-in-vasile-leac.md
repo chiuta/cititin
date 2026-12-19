@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Czytane w Vasile Leac
 summary: „Film wewnętrzny” w środę od godz. 20:00 w A46 Venue. Na życzenie publiczności poezja czynu wraca.
 ---
 „Film wewnętrzny” w środę od godz. 20:00 w A46 Venue. Na życzenie publiczności poezja czynu wraca.
@@ -8,6 +8,6 @@ summary: „Film wewnętrzny” w środę od godz. 20:00 w A46 Venue. Na życzen
 
 **Gdzie:** A46 Venue, Bukareszt
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Czytane w Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Czytane w Vasile Leac](/media/fb/086.jpg)

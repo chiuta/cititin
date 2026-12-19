@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: Mišto sas. Arakhlem tumen Sorin Gherguț
 summary: Spektakolo le na-dikhlo poetikane teatroskoro.
 ---
 Spektakolo le na-dikhlo poetikane teatroskoro.
@@ -10,7 +10,7 @@ Spektakolo le na-dikhlo poetikane teatroskoro.
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Mišto sas. Arakhlem tumen Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Mišto sas. Arakhlem tumen Sorin Gherguț](/media/fb/002.jpg)

@@ -1,12 +1,12 @@
 ---
-title: Citit În Nichita – sensory pirouettes in Focșani
+title: Read In Nichita – sensory pirouettes in Focșani
 summary: after 6 years the labyrinth returns home to Focșani hand in hand with Nichita.
 ---
-![Citit În Nichita - sensory pirouettes in Focșani](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
+![Read In Nichita - sensory pirouettes in Focșani](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
 
 after 6 years the labyrinth returns home to Focșani hand in hand with Nichita.
 
-Citit În Nichita at the Mr. Ghe. Pastia Athenaeum, Focșani, Thursday 6 June, from 6:00 pm
+Read In Nichita at the Mr. Ghe. Pastia Athenaeum, Focșani, Thursday 6 June, from 6:00 pm
 
 Event details:
 

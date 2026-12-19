@@ -1,8 +1,8 @@
 ---
-title: Citit În Zeit und Raum (1)
+title: Gelesen In Zeit und Raum (1)
 summary: „Lebe, sagst du, in der Gegenwart; lebe nur in der Gegenwart. Aber ich will nicht die Gegenwart, ich will die Wirklichkeit; ich will existierende Dinge, nicht die Zeit, die die Dinge misst. Was ist die Gegenwart? Etwas 
 ---
-![Plakat-citit-in-zeit-und-raum](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
+![Plakat-gelesen in-zeit-und-raum](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
 „Lebe, sagst du, in der Gegenwart;  
 

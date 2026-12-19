@@ -1,5 +1,5 @@
 ---
-title: citit în nina cassian
+title: olvas be nina cassian
 summary: “Mallarmé fanatikusai voltunk (…). Avantgardisták voltunk a művészetben, mint oly sokan körülöttünk, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, mások más tájakról, Tristan Tzara, Éluard, Breton, Jarry, elbűvöltek a *Minotaure* képei, Kandinsky, Majakovszkij költeményei és az újítás minden formája.”
 ---
 “Mallarmé fanatikusai voltunk (…). Avantgardisták voltunk a művészetben, mint oly sokan körülöttünk, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, mások más tájakról, Tristan Tzara, Éluard, Breton, Jarry, elbűvöltek a *Minotaure* képei, Kandinsky, Majakovszkij költeményei és az újítás minden formája.”

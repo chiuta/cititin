@@ -1,8 +1,8 @@
 ---
-title: Citit în toi, beauté !
+title: Lu dans toi, beauté !
 summary: Des vers et de fines sensations pour Toi le 7 mars à Carol 53. Réservations au 0722.648.969, dans la limite de 35 places disponibles (réservé aux femmes).
 ---
-![Citit în toi, beauté !](/media/2013/03/citit-in-tine.jpg)
+![Lu dans toi, beauté !](/media/2013/03/citit-in-tine.jpg)
 
 Des vers et de fines sensations pour Toi le 7 mars à Carol 53. Réservations au 0722.648.969, dans la limite de 35 places disponibles (réservé aux femmes).
 

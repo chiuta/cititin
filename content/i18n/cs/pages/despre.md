@@ -1,8 +1,8 @@
 ---
 title: O ORB
-summary: ORB shromažďuje na jednom místě články blogu Citit În — transdisciplinární laboratoře akční poezie s imerzivními poetickými událostmi, při nichž publikum čte a naslouchá se zavřenýma očima.
+summary: ORB shromažďuje na jednom místě články blogu Čteno v — transdisciplinární laboratoře akční poezie s imerzivními poetickými událostmi, při nichž publikum čte a naslouchá se zavřenýma očima.
 ---
-**ORB** shromažďuje na jednom místě články blogu **Citit În** — transdisciplinární laboratoře akční poezie s imerzivními poetickými událostmi, při nichž publikum čte a naslouchá se zavřenýma očima.
+**ORB** shromažďuje na jednom místě články blogu **Čteno v** — transdisciplinární laboratoře akční poezie s imerzivními poetickými událostmi, při nichž publikum čte a naslouchá se zavřenýma očima.
 
 ## Archiv
 
@@ -16,7 +16,7 @@ Kontakt: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## O orb.ro
 
-orb.ro je jedinečná značka na trhu kulturních akcí, opřená o více než 15 let výzkumu a produkce imerzivního divadla v interdisciplinární umělecké laboratoři Citit În. Ať jde o divadelní představení, křty knih nebo imerzivní vizitky pro komerční značky, orb.ro neustále hledá zkušenost poetického v divadle a poezii v akci. Poznávacím znamením našich akcí je smiřování smyslových vjemů reálného za maskami skutečnosti.
+orb.ro je jedinečná značka na trhu kulturních akcí, opřená o více než 15 let výzkumu a produkce imerzivního divadla v interdisciplinární umělecké laboratoři Čteno v. Ať jde o divadelní představení, křty knih nebo imerzivní vizitky pro komerční značky, orb.ro neustále hledá zkušenost poetického v divadle a poezii v akci. Poznávacím znamením našich akcí je smiřování smyslových vjemů reálného za maskami skutečnosti.
 
 > „Ernesto Sábato a Gellu Naum pojímají slepotu jako možnost proniknout do podvědomí, avšak do podvědomí jinak teoretizovaného než u Junga. Slepota se pro Gellu Nauma stává jednou z alchymistických cest, které člověka „omývají“ od tmy.“ — Dana Pârvan-Jenaru ([číst dál](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro je jedinečná značka na trhu kulturních akcí, opřená o více než 1
 
 ## Neviditelný muž
 
-Neviditelný muž je seriál imerzivního divadla, který představuje emblematické lidi a místa bukurešťských čtvrtí. Inspirován stejnojmennými romány H. G. Wellse a Ralpha Ellisona volně zkoumá podoby neviditelnosti, od sociální diskriminace po různé formy sebesabotáže. Epizoda 1 – „Cotrocirea“ byla veřejnou ukázkou workshopu „Neviditelný herec“ (listopad 2024, Kultur 21, Cotroceni).
+Neviditelný muž je seriál imerzivního divadla, který představuje emblematické lidi a místa bukurešťských čtvrtí. Inspirován stejnojmennými romány H. G. Wellse a Ralpha Ellisona volně zkoumá podoby neviditelnosti, od sociální diskriminace po různé formy sebesabotáže. Epizoda 1 – „Šťourání“ byla veřejnou ukázkou workshopu „Neviditelný herec“ (listopad 2024, Kultur 21, Cotroceni).
 
 ## Stanice Voyager I
 

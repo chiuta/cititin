@@ -1,17 +1,17 @@
 ---
-title: Агенда Citit În
-summary: Агенда Citit În: 28. март – Citit În Iv Наивни http://www.facebook.com/events/235673879911484/ 30. март – Citit În Goga http://www.facebook.com/events/488236034564431/ 2. април – Citit În Nichita
+title: Агенда Читано у
+summary: Агенда Читано у: 28. март – Читано у Иву Наивном http://www.facebook.com/events/235673879911484/ 30. март – Читано у Гоги http://www.facebook.com/events/488236034564431/ 2. април – Читано у Никити
 ---
-Агенда Citit În:  
+Агенда Читано у:  
 
-28. март – Citit În Iv Наивни [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28. март – Читано у Иву Наивном [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30. март – Citit În Goga  
+30. март – Читано у Гоги  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2. април – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2. април – Читано у Никити http://www.facebook.com/events/633530923340821/  
 
-6. април – Morrison (у Позоришту у дневној соби, потврда у току)  
+6. април – Морисон (у Позоришту у дневној соби, потврда у току)  
 
 У мају – премијера чулно-лавиринтског позоришта „Ујка Вања“

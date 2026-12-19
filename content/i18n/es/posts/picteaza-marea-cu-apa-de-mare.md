@@ -1,8 +1,8 @@
 ---
 title: «Pinta el mar con agua de mar»
-summary: es el título de nuestro próximo espectáculo de teatro sensorial-laberinto bajo la denominación «Citit În». Así pues, «Pinta el mar con agua de mar» en el Parque Herăstrău los días 10, 11 y 12 de agosto 🙂 Para reservas,
+summary: es el título de nuestro próximo espectáculo de teatro sensorial-laberinto bajo la denominación «Leído en». Así pues, «Pinta el mar con agua de mar» en el Parque Herăstrău los días 10, 11 y 12 de agosto 🙂 Para reservas,
 ---
-es el título de nuestro próximo espectáculo de teatro sensorial-laberinto bajo la denominación «Citit În».
+es el título de nuestro próximo espectáculo de teatro sensorial-laberinto bajo la denominación «Leído en».
 
 Así pues, «Pinta el mar con agua de mar» en el Parque Herăstrău los días 10, 11 y 12 de agosto 🙂
 

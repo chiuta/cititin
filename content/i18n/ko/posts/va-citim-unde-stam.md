@@ -1,10 +1,10 @@
 ---
 title: 우리가 있는 곳에서 읽어 드립니다
-summary: 목요일 8시에 도시 변두리에서 16명을 읽고, 그런 다음 Dimitrie Leonida 지하철역에서 곧장 IMGB-Pipera 간선도로로 풀어 줍니다. Should be fun for everyone
+summary: 목요일 8시에 도시 변두리에서 16명을 읽고, 그런 다음 디미트리에 레오니다 지하철역에서 곧장 IMGB-피페라 간선도로로 풀어 줍니다. Should be fun for everyone
 ---
 ![우리가 있는 곳 A4 최종 안에서 읽다](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
-목요일 8시에 도시 변두리에서 16명을 읽고, 그런 다음 Dimitrie Leonida 지하철역에서 곧장 IMGB-Pipera 간선도로로 풀어 줍니다.  
+목요일 8시에 도시 변두리에서 16명을 읽고, 그런 다음 디미트리에 레오니다 지하철역에서 곧장 IMGB-피페라 간선도로로 풀어 줍니다.  
 
 Should be fun for everyone  
 

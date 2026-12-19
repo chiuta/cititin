@@ -1,8 +1,8 @@
 ---
 title: when we read (in), the poets write us verses
-summary: For Citit În Iv the Naive we have:
+summary: For Read In Iv the Naive we have:
 ---
-For Citit În Iv the Naive we have:
+For Read In Iv the Naive we have:
 
 • Poetry never read before
 

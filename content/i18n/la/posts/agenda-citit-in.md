@@ -1,16 +1,16 @@
 ---
-title: Agenda Citit În
-summary: Agenda Citit În: XXVIII Martii – Citit În Iv ille Simplex http://www.facebook.com/events/235673879911484/ XXX Martii – Citit În Goga http://www.facebook.com/events/488236034564431/ II Aprilis – Citit În Nichita
+title: Agenda Lectum In
+summary: Agenda Lectum In: XXVIII Martii – Lectum In Iv ille Simplex http://www.facebook.com/events/235673879911484/ XXX Martii – Lectum In Goga http://www.facebook.com/events/488236034564431/ II Aprilis – Lectum In Nichita
 ---
-Agenda Citit În:  
+Agenda Lectum In:  
 
-XXVIII Martii – Citit În Iv ille Simplex [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+XXVIII Martii – Lectum In Iv ille Simplex [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-XXX Martii – Citit În Goga  
+XXX Martii – Lectum In Goga  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-II Aprilis – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+II Aprilis – Lectum In Nichita http://www.facebook.com/events/633530923340821/  
 
 VI Aprilis – Morrison (in Theatro Conclavis, confirmatione exspectata)  
 

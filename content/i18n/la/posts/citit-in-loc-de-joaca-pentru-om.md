@@ -1,5 +1,5 @@
 ---
-title: Citit În – locus ludendi pro homine
+title: Lectum In – locus ludendi pro homine
 summary: Sessio aperta laboratorii.
 ---
 Sessio aperta laboratorii.

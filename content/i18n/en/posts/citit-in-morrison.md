@@ -1,8 +1,8 @@
 ---
-title: Citit În Morrison
+title: Read In Morrison
 summary: on Saturday, at the Living-Room Theatre.
 ---
-![Citit În Morrison](/media/2013/02/jim-morrison.jpg)
+![Read In Morrison](/media/2013/02/jim-morrison.jpg)
 
 on Saturday, at the Living-Room Theatre.
 

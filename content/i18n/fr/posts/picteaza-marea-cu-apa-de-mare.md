@@ -1,8 +1,8 @@
 ---
 title: « Peins la mer avec de l’eau de mer »
-summary: est le titre de notre prochain spectacle de théâtre sensoriel-labyrinthe sous la bannière « Citit În ».
+summary: est le titre de notre prochain spectacle de théâtre sensoriel-labyrinthe sous la bannière « Lu Dans ».
 ---
-est le titre de notre prochain spectacle de théâtre sensoriel-labyrinthe sous la bannière « Citit În ».
+est le titre de notre prochain spectacle de théâtre sensoriel-labyrinthe sous la bannière « Lu Dans ».
 
 Donc, « Peins la mer avec de l’eau de mer » au parc Herăstrău les 10, 11 et 12 août 🙂
 

@@ -1,15 +1,15 @@
 ---
-title: Camera Obscura
+title: 카메라 옵스쿠라
 summary: 2025년 10월 19일 일요일, 17:30, 철학과 — 세 명의 시인, 세 명의 화가, 쉰 개의 내면 공간.
 ---
 **2025년 10월 19일 일요일 · 17:30 · 1시간 30분**
-철학과(Facultatea de Filosofie), Splaiul Independenței nr. 204, București
+철학부, 스플라이울 인데펜덴체이 204번지, 부쿠레슈티
 
 **시적인 것의 빛 속에서 우리는 지나가는 세 시인을 포착하고, 쉰 개의 내면 공간에서 세 화가의 뒤집힌 상을 얻습니다. yay, 새로운 실명의 부분들!**
 
-- 시인: Kira Valentina, Cosmina Moroșan, Mircea Andrei Florea
-- 화가: BenTereZ, Radu Carp, Danny Greenhalgh
-- Citit în / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
-- 1001 arte: Victor Briceag, Cristian Cojanu
+- 시인: 키라 발렌티나, 코스미나 모로샨, 미르체아 안드레이 플로레아
+- 화가: 벤테레즈, 라두 카르프, 대니 그린핼
+- 속 읽기 / orb.ro: 올가 베라르, 루이자 긴더, 미하이 둘레아, 알렉산드루 프리베아구, 아드리안 치글레네안
+- 1001 예술: 빅토르 브리체아그, 크리스티안 코자누
 
 [자리 예약하기](mailto:teatruimersiv@gmail.com?subject=Rezervare%20Camera%20Obscura)

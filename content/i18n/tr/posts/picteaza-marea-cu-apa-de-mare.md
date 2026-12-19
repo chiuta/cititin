@@ -1,8 +1,8 @@
 ---
 title: “Denizi deniz suyuyla boya”
-summary: “Citit În” adı altındaki bir sonraki duyusal-labirent tiyatro oyunumuzun adıdır. Yani “Denizi deniz suyuyla boya” 10, 11 ve 12 Ağustos'ta Herăstrău Parkı'nda 🙂 Rezervasyon için,
+summary: “Okundu” adı altındaki bir sonraki duyusal-labirent tiyatro oyunumuzun adıdır. Yani “Denizi deniz suyuyla boya” 10, 11 ve 12 Ağustos'ta Herăstrău Parkı'nda 🙂 Rezervasyon için,
 ---
-“Citit În” adı altındaki bir sonraki duyusal-labirent tiyatro oyunumuzun adıdır.
+“Okundu” adı altındaki bir sonraki duyusal-labirent tiyatro oyunumuzun adıdır.
 
 Yani “Denizi deniz suyuyla boya” 10, 11 ve 12 Ağustos'ta Herăstrău Parkı'nda 🙂
 

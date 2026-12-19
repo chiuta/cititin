@@ -2,7 +2,7 @@
 title: undici poesie riflessive (77 to go…)
 summary: spettacolo di poesia sensoriale nell'ambito del progetto No.88 alla ArtYourself Gallery https://www.facebook.com/events/1784308445128329/ «apro la finestra e faccio parte del mondo appena uscito dalla doccia
 ---
-![locandina citit in riflessivi 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![locandina letto in riflessivi 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 spettacolo di poesia sensoriale nell'ambito del progetto [No.88](http://bit.ly/1HYyZBE) alla ArtYourself Gallery
 

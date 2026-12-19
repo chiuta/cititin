@@ -1,16 +1,16 @@
 ---
 title: se8tembr10 2018 (III)
-summary: 보이는 음악 / 보이지 않는 연극 마이크로 페스티벌 세 번째 회 Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+summary: 보이는 음악 / 보이지 않는 연극 마이크로 페스티벌 세 번째 회 올가 베라르 • 콘스탄틴 바시카 • 줄리 헌던 • 존 아이버스 • 에밀 플레슈카 • 속 읽기 • 라두 니체스쿠 • 미루나 블라다 • 스베틀라나 크르스테안 • ARCUB • CCRMA
 ---
 보이는 음악 / 보이지 않는 연극 마이크로 페스티벌 세 번째 회
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+올가 베라르 • 콘스탄틴 바시카 • 줄리 헌던 • 존 아이버스 • 에밀 플레슈카 • 속 읽기 • 라두 니체스쿠 • 미루나 블라다 • 스베틀라나 크르스테안 • ARCUB • CCRMA
 
-케이터링: Latin Pizza
+케이터링: 라틴 피자
 
-인쇄: Popești Print
+인쇄: 포페슈티 프린트
 
-사진: Nicolae Burcă
+사진: 니콜라에 부르커
 
 ![](/media/2018/11/img_4089.jpg)
 

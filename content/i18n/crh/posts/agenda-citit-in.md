@@ -1,16 +1,16 @@
 ---
-title: Citit În ajandası
-summary: Citit În ajandası: 28 mart – Citit În Iv safdil http://www.facebook.com/events/235673879911484/ 30 mart – Citit În Goga http://www.facebook.com/events/488236034564431/ 2 aprel – Citit În Nichita
+title: Oqu İçinde ajandası
+summary: Oqu İçinde ajandası: 28 mart – Oqu İçinde Iv safdil http://www.facebook.com/events/235673879911484/ 30 mart – Oqu İçinde Goga http://www.facebook.com/events/488236034564431/ 2 aprel – Oqu İçinde Nichita
 ---
-Citit În ajandası:  
+Oqu İçinde ajandası:  
 
-28 mart – Citit În Iv safdil [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 mart – Oqu İçinde Iv safdil [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30 mart – Citit În Goga  
+30 mart – Oqu İçinde Goga  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 aprel – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2 aprel – Oqu İçinde Nichita http://www.facebook.com/events/633530923340821/  
 
 6 aprel – Morrison (Teatruldesufragerie’de, tasdiqlanuv devam ete)  
 

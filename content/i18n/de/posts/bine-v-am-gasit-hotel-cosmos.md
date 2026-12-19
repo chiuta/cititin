@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit HOTEL COSMOS
+title: Gut. Hab euch gefunden HOTEL COSMOS
 summary: Nicht-visuelles Theater, ausgehend von der Anthologie rumänischer Science-Fiction-Lyrik „Hotel Cosmos“, erschienen bei Fractalia und herausgegeben von Vasile Leac. Entführende Sonntage im Stationsraum.
 ---
 Nicht-visuelles Theater, ausgehend von der Anthologie rumänischer Science-Fiction-Lyrik „Hotel Cosmos“, erschienen bei Fractalia und herausgegeben von Vasile Leac. Entführende Sonntage im Stationsraum.
@@ -10,9 +10,9 @@ Nicht-visuelles Theater, ausgehend von der Anthologie rumänischer Science-Ficti
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Gut. Hab euch gefunden HOTEL COSMOS](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Gut. Hab euch gefunden HOTEL COSMOS](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Gut. Hab euch gefunden HOTEL COSMOS](/media/fb/310.jpg)

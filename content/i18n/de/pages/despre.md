@@ -1,8 +1,8 @@
 ---
 title: Über ORB
-summary: Über Citit În, das Labor für Aktionspoesie, und über diese Website.
+summary: Über Gelesen In, das Labor für Aktionspoesie, und über diese Website.
 ---
-**ORB** versammelt an einem Ort die Artikel des Blogs **Citit În** — eines transdisziplinären Labors für Aktionspoesie, mit immersiven poetischen Veranstaltungen, bei denen das Publikum mit geschlossenen Augen liest und zuhört.
+**ORB** versammelt an einem Ort die Artikel des Blogs **Gelesen In** — eines transdisziplinären Labors für Aktionspoesie, mit immersiven poetischen Veranstaltungen, bei denen das Publikum mit geschlossenen Augen liest und zuhört.
 
 ## Das Archiv
 
@@ -16,7 +16,7 @@ Kontakt: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## Über orb.ro
 
-orb.ro ist eine einzigartige Marke auf dem Markt für Kulturveranstaltungen, die auf der über 15-jährigen Erfahrung in Forschung und Produktion immersiver Aufführungen des interdisziplinären Kunstlabors Citit În beruht. Ob Theateraufführungen, Buchpräsentationen oder immersive Visitenkarten für Handelsmarken – orb.ro sucht beständig nach der Erfahrung des Poetischen im Theater und nach der Poesie in Aktion. Das Kennzeichen unserer Veranstaltungen ist die Versöhnung der sinnlichen Wahrnehmungen des Wirklichen jenseits der Masken der Realität.
+orb.ro ist eine einzigartige Marke auf dem Markt für Kulturveranstaltungen, die auf der über 15-jährigen Erfahrung in Forschung und Produktion immersiver Aufführungen des interdisziplinären Kunstlabors Gelesen In beruht. Ob Theateraufführungen, Buchpräsentationen oder immersive Visitenkarten für Handelsmarken – orb.ro sucht beständig nach der Erfahrung des Poetischen im Theater und nach der Poesie in Aktion. Das Kennzeichen unserer Veranstaltungen ist die Versöhnung der sinnlichen Wahrnehmungen des Wirklichen jenseits der Masken der Realität.
 
 > „Ernesto Sábato und Gellu Naum behandeln die Blindheit als Möglichkeit, ins Unterbewusste vorzudringen, doch in einem anderen Unterbewussten als dem von Jung theoretisierten. Die Blindheit wird für Gellu Naum zu einem der alchemistischen Wege, die den Menschen von der Dunkelheit «reinwaschen».“ — Dana Pârvan-Jenaru ([weiterlesen](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro ist eine einzigartige Marke auf dem Markt für Kulturveranstaltungen, die
 
 ## Der Unsichtbare Mensch
 
-Der Unsichtbare Mensch (Omul Invizibil) ist eine immersive Theaterserie, die emblematische Menschen und Orte aus den Bukarester Stadtvierteln porträtiert. Angeregt von den gleichnamigen Romanen von H. G. Wells und Ralph Ellison, behandelt die Serie frei die Facetten der Unsichtbarkeit, von sozialer Diskriminierung bis zu verschiedenen Formen der Selbstsabotage. Folge 1 – „Cotrocirea“ war eine Aufführung vor Publikum im Anschluss an den Workshop „Der Unsichtbare Schauspieler“ (November 2024, Kultur 21, Cotroceni).
+Der Unsichtbare Mensch (Omul Invizibil) ist eine immersive Theaterserie, die emblematische Menschen und Orte aus den Bukarester Stadtvierteln porträtiert. Angeregt von den gleichnamigen Romanen von H. G. Wells und Ralph Ellison, behandelt die Serie frei die Facetten der Unsichtbarkeit, von sozialer Diskriminierung bis zu verschiedenen Formen der Selbstsabotage. Folge 1 – „Das Herumtasten“ war eine Aufführung vor Publikum im Anschluss an den Workshop „Der Unsichtbare Schauspieler“ (November 2024, Kultur 21, Cotroceni).
 
 ## Station Voyager I
 

@@ -1,5 +1,5 @@
 ---
-title: citit în cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00
+title: letto in cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00
 summary: Tre attori, un violino, Nichita Stănescu. Tu chiudi solo gli occhi e leggi. Non all'esterno, ma dentro di te. Questa volta vi preghiamo di prenotare al 0722.748.668 o a cititin@gmail.com perché i posti sono limitati a 30.
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)
@@ -14,9 +14,9 @@ Naturalmente accettiamo donazioni !
 
 🙂
 
-![citit în cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00](/media/fb/019.jpg)
+![letto in cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00](/media/fb/019.jpg)
 
-![citit în cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00](/media/fb/324.jpg)
+![letto in cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00](/media/fb/324.jpg)
 
 
-![citit în cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00](/media/fb/325.jpg)
+![letto in cinque – lunedì 19 novembre, Casa Carol 53, ore 21:00](/media/fb/325.jpg)

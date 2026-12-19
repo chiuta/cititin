@@ -6,7 +6,7 @@ summary: telephonum / SMS, epistula electronica, WhatsApp, inscriptio, nuntii et
 
 **Epistula electronica pro reservationibus et Statione Voyager I:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**Epistula electronica Citit În:** cititin23@gmail.com
+**Epistula electronica Lectum In:** cititin23@gmail.com
 
 **Inscriptio:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([tabula](#/pagina/rezervari))
 

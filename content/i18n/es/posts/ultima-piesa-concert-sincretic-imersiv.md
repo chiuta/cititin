@@ -1,5 +1,5 @@
 ---
-title: Ultima piesă – concierto sincrético inmersivo
+title: La última pieza – concierto sincrético inmersivo
 summary: Concierto sincrético inmersivo en MINA – Museo del Arte Nuevo Inmersivo, Bucarest.
 ---
 Concierto sincrético inmersivo en MINA – Museo del Arte Nuevo Inmersivo, Bucarest.

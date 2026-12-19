@@ -1,10 +1,10 @@
 ---
 title: “Pustite me da hodam nijem među vama, da vam izađem ususret zatvorenih očiju.”
-summary: predstava senzorne poezije Citit În Lucian Blaga. U Kavezu! https://www.facebook.com/events/1546049528757067/ Ovdje je moja kuća. S onu stranu sunce i vrt s košnicama. Vi prolazite cestom, gledate kroz rešetke vrata
+summary: predstava senzorne poezije Čitano u Lucian Blaga. U Kavezu! https://www.facebook.com/events/1546049528757067/ Ovdje je moja kuća. S onu stranu sunce i vrt s košnicama. Vi prolazite cestom, gledate kroz rešetke vrata
 ---
 ![plakat blaga](/media/2015/04/afis-blaga.jpg)
 
-predstava senzorne poezije Citit În Lucian Blaga. U Kavezu!
+predstava senzorne poezije Čitano u Lucian Blaga. U Kavezu!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

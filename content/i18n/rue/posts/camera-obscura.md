@@ -1,15 +1,15 @@
 ---
-title: Camera Obscura
+title: Камера обскура
 summary: Неділя 19 октобра 2025, 17:30, Філософскый факултет — тройо поетів, тройо малярів, пятдесят внутрішніх просторів.
 ---
 **Неділя 19 октобра 2025 · 17:30 · 1 год 30 хв**
-Філософскый факултет, Splaiul Independenței nr. 204, București
+Філософскый факултет, Набережна Незалежности nr. 204, Бухарест
 
 **В світлї поетічного зазначиме мимоходом тройо поетів і одержиме в пятдесятёх внутрішніх просторах перевернутый образ тройох малярів. yay, новы части сліпоты!**
 
-- Поетове: Kira Valentina, Cosmina Moroșan, Mircea Andrei Florea
-- Маляре: BenTereZ, Radu Carp, Danny Greenhalgh
-- Citit În / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
-- 1001 arte: Victor Briceag, Cristian Cojanu
+- Поетове: Кіра Валентіна, Косміна Морошан, Мірчеа Андреі Флоря
+- Маляре: BenTereZ, Раду Карп, Денні Ґрінгалш
+- Чітане В / orb.ro: Олґа Берар, Луіза Ґінде, Міхаі Дуля, Александру Прібяґу, Адрян Чіґленян
+- 1001 arte: Віктор Брічеаґ, Крістян Кожану
 
 [Резервуй собі місце](mailto:teatruimersiv@gmail.com?subject=Rezervare%20Camera%20Obscura)

@@ -1,8 +1,8 @@
 ---
 title: hiperrzeczywistość superscrieri 2.0
-summary: performans sensoryczny Citit În @Zilele Superscrieri #2 z Olgą Berar, Valentiną Chiriță, Adrianem Ciglenean, Sebastianem Diamandi, Adą Mocanu i Alexandrą Scânteianu.
+summary: performans sensoryczny Czytane w @Zilele Superscrieri #2 z Olgą Berar, Valentiną Chiriță, Adrianem Ciglenean, Sebastianem Diamandi, Adą Mocanu i Alexandrą Scânteianu.
 ---
-performans sensoryczny Citit În @Zilele Superscrieri #2
+performans sensoryczny Czytane w @Zilele Superscrieri #2
 
 z Olgą Berar, Valentiną Chiriță, Adrianem Ciglenean, Sebastianem Diamandi, Adą Mocanu i Alexandrą Scânteianu.
 

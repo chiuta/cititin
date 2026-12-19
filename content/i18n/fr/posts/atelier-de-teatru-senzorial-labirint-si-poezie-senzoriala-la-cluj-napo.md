@@ -1,10 +1,10 @@
 ---
 title: Atelier de théâtre sensoriel-labyrinthe et de poésie sensorielle à Cluj-Napoca
-summary: l’une des occasions d’explorer le théâtre sensoriel-labyrinthe et la poétique sensorielle. L’une des chances de faire partie de Citit În 🙂
+summary: l’une des occasions d’explorer le théâtre sensoriel-labyrinthe et la poétique sensorielle. L’une des chances de faire partie de Lu Dans 🙂
 ---
 ![Atelier de théâtre sensoriel-labyrinthe et poésie sensorielle à Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 
-l’une des occasions d’explorer le théâtre sensoriel-labyrinthe et la poétique sensorielle. L’une des chances de faire partie de Citit În 🙂
+l’une des occasions d’explorer le théâtre sensoriel-labyrinthe et la poétique sensorielle. L’une des chances de faire partie de Lu Dans 🙂
 
 détails de l’événement [https://www.facebook.com/events/152942358207186/](https://www.facebook.com/events/152942358207186/)
 

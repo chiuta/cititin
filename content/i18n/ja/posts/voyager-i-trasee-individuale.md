@@ -6,6 +6,6 @@ summary: 没入型公演「ヴォイジャー、I」の約60分の個人ルー�
 
 **日時:** 2026年11月16日、17日、20日、21日
 
-**場所:** Strada Grigore Alexandrescu 14, București
+**場所:** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

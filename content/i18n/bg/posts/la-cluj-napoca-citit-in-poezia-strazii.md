@@ -1,5 +1,5 @@
 ---
-title: В Cluj-Napoca, Citit În поезията на улицата.
+title: В Клуж-Напока, Четено в поезията на улицата.
 summary: подробности за събитието тук: http://www.facebook.com/events/540497285982934/
 ---
 ![афиш 4](/media/2013/02/afis-4.jpg)

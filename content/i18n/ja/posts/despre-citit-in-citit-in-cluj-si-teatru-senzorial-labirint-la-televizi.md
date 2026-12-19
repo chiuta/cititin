@@ -1,24 +1,24 @@
 ---
-title: Citit În、Citit În Cluj、そして感覚的迷宮演劇について――クルージュのテレビ局Transilvania Liveにて
-summary: Citit În、Citit În Cluj、そして感覚的迷宮演劇について――クルージュのテレビ局Transilvania Liveにて
+title: 読み入り、読み入り クルージュ、そして感覚的迷宮演劇について――クルージュのテレビ局トランシルヴァニア・ライブにて
+summary: 読み入り、読み入り クルージュ、そして感覚的迷宮演劇について――クルージュのテレビ局トランシルヴァニア・ライブにて
 ---
-[Citit În、Citit În Cluj、そして感覚的迷宮演劇について――クルージュのテレビ局Transilvania Liveにて](http://transilvaniatube.ro/video/de-la-5-la-6-ediția-din-23-ianuarie-2013?fb_action_ids=10200437774969900&fb_action_types=og.likes&fb_source=other_multiline&action_object_map=%7B%2210200437774969900%22%3A333867606728119%7D&action_type_map=%7B%2210200437774969900%22%3A%22og.likes%22%7D&action_ref_map)
+[読み入り、読み入り クルージュ、そして感覚的迷宮演劇について――クルージュのテレビ局トランシルヴァニア・ライブにて](http://transilvaniatube.ro/video/de-la-5-la-6-ediția-din-23-ianuarie-2013?fb_action_ids=10200437774969900&fb_action_types=og.likes&fb_source=other_multiline&action_object_map=%7B%2210200437774969900%22%3A333867606728119%7D&action_type_map=%7B%2210200437774969900%22%3A%22og.likes%22%7D&action_ref_map)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/260.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/260.jpg)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/262.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/262.jpg)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/269.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/269.jpg)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/280.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/280.jpg)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/315.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/315.jpg)
 
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/261.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/261.jpg)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/268.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/268.jpg)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/273.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/273.jpg)
 
-![Citit În、Citit În Cluj、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/277.jpg)
+![読み入り、読み入り クルージュ、そして感覚的迷宮演劇について、クルージュのテレビ局トランシルヴァニア・ライブにて](/media/fb/277.jpg)

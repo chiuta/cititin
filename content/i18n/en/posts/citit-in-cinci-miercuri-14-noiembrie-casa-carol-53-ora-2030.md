@@ -1,5 +1,5 @@
 ---
-title: citit în five – Monday, 19 November, Casa Carol 53, 9:00 pm
+title: read in five – Monday, 19 November, Casa Carol 53, 9:00 pm
 summary: Three actors, a violin, Nichita Stănescu. You just close your eyes and read. Not outward, but inside yourself.
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)
@@ -14,9 +14,9 @@ Of course we accept donations!
 
 🙂
 
-![citit în five – Monday, 19 November, Casa Carol 53, 9:00 pm](/media/fb/019.jpg)
+![read in five – Monday, 19 November, Casa Carol 53, 9:00 pm](/media/fb/019.jpg)
 
-![citit în five – Monday, 19 November, Casa Carol 53, 9:00 pm](/media/fb/324.jpg)
+![read in five – Monday, 19 November, Casa Carol 53, 9:00 pm](/media/fb/324.jpg)
 
 
-![citit în five – Monday, 19 November, Casa Carol 53, 9:00 pm](/media/fb/325.jpg)
+![read in five – Monday, 19 November, Casa Carol 53, 9:00 pm](/media/fb/325.jpg)

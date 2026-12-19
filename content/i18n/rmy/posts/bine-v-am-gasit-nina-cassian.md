@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Poetikano na-dikhlo spektakolo le laboratoriumosko Citit În.
+title: Mišto sas. Arakhlem tumen Nina Cassian
+summary: Poetikano na-dikhlo spektakolo le laboratoriumosko Ćitino Ande.
 ---
-Poetikano na-dikhlo spektakolo le laboratoriumosko Citit În.
+Poetikano na-dikhlo spektakolo le laboratoriumosko Ćitino Ande.
 
 **Kana:** 18 oktombro 2026, 17:00
 
@@ -10,4 +10,4 @@ Poetikano na-dikhlo spektakolo le laboratoriumosko Citit În.
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Mišto sas. Arakhlem tumen Nina Cassian](/media/fb/151.jpg)

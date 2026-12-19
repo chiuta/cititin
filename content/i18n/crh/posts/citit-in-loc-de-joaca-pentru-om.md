@@ -1,5 +1,5 @@
 ---
-title: Citit În – insan içün oyun yeri
+title: Oqu İçinde – insan içün oyun yeri
 summary: Açıq laboratoriya seansı.
 ---
 Açıq laboratoriya seansı.

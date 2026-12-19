@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Citit În laboratuvarının görsel olmayan şiir gösterisi.
+title: Merhaba. Sizi Buldum Gellu Naum
+summary: Okundu laboratuvarının görsel olmayan şiir gösterisi.
 ---
-Citit În laboratuvarının görsel olmayan şiir gösterisi.
+Okundu laboratuvarının görsel olmayan şiir gösterisi.
 
 **Ne zaman:** 11 Ekim 2026, 17:00
 

@@ -1,8 +1,8 @@
 ---
 title: Hyperrealität Superscrieri 2.0
-summary: Sensorische Performance von Citit În @Zilele Superscrieri #2 mit Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu und Alexandra Scânteianu.
+summary: Sensorische Performance von Gelesen In @Zilele Superscrieri #2 mit Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu und Alexandra Scânteianu.
 ---
-sensorische Performance von Citit În @Zilele Superscrieri #2
+sensorische Performance von Gelesen In @Zilele Superscrieri #2
 
 mit Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu und Alexandra Scânteianu.
 

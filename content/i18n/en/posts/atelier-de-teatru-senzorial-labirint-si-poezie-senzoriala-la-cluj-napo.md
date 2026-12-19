@@ -1,10 +1,10 @@
 ---
 title: Sensory-labyrinth theatre and sensory poetry workshop in Cluj-Napoca
-summary: one of the opportunities to explore sensory-labyrinth theatre and sensory poetics. One of the chances to become part of Citit În 🙂
+summary: one of the opportunities to explore sensory-labyrinth theatre and sensory poetics. One of the chances to become part of Read In 🙂
 ---
 ![Sensory theatre-labyrinth workshop and sensory poetry in Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 
-one of the opportunities to explore sensory-labyrinth theatre and sensory poetics. One of the chances to become part of Citit În 🙂
+one of the opportunities to explore sensory-labyrinth theatre and sensory poetics. One of the chances to become part of Read In 🙂
 
 event details [https://www.facebook.com/events/152942358207186/](https://www.facebook.com/events/152942358207186/)
 

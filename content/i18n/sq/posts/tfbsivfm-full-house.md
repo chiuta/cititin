@@ -6,7 +6,7 @@ Shfaqja e nesërme, 2 korrik, e shfaqjes imersive Tinerețe fără Bătrânețe 
 
 Faleminderit ARCUB për përfshirjen e shfaqjes në programin pilot #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale dhe partnerëve tanë për mbështetjen: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBdheVFM është një serial shfaqjesh imersive për vende e njerëz emblematikë të urbanes. Episodi i parë, Victoriei/Pipera, prodhohet nga Citit În për Teatrul Apropo.
+TFBdheVFM është një serial shfaqjesh imersive për vende e njerëz emblematikë të urbanes. Episodi i parë, Victoriei/Pipera, prodhohet nga Lexuar Në për Teatrul Apropo.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

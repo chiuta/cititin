@@ -1,6 +1,6 @@
 ---
 title: Ohlasy
-summary: Ohlasy účastníků Neviditelného muže a trasa epizody 1 – Cotrocirea.
+summary: Ohlasy účastníků Neviditelného muže a trasa epizody 1 – Šťourání.
 ---
 Co říkají účastníci o zážitku **Neviditelný muž**, našem seriálu imerzivního divadla.
 
@@ -12,8 +12,8 @@ Co říkají účastníci o zážitku **Neviditelný muž**, našem seriálu ime
 
 [▶ Ohlasy na Neviditelného muže 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
-## Trasa účastníků – Epizoda 1: Cotrocirea
+## Trasa účastníků – Epizoda 1: Šťourání
 
-[▶ Neviditelný muž – Epizoda 1: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+[▶ Neviditelný muž – Epizoda 1: Šťourání](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
 
 Další materiály: [Média](#/pagina/media) · [Události](#/eticheta/eveniment) · [Rezervace](#/pagina/rezervari)

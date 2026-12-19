@@ -1,5 +1,5 @@
 ---
-title: Citit În – than le khelibaske vaš o manuš
+title: Ćitino Ande – than le khelibaske vaš o manuš
 summary: Putardo sesija le laboratoriumoskoro.
 ---
 Putardo sesija le laboratoriumoskoro.

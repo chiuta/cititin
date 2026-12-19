@@ -1,7 +1,7 @@
 ---
-title: Citit În Gellu Naum у Carol 53
+title: Читано у Гелу Науму у Карол 53
 summary: почињемо да читамо надреалистички. ево линка до догађаја http://www.facebook.com/events/450268438375195/
 ---
-![Citit În Гелу Наум у Carol 53](/media/2013/02/citit-in-naum.jpg)
+![Читано у Гелу Науму у Карол 53](/media/2013/02/citit-in-naum.jpg)
 
 почињемо да читамо надреалистички. ево линка до догађаја http://www.facebook.com/events/450268438375195/

@@ -1,5 +1,5 @@
 ---
-title: citit în liliana maria ursu
+title: Čitano u liliana maria ursu
 summary: Odsutnost postaje predmet. Tvrd, oštar predmet. Opasan. Nema imena ni mirisa. Ne može se identificirati a ipak, i sam dobro znaš, u sobi ostavlja tanku sjenu koja raste s večeri. poveznica
 ---
 Odsutnost postaje predmet. Tvrd, oštar predmet. Opasan.

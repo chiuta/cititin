@@ -1,10 +1,10 @@
 ---
 title: se8tembr10 2018 (III)
-summary: la terza edizione del micro-festival di musica vista / teatro non visto Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+summary: la terza edizione del micro-festival di musica vista / teatro non visto Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Letto In • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 ---
 la terza edizione del micro-festival di musica vista / teatro non visto
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Letto In • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 
 catering: Latin Pizza
 

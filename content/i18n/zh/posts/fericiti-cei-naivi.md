@@ -10,7 +10,7 @@ summary: ……因为最后的诗属于他们，而闭着眼睛的人想要最�
 
 [https://www.facebook.com/events/149110281944753/](https://www.facebook.com/events/149110281944753/)
 
-感谢 Vali Petridean 允许我们使用这幅背景插画
+感谢 瓦利·佩特里迪安 允许我们使用这幅背景插画
 
 [http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 

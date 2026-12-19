@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: Yahşı. Sizni tapqanmen Sorin Gherguț
 summary: Körmeksiz poetik teatr temaşası.
 ---
 Körmeksiz poetik teatr temaşası.
@@ -10,7 +10,7 @@ Körmeksiz poetik teatr temaşası.
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Yahşı. Sizni tapqanmen Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Yahşı. Sizni tapqanmen Sorin Gherguț](/media/fb/002.jpg)

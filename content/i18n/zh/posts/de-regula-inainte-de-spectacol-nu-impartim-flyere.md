@@ -1,10 +1,10 @@
 ---
 title: 通常演出前我们不发传单……
-summary: ……但一旦发,我们就是真心实意地发。在 Brașov,为了 Nichita。感谢 Laura Lara、Ana-Maria Grădinariu 和 Eglė Miške
+summary: ……但一旦发,我们就是真心实意地发。在 布拉索夫,为了 尼基塔。感谢 劳拉·拉拉、安娜-玛丽亚·格拉迪纳留 和 埃格莱·米什凯
 ---
-……但一旦发,我们就是真心实意地发。在 Brașov,为了 Nichita。
+……但一旦发,我们就是真心实意地发。在 布拉索夫,为了 尼基塔。
 
-感[谢 Laura Lara、Ana-Maria Grădinariu 和 Eglė Miške
+感[谢 劳拉·拉拉、安娜-玛丽亚·格拉迪纳留 和 埃格莱·米什凯
 
 ![2](/media/2015/08/2.jpg)](https://cititin.wordpress.com/wp-content/uploads/2015/08/2.jpg) ![3](/media/2015/08/3.jpg)
 

@@ -16,4 +16,4 @@ Per convincerci della serietà delle tue intenzioni, invia il tuo nome e numero 
 
 2) qual è stato l'ultimo bel regalo che ti sei fatto?  
 
-Poi vieni il 20 MAGGIO alle 19:00 all'incontro Citit În Volontari che si terrà in strada Baba Novac nr. 16 a Drumul Ceaiului per posare la prima pietra
+Poi vieni il 20 MAGGIO alle 19:00 all'incontro Letto In Volontari che si terrà in strada Baba Novac nr. 16 a Drumul Ceaiului per posare la prima pietra

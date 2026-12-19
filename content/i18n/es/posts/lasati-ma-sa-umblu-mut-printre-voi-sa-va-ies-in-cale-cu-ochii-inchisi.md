@@ -1,10 +1,10 @@
 ---
 title: “Déjenme andar mudo entre ustedes, salirles al paso con los ojos cerrados.”
-summary: espectáculo de poesía sensorial Citit În Lucian Blaga. ¡En La Colivie! https://www.facebook.com/events/1546049528757067/ Aquí está mi casa. Más allá, el sol y un jardín con colmenas. Ustedes pasan por el camino, miran entre los barrotes del portón
+summary: espectáculo de poesía sensorial Leído en Lucian Blaga. ¡En La Colivie! https://www.facebook.com/events/1546049528757067/ Aquí está mi casa. Más allá, el sol y un jardín con colmenas. Ustedes pasan por el camino, miran entre los barrotes del portón
 ---
 ![cartel Blaga](/media/2015/04/afis-blaga.jpg)
 
-espectáculo de poesía sensorial Citit În Lucian Blaga. ¡En La Colivie!
+espectáculo de poesía sensorial Leído en Lucian Blaga. ¡En La Colivie!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

@@ -1,10 +1,10 @@
 ---
 title: „Pozwólcie mi chodzić niemym pośród was, wychodzić wam naprzeciw z zamkniętymi oczami.”
-summary: spektakl poezji sensorycznej Citit În Lucian Blaga. W Klatce! https://www.facebook.com/events/1546049528757067/ Tu jest mój dom. Dalej słońce i ogród z ulami. Wy idziecie drogą, patrzycie przez kraty bramy
+summary: spektakl poezji sensorycznej Czytane w Lucian Blaga. W Klatce! https://www.facebook.com/events/1546049528757067/ Tu jest mój dom. Dalej słońce i ogród z ulami. Wy idziecie drogą, patrzycie przez kraty bramy
 ---
 ![plakat Blaga](/media/2015/04/afis-blaga.jpg)
 
-spektakl poezji sensorycznej Citit În Lucian Blaga. W Klatce!
+spektakl poezji sensorycznej Czytane w Lucian Blaga. W Klatce!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Leído en Vasile Leac
 summary: „La película interior” el miércoles a las 20:00 en A46 Venue. A petición del público, la poesía de acción regresa.
 ---
 „La película interior” el miércoles a las 20:00 en A46 Venue. A petición del público, la poesía de acción regresa.
@@ -8,6 +8,6 @@ summary: „La película interior” el miércoles a las 20:00 en A46 Venue. A p
 
 **Dónde:** A46 Venue, Bucarest
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Leído en Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Leído en Vasile Leac](/media/fb/086.jpg)

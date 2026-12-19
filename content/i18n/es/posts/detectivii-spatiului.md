@@ -1,5 +1,5 @@
 ---
-title: Detectivii Spațiului
+title: Los Detectives del Espacio
 summary: Taller con Adrian Bănuță, Știință & Tehnică.
 ---
 Taller con Adrian Bănuță, Știință & Tehnică.
@@ -10,7 +10,7 @@ Taller con Adrian Bănuță, Știință & Tehnică.
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Detectivii Spațiului](/media/fb/022.jpg)
+![Los Detectives del Espacio](/media/fb/022.jpg)
 
 
-![Detectivii Spațiului](/media/fb/023.jpg)
+![Los Detectives del Espacio](/media/fb/023.jpg)

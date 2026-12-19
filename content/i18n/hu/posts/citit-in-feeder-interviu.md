@@ -1,5 +1,5 @@
 ---
-title: citit în feeder interjú
+title: olvas be feeder interjú
 summary: “Számomra a tér egyfajta realitásteszt. Minél jobban ismered, annál együttműködőbb. Ami a legobjektívebben meghatároz egy teret, az a levegő, amelyet tartalmaz, és az, hogyan lehet formálni. Sok kényelmetlen térben dolgoztam, amelyeket most szeretek.” Olga Berar
 ---
 **“Számomra a tér egyfajta realitásteszt. Minél jobban ismered, annál együttműködőbb. Ami a legobjektívebben meghatároz egy teret, az a levegő, amelyet tartalmaz, és az, hogyan lehet formálni. Sok kényelmetlen térben dolgoztam, amelyeket most szeretek.” Olga Berar**

@@ -6,6 +6,6 @@ summary: 小さな子も大きな子も楽しめるマチネ。ルイザ・ギ�
 
 **日時:** 2026年10月24日と11月14日 11:00
 
-**場所:** Strada Grigore Alexandrescu 14, București
+**場所:** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

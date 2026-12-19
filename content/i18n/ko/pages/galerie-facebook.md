@@ -1,8 +1,8 @@
 ---
 title: Facebook 갤러리
-summary: Facebook 페이지 Voyager I • Citit În • orb.ro 아카이브의 이미지, 2012–2026.
+summary: Facebook 페이지 보이저 I • 속 읽기 • orb.ro 아카이브의 이미지, 2012–2026.
 ---
-Facebook 페이지 Voyager I • Citit În • orb.ro 아카이브의 이미지, 2012–2026.
+Facebook 페이지 보이저 I • 속 읽기 • orb.ro 아카이브의 이미지, 2012–2026.
 
 ![Facebook 갤러리](/media/fb/020.png)
 

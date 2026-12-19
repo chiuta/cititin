@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Čítané v gellu naum
 summary: Chytíme Olgu Berar za husle a navštívime pána Gellua v sne.
 ---
 Chytíme Olgu Berar za husle a navštívime pána Gellua v sne.
@@ -8,4 +8,4 @@ Chytíme Olgu Berar za husle a navštívime pána Gellua v sne.
 
 **Kde:** Show-room Louis Blanc č. 10, za vládou
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Čítané v gellu naum](/media/fb/183.jpg)

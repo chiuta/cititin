@@ -1,5 +1,5 @@
 ---
-title: Citit În Mihai Eminescu @ Fabrik
+title: Lu Dans Mihai Eminescu @ Fabrik
 summary: « L’endroit le plus romantique pour un rendez-vous avec M. Eminescu », avec tout notre amour du papier, des objets et de l’espace poétique. Un Eminescu presque neuf, réinitialisé à Fabrik, pour la Jou
 ---
 « L’endroit le plus romantique pour un rendez-vous avec M. Eminescu », avec tout notre amour du papier, des objets et de l’espace poétique. Un Eminescu presque neuf, réinitialisé à Fabrik, pour la Journée de la culture nationale.
@@ -8,11 +8,11 @@ summary: « L’endroit le plus romantique pour un rendez-vous avec M. Eminescu 
 
 **Où:** Fabrik, 3 rue Ceremușului, Bucarest
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Lu Dans Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Lu Dans Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Lu Dans Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Lu Dans Mihai Eminescu @ Fabrik](/media/fb/073.jpg)

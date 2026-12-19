@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Nevizualna poetska predstava laboratorija Citit În.
+title: Dobro. Našli smo vas Nina Cassian
+summary: Nevizualna poetska predstava laboratorija Čitano u.
 ---
-Nevizualna poetska predstava laboratorija Citit În.
+Nevizualna poetska predstava laboratorija Čitano u.
 
 **Kada:** 18. listopada 2026., 17:00
 
@@ -10,4 +10,4 @@ Nevizualna poetska predstava laboratorija Citit În.
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Dobro. Našli smo vas Nina Cassian](/media/fb/151.jpg)

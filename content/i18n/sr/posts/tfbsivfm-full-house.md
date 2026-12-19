@@ -1,18 +1,18 @@
 ---
-title: TFBșiVFM full house
+title: ТФБиВФМ аншлаг
 summary: Сутрашња представа, 2. јула, имерзивне представе Младост без старости и живот без смрти одржава се са распродатом салом.
 ---
 Сутрашња представа, 2. јула, имерзивне представе Младост без старости и живот без смрти одржава се са распродатом салом.
 
-Захваљујемо ARCUB-у што је представу уврстио у пилот-програм #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale и нашим партнерима на подршци: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
+Захваљујемо АРКУБ-у што је представу уврстио у пилот-програм #BucurestiReImaginat – Берзе идеја за културне пројекте и нашим партнерима на подршци: Ентертикс, 5ensi, Арес & Тетра Системс Гуард, ФЕПЕР С.А., Пипера бизнис товер, FIX&PLAY Сервис GSM, Глобалвортх, Пинеал Хеалтхкаре
 
-TFBșiVFM је серија имерзивних представа о емблематичним местима и људима урбаног простора. Прву епизоду, Victoriei/Pipera, продуцира Citit În за позориште Apropo.
+ТФБиВФМ је серија имерзивних представа о емблематичним местима и људима урбаног простора. Прву епизоду, Викторијеј/Пипера, продуцира Читано у за позориште Апропо.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFB и VFM аншлаг](/media/fb/176.jpg)
+![ТФБ и ВФМ аншлаг](/media/fb/176.jpg)
 
 
-![TFB и VFM аншлаг](/media/fb/174.jpg)
+![ТФБ и ВФМ аншлаг](/media/fb/174.jpg)
 
-![TFB и VFM аншлаг](/media/fb/175.jpg)
+![ТФБ и ВФМ аншлаг](/media/fb/175.jpg)

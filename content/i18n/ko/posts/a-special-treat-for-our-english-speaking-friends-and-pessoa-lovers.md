@@ -1,5 +1,5 @@
 ---
-title: 영어를 쓰시는 친구들과 Pessoa 애호가를 위한 특별한 선물
+title: 영어를 쓰시는 친구들과 페소아 애호가를 위한 특별한 선물
 summary: https://www.facebook.com/events/976443689065064/
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)

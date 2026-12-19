@@ -1,5 +1,5 @@
 ---
-title: Citit În 時間と空間で (1)
+title: 読み入り 時間と空間で (1)
 summary: 「現在を生きろ、と君は言う。ただ現在だけを生きろ、と。だが私は現在がほしいのではない、現実がほしいのだ。私がほしいのは存在する物であって、物を測る時間ではない。現在とは何か。
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
@@ -38,6 +38,6 @@ summary: 「現在を生きろ、と君は言う。ただ現在だけを生き�
 
 これが知覚の科学であり、それはおよそ科学ではない。」
 
-Alberto Caeiro
+アルベルト・カエイロ
 
 [https://www.facebook.com/events/368783466609517/](https://www.facebook.com/events/368783466609517/)

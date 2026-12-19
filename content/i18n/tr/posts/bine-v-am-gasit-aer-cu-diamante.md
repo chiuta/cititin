@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit AER CU DIAMANTE
-summary: Citit În laboratuvarının görsel olmayan şiir gösterisi.
+title: Merhaba. Sizi Buldum AER CU DIAMANTE
+summary: Okundu laboratuvarının görsel olmayan şiir gösterisi.
 ---
-Citit În laboratuvarının görsel olmayan şiir gösterisi.
+Okundu laboratuvarının görsel olmayan şiir gösterisi.
 
 **Ne zaman:** 25 Ekim 2026, 17:00
 

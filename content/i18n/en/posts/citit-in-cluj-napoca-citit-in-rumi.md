@@ -1,5 +1,5 @@
 ---
-title: Citit În Cluj-Napoca. Citit În Rumi.
+title: Read In Cluj-Napoca. Read In Rumi.
 summary: The taste of poetry heard. Close your eyes. Read! Reservations at 0722.648.969 or by FB message
 ---
 ![Imagine](/media/2013/01/cluj-citit-in-rumi.jpg)

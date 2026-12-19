@@ -1,8 +1,8 @@
 ---
-title: Citit În ライム vs. フロウ。ちょっと／もう少し流暢に フォクシャニで
+title: 読み入り ライム vs. フロウ。ちょっと／もう少し流暢に フォクシャニで
 summary: ワイン・フェスティバルが好きな人もいます。私たちが好きなのは、語りかけてくるワインだけ。真実を。詩の中で。感じられますように！ https://www.facebook.com/events/242867965860639/
 ---
-![Citit În 韻 vs. フロウ。フォクシャニで少しだけ流暢に](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
+![読み入り 韻 vs. フロウ。フォクシャニで少しだけ流暢に](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
 
 ワイン・フェスティバルが好きな人もいます。  
 

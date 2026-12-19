@@ -7,7 +7,7 @@ source: https://cititin.wordpress.com/cum-ne-gasesti/
 
 **Email për rezervime dhe Stacionin Voyager I:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**Email Citit În:** cititin23@gmail.com
+**Email Lexuar Në:** cititin23@gmail.com
 
 **Adresa:** Strada Grigore Alexandrescu 14, Bukuresht, Sektori 1, 010622 ([harta](#/pagina/rezervari))
 

@@ -1,6 +1,6 @@
 ---
 title: Pikirler
-summary: Körünmez Adam iştirakçilerniñ pikirleri ve 1-nci qısımnıñ – Cotrocirea – yolu.
+summary: Körünmez Adam iştirakçilerniñ pikirleri ve 1-nci qısımnıñ – Aqtarıv – yolu.
 source: http://orb.ro/gallery.html
 ---
 Iştirakçilerniñ çulğayıcı teatr serialimiz **Körünmez Adam** tecribesi aqqında ne aytqanını oqu.
@@ -13,8 +13,8 @@ Iştirakçilerniñ çulğayıcı teatr serialimiz **Körünmez Adam** tecribesi 
 
 [▶ Körünmez Adam pikirleri 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
-## Iştirakçilerniñ yolu – 1-nci qısım: Cotrocirea
+## Iştirakçilerniñ yolu – 1-nci qısım: Aqtarıv
 
-[▶ Körünmez Adam – 1-nci qısım: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+[▶ Körünmez Adam – 1-nci qısım: Aqtarıv](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
 
 Daa çoq materiallar: [Media](#/pagina/media) · [Tedbirler](#/eticheta/eveniment) · [Yer ayırtmalar](#/pagina/rezervari)

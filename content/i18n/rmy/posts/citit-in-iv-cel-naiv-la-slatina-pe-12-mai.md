@@ -1,8 +1,8 @@
 ---
-title: Citit În Iv o Naivo ko Slatina pe 12 majo
+title: Ćitino Ande Iv o Naivo ko Slatina pe 12 majo
 summary: jekh dive savore ka avas gindura, bi-te dikhel so but avas akana ande lila le ćirdipenge, bi-vigja vas ka phirdon, ka pherde le kokalesa e fotografije amenge ande kostumi le bajakere ko kam detalji pe o eveniment: htt
 ---
-![Citit În Iv o Naivo ando Slatina pe 12 majo](/media/2013/05/citit-c3aen-iv-slatina.jpg)
+![Ćitino Ande Iv o Naivo ando Slatina pe 12 majo](/media/2013/05/citit-c3aen-iv-slatina.jpg)
 
 jekh dive savore ka avas gindura,  
 

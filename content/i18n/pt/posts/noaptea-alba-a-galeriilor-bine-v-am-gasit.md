@@ -10,13 +10,13 @@ Uma performance de teatro po(h)ético imersivo sobre a qual vão contar e não v
 
 Reservas e detalhes (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Noite Branca das Galerias – Bine. V-am găsit. Termos e condições.](/media/fb/032.jpg)
+![Noite Branca das Galerias – Bem-vindos. Encontrei-vos. Termos e condições.](/media/fb/032.jpg)
 
-![Noite Branca das Galerias – Bine. V-am găsit. Termos e condições.](/media/fb/034.jpg)
+![Noite Branca das Galerias – Bem-vindos. Encontrei-vos. Termos e condições.](/media/fb/034.jpg)
 
 
-![Noite Branca das Galerias – Bine. V-am găsit. Termos e condições.](/media/fb/008.jpg)
+![Noite Branca das Galerias – Bem-vindos. Encontrei-vos. Termos e condições.](/media/fb/008.jpg)
 
-![Noite Branca das Galerias – Bine. V-am găsit. Termos e condições.](/media/fb/009.png)
+![Noite Branca das Galerias – Bem-vindos. Encontrei-vos. Termos e condições.](/media/fb/009.png)
 
-![Noite Branca das Galerias – Bine. V-am găsit. Termos e condições.](/media/fb/031.jpg)
+![Noite Branca das Galerias – Bem-vindos. Encontrei-vos. Termos e condições.](/media/fb/031.jpg)

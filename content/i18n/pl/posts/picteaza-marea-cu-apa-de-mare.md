@@ -1,8 +1,8 @@
 ---
 title: „Maluj morze wodą morską”
-summary: to tytuł naszego następnego spektaklu teatru sensorycznego-labiryntu pod szyldem „Citit În”. A więc „Maluj morze wodą morską” w Parku Herăstrău 10, 11 i 12 sierpnia 🙂
+summary: to tytuł naszego następnego spektaklu teatru sensorycznego-labiryntu pod szyldem „Czytane w”. A więc „Maluj morze wodą morską” w Parku Herăstrău 10, 11 i 12 sierpnia 🙂
 ---
-to tytuł naszego następnego spektaklu teatru sensorycznego-labiryntu pod szyldem „Citit În”.
+to tytuł naszego następnego spektaklu teatru sensorycznego-labiryntu pod szyldem „Czytane w”.
 
 A więc „Maluj morze wodą morską” w Parku Herăstrău 10, 11 i 12 sierpnia 🙂
 

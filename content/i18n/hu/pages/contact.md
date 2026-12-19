@@ -6,7 +6,7 @@ summary: telefon / SMS, e-mail, WhatsApp, cím, hírlevél és adományok.
 
 **Foglalási e-mail és Voyager I állomás:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**Citit În e-mail:** cititin23@gmail.com
+**Olvas Be e-mail:** cititin23@gmail.com
 
 **Cím:** Strada Grigore Alexandrescu 14, București, 1. kerület, 010622 ([térkép](#/pagina/rezervari))
 

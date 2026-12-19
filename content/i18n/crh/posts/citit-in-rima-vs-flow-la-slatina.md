@@ -1,14 +1,14 @@
 ---
-title: Citit În Qafiye vs. Flow Slatina’da
-summary: Bazar, 16 iyun saat 6’da – duyğu teatrı ve şiiri temaşası. Hip-hop lirikası (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Citit În tarafından duyğu yolu menen oynalğan, Slatina şakirtleri ve muallim Victor Iacobescu’nıñ fevqulâde iştirakinde.
+title: Oqu İçinde Qafiye vs. Flow Slatina’da
+summary: Bazar, 16 iyun saat 6’da – duyğu teatrı ve şiiri temaşası. Hip-hop lirikası (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Oqu İçinde tarafından duyğu yolu menen oynalğan, Slatina şakirtleri ve muallim Victor Iacobescu’nıñ fevqulâde iştirakinde.
 ---
-![Citit În Rimă vs. Flow Slatina'da](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Oqu İçinde Rimă vs. Flow Slatina'da](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 Bazar, 16 iyun saat 6’da – duyğu teatrı ve şiiri temaşası.  
 
 Hip-hop lirikası (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) .  
 
-Citit În tarafından duyğu yolu menen oynalğan, Slatina şakirtleri ve muallim Victor Iacobescu’nıñ fevqulâde iştirakinde.
+Oqu İçinde tarafından duyğu yolu menen oynalğan, Slatina şakirtleri ve muallim Victor Iacobescu’nıñ fevqulâde iştirakinde.
 
 Tedbir tafsilâtı:  
 

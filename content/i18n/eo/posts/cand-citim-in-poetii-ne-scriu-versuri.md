@@ -1,8 +1,8 @@
 ---
 title: kiam ni legas (en), la poetoj verkas versojn por ni
-summary: Por Citit În Iv la Naiva ni havas: • Poezion neniam antaŭe legitan • 4 prezentistojn, 35 seĝojn kaj unu poeton (Iv mem) 💫 ligilo al la evento
+summary: Por Legita En Iv la Naiva ni havas: • Poezion neniam antaŭe legitan • 4 prezentistojn, 35 seĝojn kaj unu poeton (Iv mem) 💫 ligilo al la evento
 ---
-Por Citit În Iv la Naiva ni havas:
+Por Legita En Iv la Naiva ni havas:
 
 • Poezion neniam antaŭe legitan
 

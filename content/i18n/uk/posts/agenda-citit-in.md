@@ -1,17 +1,17 @@
 ---
-title: Програма Citit În
-summary: Програма Citit În: 28 березня – Citit În Iv Наївний http://www.facebook.com/events/235673879911484/ 30 березня – Citit În Goga http://www.facebook.com/events/488236034564431/ 2 квітня – Citit În Nichita
+title: Програма Читано в
+summary: Програма Читано в: 28 березня – Читано в Іві Наївний http://www.facebook.com/events/235673879911484/ 30 березня – Читано в Гозі http://www.facebook.com/events/488236034564431/ 2 квітня – Читано в Нічіті
 ---
-Програма Citit În:  
+Програма Читано в:  
 
-28 березня – Citit În Iv Наївний [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 березня – Читано в Іві Наївний [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30 березня – Citit În Goga  
+30 березня – Читано в Гозі  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 квітня – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2 квітня – Читано в Нічіті http://www.facebook.com/events/633530923340821/  
 
-6 квітня – Morrison (в Teatrul de Sufragerie, очікує підтвердження)  
+6 квітня – Morrison (в Театр вітальні, очікує підтвердження)  
 
 Травень – прем’єра чуттєво-лабіринтного театру «Дядько Ваня»

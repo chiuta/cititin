@@ -1,9 +1,9 @@
 ---
 title: Galeria në Facebook
-summary: Imazhe nga arkivi i faqes në Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Imazhe nga arkivi i faqes në Facebook Voyager I • Lexuar Në • orb.ro, 2012–2026.
 source: https://www.facebook.com/voyageri.cititin.orb
 ---
-Imazhe nga arkivi i faqes në Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+Imazhe nga arkivi i faqes në Facebook Voyager I • Lexuar Në • orb.ro, 2012–2026.
 
 ![Galeria në Facebook](/media/fb/020.png)
 

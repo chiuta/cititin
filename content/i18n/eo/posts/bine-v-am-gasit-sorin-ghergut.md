@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: Bone. Mi trovis vin Sorin Gherguț
 summary: Nevidebla poezia teatra spektaklo.
 ---
 Nevidebla poezia teatra spektaklo.
@@ -10,7 +10,7 @@ Nevidebla poezia teatra spektaklo.
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Bone. Mi trovis vin Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Bone. Mi trovis vin Sorin Gherguț](/media/fb/002.jpg)

@@ -1,8 +1,8 @@
 ---
 title: oquğanda (iç), şairler bizge şiir yazalar
-summary: Citit În Iv safdil içün bizde bar: • şimdiye qadar oqulmağan şiir • 4 performer, 35 saylıq ve bir şair (Iv’niñ öz özü) 💫 tedbirge bağlantı
+summary: Oqu İçinde Iv safdil içün bizde bar: • şimdiye qadar oqulmağan şiir • 4 performer, 35 saylıq ve bir şair (Iv’niñ öz özü) 💫 tedbirge bağlantı
 ---
-Citit În Iv safdil içün bizde bar:
+Oqu İçinde Iv safdil içün bizde bar:
 
 • şimdiye qadar oqulmağan şiir
 

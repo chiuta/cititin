@@ -1,8 +1,8 @@
 ---
 title: kad čitamo (u), pjesnici nam pišu stihove
-summary: Za Citit În Iv Naivni imamo: • Poeziju koja dosad nije pročitana • 4 izvođača, 35 stolaca i jednog pjesnika (samog Iva) 💫 poveznica na događaj
+summary: Za Čitano u Iv Naivni imamo: • Poeziju koja dosad nije pročitana • 4 izvođača, 35 stolaca i jednog pjesnika (samog Iva) 💫 poveznica na događaj
 ---
-Za Citit În Iv Naivni imamo:
+Za Čitano u Iv Naivni imamo:
 
 • Poeziju koja dosad nije pročitana
 

@@ -1,12 +1,12 @@
 ---
-title: Carol 53での伝統の迷宮
-summary: Compania de Teatru LabirintとAsociația A-Maze me!が、明日(7月25日木曜)午後6時からCarol 53で、伝統とそれが私たちをどう定義するかをテーマにした感覚的迷宮演劇のプレゼンテーションにご招待します。
+title: カロル53での伝統の迷宮
+summary: ラビリント劇団とA-Maze me!協会が、明日(7月25日木曜)午後6時からカロル53で、伝統とそれが私たちをどう定義するかをテーマにした感覚的迷宮演劇のプレゼンテーションにご招待します。
 ---
 ![カロル53での伝統の迷宮](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
 
-Compania de Teatru LabirintとAsociația A-Maze me!が、明日(7月25日木曜)午後6時からCarol 53で、伝統とそれが私たちをどう定義するかをテーマにした感覚的迷宮演劇のプレゼンテーションにご招待します。
+ラビリント劇団とA-Maze me!協会が、明日(7月25日木曜)午後6時からカロル53で、伝統とそれが私たちをどう定義するかをテーマにした感覚的迷宮演劇のプレゼンテーションにご招待します。
 
-このプレゼンテーションは、「Traditions define You」プロジェクトの一環で、@Asociaţia Turistică Ghizii RomânieiとAsociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ctionが発案・運営しています。
+このプレゼンテーションは、「伝統があなたを形づくる」プロジェクトの一環で、@ルーマニア・ガイド観光協会とイニシアチブと 持続的発展 -4A-ctionが発案・運営しています。
 
 ご予約: 0727.420.109
 

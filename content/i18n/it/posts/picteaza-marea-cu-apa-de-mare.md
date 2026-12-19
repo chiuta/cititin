@@ -1,8 +1,8 @@
 ---
 title: «Dipingi il mare con acqua di mare»
-summary: è il titolo del nostro prossimo spettacolo di teatro sensoriale-labirinto sotto la denominazione «Citit În». Dunque, «Dipingi il mare con acqua di mare» nel Parco Herăstrău il 10, 11 e 12 agosto 🙂 Per prenotazioni,
+summary: è il titolo del nostro prossimo spettacolo di teatro sensoriale-labirinto sotto la denominazione «Letto In». Dunque, «Dipingi il mare con acqua di mare» nel Parco Herăstrău il 10, 11 e 12 agosto 🙂 Per prenotazioni,
 ---
-è il titolo del nostro prossimo spettacolo di teatro sensoriale-labirinto sotto la denominazione «Citit În».
+è il titolo del nostro prossimo spettacolo di teatro sensoriale-labirinto sotto la denominazione «Letto In».
 
 Dunque, «Dipingi il mare con acqua di mare» nel Parco Herăstrău il 10, 11 e 12 agosto 🙂
 

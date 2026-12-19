@@ -1,10 +1,10 @@
 ---
 title: 克卢日-纳波卡的感官迷宫剧场与感官诗歌工作坊
-summary: 探索感官迷宫剧场和感官诗学的机会之一。成为 Citit În 一员的机会之一 🙂 活动详情 https://www.facebook.com/events/15294235
+summary: 探索感官迷宫剧场和感官诗学的机会之一。成为 沉浸阅读 一员的机会之一 🙂 活动详情 https://www.facebook.com/events/15294235
 ---
 ![克卢日-纳波卡的感官剧场迷宫与感官诗歌工作坊](/media/2013/04/anunt-atelier-4.jpg)
 
-探索感官迷宫剧场和感官诗学的机会之一。成为 Citit În 一员的机会之一 🙂  
+探索感官迷宫剧场和感官诗学的机会之一。成为 沉浸阅读 一员的机会之一 🙂  
 
 活动详情 [https://www.facebook.com/events/152942358207186/](https://www.facebook.com/events/152942358207186/)
 

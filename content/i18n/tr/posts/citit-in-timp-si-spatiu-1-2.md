@@ -1,5 +1,5 @@
 ---
-title: Citit În zaman ve mekânda (1)
+title: Okundu zaman ve mekânda (1)
 summary: “Şimdide yaşa, diyorsun; yalnızca şimdide yaşa. Ama ben şimdiyi istemiyorum, gerçekliği istiyorum; var olan şeyleri istiyorum, şeyleri ölçen zamanı değil. Şimdi nedir? Geçmişe ve geleceğe göre ...
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

@@ -1,5 +1,5 @@
 ---
-title: Citit În – hřiště pro člověka
+title: Čteno v – hřiště pro člověka
 summary: Otevřená laboratorní session.
 ---
 Otevřená laboratorní session.

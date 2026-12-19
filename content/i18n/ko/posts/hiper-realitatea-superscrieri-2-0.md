@@ -1,10 +1,10 @@
 ---
 title: 초현실 슈퍼스크리에리 2.0
-summary: Superscrieri #2 데이즈에서 선보이는 Citit În 감각 퍼포먼스. Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu, Alexandra Scânteianu와 함께. Friends for Friends 재단, 감사합니다!
+summary: 수퍼스크리에리 #2 데이즈에서 선보이는 속 읽기 감각 퍼포먼스. 올가 베라르, 발렌티나 키리처, 아드리안 치글레네안, 세바스티안 디아만디, 아다 모카누, 알렉산드라 스켄테이아누와 함께. Friends for Friends 재단, 감사합니다!
 ---
-Zilele Superscrieri #2에서 선보이는 Citit În 감각 퍼포먼스
+수퍼스크리에리 데이즈 #2에서 선보이는 속 읽기 감각 퍼포먼스
 
-출연: Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu, Alexandra Scânteianu.
+출연: 올가 베라르, 발렌티나 키리처, 아드리안 치글레네안, 세바스티안 디아만디, 아다 모카누, 알렉산드라 스켄테이아누.
 
 Friends for Friends 재단, 감사합니다!
 

@@ -1,8 +1,8 @@
 ---
-title: Citit În 时间与空间 (1)
-summary: “你说,活在当下;只活在当下。但我不要当下,我要现实;我要存在的事物,而不是丈量事物的时间。……” Alberto Caeiro
+title: 沉浸阅读 时间与空间 (1)
+summary: “你说,活在当下;只活在当下。但我不要当下,我要现实;我要存在的事物,而不是丈量事物的时间。……” 阿尔韦托·卡埃罗
 ---
-![Citit În 时间与空间海报](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
+![沉浸阅读 时间与空间海报](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
 “你说,活在当下,  
 
@@ -46,6 +46,6 @@ summary: “你说,活在当下;只活在当下。但我不要当下,我要现�
 
 这就是感知的科学,而它根本不是科学。”
 
-Alberto Caeiro
+阿尔韦托·卡埃罗
 
 [https://www.facebook.com/events/368783466609517/](https://www.facebook.com/events/368783466609517/)

@@ -1,5 +1,5 @@
 ---
-title: Citit În vrijeme i prostor (1)
+title: Čitano u vrijeme i prostor (1)
 summary: “Živi, kažeš, u sadašnjosti; živi samo u sadašnjosti. Ali ja ne želim sadašnjost, želim stvarnost; želim postojeće stvari, a ne vrijeme koje mjeri stvari. Što je sadašnjost? To je nešto 
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

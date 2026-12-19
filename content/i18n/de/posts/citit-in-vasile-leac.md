@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Gelesen In Vasile Leac
 summary: „Der innere Film“ am Mittwoch ab 20:00 Uhr in der A46 Venue. Auf Wunsch des Publikums kehrt die Aktionspoesie zurück.
 ---
 „Der innere Film“ am Mittwoch ab 20:00 Uhr in der A46 Venue. Auf Wunsch des Publikums kehrt die Aktionspoesie zurück.
@@ -8,6 +8,6 @@ summary: „Der innere Film“ am Mittwoch ab 20:00 Uhr in der A46 Venue. Auf Wu
 
 **Wo:** A46 Venue, Bukarest
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Gelesen In Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Gelesen In Vasile Leac](/media/fb/086.jpg)

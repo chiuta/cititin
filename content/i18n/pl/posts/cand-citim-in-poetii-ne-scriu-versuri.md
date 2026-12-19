@@ -1,8 +1,8 @@
 ---
 title: kiedy czytamy (w), poeci piszą nam wiersze
-summary: Na Citit În Iv Naiwny mamy: • Poezję jeszcze nigdy nieczytaną • 4 performerów, 35 krzeseł i jednego poetę (samego Iva) 💫 link do wydarzenia
+summary: Na Czytane w Iv Naiwny mamy: • Poezję jeszcze nigdy nieczytaną • 4 performerów, 35 krzeseł i jednego poetę (samego Iva) 💫 link do wydarzenia
 ---
-Na Citit În Iv Naiwny mamy:
+Na Czytane w Iv Naiwny mamy:
 
 • Poezję jeszcze nigdy nieczytaną
 

@@ -1,10 +1,10 @@
 ---
 title: podcast Via Serpentis I (work in progress) – hora VIII:30 p.m., die Iovis XI.VIII
-summary: Hoc vespere Citit În fit Ascultat În. Nos invenietis in rete cum podcasto vivo cum et de Calea Șearpelui a Gellu Naum. Itaque Calea Șearpelui I (work in progress) ab hora VIII:30 ad IX:30 hic: hic
+summary: Hoc vespere Lectum In fit Ascultat În. Nos invenietis in rete cum podcasto vivo cum et de Calea Șearpelui a Gellu Naum. Itaque Calea Șearpelui I (work in progress) ab hora VIII:30 ad IX:30 hic: hic
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Hoc vespere Citit În fit Ascultat În.  
+Hoc vespere Lectum In fit Ascultat În.  
 
 Nos invenietis in rete cum podcasto vivo cum et de Calea Șearpelui a Gellu Naum.  
 

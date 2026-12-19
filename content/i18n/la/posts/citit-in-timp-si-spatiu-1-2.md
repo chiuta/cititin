@@ -1,5 +1,5 @@
 ---
-title: Citit În tempore et spatio (1)
+title: Lectum In tempore et spatio (1)
 summary: “Vive, dicis, in praesenti; vive in solo praesenti. Sed ego praesens nolo, rem veram volo; res exsistentes volo, non tempus, quod res metitur. Quid est praesens? Est aliquid relativum ad praeteritum et futurum.
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

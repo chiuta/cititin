@@ -1,5 +1,5 @@
 ---
-title: NIDAL «Colinde de Cristal» a Voyager I
+title: NIDAL «Canti natalizi di cristallo» a Voyager I
 summary: Concerto con Nidal Ștefan Hamad Al-Essa sulla stazione Voyager I, con biglietti all'ingresso e prenotazioni online.
 ---
 Concerto con Nidal Ștefan Hamad Al-Essa sulla stazione Voyager I, con biglietti all'ingresso e prenotazioni online.
@@ -10,6 +10,6 @@ Concerto con Nidal Ștefan Hamad Al-Essa sulla stazione Voyager I, con biglietti
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL «Colinde di cristallo» al Voyager I](/media/fb/013.jpg)
+![NIDAL «Canti natalizi di cristallo» al Voyager I](/media/fb/013.jpg)
 
-![NIDAL «Colinde di cristallo» al Voyager I](/media/fb/014.jpg)
+![NIDAL «Canti natalizi di cristallo» al Voyager I](/media/fb/014.jpg)

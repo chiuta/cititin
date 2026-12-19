@@ -1,17 +1,17 @@
 ---
-title: דער קאַלענדאַר פֿון Citit În
-summary: דער קאַלענדאַר פֿון Citit În: 28סטן מערץ – Citit În Iv דער נאַיוו http://www.facebook.com/events/235673879911484/ 30סטן מערץ – Citit În Goga http://www.facebook.com/events/488236034564431/ 2טן אַפּריל – Citit În Nichita
+title: דער קאַלענדאַר פֿון געלייענט אין
+summary: דער קאַלענדאַר פֿון געלייענט אין: 28סטן מערץ – געלייענט אין יװ דער נאַיוו http://www.facebook.com/events/235673879911484/ 30סטן מערץ – געלייענט אין גאָגאַ http://www.facebook.com/events/488236034564431/ 2טן אַפּריל – געלייענט אין ניקיטאַ
 ---
-דער קאַלענדאַר פֿון Citit În:  
+דער קאַלענדאַר פֿון געלייענט אין:  
 
-28סטן מערץ – Citit În Iv דער נאַיוו [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28סטן מערץ – געלייענט אין יװ דער נאַיוו [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30סטן מערץ – Citit În Goga  
+30סטן מערץ – געלייענט אין גאָגאַ  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2טן אַפּריל – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2טן אַפּריל – געלייענט אין ניקיטאַ http://www.facebook.com/events/633530923340821/  
 
-6טן אַפּריל – Morrison (אין Teatrul de Sufragerie, אין באַשטעטיקונג)  
+6טן אַפּריל – מאָריסאָן (אין דער סאַלאָן־טעאַטער, אין באַשטעטיקונג)  
 
 חודש מײַ – פּרעמיערע פֿון סענסאָריש־לאַבירינט־טעאַטער „פֿעטער וואַניע“

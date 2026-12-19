@@ -1,12 +1,12 @@
 ---
 title: 약국에서의 센세이션!
-summary: 클루지나포카! Citit În과 지역사회 자원센터가 11월 10일부터 18일까지 약학박물관에서 트란실바니아 국립역사박물관의 후원으로 감각 미로 연극 입문 워크숍을 엽니다.
+summary: 클루지나포카! 속 읽기와 지역사회 자원센터가 11월 10일부터 18일까지 약학박물관에서 트란실바니아 국립역사박물관의 후원으로 감각 미로 연극 입문 워크숍을 엽니다.
 ---
 ![이미지](/media/2012/11/pharmacy-mic1.jpg)
 
-클루지나포카! Citit În과 지역사회 자원센터가 11월 10일부터 18일까지 약학박물관에서 트란실바니아 국립역사박물관의 후원으로 **감각 미로 연극 입문 워크숍**을 엽니다.
+클루지나포카! 속 읽기와 지역사회 자원센터가 11월 10일부터 18일까지 약학박물관에서 트란실바니아 국립역사박물관의 후원으로 **감각 미로 연극 입문 워크숍**을 엽니다.
 
-참가비: 80 RON 등록 및 상세 문의: Laura 0744.185.949, 이메일: lauraalicu@yahoo.com
+참가비: 80 RON 등록 및 상세 문의: 라우라 0744.185.949, 이메일: lauraalicu@yahoo.com
 
 워크숍은 매일 18:00–21:00에 진행되며, 토요일과 일요일에는 참가자들과 합의하여 시간을 연장합니다.
 
@@ -14,7 +14,7 @@ summary: 클루지나포카! Citit În과 지역사회 자원센터가 11월 10�
 
 **상세 정보 및 등록:**
 
-전화 0744.185.949 – Laura / 이메일 [mailto:lauraalicu@yahoo.com](mailto:lauraalicu@yahoo.com)
+전화 0744.185.949 – 라우라 / 이메일 [mailto:lauraalicu@yahoo.com](mailto:lauraalicu@yahoo.com)
 
 트레이너와 방법론에 대한 자세한 내용은 아래 댓글을 참고하세요.
 
@@ -30,7 +30,7 @@ summary: 클루지나포카! Citit În과 지역사회 자원센터가 11월 10�
 
 > **adiciglenean** · 2012-11-06
 >
-> 컨텍스트 지향 연극(Context-Oriented Theatre)에 관하여:
+> 컨텍스트 지향 연극(맥락 지향 극장)에 관하여:
 > 
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
@@ -38,7 +38,7 @@ summary: 클루지나포카! Citit În과 지역사회 자원센터가 11월 10�
 >
 > 트레이너에 관하여:
 > 
-> Adrian Ciglenean은 감각 미로 연극 극단 Citit În(https://cititin.wordpress.com/)의 일원입니다.
+> 아드리안 치글레네안은 감각 미로 연극 극단 속 읽기(https://cititin.wordpress.com/)의 일원입니다.
 > 
 > 그리고 루마니아 감각 미로 연극 운동의 창시자입니다.
 > 

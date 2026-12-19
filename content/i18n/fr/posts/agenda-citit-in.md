@@ -1,16 +1,16 @@
 ---
-title: L’agenda de Citit În
-summary: 28 mars – Citit În Iv le Naïf http://www.facebook.com/events/235673879911484/
+title: L’agenda de Lu Dans
+summary: 28 mars – Lu Dans Iv le Naïf http://www.facebook.com/events/235673879911484/
 ---
-L’agenda de Citit În :
+L’agenda de Lu Dans :
 
-28 mars – Citit În Iv le Naïf [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)
+28 mars – Lu Dans Iv le Naïf [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)
 
-30 mars – Citit În Goga
+30 mars – Lu Dans Goga
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 avril – Citit În Nichita http://www.facebook.com/events/633530923340821/
+2 avril – Lu Dans Nichita http://www.facebook.com/events/633530923340821/
 
 6 avril – Morrison (au Théâtre du Salon, en cours de confirmation)
 

@@ -1,8 +1,8 @@
 ---
-title: Citit În 日本诗歌。就在日本花园旁(obvious-lee:)
-summary: 做成巢的柳莺在灌木丛中歌唱 Citit În 日本诗歌。5月9日。晚7:30。Herăstrău 公园 活动详情
+title: 沉浸阅读 日本诗歌。就在日本花园旁(obvious-lee:)
+summary: 做成巢的柳莺在灌木丛中歌唱 沉浸阅读 日本诗歌。5月9日。晚7:30。赫拉斯特劳 公园 活动详情
 ---
-![Citit În 日本诗歌。在日本花园旁(显而易见:)](/media/2013/05/poezie-japonezc483.jpg)
+![沉浸阅读 日本诗歌。在日本花园旁(显而易见:)](/media/2013/05/poezie-japonezc483.jpg)
 
 筑好的巢  
 
@@ -10,15 +10,15 @@ summary: 做成巢的柳莺在灌木丛中歌唱 Citit În 日本诗歌。5月9�
 
 在灌木丛中
 
-Citit În 日本诗歌。5月9日。晚7:30。Herăstrău 公园
+沉浸阅读 日本诗歌。5月9日。晚7:30。赫拉斯特劳 公园
 
 活动详情  
 
 [https://www.facebook.com/events/187410098078491/](https://www.facebook.com/events/187410098078491/)
 
-![Citit În 日本诗歌。在日本花园旁(显而易见:)](/media/fb/024.jpg)
+![沉浸阅读 日本诗歌。在日本花园旁(显而易见:)](/media/fb/024.jpg)
 
-![Citit În 日本诗歌。在日本花园旁(显而易见:)](/media/fb/281.jpg)
+![沉浸阅读 日本诗歌。在日本花园旁(显而易见:)](/media/fb/281.jpg)
 
 
-![Citit În 日本诗歌。在日本花园旁(显而易见:)](/media/fb/004.jpg)
+![沉浸阅读 日本诗歌。在日本花园旁(显而易见:)](/media/fb/004.jpg)

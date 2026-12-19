@@ -1,5 +1,5 @@
 ---
-title: Biała Noc Galerii – Bine. V-am găsit. Regulamin i warunki.
+title: Biała Noc Galerii – Dobrze Was zastać. Regulamin i warunki.
 summary: Performans imersyjnego teatru po(h)etyckiego, o którym będziecie opowiadać i nikt wam nie uwierzy. Regulamin i warunki dla działań poetyckich i gestów imersyjnych. Nie zaprzątajcie sobie głowy i klikajcie od razu na przystanku, będzie dobrze. V-am găsiiit, băi!
 ---
 Performans imersyjnego teatru po(h)etyckiego, o którym będziecie opowiadać i nikt wam nie uwierzy. Regulamin i warunki dla działań poetyckich i gestów imersyjnych. Nie zaprzątajcie sobie głowy i klikajcie od razu na przystanku, będzie dobrze. V-am găsiiit, băi!
@@ -10,13 +10,13 @@ Performans imersyjnego teatru po(h)etyckiego, o którym będziecie opowiadać i 
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/032.jpg)
+![Noc Białych Galerii – Dobrze Was zastać. Regulamin.](/media/fb/032.jpg)
 
-![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/034.jpg)
+![Noc Białych Galerii – Dobrze Was zastać. Regulamin.](/media/fb/034.jpg)
 
 
-![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/008.jpg)
+![Noc Białych Galerii – Dobrze Was zastać. Regulamin.](/media/fb/008.jpg)
 
-![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/009.png)
+![Noc Białych Galerii – Dobrze Was zastać. Regulamin.](/media/fb/009.png)
 
-![Noc Białych Galerii – Bine. V-am găsit. Regulamin.](/media/fb/031.jpg)
+![Noc Białych Galerii – Dobrze Was zastać. Regulamin.](/media/fb/031.jpg)

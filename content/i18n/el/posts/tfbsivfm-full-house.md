@@ -1,12 +1,12 @@
 ---
 title: TFBșiVFM full house
-summary: Η αυριανή παράσταση, 2 Ιουλίου, της εμβυθιστικής παράστασης Tinerețe fără Bătrânețe și Viață fără de Moarte διεξάγεται με κλειστό ταμείο. Ευχαριστούμε το ARCUB που συμπεριέλαβε την παράσταση στο πιλοτικό πρόγραμμα #BucurestiReImaginat.
+summary: Η αυριανή παράσταση, 2 Ιουλίου, της εμβυθιστικής παράστασης Νεότητα fără Γηρατειά και Ζωή fără de Θάνατος διεξάγεται με κλειστό ταμείο. Ευχαριστούμε το ARCUB που συμπεριέλαβε την παράσταση στο πιλοτικό πρόγραμμα #BucurestiReImaginat.
 ---
-Η αυριανή παράσταση, 2 Ιουλίου, της εμβυθιστικής παράστασης Tinerețe fără Bătrânețe și Viață fără de Moarte διεξάγεται με κλειστό ταμείο.
+Η αυριανή παράσταση, 2 Ιουλίου, της εμβυθιστικής παράστασης Νεότητα fără Γηρατειά και Ζωή fără de Θάνατος διεξάγεται με κλειστό ταμείο.
 
-Ευχαριστούμε το ARCUB που συμπεριέλαβε την παράσταση στο πιλοτικό πρόγραμμα #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale και τους συνεργάτες μας για τη στήριξη: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
+Ευχαριστούμε το ARCUB που συμπεριέλαβε την παράσταση στο πιλοτικό πρόγραμμα #BucurestiReImaginat – Υποτροφίες Ιδεών pentru Πολιτιστικά Έργα και τους συνεργάτες μας για τη στήριξη: Εντερτίξ, 5ensi, Άρες & Τέτρα Σίστεμς Γκαρντ, FEPER S.A., Πύργος Επιχειρήσεων Πιπέρα, FIX&PLAY Service GSM, Globalworth, Πινεάλ Χέλθκερ
 
-Το TFBșiVFM είναι μια σειρά εμβυθιστικών παραστάσεων για εμβληματικούς τόπους και ανθρώπους της πόλης. Το πρώτο επεισόδιο, Victoriei/Pipera, παράγεται από το Citit În για το Teatrul Apropo.
+Το TFBșiVFM είναι μια σειρά εμβυθιστικών παραστάσεων για εμβληματικούς τόπους και ανθρώπους της πόλης. Το πρώτο επεισόδιο, Βικτόριεϊ/Πιπέρα, παράγεται από το Διαβάζεται Σε για το Θέατρο Απρόπο.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

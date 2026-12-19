@@ -1,8 +1,8 @@
 ---
 title: 👀
-summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенсорные стихи 2011 в Carol 53 среда, 08.08.2012 – you didn’t see me for a while вторник, 07.08.2012 – the anatomy of
+summary: фотографии Николае Бурчэ, Галерея «АртЮрселф» 2016 сенсорные стихи 2011 в Карол 53 среда, 08.08.2012 – вы давно меня не видели вторник, 07.08.2012 – анатомия себя
 ---
-фотографии [Nicolae Burcă](http://www.ginphoto.ro), ArtYourself Gallery 2016
+фотографии [Николае Бурчэ](http://www.ginphoto.ro), Галерея «АртЮрселф» 2016
 
 ![3](/media/2018/02/3.jpg)
 
@@ -12,7 +12,7 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 ![2](/media/2018/02/2.jpg)
 
-сенсорные стихи 2011 в Carol 53
+сенсорные стихи 2011 в Карол 53
 
 ![2](/media/2012/07/2.jpg)
 
@@ -24,15 +24,15 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 [![1](/media/2012/07/1.jpg)](https://cititin.wordpress.com/citim-in-fiecare-zi/attachment/1/)
 
-среда, 08.08.2012 – you didn’t see me for a while
+среда, 08.08.2012 – вы давно меня не видели
 
 ![](/media/2012/07/sleeping-2.jpg)
 
-вторник, 07.08.2012 – the anatomy of self
+вторник, 07.08.2012 – анатомия себя
 
 ![](/media/2012/07/anatomy.jpg)
 
-понедельник, 06.08.2012 – «Невероятные расстояния», Cristina Ivan (Бухарест) и Răzvan Ropotan (Париж)
+понедельник, 06.08.2012 – «Невероятные расстояния», Кристина Иван (Бухарест) и Рэзван Ропотан (Париж)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 ![](/media/2012/07/luni3.jpg)
 
-воскресенье, 05.08.2012 – «Невероятные расстояния», Cristina Ivan (Бухарест) и Răzvan Ropotan (Париж)
+воскресенье, 05.08.2012 – «Невероятные расстояния», Кристина Иван (Бухарест) и Рэзван Ропотан (Париж)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 ![](/media/2012/07/duminica3.jpg)
 
-суббота, 4.08.2012 – «Невероятные расстояния», Cristina Ivan (Бухарест) и Răzvan Ropotan (Париж)
+суббота, 4.08.2012 – «Невероятные расстояния», Кристина Иван (Бухарест) и Рэзван Ропотан (Париж)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 ![](/media/2012/07/sambata3.jpg)
 
-пятница, 03.08.2012 – «Невероятные расстояния», Cristina Ivan (Бухарест) и Răzvan Ropotan (Париж)
+пятница, 03.08.2012 – «Невероятные расстояния», Кристина Иван (Бухарест) и Рэзван Ропотан (Париж)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 ![](/media/2012/07/vineri3.jpg)
 
-четверг, 02.08.2012 – «Невероятные расстояния», Cristina Ivan (Бухарест) и Răzvan Ropotan (Париж)
+четверг, 02.08.2012 – «Невероятные расстояния», Кристина Иван (Бухарест) и Рэзван Ропотан (Париж)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 ![](/media/2012/07/joi3.jpg)
 
-среда, 01.08.2012 – «Невероятные расстояния», Cristina Ivan (Бухарест) и Răzvan Ropotan (Париж)
+среда, 01.08.2012 – «Невероятные расстояния», Кристина Иван (Бухарест) и Рэзван Ропотан (Париж)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ summary: фотографии Nicolae Burcă, ArtYourself Gallery 2016 сенс�
 
 ![](/media/2012/07/miercuri3.jpg)
 
-вторник, 31.07.2012 – «Невероятные расстояния», Cristina Ivan (Бухарест) и Răzvan Ropotan (Париж)
+вторник, 31.07.2012 – «Невероятные расстояния», Кристина Иван (Бухарест) и Рэзван Ропотан (Париж)
 
 ![](/media/2012/07/marti3.jpg)
 

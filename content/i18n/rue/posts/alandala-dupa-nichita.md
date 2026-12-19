@@ -1,5 +1,5 @@
 ---
-title: alandala подля Nichita
+title: alandala подля Нікіта
 summary: в суботу о 7 ”пропав єс з мого розума! вернись ми до сердця!” https://www.facebook.com/events/774673355982902/
 ---
 ![афіша навмання](/media/2015/05/afis-alandala.jpg)

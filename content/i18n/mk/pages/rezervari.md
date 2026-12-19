@@ -1,12 +1,12 @@
 ---
 title: Резервации
-summary: Резервирајте место на Станицата Voyager I: програма, адреса и карта.
+summary: Резервирајте место на Станицата Војаџер I: програма, адреса и карта.
 ---
-![Програма за пречек на Станицата Voyager I](/media/orb/voyager11nov26.jpg)
+![Програма за пречек на Станицата Војаџер I](/media/orb/voyager11nov26.jpg)
 
-## Програма за пречек на Станицата Voyager I
+## Програма за пречек на Станицата Војаџер I
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Страда Григоре Александреску 14, Букурешт](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > За резервации можете да испратите порака на [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) или на [WhatsApp](https://wa.me/40721831160).
 

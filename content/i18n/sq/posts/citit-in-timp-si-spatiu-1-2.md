@@ -1,5 +1,5 @@
 ---
-title: Citit În kohë dhe hapësirë (1)
+title: Lexuar Në kohë dhe hapësirë (1)
 summary: “Jeto, thua, në të tashmen; jeto vetëm në të tashmen. Por unë nuk e dua të tashmen, dua realitetin; dua gjëra që ekzistojnë, jo kohën që i mat gjërat. Çfarë është e tashmja? Është diçka relative ndaj
 ---
 ![afishja-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

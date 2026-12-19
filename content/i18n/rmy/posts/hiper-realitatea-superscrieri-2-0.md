@@ -1,8 +1,8 @@
 ---
 title: hiper-realiteta superscrieri 2.0
-summary: performans simturenqo Citit În @Zilele Superscrieri #2 le Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu thaj Alexandra Scânteianu. Fundacija Friends for Friends, źukaras!
+summary: performans simturenqo Ćitino Ande @Zilele Superscrieri #2 le Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu thaj Alexandra Scânteianu. Fundacija Friends for Friends, źukaras!
 ---
-performans simturenqo Citit În @Zilele Superscrieri #2
+performans simturenqo Ćitino Ande @Zilele Superscrieri #2
 
 le Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu thaj Alexandra Scânteianu.
 

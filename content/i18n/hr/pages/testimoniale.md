@@ -1,6 +1,6 @@
 ---
 title: Svjedočanstva
-summary: Svjedočanstva sudionika projekta Nevidljivi čovjek i put 1. epizode – Cotrocirea.
+summary: Svjedočanstva sudionika projekta Nevidljivi čovjek i put 1. epizode – Čeprkanje.
 ---
 Što sudionici kažu o iskustvu **Nevidljivi čovjek**, našoj seriji imerzivnog kazališta.
 
@@ -12,8 +12,8 @@ summary: Svjedočanstva sudionika projekta Nevidljivi čovjek i put 1. epizode �
 
 [▶ Svjedočanstva o Nevidljivom čovjeku 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
-## Put sudionika – 1. epizoda: Cotrocirea
+## Put sudionika – 1. epizoda: Čeprkanje
 
-[▶ Nevidljivi čovjek – 1. epizoda: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+[▶ Nevidljivi čovjek – 1. epizoda: Čeprkanje](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
 
 Više materijala: [Mediji](#/pagina/media) · [Događaji](#/eticheta/eveniment) · [Rezervacije](#/pagina/rezervari)

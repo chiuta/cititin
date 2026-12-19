@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Espetáculo poético não visual do laboratório Citit În.
+title: Bem-vindos. Encontrei-vos Nina Cassian
+summary: Espetáculo poético não visual do laboratório Lido em.
 ---
-Espetáculo poético não visual do laboratório Citit În.
+Espetáculo poético não visual do laboratório Lido em.
 
 **Quando:** 18 de outubro de 2026, 17:00
 
@@ -10,4 +10,4 @@ Espetáculo poético não visual do laboratório Citit În.
 
 Reservas e detalhes (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bem-vindos. Encontrei-vos Nina Cassian](/media/fb/151.jpg)

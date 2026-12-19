@@ -1,9 +1,9 @@
 ---
-title: Citit În Gellu Naum, 베를린 Literaturhaus에서
-summary: ICR Berlin의 초청으로, 자발적 실명 훈련이 이제 독일어로도 진행됩니다. 11월 18일 저녁 8시, 베를린 Literaturhaus. Olga Berar, Birgit Wieger, Adrian Ciglenean, Steve Heather가 함께하는 내면 연극 퍼포먼스.
+title: 속 읽기 옐루 나움, 베를린 리터라투어하우스에서
+summary: ICR 베를린의 초청으로, 자발적 실명 훈련이 이제 독일어로도 진행됩니다. 11월 18일 저녁 8시, 베를린 리터라투어하우스. 올가 베라르, 비르기트 비거, 아드리안 치글레네안, 스티브 헤더가 함께하는 내면 연극 퍼포먼스.
 ---
-ICR Berlin의 초청으로, 자발적 실명 훈련이 이제 독일어로도 진행됩니다. 11월 18일 저녁 8시, 베를린 Literaturhaus. Olga Berar, Birgit Wieger, Adrian Ciglenean, Steve Heather가 함께하는 내면 연극 퍼포먼스. Check it!
+ICR 베를린의 초청으로, 자발적 실명 훈련이 이제 독일어로도 진행됩니다. 11월 18일 저녁 8시, 베를린 리터라투어하우스. 올가 베라르, 비르기트 비거, 아드리안 치글레네안, 스티브 헤더가 함께하는 내면 연극 퍼포먼스. Check it!
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În 베를린 문학의 집에서 옐루 나움](/media/fb/171.jpg)
+![속 읽기 베를린 문학의 집에서 옐루 나움](/media/fb/171.jpg)

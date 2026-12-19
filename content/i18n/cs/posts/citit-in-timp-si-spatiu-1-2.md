@@ -1,5 +1,5 @@
 ---
-title: Citit În čase a prostoru (1)
+title: Čteno v čase a prostoru (1)
 summary: „Žij, říkáš, v přítomnosti; žij jen v přítomnosti. Ale já nechci přítomnost, chci skutečnost; chci existující věci, ne čas, který věci měří. Co je přítomnost? Je to něco
 ---
 ![plakát citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

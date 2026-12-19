@@ -1,5 +1,5 @@
 ---
-title: citit în pessoa – orb 03
+title: olvas be pessoa – orb 03
 summary: Költői színházi performansz az orb térben, orb 03 a nyári bemutatók ciklusából.
 ---
 Költői színházi performansz az orb térben, orb 03 a nyári bemutatók ciklusából.

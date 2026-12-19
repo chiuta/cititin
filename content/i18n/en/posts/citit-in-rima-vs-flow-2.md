@@ -1,8 +1,8 @@
 ---
-title: Citit În Rhyme vs. Flow 2
+title: Read In Rhyme vs. Flow 2
 summary: in a factory. The former Flacăra factory in Cluj – unplugged hip-hop lyrics 🙂
 ---
-![Citit În Rhyme vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![Read In Rhyme vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
 in a factory. The former Flacăra factory in Cluj – unplugged hip-hop lyrics 🙂
 

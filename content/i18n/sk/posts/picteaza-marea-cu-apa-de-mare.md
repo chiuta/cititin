@@ -1,8 +1,8 @@
 ---
 title: „Maľuj more morskou vodou“
-summary: je názov nášho nasledujúceho predstavenia senzorického labyrintového divadla pod značkou „Citit În“. Takže „Maľuj more morskou vodou“ v parku Herăstrău 10., 11. a 12. augusta 🙂 Rezervácie: cititin@gmail.com alebo 0722.648.969
+summary: je názov nášho nasledujúceho predstavenia senzorického labyrintového divadla pod značkou „Čítané v“. Takže „Maľuj more morskou vodou“ v parku Herăstrău 10., 11. a 12. augusta 🙂 Rezervácie: cititin@gmail.com alebo 0722.648.969
 ---
-je názov nášho nasledujúceho predstavenia senzorického labyrintového divadla pod značkou „Citit În“.
+je názov nášho nasledujúceho predstavenia senzorického labyrintového divadla pod značkou „Čítané v“.
 
 Takže „Maľuj more morskou vodou“ v parku Herăstrău 10., 11. a 12. augusta 🙂
 

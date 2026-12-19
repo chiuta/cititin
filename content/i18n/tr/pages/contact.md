@@ -6,7 +6,7 @@ summary: telefon / SMS, e-posta, WhatsApp, adres, bülten ve bağışlar.
 
 **Rezervasyonlar ve Voyager I İstasyonu için e-posta:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**Citit În e-posta:** cititin23@gmail.com
+**Okundu e-posta:** cititin23@gmail.com
 
 **Adres:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([harita](#/pagina/rezervari))
 

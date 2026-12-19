@@ -1,8 +1,8 @@
 ---
-title: Citit În Iv ille Simplex Slatinae die XII Maii
+title: Lectum In Iv ille Simplex Slatinae die XII Maii
 summary: aliquando omnes memoriae erimus, quantumvis hodie in nuntiis appareamus, manus neglegentes pervolvent, pinguedine implentes imagines nostras in vestibus balnearibus sub sole singula eventus: htt
 ---
-![Citit În Iv cel Naiv Slatinae die 12 Maii](/media/2013/05/citit-c3aen-iv-slatina.jpg)
+![Lectum In Iv cel Naiv Slatinae die 12 Maii](/media/2013/05/citit-c3aen-iv-slatina.jpg)
 
 aliquando omnes memoriae erimus,  
 

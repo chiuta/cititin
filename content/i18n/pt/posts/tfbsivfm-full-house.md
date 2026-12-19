@@ -6,7 +6,7 @@ A sessão de amanhã, 2 de julho, do espetáculo imersivo Juventude sem Velhice 
 
 Obrigado ao ARCUB por incluir o espetáculo no programa-piloto #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale e aos nossos parceiros pelo apoio: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBșiVFM é uma série de espetáculos imersivos sobre lugares e pessoas emblemáticos do meio urbano. O primeiro episódio, Victoriei/Pipera, é produzido pelo Citit În para o Teatro Apropo.
+TFBșiVFM é uma série de espetáculos imersivos sobre lugares e pessoas emblemáticos do meio urbano. O primeiro episódio, Victoriei/Pipera, é produzido pelo Lido em para o Teatro Apropo.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

@@ -1,14 +1,14 @@
 ---
-title: Citit În Lekcja rumuńskiego. Znowu. Kolejna lekcja rumuńskiego. Wszystkie lekcje rumuńskiego :)
+title: Czytane w Lekcja rumuńskiego. Znowu. Kolejna lekcja rumuńskiego. Wszystkie lekcje rumuńskiego :)
 summary: Na zaproszenie profesora i dobrego przyjaciela Victora Iacobescu z Colegiul Național Radu Greceanu w Slatinie wprowadzamy w życie starszy pomysł w nowym formacie. Teatr i poezja sensoryczna na lekcji ru
 ---
-![Citit În Lekcja rumuńskiego. Znowu. Kolejna lekcja rumuńskiego. Wszystkie lekcje rumuńskiego :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Czytane w Lekcja rumuńskiego. Znowu. Kolejna lekcja rumuńskiego. Wszystkie lekcje rumuńskiego :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 Na zaproszenie profesora i dobrego przyjaciela Victora Iacobescu z Colegiul Național Radu Greceanu w Slatinie wprowadzamy w życie starszy pomysł w nowym formacie.
 
 Teatr i poezja sensoryczna na lekcji rumuńskiego klasy IX-B. Następne będą Rysunek i, po cichu, już nie możemy się doczekać Chemii 🙂
 
-Koncepcja realizowana przez Citit În we współpracy ze stowarzyszeniem A-maze Me
+Koncepcja realizowana przez Czytane w we współpracy ze stowarzyszeniem A-maze Me
 
 Szczegóły wydarzenia:  
 

@@ -10,13 +10,13 @@ Immerzív po(h)etikus színházi performansz, amelyről mesélni fogtok, és nem
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Galériák Fehér Éjszakája – Bine. V-am găsit. Felhasználási feltételek.](/media/fb/032.jpg)
+![Galériák Fehér Éjszakája – Jó, hogy rátok találtam. Felhasználási feltételek.](/media/fb/032.jpg)
 
-![Galériák Fehér Éjszakája – Bine. V-am găsit. Felhasználási feltételek.](/media/fb/034.jpg)
+![Galériák Fehér Éjszakája – Jó, hogy rátok találtam. Felhasználási feltételek.](/media/fb/034.jpg)
 
 
-![Galériák Fehér Éjszakája – Bine. V-am găsit. Felhasználási feltételek.](/media/fb/008.jpg)
+![Galériák Fehér Éjszakája – Jó, hogy rátok találtam. Felhasználási feltételek.](/media/fb/008.jpg)
 
-![Galériák Fehér Éjszakája – Bine. V-am găsit. Felhasználási feltételek.](/media/fb/009.png)
+![Galériák Fehér Éjszakája – Jó, hogy rátok találtam. Felhasználási feltételek.](/media/fb/009.png)
 
-![Galériák Fehér Éjszakája – Bine. V-am găsit. Felhasználási feltételek.](/media/fb/031.jpg)
+![Galériák Fehér Éjszakája – Jó, hogy rátok találtam. Felhasználási feltételek.](/media/fb/031.jpg)

@@ -1,8 +1,8 @@
 ---
-title: Citit În Cluj: Nichita.
+title: Read In Cluj: Nichita.
 summary: on Sunday in Cluj Napoca, at Piano Cazola.
 ---
-![Citit În Cluj: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
+![Read In Cluj: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
 
 on Sunday in Cluj Napoca, at Piano Cazola.
 

@@ -1,9 +1,9 @@
 ---
-title: (películas poéticas). Porto, фебруар
-summary: Настављамо да развијамо поезију и присуство и у Portu. Овако или онако, чекамо вас: https://www.facebook.com/events/424650577668499/
+title: (поетски филмови). Порто, фебруар
+summary: Настављамо да развијамо поезију и присуство и у Порту. Овако или онако, чекамо вас: https://www.facebook.com/events/424650577668499/
 ---
-![(películas poéticas). Порто, фебруар](/media/2014/01/eugenio-de-andrade-cover.jpg)
+![(поетски филмови). Порто, фебруар](/media/2014/01/eugenio-de-andrade-cover.jpg)
 
-Настављамо да развијамо поезију и присуство и у Portu. Овако или онако, чекамо вас:  
+Настављамо да развијамо поезију и присуство и у Порту. Овако или онако, чекамо вас:  
 
 [https://www.facebook.com/events/424650577668499/](https://www.facebook.com/events/424650577668499/)

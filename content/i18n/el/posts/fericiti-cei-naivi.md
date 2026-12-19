@@ -10,7 +10,7 @@ summary: … γιατί δική τους είναι η τελευταία πο�
 
 [https://www.facebook.com/events/149110281944753/](https://www.facebook.com/events/149110281944753/)
 
-Ευχαριστούμε τον Vali Petridean για το δικαίωμα χρήσης της εικονογράφησης-φόντου  
+Ευχαριστούμε τον Βάλι Πετριντιάν για το δικαίωμα χρήσης της εικονογράφησης-φόντου  
 
 [http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 

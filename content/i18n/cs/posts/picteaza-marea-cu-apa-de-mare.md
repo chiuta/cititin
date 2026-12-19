@@ -1,8 +1,8 @@
 ---
 title: „Namaluj moře mořskou vodou“
-summary: je název našeho příštího představení smyslového divadla-labyrintu pod značkou „Citit În“. Takže „Namaluj moře mořskou vodou“ v parku Herăstrău 10., 11. a 12. srpna 🙂
+summary: je název našeho příštího představení smyslového divadla-labyrintu pod značkou „Čteno v“. Takže „Namaluj moře mořskou vodou“ v parku Herăstrău 10., 11. a 12. srpna 🙂
 ---
-je název našeho příštího představení smyslového divadla-labyrintu pod značkou „Citit În“.
+je název našeho příštího představení smyslového divadla-labyrintu pod značkou „Čteno v“.
 
 Takže „Namaluj moře mořskou vodou“ v parku Herăstrău 10., 11. a 12. srpna 🙂
 

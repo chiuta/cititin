@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Lido em Vasile Leac
 summary: «O filme interior», quarta-feira, às 20:00, na A46 Venue. A pedido do público, a poesia de ação regressa.
 ---
 «O filme interior», quarta-feira, às 20:00, na A46 Venue. A pedido do público, a poesia de ação regressa.
@@ -8,6 +8,6 @@ summary: «O filme interior», quarta-feira, às 20:00, na A46 Venue. A pedido d
 
 **Onde:** A46 Venue, Bucareste
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Lido em Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Lido em Vasile Leac](/media/fb/086.jpg)

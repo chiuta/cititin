@@ -1,8 +1,8 @@
 ---
 title: cum legimus (in), poetae nobis versus scribunt
-summary: Pro Citit În Iv ille Simplex habemus: • Poesim numquam antea lectam • 4 histriones, 35 sellas et unum poetam (ipsum Iv) 💫 nexus eventus
+summary: Pro Lectum In Iv ille Simplex habemus: • Poesim numquam antea lectam • 4 histriones, 35 sellas et unum poetam (ipsum Iv) 💫 nexus eventus
 ---
-Pro Citit În Iv ille Simplex habemus:
+Pro Lectum In Iv ille Simplex habemus:
 
 • Poesim numquam antea lectam
 

@@ -1,12 +1,12 @@
 ---
-title: Citit În Nichita – piruete shqisore në Focșani
-summary: pas 6 vitesh labirinti kthehet në shtëpi në Focșani dorë për dore me Nichitën. Citit În Nichita në Ateneul Mr.Ghe.Pastia Focșani , e enjte 6 qershor, nga ora 18:00 Detaje të ngjarjes: https://www.facebook.com/even
+title: Lexuar Në Nichita – piruete shqisore në Focșani
+summary: pas 6 vitesh labirinti kthehet në shtëpi në Focșani dorë për dore me Nichitën. Lexuar Në Nichita në Ateneul Mr.Ghe.Pastia Focșani , e enjte 6 qershor, nga ora 18:00 Detaje të ngjarjes: https://www.facebook.com/even
 ---
-![Citit În Nichita - piruete shqisore në Focșani](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
+![Lexuar Në Nichita - piruete shqisore në Focșani](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
 
 pas 6 vitesh labirinti kthehet në shtëpi në Focșani dorë për dore me Nichitën.
 
-Citit În Nichita në Ateneul Mr.Ghe.Pastia Focșani , e enjte 6 qershor, nga ora 18:00
+Lexuar Në Nichita në Ateneul Mr.Ghe.Pastia Focșani , e enjte 6 qershor, nga ora 18:00
 
 Detaje të ngjarjes:
 

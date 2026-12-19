@@ -6,7 +6,7 @@ summary: ボイジャー1号ステーションの席を予約: プログラム�
 
 ## ボイジャー1号ステーション歓迎プログラム
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[グリゴレ・アレクサンドレスク通り14番地, ブカレスト](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > ご予約は[teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)へのメッセージ、または[WhatsApp](https://wa.me/40721831160)でお送りください。
 

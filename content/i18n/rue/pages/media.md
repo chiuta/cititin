@@ -1,12 +1,12 @@
 ---
 title: Медіа
-summary: Omul Invizibil — траса участників, свідоцтва і плейліст, медіаархів з orb.ro.
+summary: Невидимый Чловек — траса участників, свідоцтва і плейліст, медіаархів з orb.ro.
 ---
-## Omul Invizibil
+## Невидимый Чловек
 
 ### Плейліст
 
-Добрый день, я Omul Invizibil, то є мій плейліст з канцеларії. Give it a try.
+Добрый день, я Невидимый Чловек, то є мій плейліст з канцеларії. Спробуй.
 
 [Слухайте плейліст на Spotify](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 
@@ -14,13 +14,13 @@ summary: Omul Invizibil — траса участників, свідоцтва 
 
 ### Запрошіня: Епізода 1
 
-![Запрошіня Omul Invizibil – Епізода 1](/media/orb/invitatie-ep1.jpg)
+![Запрошіня Невидимый Чловек – Епізода 1](/media/orb/invitatie-ep1.jpg)
 
 Запрошіня на Епізоду 1 є і в статї [intrarea în orb](/articol/intrarea-in-orb/).
 
 ### Опис: Епізода 1
 
-![Опис Епізоды 1 – Omul Invizibil](/media/orb/descriere-ep1.jpg)
+![Опис Епізоды 1 – Невидимый Чловек](/media/orb/descriere-ep1.jpg)
 
 
-[Галерія Facebook](/pagina/galerie-facebook)
+[Галерія Фейсбук](/pagina/galerie-facebook)

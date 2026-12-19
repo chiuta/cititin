@@ -1,12 +1,12 @@
 ---
 title: 마룻바닥을 위한 소네트
-summary: Alexandru Pribeagu, Adrian Ciglenean과 함께 – 곧장 마룻바닥 속으로 들어갑니다.
+summary: 알렉산드루 프리베아구, 아드리안 치글레네안과 함께 – 곧장 마룻바닥 속으로 들어갑니다.
 ---
-Alexandru Pribeagu, Adrian Ciglenean과 함께 – 곧장 마룻바닥 속으로 들어갑니다.
+알렉산드루 프리베아구, 아드리안 치글레네안과 함께 – 곧장 마룻바닥 속으로 들어갑니다.
 
 **일시:** 2025년 7월 2일
 
-**장소:** Louis Blanc 쇼룸 10번지, 정부 청사 뒤편
+**장소:** 루이 블랑 쇼룸 10번지, 정부 청사 뒤편
 
 ![마루를 위한 소네트](/media/fb/069.jpg)
 

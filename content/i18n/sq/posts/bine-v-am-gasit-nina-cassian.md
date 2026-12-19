@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Shfaqje poetike jo-vizuale e laboratorit Citit În.
+title: Mirë se ju gjeta Nina Cassian
+summary: Shfaqje poetike jo-vizuale e laboratorit Lexuar Në.
 ---
-Shfaqje poetike jo-vizuale e laboratorit Citit În.
+Shfaqje poetike jo-vizuale e laboratorit Lexuar Në.
 
 **Kur:** 18 tetor 2026, 17:00
 
@@ -10,4 +10,4 @@ Shfaqje poetike jo-vizuale e laboratorit Citit În.
 
 Rezervime dhe detaje (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Mirë se ju gjeta Nina Cassian](/media/fb/151.jpg)

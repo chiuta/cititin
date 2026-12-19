@@ -1,10 +1,10 @@
 ---
 title: Simturenqo drago ki Apoteka!
-summary: Cluj-Napoca! Citit În thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeul Farmaciei, e pomoćijasa le Muzeul Național de Istorie a Transilvaniei jekh uvodno atelijer e teatrosqo simturenqo-labirinto.
+summary: Cluj-Napoca! Ćitino Ande thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeul Farmaciei, e pomoćijasa le Muzeul Național de Istorie a Transilvaniei jekh uvodno atelijer e teatrosqo simturenqo-labirinto.
 ---
 ![Imaginea](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeul Farmaciei, e pomoćijasa le Muzeul Național de Istorie a Transilvaniei jekh **uvodno atelijer e teatrosqo simturenqo-labirinto.**
+Cluj-Napoca! Ćitino Ande thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeul Farmaciei, e pomoćijasa le Muzeul Național de Istorie a Transilvaniei jekh **uvodno atelijer e teatrosqo simturenqo-labirinto.**
 
 pere e participacijakoro: 80 RON Upisipe thaj detalji ki Laura 0744.185.949 thaj email: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ dikh tele, ando komentarija, detalji vaš o trener thaj e metoda.
 >
 > Vaš o trener:
 > 
-> Adrian Ciglenean si kotor andar e kompanija e teatrosqi simturenqo-labirinto Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean si kotor andar e kompanija e teatrosqi simturenqo-labirinto Ćitino Ande (https://cititin.wordpress.com/)
 > 
 > thaj si o inicijatoro e miškipesqo e teatrosqo simturenqo-labirinto ande Rumunija.
 > 

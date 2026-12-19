@@ -1,8 +1,8 @@
 ---
-title: Citit În Minulescu
+title: Read In Minulescu
 summary: I give the rivers the graces of reptiles,
 ---
-![Citit În Minulescu](/media/2013/05/minulescu-slatina.jpg)
+![Read In Minulescu](/media/2013/05/minulescu-slatina.jpg)
 
 11 May, Slatina.
 
@@ -18,4 +18,4 @@ Details:
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În Minulescu](/media/fb/282.jpg)
+![Read In Minulescu](/media/fb/282.jpg)

@@ -1,7 +1,7 @@
 ---
 title: obrnuto ćitipen, katar o kamlo le džuvlengero dži ko Balval Diamantenca
-summary: Citit În. O Cărtărescu ćitino ando Herăstrău.
+summary: Ćitino Ande. O Cărtărescu ćitino ando Herăstrău.
 ---
 ![pale-genipe, katar o kamlo le džuvlenqo dži ko Aerul cu Diamante](/media/2013/04/cartarescu-optzecist-poster-2.jpg)
 
-Citit În. O Cărtărescu ćitino ando Herăstrău.
+Ćitino Ande. O Cărtărescu ćitino ando Herăstrău.

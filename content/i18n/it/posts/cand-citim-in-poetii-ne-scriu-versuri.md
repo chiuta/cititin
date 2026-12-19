@@ -1,8 +1,8 @@
 ---
 title: quando leggiamo (in), i poeti ci scrivono versi
-summary: Per Citit În Iv il Naïf abbiamo: • Poesia mai letta finora • 4 performer, 35 sedie e un poeta (proprio Iv) 💫 link all'evento
+summary: Per Letto In Iv il Naïf abbiamo: • Poesia mai letta finora • 4 performer, 35 sedie e un poeta (proprio Iv) 💫 link all'evento
 ---
-Per Citit În Iv il Naïf abbiamo:
+Per Letto In Iv il Naïf abbiamo:
 
 • Poesia mai letta finora
 

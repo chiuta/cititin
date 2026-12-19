@@ -1,12 +1,12 @@
 ---
 title: Κρατήσεις
-summary: Κλείστε θέση στον Σταθμό Voyager I: πρόγραμμα, διεύθυνση και χάρτης.
+summary: Κλείστε θέση στον Σταθμό Βόγιατζερ Ι: πρόγραμμα, διεύθυνση και χάρτης.
 ---
-![Πρόγραμμα Υποδοχής του Σταθμού Voyager I](/media/orb/voyager11nov26.jpg)
+![Πρόγραμμα Υποδοχής του Σταθμού Βόγιατζερ Ι](/media/orb/voyager11nov26.jpg)
 
-## Πρόγραμμα Υποδοχής του Σταθμού Voyager I
+## Πρόγραμμα Υποδοχής του Σταθμού Βόγιατζερ Ι
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Οδός Γκριγκόρε Αλεξαντρέσκου 14, Βουκουρέστι](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Για κρατήσεις μπορείτε να στείλετε μήνυμα στο [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) ή στο [WhatsApp](https://wa.me/40721831160).
 

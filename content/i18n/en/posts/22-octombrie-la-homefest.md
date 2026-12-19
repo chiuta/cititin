@@ -1,7 +1,7 @@
 ---
 title: 22 October at Homefest
-summary: Next Thursday, from 8pm, as part of Homefest, a Citit În performance based on a silent-film script written by Macedonski in 1911. With Razvan Valentin Ropotan​, Olga Berar, Ruxandra Coman and Adrian
+summary: Next Thursday, from 8pm, as part of Homefest, a Read In performance based on a silent-film script written by Macedonski in 1911. With Razvan Valentin Ropotan​, Olga Berar, Ruxandra Coman and Adrian
 ---
 ![AFIS-HOMEFEST](/media/2015/10/afis-homefest.jpg)
 
-Next Thursday, from 8pm, as part of Homefest, a Citit În performance based on a silent-film script written by Macedonski in 1911. With Razvan Valentin Ropotan​, Olga Berar, Ruxandra Coman and Adrian Ciglenean​
+Next Thursday, from 8pm, as part of Homefest, a Read In performance based on a silent-film script written by Macedonski in 1911. With Razvan Valentin Ropotan​, Olga Berar, Ruxandra Coman and Adrian Ciglenean​

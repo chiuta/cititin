@@ -1,8 +1,8 @@
 ---
 title: kana ćitas (andre), o poetura ćinen amenge stiha
-summary: Vaš o Citit În Iv o Naivo si amen: • Poezija na-ćitido ni jekhvar dži akana • 4 performerura, 35 skaunura thaj jekh poeto (o Iv korkoro) 💫 linko o eveniment
+summary: Vaš o Ćitino Ande Iv o Naivo si amen: • Poezija na-ćitido ni jekhvar dži akana • 4 performerura, 35 skaunura thaj jekh poeto (o Iv korkoro) 💫 linko o eveniment
 ---
-Vaš o Citit În Iv o Naivo si amen:
+Vaš o Ćitino Ande Iv o Naivo si amen:
 
 • Poezija na-ćitido ni jekhvar dži akana
 

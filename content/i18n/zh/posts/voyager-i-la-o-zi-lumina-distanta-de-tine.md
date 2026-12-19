@@ -6,6 +6,6 @@ summary: 旅行者1号开放日，献给所有不想独自庆祝旅行者1号探
 
 **时间：** 2026年11月18日，10:00–22:00
 
-**地点：** Strada Grigore Alexandrescu 14，布加勒斯特
+**地点：** 格里高雷·亚历山德雷斯库街 14，布加勒斯特
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com

@@ -1,5 +1,5 @@
 ---
-title: citit în pessoa – orb 03
+title: ćitino ande pessoa – orb 03
 summary: Performans le poetikane teatroskoro ko orb than, orb 03 andar o ciklo le ververakere prezentacijenge.
 ---
 Performans le poetikane teatroskoro ko orb than, orb 03 andar o ciklo le ververakere prezentacijenge.

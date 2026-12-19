@@ -1,8 +1,8 @@
 ---
 title: quand nous lisons (en), les poètes nous écrivent des vers
-summary: Pour Citit În Iv le Naïf, nous avons :
+summary: Pour Lu Dans Iv le Naïf, nous avons :
 ---
-Pour Citit În Iv le Naïf, nous avons :
+Pour Lu Dans Iv le Naïf, nous avons :
 
 • De la poésie jamais lue jusqu’ici
 

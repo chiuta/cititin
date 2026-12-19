@@ -1,16 +1,16 @@
 ---
 title: Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.
-summary: Citit În tarafından Macedonski Gecelerı çerçivesinde oynalğan ilk Rumın film senariyi. “Hoş, cazip, beklenmegen, duyğulı, simvolist… cuma aqşamı körünmeden oynalğan film senariyi ola edi…
+summary: Oqu İçinde tarafından Macedonski Gecelerı çerçivesinde oynalğan ilk Rumın film senariyi. “Hoş, cazip, beklenmegen, duyğulı, simvolist… cuma aqşamı körünmeden oynalğan film senariyi ola edi…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
 
-Citit În tarafından Macedonski Gecelerı çerçivesinde oynalğan ilk Rumın film senariyi.
+Oqu İçinde tarafından Macedonski Gecelerı çerçivesinde oynalğan ilk Rumın film senariyi.
 
 “Hoş, cazip, beklenmegen, duyğulı, simvolist… cuma aqşamı körünmeden oynalğan film senariyi ola edi…
 
-Oktâbr gecesi edi ve biz… [Citit În](https://www.facebook.com/CititIn) oqudıq — Macedonski’niñ yazğan film senariyini, ´Zengin ve tesirli nasıl olunır´, yazılğanından 100 yıl keçkenden soñ, halqqa evelcesi körsetildi. Duyğu teatrı vasıtasıyle ve aktörlerniñ desteginen bu senariy eger de hiç çekilgen olsa nasıl körüner edi, keşf ettik. Közleri bağlı 20 temaşacı senariyni tahayül ekranında yañıdan topladılar ve şöyle her biri oquvnı ve aktörler tarafından yaratılğan duyğu tesirlerini tamamen müdahalesiz usullerinen taqip ete bildi.
+Oktâbr gecesi edi ve biz… [Oqu İçinde](https://www.facebook.com/CititIn) oqudıq — Macedonski’niñ yazğan film senariyini, ´Zengin ve tesirli nasıl olunır´, yazılğanından 100 yıl keçkenden soñ, halqqa evelcesi körsetildi. Duyğu teatrı vasıtasıyle ve aktörlerniñ desteginen bu senariy eger de hiç çekilgen olsa nasıl körüner edi, keşf ettik. Közleri bağlı 20 temaşacı senariyni tahayül ekranında yañıdan topladılar ve şöyle her biri oquvnı ve aktörler tarafından yaratılğan duyğu tesirlerini tamamen müdahalesiz usullerinen taqip ete bildi.
 
-Sıñır teatrı, ´Citit În´ teatr laboratoriyası, [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski)’niñ yazğan metinleriniñ plastikligini isbat etti. Onıñ edebiyatı manalarğa, yaşantılarğa, simvollerge zengin cümleleriniñ mazmunı sayesinde kolayca disiplinlerara şekilge keçe bile.
+Sıñır teatrı, ´Oqu İçinde´ teatr laboratoriyası, [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski)’niñ yazğan metinleriniñ plastikligini isbat etti. Onıñ edebiyatı manalarğa, yaşantılarğa, simvollerge zengin cümleleriniñ mazmunı sayesinde kolayca disiplinlerara şekilge keçe bile.
 
 ´Ömrümde böyle bir şey yaşamağan edim´ dedim men, dedi bir bu kibi teatrnen ilk keç tanışqan temaşacılar. Bu temaşanıñ muvafaqiyeti aktörlerge borçludır: [Adrian Ciglenean](https://www.facebook.com/adrian.ciglenean), [Ruxandra Coman](https://www.facebook.com/ruxandra.coman.18), Răzvan Ropotan ve [Olga Berar](https://www.facebook.com/olga.berar) manalarğa tolu kemanı menen, bu metinniñ içinde çoq yahşı sazlanğan. Bu delilikke inanğanları, Rumıniyada bu delilikni birqaç yıldan berli yapqanları, her insanğa çoq sınav alıp kelgen eski bir metinniñ 2D sıñırlarından keçmege eveslengenleri içün olarğa çoq teşekkür etemen.
 
@@ -24,7 +24,7 @@ Yaqında körüşkençe,
 
 Irina Macedonski
 
-P.S. ´Citit În´ teatr laboratoriyasınıñ başqa temaşalarına da barıñız. Daa çoq bilgi mında: [https://cititin.wordpress.com/](https://cititin.wordpress.com/) ve mında: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)”
+P.S. ´Oqu İçinde´ teatr laboratoriyasınıñ başqa temaşalarına da barıñız. Daa çoq bilgi mında: [https://cititin.wordpress.com/](https://cititin.wordpress.com/) ve mında: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)”
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 

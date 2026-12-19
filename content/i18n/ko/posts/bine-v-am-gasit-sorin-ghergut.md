@@ -1,16 +1,16 @@
 ---
-title: 안녕하세요. 만났네요 Sorin Gherguț
+title: 안녕하세요. 만났네요 소린 거르구츠
 summary: 비시각 시적 연극 공연.
 ---
 비시각 시적 연극 공연.
 
 **일시:** 2026년 11월 15일 17:00
 
-**장소:** Strada Grigore Alexandrescu 14, București
+**장소:** 그리고레 알렉산드레스쿠 거리 14, 부쿠레슈티
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit 소린 거르구츠](/media/fb/021.jpg)
+![반가워요. 찾았어요 소린 거르구츠](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit 소린 거르구츠](/media/fb/002.jpg)
+![반가워요. 찾았어요 소린 거르구츠](/media/fb/002.jpg)

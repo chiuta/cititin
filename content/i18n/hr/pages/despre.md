@@ -1,8 +1,8 @@
 ---
 title: O ORB-u
-summary: O Citit În, laboratoriju poezije akcije, i o ovom web-mjestu.
+summary: O Čitano u, laboratoriju poezije akcije, i o ovom web-mjestu.
 ---
-**ORB** na jednom mjestu okuplja članke bloga **Citit În** — transdisciplinarnog laboratorija poezije akcije, s imerzivnim pjesničkim događajima u kojima publika čita i sluša zatvorenih očiju.
+**ORB** na jednom mjestu okuplja članke bloga **Čitano u** — transdisciplinarnog laboratorija poezije akcije, s imerzivnim pjesničkim događajima u kojima publika čita i sluša zatvorenih očiju.
 
 ## Arhiva
 
@@ -16,7 +16,7 @@ Kontakt: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## O orb.ro
 
-orb.ro je jedinstvena marka na tržištu kulturnih događaja, utemeljena na iskustvu od više od 15 godina istraživanja i produkcije imerzivnih predstava umjetničkog interdisciplinarnog laboratorija Citit În. Bilo da je riječ o kazališnim predstavama, promocijama knjiga ili imerzivnim posjetnicama za komercijalne marke, orb.ro neprestano traži iskustvo poetskoga u kazalištu i poeziju u akciji. Obilježje naših događaja jest pomirenje osjetilnih percepcija stvarnoga s onu stranu maski stvarnosti.
+orb.ro je jedinstvena marka na tržištu kulturnih događaja, utemeljena na iskustvu od više od 15 godina istraživanja i produkcije imerzivnih predstava umjetničkog interdisciplinarnog laboratorija Čitano u. Bilo da je riječ o kazališnim predstavama, promocijama knjiga ili imerzivnim posjetnicama za komercijalne marke, orb.ro neprestano traži iskustvo poetskoga u kazalištu i poeziju u akciji. Obilježje naših događaja jest pomirenje osjetilnih percepcija stvarnoga s onu stranu maski stvarnosti.
 
 > „Ernesto Sábato i Gellu Naum slijepoću shvaćaju kao mogućnost prodora u podsvijest, no drukčije teoretiziranu od Jungove. Slijepoća za Gellua Nauma postaje jedan od alkemijskih putova koji čovjeka «ispiru» od tame.” — Dana Pârvan-Jenaru ([pročitaj više](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro je jedinstvena marka na tržištu kulturnih događaja, utemeljena na isku
 
 ## Nevidljivi čovjek
 
-Nevidljivi čovjek serija je imerzivnog kazališta koja portretira znamenite ljude i mjesta bukureštanskih četvrti. Inspirirana istoimenim romanima H. G. Wellsa i Ralpha Ellisona, serija slobodno obrađuje aspekte nevidljivosti, od društvene diskriminacije do raznih oblika samosabotaže. 1. epizoda – „Cotrocirea” bila je izvedba pred publikom nastala u radionici „Nevidljivi glumac” (studeni 2024., Kultur 21, Cotroceni).
+Nevidljivi čovjek serija je imerzivnog kazališta koja portretira znamenite ljude i mjesta bukureštanskih četvrti. Inspirirana istoimenim romanima H. G. Wellsa i Ralpha Ellisona, serija slobodno obrađuje aspekte nevidljivosti, od društvene diskriminacije do raznih oblika samosabotaže. 1. epizoda – „Čeprkanje” bila je izvedba pred publikom nastala u radionici „Nevidljivi glumac” (studeni 2024., Kultur 21, Cotroceni).
 
 ## Postaja Voyager I
 

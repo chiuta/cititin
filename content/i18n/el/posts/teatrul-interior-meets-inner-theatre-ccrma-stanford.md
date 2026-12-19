@@ -1,7 +1,7 @@
 ---
-title: Teatrul interior meets inner theatre @CCRMA Stanford
-summary: ένα performance με τους Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile και Adrian Ciglenean https://www.facebook.com/events/452561218414394
+title: Θέατρο interior meets inner theatre @CCRMA Στάνφορντ
+summary: ένα performance με τους Όλγα Μπεράρ, Κονσταντίν Μπασίκα, Λι Τοντ Λακς, Άλεξ Τσετσίλι και Αντριάν Τσιγκλενιάν https://www.facebook.com/events/452561218414394
 ---
-ένα performance με τους Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile και Adrian Ciglenean
+ένα performance με τους Όλγα Μπεράρ, Κονσταντίν Μπασίκα, Λι Τοντ Λακς, Άλεξ Τσετσίλι και Αντριάν Τσιγκλενιάν
 
 [https://www.facebook.com/events/452561218414394](https://www.facebook.com/events/452561218414394)

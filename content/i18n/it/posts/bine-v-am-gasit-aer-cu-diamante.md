@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit AER CU DIAMANTE
-summary: Spettacolo poetico non visivo del laboratorio Citit În.
+title: Bene. Vi abbiamo trovati ARIA CON DIAMANTI
+summary: Spettacolo poetico non visivo del laboratorio Letto In.
 ---
-Spettacolo poetico non visivo del laboratorio Citit În.
+Spettacolo poetico non visivo del laboratorio Letto In.
 
 **Quando:** 25 ottobre 2026, 17:00
 

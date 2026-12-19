@@ -1,8 +1,8 @@
 ---
-title: Citit În Morrison
+title: Čítané v Morrison
 summary: v sobotu, v Teatrul de Sufragerie. Podrobnosti o udalosti tu: http://www.facebook.com/events/597133500300652/
 ---
-![Citit În Morrison](/media/2013/02/jim-morrison.jpg)
+![Čítané v Morrison](/media/2013/02/jim-morrison.jpg)
 
 v sobotu, v Teatrul de Sufragerie.  
 

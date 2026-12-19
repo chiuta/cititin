@@ -10,4 +10,4 @@ Bok, čovječe, hello, bienvenue! Poetski te otimamo na jedan sat u nedjelju na 
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Program dobrodošlice Postaje Voyager I](/media/fb/033.jpg)
+![Dobro. Našli smo vas – Program dobrodošlice Postaje Voyager I](/media/fb/033.jpg)

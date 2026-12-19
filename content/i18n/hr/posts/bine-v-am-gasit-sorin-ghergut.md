@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: Dobro. Našli smo vas Sorin Gherguț
 summary: Predstava nevizualnog poetskog kazališta.
 ---
 Predstava nevizualnog poetskog kazališta.
@@ -10,7 +10,7 @@ Predstava nevizualnog poetskog kazališta.
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Dobro. Našli smo vas Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Dobro. Našli smo vas Sorin Gherguț](/media/fb/002.jpg)

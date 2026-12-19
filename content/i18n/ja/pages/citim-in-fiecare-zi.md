@@ -1,8 +1,8 @@
 ---
 title: 👀
-summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
+summary: ニコラエ・ブルカ撮影、アートユアセルフ・ギャラリー 2016
 ---
-[Nicolae Burcă](http://www.ginphoto.ro)撮影、ArtYourself Gallery 2016
+[ニコラエ・ブルカ](http://www.ginphoto.ro)撮影、アートユアセルフ・ギャラリー 2016
 
 ![3](/media/2018/02/3.jpg)
 
@@ -12,7 +12,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![2](/media/2018/02/2.jpg)
 
-感覚の詩 2011、Carol 53にて
+感覚の詩 2011、カロル53にて
 
 ![2](/media/2012/07/2.jpg)
 
@@ -32,7 +32,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![](/media/2012/07/anatomy.jpg)
 
-2012年8月6日(月) – 「distanțe improbabile」(ありえない距離)、Cristina Ivan(ブカレスト)とRăzvan Ropotan(パリ)
+2012年8月6日(月) – 「distanțe improbabile」(ありえない距離)、クリスティナ・イヴァン(ブカレスト)とラズヴァン・ロポタン(パリ)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![](/media/2012/07/luni3.jpg)
 
-2012年8月5日(日) –   「distanțe improbabile」(ありえない距離)、Cristina Ivan(ブカレスト)とRăzvan Ropotan(パリ)
+2012年8月5日(日) –   「distanțe improbabile」(ありえない距離)、クリスティナ・イヴァン(ブカレスト)とラズヴァン・ロポタン(パリ)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![](/media/2012/07/duminica3.jpg)
 
-2012年8月4日(土) – 「distanțe improbabile」(ありえない距離)、Cristina Ivan(ブカレスト)とRăzvan Ropotan(パリ)
+2012年8月4日(土) – 「distanțe improbabile」(ありえない距離)、クリスティナ・イヴァン(ブカレスト)とラズヴァン・ロポタン(パリ)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![](/media/2012/07/sambata3.jpg)
 
-2012年8月3日(金) – 「distanțe improbabile」(ありえない距離)、Cristina Ivan(ブカレスト)とRăzvan Ropotan(パリ)
+2012年8月3日(金) – 「distanțe improbabile」(ありえない距離)、クリスティナ・イヴァン(ブカレスト)とラズヴァン・ロポタン(パリ)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![](/media/2012/07/vineri3.jpg)
 
-2012年8月2日(木) – 「distanțe improbabile」(ありえない距離)、Cristina Ivan(ブカレスト)とRăzvan Ropotan(パリ)
+2012年8月2日(木) – 「distanțe improbabile」(ありえない距離)、クリスティナ・イヴァン(ブカレスト)とラズヴァン・ロポタン(パリ)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![](/media/2012/07/joi3.jpg)
 
-2012年8月1日(水) – 「distanțe improbabile」(ありえない距離)、Cristina Ivan(ブカレスト)とRăzvan Ropotan(パリ)
+2012年8月1日(水) – 「distanțe improbabile」(ありえない距離)、クリスティナ・イヴァン(ブカレスト)とラズヴァン・ロポタン(パリ)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ summary: Nicolae Burcă撮影、ArtYourself Gallery 2016
 
 ![](/media/2012/07/miercuri3.jpg)
 
-2012年7月31日(火) – 「distanțe improbabile」(ありえない距離)、Cristina Ivan(ブカレスト)とRăzvan Ropotan(パリ)
+2012年7月31日(火) – 「distanțe improbabile」(ありえない距離)、クリスティナ・イヴァン(ブカレスト)とラズヴァン・ロポタン(パリ)
 
 ![](/media/2012/07/marti3.jpg)
 

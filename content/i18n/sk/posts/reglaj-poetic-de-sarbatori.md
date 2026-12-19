@@ -10,4 +10,4 @@ Predstavenie nevizuálneho divadla s Adinou Iftime, Olgou Berar a Adrianom Cigle
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sviatočné poetické nastavenie](/media/fb/010.jpg)
+![Dobre. Našiel som vás Sviatočné poetické nastavenie](/media/fb/010.jpg)

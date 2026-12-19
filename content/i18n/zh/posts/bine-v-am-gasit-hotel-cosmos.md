@@ -1,18 +1,18 @@
 ---
-title: Bine. V-am găsit HOTEL COSMOS
-summary: 以罗马尼亚科幻诗歌选集《Hotel Cosmos》为起点的非视觉戏剧演出,选集由 Fractalia 出版,Vasile Leac 主编。星际空间中令人着迷的星期日。
+title: 好，找到你们了 宇宙酒店
+summary: 以罗马尼亚科幻诗歌选集《宇宙酒店》为起点的非视觉戏剧演出,选集由 弗拉克塔利亚出版社 出版,瓦西里·莱亚克 主编。星际空间中令人着迷的星期日。
 ---
-以罗马尼亚科幻诗歌选集《Hotel Cosmos》为起点的非视觉戏剧演出,选集由 Fractalia 出版,Vasile Leac 主编。星际空间中令人着迷的星期日。
+以罗马尼亚科幻诗歌选集《宇宙酒店》为起点的非视觉戏剧演出,选集由 弗拉克塔利亚出版社 出版,瓦西里·莱亚克 主编。星际空间中令人着迷的星期日。
 
 **时间:** 2026年11月22日,17:00
 
-**地点:** 布加勒斯特 Grigore Alexandrescu 街14号
+**地点:** 布加勒斯特 格里高雷·亚历山德雷斯库 街14号
 
 预订和详情(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit 宇宙酒店](/media/fb/018.jpg)
+![好，找到你们了 宇宙酒店](/media/fb/018.jpg)
 
-![Bine. V-am găsit 宇宙酒店](/media/fb/312.jpg)
+![好，找到你们了 宇宙酒店](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit 宇宙酒店](/media/fb/310.jpg)
+![好，找到你们了 宇宙酒店](/media/fb/310.jpg)

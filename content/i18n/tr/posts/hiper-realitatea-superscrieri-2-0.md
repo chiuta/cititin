@@ -1,8 +1,8 @@
 ---
 title: hiper-gerçeklik superscrieri 2.0
-summary: Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu ve Alexandra Scânteianu ile Zilele Superscrieri #2'de Citit În duyusal performansı. Friends for Friends Vakfı, teşekkürler!
+summary: Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu ve Alexandra Scânteianu ile Zilele Superscrieri #2'de Okundu duyusal performansı. Friends for Friends Vakfı, teşekkürler!
 ---
-Zilele Superscrieri #2'de Citit În duyusal performansı
+Zilele Superscrieri #2'de Okundu duyusal performansı
 
 Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu ve Alexandra Scânteianu ile.
 

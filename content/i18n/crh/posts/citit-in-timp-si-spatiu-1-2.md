@@ -1,8 +1,8 @@
 ---
-title: Citit În zamanda ve mekânda (1)
+title: Oqu İçinde zamanda ve mekânda (1)
 summary: “Yaşa, deysiñ, şimdiki zamanda; yalıñız şimdiki zamanda yaşa. Amma men şimdiki zamanı istemem, aqiqatnı isteyim; zamanını ölçken şeylerni degil, bar olğan şeylerni isteyim.
 ---
-![Citit În zamanda ve mekânda afişası](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
+![Oqu İçinde zamanda ve mekânda afişası](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
 “Yaşa, deysiñ, şimdiki zamanda;  
 yalıñız şimdiki zamanda yaşa.  

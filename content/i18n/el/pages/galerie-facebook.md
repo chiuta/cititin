@@ -1,8 +1,8 @@
 ---
 title: Γκαλερί Facebook
-summary: Εικόνες από το αρχείο της σελίδας Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Εικόνες από το αρχείο της σελίδας Facebook Βόγιατζερ Ι • Διαβάζεται Σε • orb.ro, 2012–2026.
 ---
-Εικόνες από το αρχείο της σελίδας Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+Εικόνες από το αρχείο της σελίδας Facebook Βόγιατζερ Ι • Διαβάζεται Σε • orb.ro, 2012–2026.
 
 ![Γκαλερί Facebook](/media/fb/020.png)
 

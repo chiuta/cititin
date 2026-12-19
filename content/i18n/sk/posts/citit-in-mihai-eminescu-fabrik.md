@@ -1,5 +1,5 @@
 ---
-title: Citit În Mihai Eminescu @ Fabrik
+title: Čítané v Mihai Eminescu @ Fabrik
 summary: „Najromantickejšie miesto na rande s M. Eminescom“, s celou láskou k papieru, predmetom a poetickému priestoru. Takmer nový Eminescu, resetovaný vo Fabriku, na Deň národnej kultúry.
 ---
 „Najromantickejšie miesto na rande s M. Eminescom“, s celou láskou k papieru, predmetom a poetickému priestoru. Takmer nový Eminescu, resetovaný vo Fabriku, na Deň národnej kultúry.
@@ -8,11 +8,11 @@ summary: „Najromantickejšie miesto na rande s M. Eminescom“, s celou lásko
 
 **Kde:** Fabrik, Strada Ceremușului 3, Bukurešť
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Čítané v Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Čítané v Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Čítané v Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Čítané v Mihai Eminescu @ Fabrik](/media/fb/073.jpg)

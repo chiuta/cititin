@@ -8,4 +8,4 @@ summary: gramy ion barbu dwa kroki od domu, w którym ion barbu przed 90 laty wy
 
 - gramy ion barbu wprost na jego ulicy, by wśliznąć się pod powieki jego poetyckiego wszechświata i ożywić matematykę zmysłów;
 
-- bierzemy ze sobą 30 widzów, przekonujemy ich, by zapłacili za bilet 55 lei, i poetycko skraplamy im teatr na „głębię spokojnego grzebienia”, aby przez godzinę poczuli się poetami i śnili nas: Luiza Ghindă, Adina Iftime, Mihai Dulea, Mara Țibuleac, Valentina Chiriță, Olga Berar, Adrian Ciglenean – Citit În.
+- bierzemy ze sobą 30 widzów, przekonujemy ich, by zapłacili za bilet 55 lei, i poetycko skraplamy im teatr na „głębię spokojnego grzebienia”, aby przez godzinę poczuli się poetami i śnili nas: Luiza Ghindă, Adina Iftime, Mihai Dulea, Mara Țibuleac, Valentina Chiriță, Olga Berar, Adrian Ciglenean – Czytane w.

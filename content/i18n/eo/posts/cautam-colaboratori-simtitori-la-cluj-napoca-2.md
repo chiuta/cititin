@@ -16,4 +16,4 @@ Por konvinki nin pri la seriozeco de viaj intencoj, sendu vian nomon kaj telefon
 
 2) kiu estis la lasta sukcesa donaco, kiun vi faris al vi mem?  
 
-Poste venu la 20-an de MAJO je la 19:00 al la renkontiĝo Citit În Voluntari, kiu okazos sur la strato Baba Novac n-ro 16 ĉe Drumul Ceaiului, por meti la fundamentan ŝtonon
+Poste venu la 20-an de MAJO je la 19:00 al la renkontiĝo Legita En Voluntari, kiu okazos sur la strato Baba Novac n-ro 16 ĉe Drumul Ceaiului, por meti la fundamentan ŝtonon

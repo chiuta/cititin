@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Poetic Holiday Tune-up
+title: Well. We Found You Poetic Holiday Tune-up
 summary: A non-visual theatre performance with Adina Iftime, Olga Berar and Adrian Ciglenean. “So that you are not afraid of the holidays again this year, we will tune you up. Massage – scrub, passage – turn, 
 ---
 A non-visual theatre performance with Adina Iftime, Olga Berar and Adrian Ciglenean. “So that you are not afraid of the holidays again this year, we will tune you up. Massage – scrub, passage – turn, mirage – voyage. Poetic all the way.”
@@ -10,4 +10,4 @@ A non-visual theatre performance with Adina Iftime, Olga Berar and Adrian Ciglen
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Holiday Poetic Tuning](/media/fb/010.jpg)
+![Well. We Found You Holiday Poetic Tuning](/media/fb/010.jpg)

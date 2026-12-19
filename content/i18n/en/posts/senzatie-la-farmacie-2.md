@@ -1,10 +1,10 @@
 ---
 title: Sensation at the Pharmacy!
-summary: Cluj-Napoca! Citit În and the Community Resource Centre are organising, from 10 to 18 November at the Pharmacy Museum, with the support of the National Museum of Transylvanian History, an
+summary: Cluj-Napoca! Read In and the Community Resource Centre are organising, from 10 to 18 November at the Pharmacy Museum, with the support of the National Museum of Transylvanian History, an
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În and the Community Resource Centre are organising, from 10 to 18 November at the Pharmacy Museum, with the support of the National Museum of Transylvanian History, an **introductory workshop in sensory-labyrinth theatre.**
+Cluj-Napoca! Read In and the Community Resource Centre are organising, from 10 to 18 November at the Pharmacy Museum, with the support of the National Museum of Transylvanian History, an **introductory workshop in sensory-labyrinth theatre.**
 
 participation fee: 80 RON Registration and details from Laura 0744.185.949 and email: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ see below, in the comments, details about the trainer and the method.
 >
 > About the trainer:
 >
-> Adrian Ciglenean is part of the sensory-labyrinth theatre company Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean is part of the sensory-labyrinth theatre company Read In (https://cititin.wordpress.com/)
 >
 > and is the initiator of the sensory-labyrinth theatre movement in Romania.
 >

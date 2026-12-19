@@ -10,7 +10,7 @@ summary: … јер њихова је она најпоследња поезиј
 
 [https://www.facebook.com/events/149110281944753/](https://www.facebook.com/events/149110281944753/)
 
-Захваљујемо Vali Petridean на праву да користимо илустрацију-позадину  
+Захваљујемо Вали Петридеан на праву да користимо илустрацију-позадину  
 
 [http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 

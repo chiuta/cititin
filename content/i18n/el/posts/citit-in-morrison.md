@@ -1,10 +1,10 @@
 ---
-title: Citit În Morrison
-summary: Σάββατο, στο Teatrul de Sufragerie. Οι λεπτομέρειες της εκδήλωσης εδώ: http://www.facebook.com/events/597133500300652/
+title: Διαβάζεται Σε Μόρισον
+summary: Σάββατο, στο Θέατρο του Σαλονιού. Οι λεπτομέρειες της εκδήλωσης εδώ: http://www.facebook.com/events/597133500300652/
 ---
-![Citit În Μόρισον](/media/2013/02/jim-morrison.jpg)
+![Διαβάζεται Σε Μόρισον](/media/2013/02/jim-morrison.jpg)
 
-Σάββατο, στο Teatrul de Sufragerie.  
+Σάββατο, στο Θέατρο του Σαλονιού.  
 
 Οι λεπτομέρειες της εκδήλωσης εδώ:  
 

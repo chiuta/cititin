@@ -1,12 +1,12 @@
 ---
 title: 예약
-summary: Voyager I 스테이션 좌석 예약: 프로그램, 주소, 지도.
+summary: 보이저 I 스테이션 좌석 예약: 프로그램, 주소, 지도.
 ---
-![Voyager I 스테이션 환영 프로그램](/media/orb/voyager11nov26.jpg)
+![보이저 I 스테이션 환영 프로그램](/media/orb/voyager11nov26.jpg)
 
-## Voyager I 스테이션 환영 프로그램
+## 보이저 I 스테이션 환영 프로그램
 
-> **[Strada Grigore Alexandrescu 14, 부쿠레슈티](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[그리고레 알렉산드레스쿠 거리 14, 부쿠레슈티](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > 예약은 [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)으로 메시지를 보내시거나 [WhatsApp](https://wa.me/40721831160)으로 문의해 주세요.
 

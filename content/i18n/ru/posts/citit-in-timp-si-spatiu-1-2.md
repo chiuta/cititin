@@ -1,5 +1,5 @@
 ---
-title: Citit În время и пространство (1)
+title: Читаем В время и пространство (1)
 summary: «Живи, говоришь ты, настоящим; живи только настоящим.
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

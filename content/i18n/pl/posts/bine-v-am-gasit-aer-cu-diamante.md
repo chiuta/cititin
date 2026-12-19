@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit POWIETRZE Z DIAMENTAMI
-summary: Niewizualny spektakl poetycki laboratorium Citit În.
+title: Dobrze Was zastać POWIETRZE Z DIAMENTAMI
+summary: Niewizualny spektakl poetycki laboratorium Czytane w.
 ---
-Niewizualny spektakl poetycki laboratorium Citit În.
+Niewizualny spektakl poetycki laboratorium Czytane w.
 
 **Kiedy:** 25 października 2026, 17:00
 

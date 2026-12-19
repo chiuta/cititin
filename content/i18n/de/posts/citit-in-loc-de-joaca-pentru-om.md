@@ -1,5 +1,5 @@
 ---
-title: Citit În – Spielplatz für den Menschen
+title: Gelesen In – Spielplatz für den Menschen
 summary: Offene Laborsitzung.
 ---
 Offene Laborsitzung.

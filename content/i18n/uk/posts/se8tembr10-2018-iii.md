@@ -1,16 +1,16 @@
 ---
 title: se8tembr10 2018 (III)
-summary: третє видання мікрофестивалю побаченої музики / небаченого театру Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+summary: третє видання мікрофестивалю побаченої музики / небаченого театру Ольга Берар • Константін Бесіка • Джулі Герндон • Джон Айверс • Еміл Плєшка • Читано в • Раду Ніцеску • Мірина Влада • Светлана Кирстян • ARCUB • CCRMA
 ---
 третє видання мікрофестивалю побаченої музики / небаченого театру
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Ольга Берар • Константін Бесіка • Джулі Герндон • Джон Айверс • Еміл Плєшка • Читано в • Раду Ніцеску • Мірина Влада • Светлана Кирстян • ARCUB • CCRMA
 
 кейтеринг: Latin Pizza
 
 друк: Popești Print
 
-фото: Nicolae Burcă
+фото: Ніколає Бурке
 
 ![](/media/2018/11/img_4089.jpg)
 

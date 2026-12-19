@@ -1,12 +1,12 @@
 ---
-title: 关于 Vama Veche 与我们存在的其他关口
-summary: 感官迷宫剧场演出，7月29日至8月4日在 Vama Veche。每一个被大海祝福的日子。感谢 Papa la Şoni、Incubator 107、Drumul Ceaiului 和 La Pescărie 的支持。
+title: 关于 瓦马韦凯 与我们存在的其他关口
+summary: 感官迷宫剧场演出，7月29日至8月4日在 瓦马韦凯。每一个被大海祝福的日子。感谢 Papa la Şoni、Incubator 107、茶之路 和 La Pescărie 的支持。
 ---
 ![海报 大迷宫 终版](/media/2013/07/afis-labirint-mare-final.jpg)
 
-感官迷宫剧场演出，7月29日至8月4日在 Vama Veche。每一个被大海祝福的日子。
+感官迷宫剧场演出，7月29日至8月4日在 瓦马韦凯。每一个被大海祝福的日子。
 
-感谢 Papa la Şoni、Incubator 107、Drumul Ceaiului 和 La Pescărie 的支持。
+感谢 Papa la Şoni、Incubator 107、茶之路 和 La Pescărie 的支持。
 
 活动详情：
 

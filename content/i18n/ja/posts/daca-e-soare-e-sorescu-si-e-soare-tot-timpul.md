@@ -12,7 +12,7 @@ summary: 「いっそ雲の漁師になろうか。今日は一つ、明日は�
 
 予約：0722.648.969
 
-グラフィックの背景とご支援に [http://cutarica.com/](http://cutarica.com/) と Vlad Mihai に感謝します
+グラフィックの背景とご支援に [http://cutarica.com/](http://cutarica.com/) と ヴラド・ミハイ に感謝します
 
 ![太陽が出ればソレスク。しかも太陽はいつも出ている。](/media/fb/061.jpg)
 

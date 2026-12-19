@@ -1,8 +1,8 @@
 ---
-title: Citit În Nichita
+title: Lu Dans Nichita
 summary: vendredi 18, 20 h 30 @ Dianei Patru
 ---
-![Citit În Nichita](/media/2013/01/311294_219105654889810_476470050_n.jpg)
+![Lu Dans Nichita](/media/2013/01/311294_219105654889810_476470050_n.jpg)
 
 vendredi 18, 20 h 30 @ Dianei Patru
 

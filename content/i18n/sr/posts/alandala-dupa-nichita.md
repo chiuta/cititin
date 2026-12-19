@@ -1,5 +1,5 @@
 ---
-title: аландала по Nichiti
+title: аландала по Никити
 summary: у суботу у 7 „нестаде из мог ума! врати ми се у срце!“ https://www.facebook.com/events/774673355982902/
 ---
 ![плакат аландала](/media/2015/05/afis-alandala.jpg)

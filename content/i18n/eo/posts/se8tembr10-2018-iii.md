@@ -1,10 +1,10 @@
 ---
 title: se8tembr10 2018 (III)
-summary: la tria eldono de la mikro-festivalo de vidata muziko / nevidata teatro Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+summary: la tria eldono de la mikro-festivalo de vidata muziko / nevidata teatro Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Legita En • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 ---
 la tria eldono de la mikro-festivalo de vidata muziko / nevidata teatro
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Legita En • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 
 kuracado: Latin Pizza
 

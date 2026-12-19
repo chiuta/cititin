@@ -1,9 +1,9 @@
 ---
 title: Galerie Facebook
-summary: Images des archives de la page Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Images des archives de la page Facebook Voyager I • Lu Dans • orb.ro, 2012–2026.
 source: https://www.facebook.com/voyageri.cititin.orb
 ---
-Images des archives de la page Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+Images des archives de la page Facebook Voyager I • Lu Dans • orb.ro, 2012–2026.
 
 ![Galerie Facebook](/media/fb/020.png)
 

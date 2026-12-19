@@ -1,5 +1,5 @@
 ---
-title: Citit în lepszych uczuciach
+title: Czytane w lepszych uczuciach
 summary: Teatr poetycki. Teatr ślepy. Teatr submersyjny.
 ---
 Teatr poetycki. Teatr ślepy. Teatr submersyjny.
@@ -8,4 +8,4 @@ Teatr poetycki. Teatr ślepy. Teatr submersyjny.
 
 **Gdzie:** Strada Louis Blanc nr 10, Bukareszt
 
-![Citit în lepsze uczucia](/media/fb/255.jpg)
+![Czytane w lepsze uczucia](/media/fb/255.jpg)

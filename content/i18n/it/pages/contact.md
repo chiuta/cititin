@@ -6,11 +6,11 @@ summary: telefono / SMS, e-mail, WhatsApp, indirizzo, newsletter e donazioni.
 
 **E-mail per prenotazioni e Stazione Voyager I:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**E-mail Citit În:** cititin23@gmail.com
+**E-mail Letto In:** cititin23@gmail.com
 
 **Indirizzo:** Strada Grigore Alexandrescu 14, Bucarest, Settore 1, 010622 ([mappa](#/pagina/rezervari))
 
-**Newsletter:** per iscriverti alla newsletter della stazione e agli aggiornamenti del programma, invia un messaggio con il testo «mă abonez» («mi iscrivo»).
+**Newsletter:** per iscriverti alla newsletter della stazione e agli aggiornamenti del programma, invia un messaggio con il testo «mi iscrivo» («mi iscrivo»).
 
 **Sostieni la stazione:** puoi caricare la stazione con delle donazioni o autoinvitarti a un caffè ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
 

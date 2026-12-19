@@ -1,10 +1,10 @@
 ---
-title: Citit În Morrison
-summary: в събота, в Teatrul de Sufragerie. Подробностите за събитието тук: http://www.facebook.com/events/597133500300652/
+title: Четено в Морисън
+summary: в събота, в Театър на всекидневната. Подробностите за събитието тук: http://www.facebook.com/events/597133500300652/
 ---
-![Citit În Морисън](/media/2013/02/jim-morrison.jpg)
+![Четено в Морисън](/media/2013/02/jim-morrison.jpg)
 
-в събота, в Teatrul de Sufragerie.  
+в събота, в Театър на всекидневната.  
 
 Подробностите за събитието тук:  
 

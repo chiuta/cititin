@@ -1,10 +1,10 @@
 ---
 title: Kígyóút podcast I (work in progress) – 20:30, csütörtök 11.08
-summary: Ma este a Citit Înből Ascultat În (Hallgat Be) lesz. Online találtok meg minket egy élő podcasttal Gellu Naum Calea Șearpelui (Kígyóút) című műve kapcsán és arról.
+summary: Ma este a Olvas Be-ből Hallgat Be (Hallgat Be) lesz. Online találtok meg minket egy élő podcasttal Gellu Naum Calea Șearpelui (Kígyóút) című műve kapcsán és arról.
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Ma este a Citit Înből Ascultat În (Hallgat Be) lesz.  
+Ma este a Olvas Be-ből Hallgat Be (Hallgat Be) lesz.  
 
 Online találtok meg minket egy élő podcasttal Gellu Naum Calea Șearpelui (Kígyóút) című műve kapcsán és arról.  
 

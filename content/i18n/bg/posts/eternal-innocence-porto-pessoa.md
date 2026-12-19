@@ -1,8 +1,8 @@
 ---
-title: Eternal Innocence (Porto, Pessoa)
+title: Вечна невинност (Порто, Песоа)
 summary: Да обичаш е вечна невинност, а единствената невинност е да не мислиш…
 ---
-![Eternal Innocence (Porto, Pessoa)](/media/2014/02/pessoa-cover-socool.jpg)
+![Вечна невинност (Порто, Песоа)](/media/2014/02/pessoa-cover-socool.jpg)
 
 Да обичаш е вечна невинност,  
 

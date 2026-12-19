@@ -1,17 +1,17 @@
 ---
-title: Агенда Citit În
-summary: Агенда Citit În: 28 марта – Citit În Iv cel Naiv http://www.facebook.com/events/235673879911484/ 30 марта – Citit În Goga http://www.facebook.com/events/488236034564431/ 2 апріля – Citit În Nichita
+title: Агенда Чітане В
+summary: Агенда Чітане В: 28 марта – Чітане В Ів Наївный http://www.facebook.com/events/235673879911484/ 30 марта – Чітане В Ґоґа http://www.facebook.com/events/488236034564431/ 2 апріля – Чітане В Нікіта
 ---
-Агенда Citit În:  
+Агенда Чітане В:  
 
-28 марта – Citit În Iv cel Naiv [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 марта – Чітане В Ів Наївный [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30 марта – Citit În Goga  
+30 марта – Чітане В Ґоґа  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 апріля – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2 апріля – Чітане В Нікіта http://www.facebook.com/events/633530923340821/  
 
-6 апріля – Morrison (в Teatrul de Sufragerie, потверджіня в процесї)  
+6 апріля – Моррісон (в Театр Салону, потверджіня в процесї)  
 
-Місяць май – премєра чуттьово-лабіринтового театра “Unchiul Vania”
+Місяць май – премєра чуттьово-лабіринтового театра “Дядько Ваня”

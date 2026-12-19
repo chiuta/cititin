@@ -1,14 +1,14 @@
 ---
-title: подкаст Calea Șearpelui I (work in progress) – 8:30 pm, четвер 11.08
-summary: Нинька вечер Citit În стає Ascultat În. Найдете нас онлайн з подкастом наживо з Calea Șearpelui Геллу Наума і о ній. Отже, Calea Șearpelui I (work in progress) од 8:30 до 9:30 тут: тут
+title: подкаст Вулиця Шерпелуй I (робота в процесї) – 8:30 pm, четвер 11.08
+summary: Нинька вечер Чітане В стає Слухане В. Найдете нас онлайн з подкастом наживо з Вулиця Шерпелуй Геллу Наума і о ній. Отже, Вулиця Шерпелуй I (робота в процесї) од 8:30 до 9:30 тут: тут
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Нинька вечер Citit În стає Ascultat În.  
+Нинька вечер Чітане В стає Слухане В.  
 
-Найдете нас онлайн з подкастом наживо з Calea Șearpelui Геллу Наума і о ній.  
+Найдете нас онлайн з подкастом наживо з Вулиця Шерпелуй Геллу Наума і о ній.  
 
-Отже, Calea Șearpelui I (work in progress) од 8:30 до 9:30 тут:  
+Отже, Вулиця Шерпелуй I (робота в процесї) од 8:30 до 9:30 тут:  
 
 тут [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 

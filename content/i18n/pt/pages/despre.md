@@ -1,8 +1,8 @@
 ---
 title: Sobre a ORB
-summary: Sobre o Citit În, o laboratório de poesia de ação, e sobre este site.
+summary: Sobre o Lido em, o laboratório de poesia de ação, e sobre este site.
 ---
-A **ORB** reúne no mesmo lugar os artigos do blogue **Citit În** — um laboratório transdisciplinar de poesia de ação, com eventos poéticos imersivos em que o público lê e escuta de olhos fechados.
+A **ORB** reúne no mesmo lugar os artigos do blogue **Lido em** — um laboratório transdisciplinar de poesia de ação, com eventos poéticos imersivos em que o público lê e escuta de olhos fechados.
 
 ## O arquivo
 
@@ -16,7 +16,7 @@ Contacto: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## Sobre orb.ro
 
-orb.ro é uma marca única no mercado dos eventos culturais, assente na experiência de mais de 15 anos de investigação e produção de espetáculos imersivos do laboratório artístico interdisciplinar Citit În. Quer se trate de espetáculos de teatro, lançamentos de livros ou cartões de visita imersivos para marcas comerciais, orb.ro procura permanentemente a experiência do poético no teatro e a poesia em ação. A marca dos nossos eventos é a conciliação das perceções sensoriais do real para lá das máscaras da realidade.
+orb.ro é uma marca única no mercado dos eventos culturais, assente na experiência de mais de 15 anos de investigação e produção de espetáculos imersivos do laboratório artístico interdisciplinar Lido em. Quer se trate de espetáculos de teatro, lançamentos de livros ou cartões de visita imersivos para marcas comerciais, orb.ro procura permanentemente a experiência do poético no teatro e a poesia em ação. A marca dos nossos eventos é a conciliação das perceções sensoriais do real para lá das máscaras da realidade.
 
 > «Ernesto Sábato e Gellu Naum abordam a cegueira como possibilidade de penetrar no subconsciente, mas num subconsciente teorizado de forma diferente da de Jung. Para Gellu Naum, a cegueira torna-se um dos caminhos alquímicos que «lavam» o homem das trevas.» — Dana Pârvan-Jenaru ([ler mais](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro é uma marca única no mercado dos eventos culturais, assente na experiê
 
 ## O Homem Invisível
 
-O Homem Invisível é uma série de teatro imersivo que traça o perfil de pessoas e lugares emblemáticos dos bairros de Bucareste. Inspirada nos romances homónimos de H.G. Wells e Ralph Ellison, a série aborda livremente as facetas da invisibilidade, da discriminação social a diversas formas de autossabotagem. O Episódio 1 – «Cotrocirea» foi uma apresentação ao público da oficina «O Ator Invisível» (novembro de 2024, Kultur 21, Cotroceni).
+O Homem Invisível é uma série de teatro imersivo que traça o perfil de pessoas e lugares emblemáticos dos bairros de Bucareste. Inspirada nos romances homónimos de H.G. Wells e Ralph Ellison, a série aborda livremente as facetas da invisibilidade, da discriminação social a diversas formas de autossabotagem. O Episódio 1 – «O Vasculhar» foi uma apresentação ao público da oficina «O Ator Invisível» (novembro de 2024, Kultur 21, Cotroceni).
 
 ## Estação Voyager I
 

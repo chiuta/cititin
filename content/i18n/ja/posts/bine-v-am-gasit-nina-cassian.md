@@ -1,13 +1,13 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Citit În ラボによる非視覚的な詩の公演。
+title: ようこそ、見つけました ニーナ・カシアン
+summary: 読み入り ラボによる非視覚的な詩の公演。
 ---
-Citit În ラボによる非視覚的な詩の公演。
+読み入り ラボによる非視覚的な詩の公演。
 
 **日時：** 2026年10月18日 17:00
 
-**場所：** Strada Grigore Alexandrescu 14, București
+**場所：** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約と詳細（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit ニーナ・カシアン](/media/fb/151.jpg)
+![ようこそ、見つけました ニーナ・カシアン](/media/fb/151.jpg)

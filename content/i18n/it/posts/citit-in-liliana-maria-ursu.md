@@ -1,5 +1,5 @@
 ---
-title: citit în liliana maria ursu
+title: letto in liliana maria ursu
 summary: L'assenza diventa oggetto. Un oggetto duro, acuminato. Pericoloso. Non ha nome, né odore. Non si può identificare eppure, lo sai anche tu fin troppo bene, nella stanza lascia un'ombra sottile che cresce con la sera.
 ---
 L'assenza diventa oggetto. Un oggetto duro, acuminato. Pericoloso.

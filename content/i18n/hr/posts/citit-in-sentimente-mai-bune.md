@@ -1,5 +1,5 @@
 ---
-title: Citit în sentimente mai bune
+title: Čitano u sentimente mai bune
 summary: Poetsko kazalište. Slijepo kazalište. Submerzivno kazalište.
 ---
 Poetsko kazalište. Slijepo kazalište. Submerzivno kazalište.
@@ -8,4 +8,4 @@ Poetsko kazalište. Slijepo kazalište. Submerzivno kazalište.
 
 **Gdje:** Strada Louis Blanc br. 10, Bukurešt
 
-![Citit în bolje osjećaje](/media/fb/255.jpg)
+![Čitano u bolje osjećaje](/media/fb/255.jpg)

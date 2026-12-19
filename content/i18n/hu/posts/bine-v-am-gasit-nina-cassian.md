@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: A Citit În laboratórium nem vizuális költői előadása.
+title: Jó, hogy rátok találtam Nina Cassian
+summary: A Olvas Be laboratórium nem vizuális költői előadása.
 ---
-A Citit În laboratórium nem vizuális költői előadása.
+A Olvas Be laboratórium nem vizuális költői előadása.
 
 **Mikor:** 2026. október 18., 17:00
 
@@ -10,4 +10,4 @@ A Citit În laboratórium nem vizuális költői előadása.
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Jó, hogy rátok találtam Nina Cassian](/media/fb/151.jpg)

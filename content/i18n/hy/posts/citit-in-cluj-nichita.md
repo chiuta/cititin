@@ -1,10 +1,10 @@
 ---
-title: Citit În Cluj՝ Nichita։
-summary: կիրակի Cluj Napoca-ում՝ Piano Cazola-ում։ միջոցառման մանրամասներն այստեղ՝ http://www.facebook.com/events/514805235238184/
+title: Կարդացված Կլուժ՝ Նիկիտա։
+summary: կիրակի Կլուժ-Նապոկաում՝ Պիանո Կազոլաում։ միջոցառման մանրամասներն այստեղ՝ http://www.facebook.com/events/514805235238184/
 ---
-![Citit În Cluj։ Նիկիտա։](/media/2013/02/nichita-stanescu-4.jpg)
+![Կարդացված Կլուժ։ Նիկիտա։](/media/2013/02/nichita-stanescu-4.jpg)
 
-կիրակի Cluj Napoca-ում՝ Piano Cazola-ում։  
+կիրակի Կլուժ-Նապոկաում՝ Պիանո Կազոլաում։  
 
 միջոցառման մանրամասներն այստեղ՝  
 

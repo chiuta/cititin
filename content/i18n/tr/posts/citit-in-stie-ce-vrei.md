@@ -1,8 +1,8 @@
 ---
-title: Citit În ne istediğini biliyor
+title: Okundu ne istediğini biliyor
 summary: Karanlıkta Morrison. Oturma Odası Tiyatrosu'nun oturma odasında. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts etkinlik ayrıntıları burada: http://www.facebook.com/events/300248336770531/
 ---
-![Citit În ne istediğini bilir](/media/2013/03/morrison.jpg)
+![Okundu ne istediğini bilir](/media/2013/03/morrison.jpg)
 
 Karanlıkta Morrison. Oturma Odası Tiyatrosu'nun oturma odasında.  
 
@@ -12,9 +12,9 @@ etkinlik ayrıntıları burada:
 
 [http://www.facebook.com/events/300248336770531/](http://www.facebook.com/events/300248336770531/)
 
-![Citit În ne istediğini bilir](/media/fb/194.jpg)
+![Okundu ne istediğini bilir](/media/fb/194.jpg)
 
-![Citit În ne istediğini bilir](/media/fb/219.jpg)
+![Okundu ne istediğini bilir](/media/fb/219.jpg)
 
 
-![Citit În ne istediğini bilir](/media/fb/217.jpg)
+![Okundu ne istediğini bilir](/media/fb/217.jpg)

@@ -1,5 +1,5 @@
 ---
-title: Citit În Três
+title: Lido em Três
 summary: Segunda-feira, 5 de novembro, Casa Carol 53. Às 21h. Convidamos, respiramos, fechamos os olhos e lemos.
 ---
 **Segunda-feira, 5 de novembro, Casa Carol 53. Às 21h. Convidamos, respiramos, fechamos os olhos e lemos.**

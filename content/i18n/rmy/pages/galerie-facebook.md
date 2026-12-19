@@ -1,9 +1,9 @@
 ---
 title: Facebook galeria
-summary: Fotografie andar e arhiva le Facebook paginaki Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Fotografie andar e arhiva le Facebook paginaki Voyager I • Ćitino Ande • orb.ro, 2012–2026.
 source: https://www.facebook.com/voyageri.cititin.orb
 ---
-Fotografie andar e arhiva le Facebook paginaki Voyager I • Citit În • orb.ro, 2012–2026.
+Fotografie andar e arhiva le Facebook paginaki Voyager I • Ćitino Ande • orb.ro, 2012–2026.
 
 ![Facebook galeria](/media/fb/020.png)
 

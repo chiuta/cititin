@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: Merhaba. Sizi Buldum Sorin Gherguț
 summary: Görsel olmayan şiirsel tiyatro gösterisi.
 ---
 Görsel olmayan şiirsel tiyatro gösterisi.
@@ -10,7 +10,7 @@ Görsel olmayan şiirsel tiyatro gösterisi.
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Merhaba. Sizi Buldum Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Merhaba. Sizi Buldum Sorin Gherguț](/media/fb/002.jpg)

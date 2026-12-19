@@ -24,4 +24,4 @@ summary: ダニエル・ヴラチュの書く詩は宗教詩ではなく、詩�
 
 ![](/media/2024/11/0a7e908c-101c-4a43-89c5-86c5f4dfa7f4.jpg)
 
-[聖なる大天使教会（Biserica Sfinții Voievozi）](https://moovitapp.com/index/ro/transport_public-Biserica_Sf_Voievozi-București-site_29231172-2960)
+[聖なる大天使教会（聖大公教会）](https://moovitapp.com/index/ro/transport_public-Biserica_Sf_Voievozi-București-site_29231172-2960)

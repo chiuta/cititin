@@ -9,7 +9,7 @@ Philosophische Fakultät, Splaiul Independenței Nr. 204, Bukarest
 
 - Dichter: Kira Valentina, Cosmina Moroșan, Mircea Andrei Florea
 - Maler: BenTereZ, Radu Carp, Danny Greenhalgh
-- Citit în / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
+- Gelesen In / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
 - 1001 Künste: Victor Briceag, Cristian Cojanu
 
 [Reserviere deinen Platz](mailto:teatruimersiv@gmail.com?subject=Rezervare%20Camera%20Obscura)

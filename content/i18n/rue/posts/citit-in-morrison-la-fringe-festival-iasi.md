@@ -1,20 +1,20 @@
 ---
-title: Citit În Morrison на Fringe Festival, Iași
-summary: вечур чуттьовой поезії Citit În & Teatrul de Sufragerie. В неділю, в Iași. Двараз, жебы дошло до вшыткых 🙂 детайлы подїї: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+title: Чітане В Моррісон на Фрінж Фестівал, Яси
+summary: вечур чуттьовой поезії Чітане В & Театр Салону. В неділю, в Яси. Двараз, жебы дошло до вшыткых 🙂 детайлы подїї: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
 ---
-![Citit În Моррісон на Фрінж Фестівал, Ясы](/media/2013/06/morrison.jpg)
+![Чітане В Моррісон на Фрінж Фестівал, Ясы](/media/2013/06/morrison.jpg)
 
-вечур чуттьовой поезії Citit În & Teatrul de Sufragerie. В неділю, в Iași. Двараз, жебы дошло до вшыткых 🙂
+вечур чуттьовой поезії Чітане В & Театр Салону. В неділю, в Яси. Двараз, жебы дошло до вшыткых 🙂
 
 детайлы подїї:  
 
 [http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iunie/62487/](https://web.archive.org/web/20230529031618/http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iunie/62487/)
 
-![Citit În Моррісон на Фрінж Фестівал, Ясы](/media/fb/267.jpg)
+![Чітане В Моррісон на Фрінж Фестівал, Ясы](/media/fb/267.jpg)
 
-![Citit În Моррісон на Фрінж Фестівал, Ясы](/media/fb/272.jpg)
+![Чітане В Моррісон на Фрінж Фестівал, Ясы](/media/fb/272.jpg)
 
 
-![Citit În Моррісон на Фрінж Фестівал, Ясы](/media/fb/274.jpg)
+![Чітане В Моррісон на Фрінж Фестівал, Ясы](/media/fb/274.jpg)
 
-![Citit În Моррісон на Фрінж Фестівал, Ясы](/media/fb/275.jpg)
+![Чітане В Моррісон на Фрінж Фестівал, Ясы](/media/fb/275.jpg)

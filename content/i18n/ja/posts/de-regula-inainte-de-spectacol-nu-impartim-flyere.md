@@ -1,10 +1,10 @@
 ---
 title: ふだん、公演の前にチラシは配りませんが…
-summary: …配るときは、愛をこめて配ります。ブラショフで、ニキータへの愛のために。ありがとう、Laura Lara、Ana-Maria Grădinariu、Eglė Miške
+summary: …配るときは、愛をこめて配ります。ブラショフで、ニキータへの愛のために。ありがとう、ラウラ・ララ、アナ＝マリア・グラディナリウ、エグレ・ミシュケ
 ---
 …配るときは、愛をこめて配ります。ブラショフで、ニキータへの愛のために。
 
-ありがとう、Laura Lara、Ana-Maria Grădinariu、Eglė Miške
+ありがとう、ラウラ・ララ、アナ＝マリア・グラディナリウ、エグレ・ミシュケ
 
 ![2](/media/2015/08/2.jpg)](https://cititin.wordpress.com/wp-content/uploads/2015/08/2.jpg) ![3](/media/2015/08/3.jpg)
 

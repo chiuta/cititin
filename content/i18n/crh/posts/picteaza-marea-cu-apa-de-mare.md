@@ -1,8 +1,8 @@
 ---
 title: “Denizni deniz suvı ile boya”
-summary: bu, “Citit În” adı altında kelecek hissiy-labirint tiyatro oyunımıznıñ adıdır. Demek, “Denizni deniz suvı ile boya” Herăstrău Parkında 10, 11 ve 12 avgustta 🙂 Rezervasyon içün, bizge cititin@gmail.com adresi yaki 0722.648.969 telefon nomeri ile murace eter olasıñız
+summary: bu, “Oqu İçinde” adı altında kelecek hissiy-labirint tiyatro oyunımıznıñ adıdır. Demek, “Denizni deniz suvı ile boya” Herăstrău Parkında 10, 11 ve 12 avgustta 🙂 Rezervasyon içün, bizge cititin@gmail.com adresi yaki 0722.648.969 telefon nomeri ile murace eter olasıñız
 ---
-bu, “Citit În” adı altında kelecek hissiy-labirint tiyatro oyunımıznıñ adıdır.
+bu, “Oqu İçinde” adı altında kelecek hissiy-labirint tiyatro oyunımıznıñ adıdır.
 
 Demek, “Denizni deniz suvı ile boya” Herăstrău Parkında 10, 11 ve 12 avgustta 🙂
 

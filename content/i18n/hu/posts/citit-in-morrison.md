@@ -1,8 +1,8 @@
 ---
-title: Citit În Morrison
+title: Olvas Be Morrison
 summary: szombaton, a Teatrul de Sufragerie-ben. Az esemény részletei itt: http://www.facebook.com/events/597133500300652/
 ---
-![Citit În Morrison](/media/2013/02/jim-morrison.jpg)
+![Olvas Be Morrison](/media/2013/02/jim-morrison.jpg)
 
 szombaton, a Teatrul de Sufragerie-ben.  
 

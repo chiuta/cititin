@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit HOTEL COSMOS
+title: Jó, hogy rátok találtam HOTEL COSMOS
 summary: Nem vizuális színházi előadás a „Hotel Cosmos” román science fiction költészeti antológia nyomán, amelyet a Fractalia adott ki, és Vasile Leac szerkesztett. Elragadó vasárnapok a csillagközi térben.
 ---
 Nem vizuális színházi előadás a „Hotel Cosmos” román science fiction költészeti antológia nyomán, amelyet a Fractalia adott ki, és Vasile Leac szerkesztett. Elragadó vasárnapok a csillagközi térben.
@@ -10,9 +10,9 @@ Nem vizuális színházi előadás a „Hotel Cosmos” román science fiction k
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Jó, hogy rátok találtam HOTEL COSMOS](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Jó, hogy rátok találtam HOTEL COSMOS](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Jó, hogy rátok találtam HOTEL COSMOS](/media/fb/310.jpg)

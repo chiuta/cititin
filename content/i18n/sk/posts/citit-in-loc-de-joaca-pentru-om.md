@@ -1,5 +1,5 @@
 ---
-title: Citit În – ihrisko pre človeka
+title: Čítané v – ihrisko pre človeka
 summary: Otvorená laboratórna sekcia.
 ---
 Otvorená laboratórna sekcia.

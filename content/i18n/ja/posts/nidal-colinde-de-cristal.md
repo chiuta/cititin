@@ -6,7 +6,7 @@ summary: ニダル・ステファン・ハマド・アル=エッサのコンサ�
 
 **日時:** 2026年12月6日 17:00から
 
-**場所:** Strada Grigore Alexandrescu 14, București
+**場所:** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

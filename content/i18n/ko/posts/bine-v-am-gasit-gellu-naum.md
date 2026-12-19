@@ -1,11 +1,11 @@
 ---
-title: 안녕하세요. 만났네요 Gellu Naum
-summary: 오프라인(비시각) 시 공연, Citit În 연구실 제작.
+title: 안녕하세요. 만났네요 옐루 나움
+summary: 오프라인(비시각) 시 공연, 속 읽기 연구실 제작.
 ---
-오프라인(비시각) 시 공연, Citit În 연구실 제작.
+오프라인(비시각) 시 공연, 속 읽기 연구실 제작.
 
 **일시:** 2026년 10월 11일 17:00
 
-**장소:** Strada Grigore Alexandrescu 14, București
+**장소:** 그리고레 알렉산드레스쿠 거리 14, 부쿠레슈티
 
 예약 및 문의(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

@@ -1,8 +1,8 @@
 ---
 title: “Pinge mare aqua maris”
-summary: est titulus proximi spectaculi nostri theatri sensorialis-labyrinthi sub nomine “Citit În”. Itaque “Pinge mare aqua maris” in Horto Herăstrău diebus X, XI et XII Augusti 🙂 Ad reservationes,
+summary: est titulus proximi spectaculi nostri theatri sensorialis-labyrinthi sub nomine “Lectum In”. Itaque “Pinge mare aqua maris” in Horto Herăstrău diebus X, XI et XII Augusti 🙂 Ad reservationes,
 ---
-est titulus proximi spectaculi nostri theatri sensorialis-labyrinthi sub nomine “Citit În”.
+est titulus proximi spectaculi nostri theatri sensorialis-labyrinthi sub nomine “Lectum In”.
 
 Itaque “Pinge mare aqua maris” in Horto Herăstrău diebus X, XI et XII Augusti 🙂
 

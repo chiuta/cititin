@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Lido em gellu naum
 summary: Agarramos Olga Berar pelo violino e fazemos uma visita em sonho ao senhor Gellu.
 ---
 Agarramos Olga Berar pelo violino e fazemos uma visita em sonho ao senhor Gellu.
@@ -8,4 +8,4 @@ Agarramos Olga Berar pelo violino e fazemos uma visita em sonho ao senhor Gellu.
 
 **Onde:** Show-room Louis Blanc nr. 10, atrás do Governo
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Lido em gellu naum](/media/fb/183.jpg)

@@ -1,8 +1,8 @@
 ---
-title: Citit In Pessoa. Chez Pessoa
+title: Lu Dans Pessoa. Chez Pessoa
 summary: Ferme les yeux. Lis ! Désormais aussi en portugais 🙂
 ---
-![Citit În Pessoa. Chez Pessoa](/media/2013/08/pessoa-final-1.jpg)
+![Lu Dans Pessoa. Chez Pessoa](/media/2013/08/pessoa-final-1.jpg)
 
 Ferme les yeux. Lis ! Désormais aussi en portugais 🙂
 

@@ -10,7 +10,7 @@ summary: … 눈을 감은 이들이 가장 먼저 읽고 싶어 하는 마지�
 
 [https://www.facebook.com/events/149110281944753/](https://www.facebook.com/events/149110281944753/)
 
-배경 일러스트를 사용하도록 허락해 주신 Vali Petridean 님께 감사드립니다.  
+배경 일러스트를 사용하도록 허락해 주신 발리 페트리데안 님께 감사드립니다.  
 
 [http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 

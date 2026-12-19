@@ -1,17 +1,17 @@
 ---
-title: Ατζέντα Citit În
-summary: Ατζέντα Citit În: 28 Μαρτίου – Citit În Iv ο Αφελής http://www.facebook.com/events/235673879911484/ 30 Μαρτίου – Citit În Goga http://www.facebook.com/events/488236034564431/ 2 Απριλίου – Citit În Nichita
+title: Ατζέντα Διαβάζεται Σε
+summary: Ατζέντα Διαβάζεται Σε: 28 Μαρτίου – Διαβάζεται Σε Ιβ ο Αφελής http://www.facebook.com/events/235673879911484/ 30 Μαρτίου – Διαβάζεται Σε Γκόγκα http://www.facebook.com/events/488236034564431/ 2 Απριλίου – Διαβάζεται Σε Νιχίτα
 ---
-Ατζέντα Citit În:  
+Ατζέντα Διαβάζεται Σε:  
 
-28 Μαρτίου – Citit În Iv ο Αφελής [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 Μαρτίου – Διαβάζεται Σε Ιβ ο Αφελής [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30 Μαρτίου – Citit În Goga  
+30 Μαρτίου – Διαβάζεται Σε Γκόγκα  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 Απριλίου – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2 Απριλίου – Διαβάζεται Σε Νιχίτα http://www.facebook.com/events/633530923340821/  
 
-6 Απριλίου – Morrison (στο Teatrul de Sufragerie, υπό επιβεβαίωση)  
+6 Απριλίου – Μόρισον (στο Θέατρο του Σαλονιού, υπό επιβεβαίωση)  
 
 Μάιος – πρεμιέρα αισθητηριακού θεάτρου-λαβυρίνθου «Ο θείος Βάνιας»

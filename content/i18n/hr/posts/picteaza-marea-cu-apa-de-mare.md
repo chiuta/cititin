@@ -1,8 +1,8 @@
 ---
 title: “Slikaj more morskom vodom”
-summary: naslov je naše sljedeće predstave senzornog kazališta-labirinta pod imenom “Citit În”. Dakle, “Slikaj more morskom vodom” u parku Herăstrău 10., 11. i 12. kolovoza 🙂 Za rezervacije,
+summary: naslov je naše sljedeće predstave senzornog kazališta-labirinta pod imenom “Čitano u”. Dakle, “Slikaj more morskom vodom” u parku Herăstrău 10., 11. i 12. kolovoza 🙂 Za rezervacije,
 ---
-naslov je naše sljedeće predstave senzornog kazališta-labirinta pod imenom “Citit În”.
+naslov je naše sljedeće predstave senzornog kazališta-labirinta pod imenom “Čitano u”.
 
 Dakle, “Slikaj more morskom vodom” u parku Herăstrău 10., 11. i 12. kolovoza 🙂
 

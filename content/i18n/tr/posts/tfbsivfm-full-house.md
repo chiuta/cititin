@@ -6,7 +6,7 @@ Yarınki, 2 Temmuz'daki Yaşlanmadan Gençlik ve Ölümsüz Yaşam sürükleyici
 
 Oyunu #BucurestiReImaginat – Kültürel Projeler için Fikir Bursları pilot programına dahil ettiği için ARCUB'a ve destekleri için ortaklarımıza teşekkürler: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBșiVFM, kentin simge yerleri ve insanları hakkında sürükleyici oyunlardan oluşan bir dizidir. İlk bölüm, Victoriei/Pipera, Citit În tarafından Apropo Tiyatrosu için üretilmiştir.
+TFBșiVFM, kentin simge yerleri ve insanları hakkında sürükleyici oyunlardan oluşan bir dizidir. İlk bölüm, Victoriei/Pipera, Okundu tarafından Apropo Tiyatrosu için üretilmiştir.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

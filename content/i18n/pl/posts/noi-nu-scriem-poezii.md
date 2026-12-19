@@ -2,7 +2,7 @@
 title: nie piszemy wierszy, czytamy wiersze akcji (✨mircea cărtărescu)
 summary: W każdej chwili, gdzieś we Wszechświecie, ktoś nie pisze wiersza. Sytuacja nie może dłużej tak trwać w Ateneul Popular w Focșani, w piątek między 18:00 a 19:15.
 ---
-![plakat citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
+![plakat czytane w cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 
 W każdej chwili, gdzieś we Wszechświecie, ktoś nie pisze wiersza. Sytuacja nie może dłużej tak trwać w Ateneul Popular w Focșani, w piątek między 18:00 a 19:15.  
 

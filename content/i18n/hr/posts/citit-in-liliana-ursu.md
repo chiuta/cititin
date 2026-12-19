@@ -1,5 +1,5 @@
 ---
-title: citit în liliana ursu
+title: Čitano u liliana ursu
 summary: Predstava laboratorijskog kazališta u grotowskijanskom stilu, po(h)etskog kazališta u naumovskom duhu i radijskog kazališta u smislu da ti dolaziš sa svojim pokretnim aparatom, a mi te uključujemo u poeziju. U ulici Carol
 ---
 ![](/media/2024/10/1.-jpeg-citit-in-liliana-ursu.jpg)

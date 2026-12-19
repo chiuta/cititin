@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Čitano u gellu naum
 summary: Hvatamo Olgu Berar za violinu i posjećujemo u snu gospodina Gellua.
 ---
 Hvatamo Olgu Berar za violinu i posjećujemo u snu gospodina Gellua.
@@ -8,4 +8,4 @@ Hvatamo Olgu Berar za violinu i posjećujemo u snu gospodina Gellua.
 
 **Gdje:** Show-room Louis Blanc br. 10, iza Vlade
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Čitano u gellu naum](/media/fb/183.jpg)

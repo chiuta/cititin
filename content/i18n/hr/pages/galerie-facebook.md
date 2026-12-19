@@ -1,8 +1,8 @@
 ---
 title: Facebook galerija
-summary: Slike iz arhive Facebook stranice Voyager I • Citit În • orb.ro, 2012. – 2026.
+summary: Slike iz arhive Facebook stranice Voyager I • Čitano u • orb.ro, 2012. – 2026.
 ---
-Slike iz arhive Facebook stranice Voyager I • Citit În • orb.ro, 2012. – 2026.
+Slike iz arhive Facebook stranice Voyager I • Čitano u • orb.ro, 2012. – 2026.
 
 ![Facebook galerija](/media/fb/020.png)
 

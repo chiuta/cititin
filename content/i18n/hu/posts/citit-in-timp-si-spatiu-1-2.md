@@ -1,5 +1,5 @@
 ---
-title: Citit În idő és tér (1)
+title: Olvas Be idő és tér (1)
 summary: “Éljetek a jelenben, mondjátok; éljetek csakis a jelenben. De én nem a jelent akarom, a valóságot akarom; létező dolgokat akarok, nem az időt, amely a dolgokat méri. Mi a jelen? Valami, ami a múlthoz és a jövőhöz viszonyul…
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

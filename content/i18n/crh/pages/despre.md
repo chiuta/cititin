@@ -1,8 +1,8 @@
 ---
 title: ORB aqqında
-summary: Citit În areket şiiri laboratoriyası ve bu sayt aqqında.
+summary: Oqu İçinde areket şiiri laboratoriyası ve bu sayt aqqında.
 ---
-**ORB** — **Citit În** blogınıñ makalelerini bir yerge toplay: areket şiiriniñ transdisiplinar laboratoriyası, tamaşacılar közlerini yumup oquğan ve dinlegen çulğayıcı şiir tedbirlerinen.
+**ORB** — **Oqu İçinde** blogınıñ makalelerini bir yerge toplay: areket şiiriniñ transdisiplinar laboratoriyası, tamaşacılar közlerini yumup oquğan ve dinlegen çulğayıcı şiir tedbirlerinen.
 
 ## Arhiv
 
@@ -16,7 +16,7 @@ Alaqa: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## orb.ro aqqında
 
-orb.ro — medeniy tedbirler bazarında yegâne markadır; o, Citit În disiplinlerara sanat laboratoriyasınıñ 15 yıldan ziyade çulğayıcı temaşa araştırması ve istehsalı tecribesine dayana. Teatr temaşaları, kitap tanıtmaları yaki ticaret markaları içün çulğayıcı vizit kartları olsun, orb.ro daima teatrda şiiriylik tecribesini ve areketteki şiirni izley. Tedbirlerimizniñ damğası — hakiykatniñ maskeleri ardında, ğayrı real'niñ his qabulların ülfetleştirmekten ibarettir.
+orb.ro — medeniy tedbirler bazarında yegâne markadır; o, Oqu İçinde disiplinlerara sanat laboratoriyasınıñ 15 yıldan ziyade çulğayıcı temaşa araştırması ve istehsalı tecribesine dayana. Teatr temaşaları, kitap tanıtmaları yaki ticaret markaları içün çulğayıcı vizit kartları olsun, orb.ro daima teatrda şiiriylik tecribesini ve areketteki şiirni izley. Tedbirlerimizniñ damğası — hakiykatniñ maskeleri ardında, ğayrı real'niñ his qabulların ülfetleştirmekten ibarettir.
 
 > «Ernesto Sábato ve Gellu Naum körlükke şuuraltına kirmek imkânı olaraq yaqlaşalar, lâkin Jung nazariyesindeki şuuraltından başqa bir şuuraltına. Körlük Gellu Naum içün insanını qaranlıqtan «yuvğan» alkimiyaviy yollardan biri ola.» — Dana Pârvan-Jenaru ([daa çoq oqu](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro — medeniy tedbirler bazarında yegâne markadır; o, Citit În disiplin
 
 ## Körünmez Adam
 
-Körünmez Adam — Bükreş mahallelerinden alâmetli insanlar ve yerlerni tanıtqan çulğayıcı teatr serialidir. H.G. Wells ve Ralph Ellison'nıñ şu adlı romanlarından ilham alıp, serial körünmezlikniñ cenklerini, içtimaiy ayırımcılıqtan töbenki özünü zararlandırmanıñ türlü şekillerine qadar, erkin işlep çıqa. 1-nci qısım – «Cotrocirea» — «Körünmez Aktör» atölyesiniñ tamaşacılı tatbiqatı edi (2024 senesi noyabr, Kultur 21, Cotroceni).
+Körünmez Adam — Bükreş mahallelerinden alâmetli insanlar ve yerlerni tanıtqan çulğayıcı teatr serialidir. H.G. Wells ve Ralph Ellison'nıñ şu adlı romanlarından ilham alıp, serial körünmezlikniñ cenklerini, içtimaiy ayırımcılıqtan töbenki özünü zararlandırmanıñ türlü şekillerine qadar, erkin işlep çıqa. 1-nci qısım – «Aqtarıv» — «Körünmez Aktör» atölyesiniñ tamaşacılı tatbiqatı edi (2024 senesi noyabr, Kultur 21, Cotroceni).
 
 ## Voyager I istansiyası
 

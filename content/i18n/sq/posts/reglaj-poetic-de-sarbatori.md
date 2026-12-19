@@ -10,4 +10,4 @@ Shfaqje teatri jo-vizual me Adina Iftime, Olga Berar dhe Adrian Ciglenean. „Q�
 
 Rezervime dhe detaje (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Rregullim poetik i festave](/media/fb/010.jpg)
+![Mirë se ju gjeta Rregullim poetik i festave](/media/fb/010.jpg)

@@ -1,17 +1,17 @@
 ---
-title: Citit În Apolodor-ի գիրքը։ ըստ Gellu Naum-ի, Focșani-ում
-summary: Ամենամեծ ընթերցողը դարձյալ Apolodor-ն է։ https://www.facebook.com/events/637498596352641/
+title: Կարդացված Ապոլոդորի գիրքը։ ըստ Գելու Նաումի, Ֆոկշանիում
+summary: Ամենամեծ ընթերցողը դարձյալ Ապոլոդորն է։ https://www.facebook.com/events/637498596352641/
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 
 Ամենամեծ ընթերցողը
 
-դարձյալ Apolodor-ն է։
+դարձյալ Ապոլոդորն է։
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Citit În Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/012.jpg)
+![Կարդացված Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/012.jpg)
 
-![Citit În Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/190.jpg)
+![Կարդացված Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/190.jpg)
 
-![Citit În Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/011.jpg)
+![Կարդացված Ապոլոդորի գիրքը՝ ըստ Գելու Նաումի, Ֆոկշանիում](/media/fb/011.jpg)

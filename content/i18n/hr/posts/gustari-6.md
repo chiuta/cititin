@@ -1,8 +1,8 @@
 ---
 title: Senzorne užine II
-summary: U subotu i nedjelju Tete-a-Tete ugostio je u parku Herăstrău drugi senzorni piknik Citit În. Što može biti ljepše od jednostavne i nezaboravne užine? )
+summary: U subotu i nedjelju Tete-a-Tete ugostio je u parku Herăstrău drugi senzorni piknik Čitano u. Što može biti ljepše od jednostavne i nezaboravne užine? )
 ---
-U subotu i nedjelju (28. i 29. srpnja) Tete-a-Tete ugostio je u parku Herăstrău drugi senzorni piknik Citit În.
+U subotu i nedjelju (28. i 29. srpnja) Tete-a-Tete ugostio je u parku Herăstrău drugi senzorni piknik Čitano u.
 
 Što može biti ljepše od jednostavne i nezaboravne užine? (Obilan ručak s prijateljima sredinom kolovoza :))
 

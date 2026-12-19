@@ -16,4 +16,4 @@ To convince us of the seriousness of your intentions, send your name and phone n
 
 2) what was the last successful gift you gave yourself?
 
-Then come on 20 MAY at 19:00 to the Citit În Volunteers meeting, which will take place at 16 Baba Novac Street, at Drumul Ceaiului, to lay the foundation stone
+Then come on 20 MAY at 19:00 to the Read In Volunteers meeting, which will take place at 16 Baba Novac Street, at Drumul Ceaiului, to lay the foundation stone

@@ -6,7 +6,7 @@ summary: 为大小朋友准备的达达主义早场演出。
 
 **时间：** 2026年11月28日
 
-**地点：** Strada Grigore Alexandrescu 14，布加勒斯特
+**地点：** 格里高雷·亚历山德雷斯库街 14，布加勒斯特
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 

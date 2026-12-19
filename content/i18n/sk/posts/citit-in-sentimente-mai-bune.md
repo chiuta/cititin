@@ -1,5 +1,5 @@
 ---
-title: Citit în lepších pocitoch
+title: Čítané v lepších pocitoch
 summary: Poetické divadlo. Slepé divadlo. Submerzívne divadlo.
 ---
 Poetické divadlo. Slepé divadlo. Submerzívne divadlo.
@@ -8,4 +8,4 @@ Poetické divadlo. Slepé divadlo. Submerzívne divadlo.
 
 **Kde:** Strada Louis Blanc č. 10, Bukurešť
 
-![Citit în lepšie city](/media/fb/255.jpg)
+![Čítané v lepšie city](/media/fb/255.jpg)

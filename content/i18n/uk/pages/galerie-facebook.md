@@ -1,8 +1,8 @@
 ---
 title: Галерея у Facebook
-summary: Зображення з архіву сторінки у Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Зображення з архіву сторінки у Facebook Вояджер I • Читано в • orb.ro, 2012–2026.
 ---
-Зображення з архіву сторінки у Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+Зображення з архіву сторінки у Facebook Вояджер I • Читано в • orb.ro, 2012–2026.
 
 ![Галерея у Facebook](/media/fb/020.png)
 

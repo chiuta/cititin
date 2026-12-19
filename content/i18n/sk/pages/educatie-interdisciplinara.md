@@ -12,7 +12,7 @@ summary: Náš priateľ slimák Costel sa nedá nájsť. Znepokojení priatelia 
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Čítame v čomkoľvek: básnici, poetky, vedecko-fantastické poviedky a knihy pre deti. Najmä však Citit În Topârceanu, lebo „iba mláďa sýkorky na vrchole trpasličieho buka sedí s rozcuchaným perím a robí sa urazené: Čo sa deje? Nič. Prešiel Rýchlik…“*
+*Čítame v čomkoľvek: básnici, poetky, vedecko-fantastické poviedky a knihy pre deti. Najmä však Čítané v Topârceanu, lebo „iba mláďa sýkorky na vrchole trpasličieho buka sedí s rozcuchaným perím a robí sa urazené: Čo sa deje? Nič. Prešiel Rýchlik…“*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

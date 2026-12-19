@@ -1,8 +1,8 @@
 ---
 title: “Paint the sea with seawater”
-summary: is the title of our next sensory-labyrinth theatre performance under the “Citit În” banner.
+summary: is the title of our next sensory-labyrinth theatre performance under the “Read In” banner.
 ---
-is the title of our next sensory-labyrinth theatre performance under the “Citit În” banner.
+is the title of our next sensory-labyrinth theatre performance under the “Read In” banner.
 
 So, “Paint the sea with seawater” in Herăstrău Park on 10, 11 and 12 August 🙂
 

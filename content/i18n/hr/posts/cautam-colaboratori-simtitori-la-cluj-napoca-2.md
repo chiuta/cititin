@@ -16,4 +16,4 @@ Da nas uvjeriš u ozbiljnost svojih namjera, pošalji ime i broj telefona na adr
 
 2) koji je bio posljednji uspjeli dar koji si sam sebi priuštio?  
 
-Zatim dođi 20. SVIBNJA u 19:00 na sastanak Citit În Voluntari koji će se održati u ulici Baba Novac br. 16 u Drumul Ceaiului da postavimo kamen temeljac
+Zatim dođi 20. SVIBNJA u 19:00 na sastanak Čitano u Voluntari koji će se održati u ulici Baba Novac br. 16 u Drumul Ceaiului da postavimo kamen temeljac

@@ -1,6 +1,6 @@
 ---
 title: Erfahrungsberichte
-summary: Erfahrungsberichte von Teilnehmenden an Der Unsichtbare Mensch und der Weg der Folge 1 – Cotrocirea.
+summary: Erfahrungsberichte von Teilnehmenden an Der Unsichtbare Mensch und der Weg der Folge 1 – Das Herumtasten.
 ---
 Was die Teilnehmenden über die Erfahrung **Der Unsichtbare Mensch** sagen, unsere immersive Theaterserie.
 
@@ -12,8 +12,8 @@ Was die Teilnehmenden über die Erfahrung **Der Unsichtbare Mensch** sagen, unse
 
 [▶ Erfahrungsberichte Der Unsichtbare Mensch 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
-## Der Weg der Teilnehmenden – Folge 1: Cotrocirea
+## Der Weg der Teilnehmenden – Folge 1: Das Herumtasten
 
-[▶ Der Unsichtbare Mensch – Folge 1: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+[▶ Der Unsichtbare Mensch – Folge 1: Das Herumtasten](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
 
 Weitere Materialien: [Medien](#/pagina/media) · [Veranstaltungen](#/eticheta/eveniment) · [Reservierungen](#/pagina/rezervari)

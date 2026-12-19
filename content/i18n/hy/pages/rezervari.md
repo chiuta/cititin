@@ -6,7 +6,7 @@ summary: Ամրագրեք տեղ «Voyager I» կայանում՝ ծրագիր, 
 
 ## Voyager I կայանի դիմավորման ծրագիր
 
-> **[Strada Grigore Alexandrescu 14, Բուխարեստ](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Գրիգորե Ալեքսանդրեսկու փողոց 14, Բուխարեստ](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Ամրագրման համար կարող եք նամակ ուղարկել [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) հասցեով կամ [WhatsApp](https://wa.me/40721831160)-ով:
 

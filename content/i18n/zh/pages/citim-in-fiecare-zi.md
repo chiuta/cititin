@@ -1,8 +1,8 @@
 ---
 title: 👀
-summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
+summary: 摄影：尼古拉·布尔卡，艺术自我画廊 2016
 ---
-摄影：[Nicolae Burcă](http://www.ginphoto.ro)，ArtYourself Gallery 2016
+摄影：[尼古拉·布尔卡](http://www.ginphoto.ro)，艺术自我画廊 2016
 
 ![3](/media/2018/02/3.jpg)
 
@@ -12,7 +12,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![2](/media/2018/02/2.jpg)
 
-2011 年感官诗歌，于 Carol 53
+2011 年感官诗歌，于 卡罗尔53号
 
 ![2](/media/2012/07/2.jpg)
 
@@ -32,7 +32,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![](/media/2012/07/anatomy.jpg)
 
-2012年8月6日，星期一——《不可能的距离》，Cristina Ivan（布加勒斯特）与 Răzvan Ropotan（巴黎）
+2012年8月6日，星期一——《不可能的距离》，克里斯蒂娜·伊万（布加勒斯特）与 拉兹万·罗波坦（巴黎）
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![](/media/2012/07/luni3.jpg)
 
-2012年8月5日，星期日——《不可能的距离》，Cristina Ivan（布加勒斯特）与 Răzvan Ropotan（巴黎）
+2012年8月5日，星期日——《不可能的距离》，克里斯蒂娜·伊万（布加勒斯特）与 拉兹万·罗波坦（巴黎）
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![](/media/2012/07/duminica3.jpg)
 
-2012年8月4日，星期六——《不可能的距离》，Cristina Ivan（布加勒斯特）与 Răzvan Ropotan（巴黎）
+2012年8月4日，星期六——《不可能的距离》，克里斯蒂娜·伊万（布加勒斯特）与 拉兹万·罗波坦（巴黎）
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![](/media/2012/07/sambata3.jpg)
 
-2012年8月3日，星期五——《不可能的距离》，Cristina Ivan（布加勒斯特）与 Răzvan Ropotan（巴黎）
+2012年8月3日，星期五——《不可能的距离》，克里斯蒂娜·伊万（布加勒斯特）与 拉兹万·罗波坦（巴黎）
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![](/media/2012/07/vineri3.jpg)
 
-2012年8月2日，星期四——《不可能的距离》，Cristina Ivan（布加勒斯特）与 Răzvan Ropotan（巴黎）
+2012年8月2日，星期四——《不可能的距离》，克里斯蒂娜·伊万（布加勒斯特）与 拉兹万·罗波坦（巴黎）
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![](/media/2012/07/joi3.jpg)
 
-2012年8月1日，星期三——《不可能的距离》，Cristina Ivan（布加勒斯特）与 Răzvan Ropotan（巴黎）
+2012年8月1日，星期三——《不可能的距离》，克里斯蒂娜·伊万（布加勒斯特）与 拉兹万·罗波坦（巴黎）
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ summary: 摄影：Nicolae Burcă，ArtYourself Gallery 2016
 
 ![](/media/2012/07/miercuri3.jpg)
 
-2012年7月31日，星期二——《不可能的距离》，Cristina Ivan（布加勒斯特）与 Răzvan Ropotan（巴黎）
+2012年7月31日，星期二——《不可能的距离》，克里斯蒂娜·伊万（布加勒斯特）与 拉兹万·罗波坦（巴黎）
 
 ![](/media/2012/07/marti3.jpg)
 

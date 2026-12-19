@@ -1,8 +1,8 @@
 ---
 title: Galeria Facebook
-summary: Imagines ex tabulario paginae Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Imagines ex tabulario paginae Facebook Voyager I • Lectum In • orb.ro, 2012–2026.
 ---
-Imagines ex tabulario paginae Facebook Voyager I • Citit În • orb.ro, 2012–2026.
+Imagines ex tabulario paginae Facebook Voyager I • Lectum In • orb.ro, 2012–2026.
 
 ![Galeria Facebook](/media/fb/020.png)
 

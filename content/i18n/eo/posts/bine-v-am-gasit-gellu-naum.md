@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Nevidebla poezia spektaklo de la laboratorio Citit În.
+title: Bone. Mi trovis vin Gellu Naum
+summary: Nevidebla poezia spektaklo de la laboratorio Legita En.
 ---
-Nevidebla poezia spektaklo de la laboratorio Citit În.
+Nevidebla poezia spektaklo de la laboratorio Legita En.
 
 **Kiam:** la 11-an de oktobro 2026, 17:00
 

@@ -1,14 +1,14 @@
 ---
-title: подкаст Calea Șearpelui I (work in progress) – 20:30, четвртак 11.08
-summary: Вечерас Citit În постаје Слушано У. Налазимо се онлајн са подкастом уживо са Calea Șearpelui и о њој, Gellu Naum.
+title: подкаст Змијин пут I (рад у настајању) – 20:30, четвртак 11.08
+summary: Вечерас Читано у постаје Слушано У. Налазимо се онлајн са подкастом уживо са Змијин пут и о њој, Гелу Наум.
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Вечерас Citit În постаје Слушано У.  
+Вечерас Читано у постаје Слушано У.  
 
-Налазимо се онлајн са подкастом уживо са Calea Șearpelui и о њој, Gellu Naum.  
+Налазимо се онлајн са подкастом уживо са Змијин пут и о њој, Гелу Наум.  
 
-Дакле, Calea Șearpelui I (work in progress) од 20:30 до 21:30 овде:  
+Дакле, Змијин пут I (рад у настајању) од 20:30 до 21:30 овде:  
 
 овде [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 

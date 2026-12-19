@@ -1,8 +1,8 @@
 ---
 title: Az ORB-ról
-summary: A Citit Înről, az akcióköltészet laboratóriumáról és erről az oldalról.
+summary: A Olvas Be-ről, az akcióköltészet laboratóriumáról és erről az oldalról.
 ---
-Az **ORB** egy helyen gyűjti össze a **Citit În** blog cikkeit — egy transzdiszciplináris akcióköltészeti laboratóriumét, immerzív költői eseményekkel, amelyeken a közönség csukott szemmel olvas és hallgat.
+Az **ORB** egy helyen gyűjti össze a **Olvas Be** blog cikkeit — egy transzdiszciplináris akcióköltészeti laboratóriumét, immerzív költői eseményekkel, amelyeken a közönség csukott szemmel olvas és hallgat.
 
 ## Az archívum
 
@@ -16,7 +16,7 @@ Kapcsolat: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## Az orb.ro-ról
 
-Az orb.ro egyedülálló márka a kulturális események piacán, amely a Citit În interdiszciplináris művészeti laboratórium több mint 15 éves immerzív előadás-kutatási és -gyártási tapasztalatára épül. Legyen szó színházi előadásokról, könyvbemutatókról vagy kereskedelmi márkák immerzív névjegykártyáiról, az orb.ro folyamatosan a költőiség színházi megtapasztalását és az akcióban megvalósuló költészetet keresi. Eseményeink védjegye a valóság érzékszervi észleléseinek összehangolása a valóság álarcain túl.
+Az orb.ro egyedülálló márka a kulturális események piacán, amely a Olvas Be interdiszciplináris művészeti laboratórium több mint 15 éves immerzív előadás-kutatási és -gyártási tapasztalatára épül. Legyen szó színházi előadásokról, könyvbemutatókról vagy kereskedelmi márkák immerzív névjegykártyáiról, az orb.ro folyamatosan a költőiség színházi megtapasztalását és az akcióban megvalósuló költészetet keresi. Eseményeink védjegye a valóság érzékszervi észleléseinek összehangolása a valóság álarcain túl.
 
 > „Ernesto Sábato és Gellu Naum a vakságot a tudatalattiba való behatolás lehetőségeként közelíti meg, ám ez a tudatalatti másként elméletiesített, mint Jungé. A vakság Gellu Naum számára az egyik alkímiai úttá válik, amely «megtisztítja» az embert a sötétségtől.” — Dana Pârvan-Jenaru ([olvass tovább](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ Az orb.ro egyedülálló márka a kulturális események piacán, amely a Citit 
 
 ## Omul Invizibil
 
-Az Omul Invizibil (A Láthatatlan Ember) egy immerzív színházi sorozat, amely bukaresti városrészek jellegzetes embereit és helyeit mutatja be. H. G. Wells és Ralph Ellison azonos című regényei ihlették, és szabadon közelíti meg a láthatatlanság arcait, a társadalmi megkülönböztetéstől az önszabotálás különféle formáiig. Az 1. rész – „Cotrocirea” – az „Actorul Invizibil” (A Láthatatlan Színész) műhely közönség előtti alkalmazása volt (2024 novembere, Kultur 21, Cotroceni).
+Az Omul Invizibil (A Láthatatlan Ember) egy immerzív színházi sorozat, amely bukaresti városrészek jellegzetes embereit és helyeit mutatja be. H. G. Wells és Ralph Ellison azonos című regényei ihlették, és szabadon közelíti meg a láthatatlanság arcait, a társadalmi megkülönböztetéstől az önszabotálás különféle formáiig. Az 1. rész – „A Kutakodás” – az „Actorul Invizibil” (A Láthatatlan Színész) műhely közönség előtti alkalmazása volt (2024 novembere, Kultur 21, Cotroceni).
 
 ## Voyager I állomás
 

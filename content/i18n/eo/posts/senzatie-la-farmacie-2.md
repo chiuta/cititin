@@ -1,10 +1,10 @@
 ---
 title: Sensacio en la Apoteko!
-summary: Cluj-Napoca! Citit În kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, enkondukan laborejon pri senspertea labirinta teatro.
+summary: Cluj-Napoca! Legita En kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, enkondukan laborejon pri senspertea labirinta teatro.
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, **enkondukan laborejon pri senspertea labirinta teatro.**
+Cluj-Napoca! Legita En kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, **enkondukan laborejon pri senspertea labirinta teatro.**
 
 partopreno-kotizo: 80 RON Aliĝo kaj detaloj ĉe Laura 0744.185.949 kaj retpoŝto: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ vidu sube, en la komentoj, detalojn pri la trejnisto kaj la metodo.
 >
 > Pri la trejnisto:
 > 
-> Adrian Ciglenean apartenas al la teatra kompanio de senspertea labirinta teatro Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean apartenas al la teatra kompanio de senspertea labirinta teatro Legita En (https://cititin.wordpress.com/)
 > 
 > kaj estas la iniciatinto de la movado de senspertea labirinta teatro en Rumanio.
 > 

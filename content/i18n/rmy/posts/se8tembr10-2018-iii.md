@@ -1,10 +1,10 @@
 ---
 title: se8tembr10 2018 (III)
-summary: o trito ediciji e mikro-festivalosqo e dikhle muzikakoro / na dikhle teatrosqo Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana 
+summary: o trito ediciji e mikro-festivalosqo e dikhle muzikakoro / na dikhle teatrosqo Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Ćitino Ande • Radu Nițescu • Miruna Vlada • Svetlana 
 ---
 o trito ediciji e mikro-festivalosqo e dikhle muzikakoro / na dikhle teatrosqo
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Ćitino Ande • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 
 xamaipe: Latin Pizza
 

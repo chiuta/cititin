@@ -16,4 +16,4 @@ Pour nous convaincre du sérieux de tes intentions, envoie ton nom et ton numér
 
 2) quel a été le dernier beau cadeau que tu t’es fait ?
 
-Puis viens le 20 MAI à 19 h à la rencontre Citit În Volontaires, qui aura lieu au 16, rue Baba Novac, à Drumul Ceaiului, pour poser la première pierre
+Puis viens le 20 MAI à 19 h à la rencontre Lu Dans Volontaires, qui aura lieu au 16, rue Baba Novac, à Drumul Ceaiului, pour poser la première pierre

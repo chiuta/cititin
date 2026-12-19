@@ -1,10 +1,10 @@
 ---
 title: Warsztaty teatru sensoryczno-labiryntowego i poezji sensorycznej w Cluj-Napoca
-summary: jedna z okazji, by poznać teatr sensoryczno-labiryntowy i poetykę sensoryczną. Jedna z szans, by stać się częścią Citit În 🙂 szczegóły wydarzenia https://www.facebook.com/events/15294235
+summary: jedna z okazji, by poznać teatr sensoryczno-labiryntowy i poetykę sensoryczną. Jedna z szans, by stać się częścią Czytane w 🙂 szczegóły wydarzenia https://www.facebook.com/events/15294235
 ---
 ![Warsztaty teatru sensorycznego-labiryntu i poezji sensorycznej w Klużu-Napoce](/media/2013/04/anunt-atelier-4.jpg)
 
-jedna z okazji, by poznać teatr sensoryczno-labiryntowy i poetykę sensoryczną. Jedna z szans, by stać się częścią Citit În 🙂  
+jedna z okazji, by poznać teatr sensoryczno-labiryntowy i poetykę sensoryczną. Jedna z szans, by stać się częścią Czytane w 🙂  
 
 szczegóły wydarzenia [https://www.facebook.com/events/152942358207186/](https://www.facebook.com/events/152942358207186/)
 

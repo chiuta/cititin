@@ -1,8 +1,8 @@
 ---
 title: biz (içine) okurken, şairler bize dizeler yazıyor
-summary: Citit În Saf Iv için elimizde şunlar var: • Daha önce hiç okunmamış şiir • 4 performansçı, 35 sandalye ve bir şair (Iv'in kendisi) 💫 etkinlik bağlantısı
+summary: Okundu Saf Iv için elimizde şunlar var: • Daha önce hiç okunmamış şiir • 4 performansçı, 35 sandalye ve bir şair (Iv'in kendisi) 💫 etkinlik bağlantısı
 ---
-Citit În Saf Iv için elimizde şunlar var:
+Okundu Saf Iv için elimizde şunlar var:
 
 • Daha önce hiç okunmamış şiir
 

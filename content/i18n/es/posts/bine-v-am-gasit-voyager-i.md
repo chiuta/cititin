@@ -10,4 +10,4 @@ summary: ¡Hola, humano, hello, bienvenue! Te raptamos poéticamente durante una
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Programa de bienvenida de la Estación Voyager I](/media/fb/033.jpg)
+![Qué bien encontraros – Programa de bienvenida de la Estación Voyager I](/media/fb/033.jpg)

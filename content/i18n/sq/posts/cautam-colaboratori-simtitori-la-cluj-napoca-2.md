@@ -16,4 +16,4 @@ Që të na bindësh për seriozitetin e synimeve të tua, dërgo emrin dhe numri
 
 2) cili ishte dhurata e fundit e bukur që i ke bërë vetes?  
 
-Pastaj ejani më 20 MAJ në orën 19:00 në takimin Citit În Vullnetarët, që do të mbahet në rrugën Baba Novac nr. 16 te Drumul Ceaiului, për të vënë gurin e themelit
+Pastaj ejani më 20 MAJ në orën 19:00 në takimin Lexuar Në Vullnetarët, që do të mbahet në rrugën Baba Novac nr. 16 te Drumul Ceaiului, për të vënë gurin e themelit

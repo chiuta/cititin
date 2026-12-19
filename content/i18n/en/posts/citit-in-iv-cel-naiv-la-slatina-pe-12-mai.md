@@ -1,8 +1,8 @@
 ---
-title: Citit În Iv the Naive in Slatina on 12 May
+title: Read In Iv the Naive in Slatina on 12 May
 summary: one day we will all become memories,
 ---
-![Citit În Iv the Naive in Slatina on 12 May](/media/2013/05/citit-c3aen-iv-slatina.jpg)
+![Read In Iv the Naive in Slatina on 12 May](/media/2013/05/citit-c3aen-iv-slatina.jpg)
 
 one day we will all become memories,
 

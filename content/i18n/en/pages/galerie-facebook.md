@@ -1,9 +1,9 @@
 ---
 title: Facebook gallery
-summary: Images from the Facebook page archive of Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Images from the Facebook page archive of Voyager I • Read In • orb.ro, 2012–2026.
 source: https://www.facebook.com/voyageri.cititin.orb
 ---
-Images from the Facebook page archive of Voyager I • Citit În • orb.ro, 2012–2026.
+Images from the Facebook page archive of Voyager I • Read In • orb.ro, 2012–2026.
 
 ![Facebook gallery](/media/fb/020.png)
 

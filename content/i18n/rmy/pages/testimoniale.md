@@ -1,6 +1,6 @@
 ---
 title: Phenipa
-summary: Phenipa le manušengere so lele than ando Nevidimo Manuš thaj o drom le episodoskoro 1 – Cotrocirea.
+summary: Phenipa le manušengere so lele than ando Nevidimo Manuš thaj o drom le episodoskoro 1 – O Phirdipe.
 ---
 So phenen e manuša so lele than ando e dikhipe **O Nevidimo Manuš**, amaro serialo le imersivone teatroskoro.
 
@@ -12,8 +12,8 @@ So phenen e manuša so lele than ando e dikhipe **O Nevidimo Manuš**, amaro ser
 
 [▶ Phenipa O Nevidimo Manuš 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
-## O drom le manušengero – Episodo 1: Cotrocirea
+## O drom le manušengero – Episodo 1: O Phirdipe
 
-[▶ O Nevidimo Manuš – Episodo 1: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+[▶ O Nevidimo Manuš – Episodo 1: O Phirdipe](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
 
 Buteder materialura: [Media](#/pagina/media) · [Evenimentura](#/eticheta/eveniment) · [Rezervacie](#/pagina/rezervari)

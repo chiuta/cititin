@@ -1,5 +1,5 @@
 ---
-title: citit în nina cassian
+title: ćitino ande nina cassian
 summary: “Samas fanatika le Mallarmé (…). Samas avangardista ando artakoro, sar but aver around amende, o Sașa Pană, o Geo Bogza, o Gheorghe Dinu (Stephane Roll), o C. Nisipeanu, o Gellu Naum, aver andar aver thana, o Tristan Tzara, o Éluard, o Breton, o Jarry, ladžavnes amen le imaži katar o *Minotaure*, o Kandinsky, e poemi le Maiakovskijoske thaj sa e formi le inovacijenge.”
 ---
 “Samas fanatika le Mallarmé (…). Samas avangardista ando artakoro, sar but aver around amende, o Sașa Pană, o Geo Bogza, o Gheorghe Dinu (Stephane Roll), o C. Nisipeanu, o Gellu Naum, aver andar aver thana, o Tristan Tzara, o Éluard, o Breton, o Jarry, ladžavnes amen le imaži katar o *Minotaure*, o Kandinsky, e poemi le Maiakovskijoske thaj sa e formi le inovacijenge.”

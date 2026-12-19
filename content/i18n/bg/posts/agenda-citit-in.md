@@ -1,17 +1,17 @@
 ---
-title: Програма на Citit În
-summary: Програма на Citit În: 28 март – Citit În Iv cel Naiv http://www.facebook.com/events/235673879911484/ 30 март – Citit În Goga http://www.facebook.com/events/488236034564431/ 2 април – Citit În Nichita
+title: Програма на Четено в
+summary: Програма на Четено в: 28 март – Четено в Ив Наивният http://www.facebook.com/events/235673879911484/ 30 март – Четено в Гога http://www.facebook.com/events/488236034564431/ 2 април – Четено в Никита
 ---
-Програма на Citit În:  
+Програма на Четено в:  
 
-28 март – Citit În Iv cel Naiv [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 март – Четено в Ив Наивният [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30 март – Citit În Goga  
+30 март – Четено в Гога  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 април – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2 април – Четено в Никита http://www.facebook.com/events/633530923340821/  
 
-6 април – Morrison (в Teatrul de Sufragerie, очаква се потвърждение)  
+6 април – Морисън (в Театър на всекидневната, очаква се потвърждение)  
 
 През май – премиера на сетивно-лабиринтния театър „Чичо Ваньо“

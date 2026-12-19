@@ -1,5 +1,5 @@
 ---
-title: citit în öten – hétfő, november 19., Casa Carol 53, 21:00
+title: olvas be öten – hétfő, november 19., Casa Carol 53, 21:00
 summary: Három színész, egy hegedű, Nichita Stănescu. Te csak csukd be a szemed, és olvass. Nem kifelé, hanem magadban. Ezúttal kérjük, foglalj a 0722.748.668-as számon vagy a cititin@gmail.com címen, mert a helyek
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)

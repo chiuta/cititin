@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit AIR AUX DIAMANTS
-summary: Spectacle poétique non visuel du laboratoire Citit În.
+title: Bien. Nous vous avons trouvé : AIR AUX DIAMANTS
+summary: Spectacle poétique non visuel du laboratoire Lu Dans.
 ---
-Spectacle poétique non visuel du laboratoire Citit În.
+Spectacle poétique non visuel du laboratoire Lu Dans.
 
 **Quand:** 25 octobre 2026, 17 h
 

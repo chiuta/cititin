@@ -1,8 +1,8 @@
 ---
 title: Dobrý den, našli jsme vás. Gellu Naum
-summary: Nevizuální poetické představení laboratoře Citit În.
+summary: Nevizuální poetické představení laboratoře Čteno v.
 ---
-Nevizuální poetické představení laboratoře Citit În.
+Nevizuální poetické představení laboratoře Čteno v.
 
 **Kdy:** 11. října 2026, 17:00
 

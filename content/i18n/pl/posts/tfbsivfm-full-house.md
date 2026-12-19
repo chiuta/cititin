@@ -6,7 +6,7 @@ Jutrzejsze przedstawienie, 2 lipca, imersyjnego spektaklu Tinerețe fără Bătr
 
 Dziękujemy ARCUB za włączenie spektaklu do programu pilotażowego #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale oraz naszym partnerom za wsparcie: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBșiVFM to serial spektakli imersyjnych o emblematycznych miejscach i ludziach miasta. Pierwszy odcinek, Victoriei/Pipera, jest produkowany przez Citit În dla Teatrul Apropo.
+TFBșiVFM to serial spektakli imersyjnych o emblematycznych miejscach i ludziach miasta. Pierwszy odcinek, Victoriei/Pipera, jest produkowany przez Czytane w dla Teatrul Apropo.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

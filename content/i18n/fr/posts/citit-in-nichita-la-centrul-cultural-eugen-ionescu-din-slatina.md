@@ -1,8 +1,8 @@
 ---
-title: Citit în Nichita. Au Centre culturel Eugen Ionescu de Slatina
+title: Lu dans Nichita. Au Centre culturel Eugen Ionescu de Slatina
 summary: Dimanche 17 mars à 17 h 30 au Centre culturel « Eugen Ionescu » de Slatina.
 ---
-![Citit în Nichita. Au Centre culturel Eugen Ionescu de Slatina](/media/2013/03/1-nichita-slatina.jpg)
+![Lu dans Nichita. Au Centre culturel Eugen Ionescu de Slatina](/media/2013/03/1-nichita-slatina.jpg)
 
 Dimanche 17 mars à 17 h 30 au Centre culturel « Eugen Ionescu » de Slatina.
 
@@ -12,4 +12,4 @@ détails de l’événement :
 
 [http://www.facebook.com/events/139643936210273/](http://www.facebook.com/events/139643936210273/)
 
-![Citit în Nichita. Au Centre culturel Eugen Ionescu de Slatina](/media/fb/284.jpg)
+![Lu dans Nichita. Au Centre culturel Eugen Ionescu de Slatina](/media/fb/284.jpg)

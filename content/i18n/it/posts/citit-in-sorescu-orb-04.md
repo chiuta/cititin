@@ -1,5 +1,5 @@
 ---
-title: citit în sorescu – orb 04
+title: letto in sorescu – orb 04
 summary: Performance di teatro poetico nello spazio orb, orb 04 del ciclo delle presentazioni estive. Ingresso libero fino a 35 posti, su prenotazione.
 ---
 Performance di teatro poetico nello spazio orb, orb 04 del ciclo delle presentazioni estive. Ingresso libero fino a 35 posti, su prenotazione.

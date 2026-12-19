@@ -1,8 +1,8 @@
 ---
 title: hyper-realitas superscripta 2.0
-summary: spectaculum sensoriale Citit În @Zilele Superscrieri #2 cum Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu et Alexandra Scânteianu. Fundatio Friends for Friends, gratias agimus!
+summary: spectaculum sensoriale Lectum In @Zilele Superscrieri #2 cum Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu et Alexandra Scânteianu. Fundatio Friends for Friends, gratias agimus!
 ---
-spectaculum sensoriale Citit În @Zilele Superscrieri #2
+spectaculum sensoriale Lectum In @Zilele Superscrieri #2
 
 cum Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu et Alexandra Scânteianu.
 

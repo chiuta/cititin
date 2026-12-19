@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Čteno v Vasile Leac
 summary: „Vnitřní film“ ve středu od 20:00 v A46 Venue. Na žádost publika se poezie činu vrací.
 ---
 „Vnitřní film“ ve středu od 20:00 v A46 Venue. Na žádost publika se poezie činu vrací.
@@ -8,6 +8,6 @@ summary: „Vnitřní film“ ve středu od 20:00 v A46 Venue. Na žádost publi
 
 **Kde:** A46 Venue, Bukurešť
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Čteno v Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Čteno v Vasile Leac](/media/fb/086.jpg)

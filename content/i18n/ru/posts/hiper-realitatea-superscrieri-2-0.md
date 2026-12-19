@@ -1,12 +1,12 @@
 ---
-title: гипер-реальность superscrieri 2.0
-summary: сенсорный перформанс Citit În @Zilele Superscrieri #2 с Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu и Alexandra Scânteianu. Fundatia Friends for Friends, спасибо
+title: гипер-реальность суперписания 2.0
+summary: сенсорный перформанс Читаем В @Дни суперписаний #2 с Ольга Берар, Валентина Кирицэ, Адриан Чигленян, Себастьян Диаманди, Ада Мокану и Александра Скынтеяну. Фонд «Друзья для друзей», спасибо
 ---
-сенсорный перформанс Citit În @Zilele Superscrieri #2
+сенсорный перформанс Читаем В @Дни суперписаний #2
 
-с Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu и Alexandra Scânteianu.
+с Ольга Берар, Валентина Кирицэ, Адриан Чигленян, Себастьян Диаманди, Ада Мокану и Александра Скынтеяну.
 
-Fundatia Friends for Friends, спасибо!
+Фонд «Друзья для друзей», спасибо!
 
 Подробности и бронирование по ссылке:
 

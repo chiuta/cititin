@@ -1,8 +1,8 @@
 ---
 title: 👀
-summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
+summary: фотографисао Николае Бурка у АртИоурселф Галлери 2016
 ---
-фотографисао [Nicolae Burcă](http://www.ginphoto.ro) у ArtYourself Gallery 2016
+фотографисао [Николае Бурка](http://www.ginphoto.ro) у АртИоурселф Галлери 2016
 
 ![3](/media/2018/02/3.jpg)
 
@@ -12,7 +12,7 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 ![2](/media/2018/02/2.jpg)
 
-сензорне песме 2011 у Carol 53
+сензорне песме 2011 у Карол 53
 
 ![2](/media/2012/07/2.jpg)
 
@@ -24,15 +24,15 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 [![1](/media/2012/07/1.jpg)](https://cititin.wordpress.com/citim-in-fiecare-zi/attachment/1/)
 
-среда, 08.08.2012 – you didn’t see me for a while
+среда, 08.08.2012 – ниси ме видео неко време
 
 ![](/media/2012/07/sleeping-2.jpg)
 
-уторак, 07.08.2012 – the anatomy of self
+уторак, 07.08.2012 – анатомија сопства
 
 ![](/media/2012/07/anatomy.jpg)
 
-понедељак, 06.08.2012 – „невероватне даљине”, Cristina Ivan (Букурешт) и Răzvan Ropotan (Париз)
+понедељак, 06.08.2012 – „невероватне даљине”, Кристина Иван (Букурешт) и Разван Ропотан (Париз)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 ![](/media/2012/07/luni3.jpg)
 
-недеља, 05.08.2012 – „невероватне даљине”, Cristina Ivan (Букурешт) и Răzvan Ropotan (Париз)
+недеља, 05.08.2012 – „невероватне даљине”, Кристина Иван (Букурешт) и Разван Ропотан (Париз)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 ![](/media/2012/07/duminica3.jpg)
 
-субота, 4.08.2012 – „невероватне даљине”, Cristina Ivan (Букурешт) и Răzvan Ropotan (Париз)
+субота, 4.08.2012 – „невероватне даљине”, Кристина Иван (Букурешт) и Разван Ропотан (Париз)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 ![](/media/2012/07/sambata3.jpg)
 
-петак, 03.08.2012 – „невероватне даљине”, Cristina Ivan (Букурешт) и Răzvan Ropotan (Париз)
+петак, 03.08.2012 – „невероватне даљине”, Кристина Иван (Букурешт) и Разван Ропотан (Париз)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 ![](/media/2012/07/vineri3.jpg)
 
-четвртак, 02.08.2012 – „невероватне даљине”, Cristina Ivan (Букурешт) и Răzvan Ropotan (Париз)
+четвртак, 02.08.2012 – „невероватне даљине”, Кристина Иван (Букурешт) и Разван Ропотан (Париз)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 ![](/media/2012/07/joi3.jpg)
 
-среда, 01.08.2012 – „невероватне даљине”, Cristina Ivan (Букурешт) и Răzvan Ropotan (Париз)
+среда, 01.08.2012 – „невероватне даљине”, Кристина Иван (Букурешт) и Разван Ропотан (Париз)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ summary: фотографисао Nicolae Burcă у ArtYourself Gallery 2016
 
 ![](/media/2012/07/miercuri3.jpg)
 
-уторак, 31.07.2012 – „невероватне даљине”, Cristina Ivan (Букурешт) и Răzvan Ropotan (Париз)
+уторак, 31.07.2012 – „невероватне даљине”, Кристина Иван (Букурешт) и Разван Ропотан (Париз)
 
 ![](/media/2012/07/marti3.jpg)
 

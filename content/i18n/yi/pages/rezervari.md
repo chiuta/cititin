@@ -1,12 +1,12 @@
 ---
 title: רעזערוואַציעס
-summary: רעזערווירט אַ פּלאַץ אין סטאַנציע Voyager I: פּראָגראַם, אַדרעס און מאַפּע.
+summary: רעזערווירט אַ פּלאַץ אין סטאַנציע װױאַדזשער I: פּראָגראַם, אַדרעס און מאַפּע.
 ---
-![פּראָגראַם פֿון באַגריסונג פֿון סטאַנציע Voyager I](/media/orb/voyager11nov26.jpg)
+![פּראָגראַם פֿון באַגריסונג פֿון סטאַנציע װױאַדזשער I](/media/orb/voyager11nov26.jpg)
 
-## פּראָגראַם פֿון באַגריסונג פֿון סטאַנציע Voyager I
+## פּראָגראַם פֿון באַגריסונג פֿון סטאַנציע װױאַדזשער I
 
-> **[Strada Grigore Alexandrescu 14, בוקאַרעשט](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[גריגאָרע־אַלעקסאַנדרעסקו־גאַס 14, בוקאַרעשט](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > פֿאַר רעזערוואַציעס קענט איר שיקן אַ מעלדונג צו [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) אָדער [WhatsApp](https://wa.me/40721831160).
 

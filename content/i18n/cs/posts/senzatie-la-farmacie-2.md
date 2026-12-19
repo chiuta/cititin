@@ -1,10 +1,10 @@
 ---
 title: Senzace v lékárně!
-summary: Cluj-Napoca! Citit În a Centrul de Resurse pentru Comunitate pořádají ve dnech 10.–18. listopadu v Muzeu farmacie, s podporou Národního muzea dějin Transylvánie, úvodní dílnu smyslového divadla-labyrintu.
+summary: Cluj-Napoca! Čteno v a Centrul de Resurse pentru Comunitate pořádají ve dnech 10.–18. listopadu v Muzeu farmacie, s podporou Národního muzea dějin Transylvánie, úvodní dílnu smyslového divadla-labyrintu.
 ---
 ![Obrázek](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În a Centrul de Resurse pentru Comunitate pořádají ve dnech 10.–18. listopadu v Muzeu farmacie, s podporou Národního muzea dějin Transylvánie, **úvodní dílnu smyslového divadla-labyrintu.**
+Cluj-Napoca! Čteno v a Centrul de Resurse pentru Comunitate pořádají ve dnech 10.–18. listopadu v Muzeu farmacie, s podporou Národního muzea dějin Transylvánie, **úvodní dílnu smyslového divadla-labyrintu.**
 
 účastnický poplatek: 80 RON Přihlášky a podrobnosti u Laury 0744.185.949 a e-mailem: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ podrobnosti o lektorovi a metodě viz níže v komentářích.
 >
 > O lektorovi:
 > 
-> Adrian Ciglenean je členem společnosti smyslového divadla-labyrintu Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean je členem společnosti smyslového divadla-labyrintu Čteno v (https://cititin.wordpress.com/)
 > 
 > a je iniciátorem hnutí smyslového divadla-labyrintu v Rumunsku.
 > 

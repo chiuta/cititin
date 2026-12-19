@@ -1,12 +1,12 @@
 ---
 title: хипер-реалност суперписања 2.0
-summary: сензорни перформанс Citit În @Zilele Superscrieri #2 наступају Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu и Alexandra Scânteianu. Fundatia Friends for Friends, хвала!
+summary: сензорни перформанс Читано у @Дани суперписања #2 наступају Олга Берар, Валентина Кирица, Адријан Чигленеан, Себастијан Дијаманди, Ада Мокану и Александра Скинтејану. Фондација Пријатељи за пријатеље, хвала!
 ---
-сензорни перформанс Citit În @Zilele Superscrieri #2
+сензорни перформанс Читано у @Дани суперписања #2
 
-наступају Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu и Alexandra Scânteianu.
+наступају Олга Берар, Валентина Кирица, Адријан Чигленеан, Себастијан Дијаманди, Ада Мокану и Александра Скинтејану.
 
-Fundatia Friends for Friends, хвала!
+Фондација Пријатељи за пријатеље, хвала!
 
 Детаљи и резервације на линку:
 

@@ -10,13 +10,13 @@ Imerzivna po(h)etska kazališna izvedba o kojoj ćete pričati, a neće vam vjer
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bijela noć galerija – Bine. V-am găsit. Uvjeti i odredbe.](/media/fb/032.jpg)
+![Bijela noć galerija – Dobro. Našli smo vas. Uvjeti i odredbe.](/media/fb/032.jpg)
 
-![Bijela noć galerija – Bine. V-am găsit. Uvjeti i odredbe.](/media/fb/034.jpg)
+![Bijela noć galerija – Dobro. Našli smo vas. Uvjeti i odredbe.](/media/fb/034.jpg)
 
 
-![Bijela noć galerija – Bine. V-am găsit. Uvjeti i odredbe.](/media/fb/008.jpg)
+![Bijela noć galerija – Dobro. Našli smo vas. Uvjeti i odredbe.](/media/fb/008.jpg)
 
-![Bijela noć galerija – Bine. V-am găsit. Uvjeti i odredbe.](/media/fb/009.png)
+![Bijela noć galerija – Dobro. Našli smo vas. Uvjeti i odredbe.](/media/fb/009.png)
 
-![Bijela noć galerija – Bine. V-am găsit. Uvjeti i odredbe.](/media/fb/031.jpg)
+![Bijela noć galerija – Dobro. Našli smo vas. Uvjeti i odredbe.](/media/fb/031.jpg)

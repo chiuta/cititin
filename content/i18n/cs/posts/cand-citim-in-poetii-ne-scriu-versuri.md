@@ -1,8 +1,8 @@
 ---
 title: když čteme (v), básníci nám píší verše
-summary: Pro Citit În Iv Naivní máme: • Poezii, která dosud nebyla nikdy čtena • 4 performery, 35 židlí a jednoho básníka (samotného Iva)
+summary: Pro Čteno v Iv Naivní máme: • Poezii, která dosud nebyla nikdy čtena • 4 performery, 35 židlí a jednoho básníka (samotného Iva)
 ---
-Pro Citit În Iv Naivní máme:
+Pro Čteno v Iv Naivní máme:
 
 • Poezii, která dosud nebyla nikdy čtena
 

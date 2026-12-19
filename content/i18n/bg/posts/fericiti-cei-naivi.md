@@ -10,7 +10,7 @@ summary: … защото тяхна е най-късната поезия, ко
 
 [https://www.facebook.com/events/149110281944753/](https://www.facebook.com/events/149110281944753/)
 
-Благодарим на Vali Petridean за правото да използваме илюстрацията-фон  
+Благодарим на Вали Петридян за правото да използваме илюстрацията-фон  
 
 [http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 

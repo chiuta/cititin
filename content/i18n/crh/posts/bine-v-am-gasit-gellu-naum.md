@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Citit În laboratoriyasınıñ körmeksiz poetik temaşası.
+title: Yahşı. Sizni tapqanmen Gellu Naum
+summary: Oqu İçinde laboratoriyasınıñ körmeksiz poetik temaşası.
 ---
-Citit În laboratoriyasınıñ körmeksiz poetik temaşası.
+Oqu İçinde laboratoriyasınıñ körmeksiz poetik temaşası.
 
 **Vaqıt:** 11 oktâbr 2026, saat 17:00
 

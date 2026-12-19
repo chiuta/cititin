@@ -1,8 +1,8 @@
 ---
 title: 슬쩍 엿보기도 했어요
-summary: 사진: mihai dudoiu @mihai_du2u
+summary: 사진: 미하이 두도이우 @mihai_du2u
 ---
-사진: mihai dudoiu @mihai_du2u
+사진: 미하이 두도이우 @mihai_du2u
 
 - ![](/media/2024/10/524c7071-5211-4ab3-ab28-6f8cf21bb5e6-1.jpg) **
 - ![](/media/2024/10/whatsapp-image-2024-10-13-at-11.52.53-1.jpeg) **

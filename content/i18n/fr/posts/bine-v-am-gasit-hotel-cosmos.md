@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit HOTEL COSMOS
+title: Bien. Nous vous avons trouvé : HOTEL COSMOS
 summary: Spectacle de théâtre non visuel à partir de l’anthologie de poésie roumaine de science-fiction « Hotel Cosmos », publiée chez Fractalia et coordonnée par Vasile Leac. Des dimanches ravissants à la sta
 ---
 Spectacle de théâtre non visuel à partir de l’anthologie de poésie roumaine de science-fiction « Hotel Cosmos », publiée chez Fractalia et coordonnée par Vasile Leac. Des dimanches ravissants à la station spatiale.
@@ -10,9 +10,9 @@ Spectacle de théâtre non visuel à partir de l’anthologie de poésie roumain
 
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Bien. Nous vous avons trouvé : HOTEL COSMOS](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Bien. Nous vous avons trouvé : HOTEL COSMOS](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Bien. Nous vous avons trouvé : HOTEL COSMOS](/media/fb/310.jpg)

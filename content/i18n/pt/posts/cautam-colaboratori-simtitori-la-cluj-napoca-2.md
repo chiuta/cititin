@@ -16,4 +16,4 @@ Para nos convenceres da seriedade das tuas intenções, envia o teu nome e núme
 
 2) qual foi a última prenda bem conseguida que te deste a ti próprio?  
 
-Depois vem no dia 20 de MAIO, às 19:00, ao encontro Citit În Voluntários, que terá lugar na rua Baba Novac nr. 16, no Drumul Ceaiului, para lançarmos a pedra fundamental
+Depois vem no dia 20 de MAIO, às 19:00, ao encontro Lido em Voluntários, que terá lugar na rua Baba Novac nr. 16, no Drumul Ceaiului, para lançarmos a pedra fundamental

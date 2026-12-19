@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit AER CU DIAMANTE
-summary: A Citit În laboratórium nem vizuális költői előadása.
+title: Jó, hogy rátok találtam AER CU DIAMANTE
+summary: A Olvas Be laboratórium nem vizuális költői előadása.
 ---
-A Citit În laboratórium nem vizuális költői előadása.
+A Olvas Be laboratórium nem vizuális költői előadása.
 
 **Mikor:** 2026. október 25., 17:00
 

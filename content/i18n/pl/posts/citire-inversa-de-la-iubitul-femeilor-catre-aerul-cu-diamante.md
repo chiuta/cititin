@@ -1,7 +1,7 @@
 ---
 title: czytanie wsteczne, od ukochanego kobiet ku Powietrzu z Diamentami
-summary: Citit În. Cărtărescu czytany w Herăstrău.
+summary: Czytane w. Cărtărescu czytany w Herăstrău.
 ---
 ![czytanie wstecz, od kochanka kobiet ku Powietrzu z Diamentami](/media/2013/04/cartarescu-optzecist-poster-2.jpg)
 
-Citit În. Cărtărescu czytany w Herăstrău.
+Czytane w. Cărtărescu czytany w Herăstrău.

@@ -1,8 +1,8 @@
 ---
 title: hyperrealita superscrieri 2.0
-summary: senzorický performance Citit În @Zilele Superscrieri #2 s Olgou Berar, Valentinou Chiriță, Adrianom Cigleneanom, Sebastianom Diamandim, Adou Mocanu a Alexandrou Scânteianu. Nadácia Friends for Friends, ďakujeme!
+summary: senzorický performance Čítané v @Zilele Superscrieri #2 s Olgou Berar, Valentinou Chiriță, Adrianom Cigleneanom, Sebastianom Diamandim, Adou Mocanu a Alexandrou Scânteianu. Nadácia Friends for Friends, ďakujeme!
 ---
-senzorický performance Citit În @Zilele Superscrieri #2
+senzorický performance Čítané v @Zilele Superscrieri #2
 
 s Olgou Berar, Valentinou Chiriță, Adrianom Cigleneanom, Sebastianom Diamandim, Adou Mocanu a Alexandrou Scânteianu.
 

@@ -1,8 +1,8 @@
 ---
 title: Facebook-galéria
-summary: A Voyager I • Citit În • orb.ro Facebook-oldal archívumának képei, 2012–2026.
+summary: A Voyager I • Olvas Be • orb.ro Facebook-oldal archívumának képei, 2012–2026.
 ---
-A Voyager I • Citit În • orb.ro Facebook-oldal archívumának képei, 2012–2026.
+A Voyager I • Olvas Be • orb.ro Facebook-oldal archívumának képei, 2012–2026.
 
 ![Facebook-galéria](/media/fb/020.png)
 

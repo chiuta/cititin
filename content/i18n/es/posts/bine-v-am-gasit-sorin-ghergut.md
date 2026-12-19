@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: Qué bien encontraros Sorin Gherguț
 summary: Espectáculo de teatro poético no visual.
 ---
 Espectáculo de teatro poético no visual.
@@ -10,7 +10,7 @@ Espectáculo de teatro poético no visual.
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Qué bien encontraros Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Qué bien encontraros Sorin Gherguț](/media/fb/002.jpg)

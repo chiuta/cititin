@@ -9,7 +9,7 @@ Fakultato de Filozofio, Splaiul Independenței nr. 204, Bukareŝto
 
 - Poetoj: Kira Valentina, Cosmina Moroșan, Mircea Andrei Florea
 - Pentristoj: BenTereZ, Radu Carp, Danny Greenhalgh
-- Citit în / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
+- Legita en / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
 - 1001 arte: Victor Briceag, Cristian Cojanu
 
 [Rezervu vian lokon](mailto:teatruimersiv@gmail.com?subject=Rezervare%20Camera%20Obscura)

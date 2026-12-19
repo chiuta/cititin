@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Lectum In Vasile Leac
 summary: „Pellicula interior” die Mercurii ab hora 20:00 apud A46 Venue. Ad petitionem publici poesis actionis redit.
 ---
 „Pellicula interior” die Mercurii ab hora 20:00 apud A46 Venue. Ad petitionem publici poesis actionis redit.
@@ -8,6 +8,6 @@ summary: „Pellicula interior” die Mercurii ab hora 20:00 apud A46 Venue. Ad 
 
 **Ubi:** A46 Venue, Bucarestiae
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Lectum In Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Lectum In Vasile Leac](/media/fb/086.jpg)

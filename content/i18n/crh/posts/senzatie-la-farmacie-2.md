@@ -1,10 +1,10 @@
 ---
 title: Eczane'de sensatsiya!
-summary: Cluj-Napoca! Citit În ve Cemaat Resurs Merkezi, Transilvaniya Milliy Tarih Muzeyiniñ destegi ile, 10-18 noyabr arasında Eczane Muzeyinde bir **hissiy-labirint tiyatrosına kirişüv atölyesi** tertipley.
+summary: Cluj-Napoca! Oqu İçinde ve Cemaat Resurs Merkezi, Transilvaniya Milliy Tarih Muzeyiniñ destegi ile, 10-18 noyabr arasında Eczane Muzeyinde bir **hissiy-labirint tiyatrosına kirişüv atölyesi** tertipley.
 ---
 ![Resim](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În ve Cemaat Resurs Merkezi, Transilvaniya Milliy Tarih Muzeyiniñ destegi ile, 10-18 noyabr arasında Eczane Muzeyinde bir **hissiy-labirint tiyatrosına kirişüv atölyesi** tertipley.
+Cluj-Napoca! Oqu İçinde ve Cemaat Resurs Merkezi, Transilvaniya Milliy Tarih Muzeyiniñ destegi ile, 10-18 noyabr arasında Eczane Muzeyinde bir **hissiy-labirint tiyatrosına kirişüv atölyesi** tertipley.
 
 qatılım ücreti: 80 RON Yazılma ve tafsilât Laura 0744.185.949 ve e-posta: lauraalicu@yahoo.com
 
@@ -36,7 +36,7 @@ trener ve metod aqqında tafsilâtnı aşağıda, añlatmalarda körüñiz.
 >
 > Trener aqqında:
 > 
-> Adrian Ciglenean Citit În hissiy-labirint tiyatro şirketiniñ (https://cititin.wordpress.com/) azasıdır
+> Adrian Ciglenean Oqu İçinde hissiy-labirint tiyatro şirketiniñ (https://cititin.wordpress.com/) azasıdır
 > 
 > ve Romaniyada hissiy-labirint tiyatro areketiniñ başlatıcısıdır.
 > 

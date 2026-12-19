@@ -1,8 +1,8 @@
 ---
-title: Citit În Rhythmus vs. Flow 2
+title: Lectum In Rhythmus vs. Flow 2
 summary: in officina. In antiqua officina Flacăra Napocae – lyrica hiphop unplugged 🙂 Singula eventus hic: http://www.facebook.com/events/158849910936944/ Photo Cristina Ropotan Photography: http://www.facebook.c
 ---
-![Citit În Rima contra Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![Lectum In Rima contra Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
 in officina. In antiqua officina Flacăra Napocae – lyrica hiphop unplugged 🙂  
 

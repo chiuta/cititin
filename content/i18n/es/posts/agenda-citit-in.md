@@ -1,16 +1,16 @@
 ---
-title: Agenda de Citit În
-summary: Agenda de Citit În: 28 de marzo – Citit În Iv el Ingenuo http://www.facebook.com/events/235673879911484/ 30 de marzo – Citit În Goga http://www.facebook.com/events/488236034564431/ 2 de abril – Citit În Nichita
+title: Agenda de Leído en
+summary: Agenda de Leído en: 28 de marzo – Leído en Iv el Ingenuo http://www.facebook.com/events/235673879911484/ 30 de marzo – Leído en Goga http://www.facebook.com/events/488236034564431/ 2 de abril – Leído en Nichita
 ---
-Agenda de Citit În:  
+Agenda de Leído en:  
 
-28 de marzo – Citit În Iv el Ingenuo [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 de marzo – Leído en Iv el Ingenuo [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30 de marzo – Citit În Goga  
+30 de marzo – Leído en Goga  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 de abril – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2 de abril – Leído en Nichita http://www.facebook.com/events/633530923340821/  
 
 6 de abril – Morrison (en el Teatrul de Sufragerie, pendiente de confirmación)  
 

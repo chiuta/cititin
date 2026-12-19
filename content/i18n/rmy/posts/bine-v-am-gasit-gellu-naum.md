@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Poetikano na-dikhlo spektakolo le laboratoriumosko Citit În.
+title: Mišto sas. Arakhlem tumen Gellu Naum
+summary: Poetikano na-dikhlo spektakolo le laboratoriumosko Ćitino Ande.
 ---
-Poetikano na-dikhlo spektakolo le laboratoriumosko Citit În.
+Poetikano na-dikhlo spektakolo le laboratoriumosko Ćitino Ande.
 
 **Kana:** 11 oktombro 2026, 17:00
 

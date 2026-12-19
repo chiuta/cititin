@@ -1,8 +1,8 @@
 ---
-title: Citit În this time and space (2)
+title: Read In this time and space (2)
 summary: The peerless poet = Mircea Cărtărescu squared – and yet, the lesson about the cube
 ---
-![citit in this time and space poster 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![read in this time and space poster 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 The peerless poet = Mircea Cărtărescu squared – and yet, the lesson about the cube
 
@@ -12,9 +12,9 @@ more poetic fractions here:
 
 The power of Eminescu!
 
-![Citit În this time and space (2)](/media/fb/232.jpg)
+![Read In this time and space (2)](/media/fb/232.jpg)
 
 
-![Citit În this time and space (2)](/media/fb/230.jpg)
+![Read In this time and space (2)](/media/fb/230.jpg)
 
-![Citit În this time and space (2)](/media/fb/231.jpg)
+![Read In this time and space (2)](/media/fb/231.jpg)

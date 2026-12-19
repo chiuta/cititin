@@ -1,10 +1,10 @@
 ---
 title: 「黙ったままあなたたちの間を歩かせてください、目を閉じてあなたたちの行く手に出ていかせてください。」
-summary: 感覚的な詩の公演 Citit În ルチアン・ブラガ。コリヴィエ(鳥かご)にて! https://www.facebook.com/events/1546049528757067/
+summary: 感覚的な詩の公演 読み入り ルチアン・ブラガ。コリヴィエ(鳥かご)にて! https://www.facebook.com/events/1546049528757067/
 ---
 ![ポスター ブラガ](/media/2015/04/afis-blaga.jpg)
 
-感覚的な詩の公演 Citit În ルチアン・ブラガ。コリヴィエ(La Colivie)にて!
+感覚的な詩の公演 読み入り ルチアン・ブラガ。コリヴィエ(コリヴィエ)にて!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

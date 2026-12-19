@@ -1,7 +1,7 @@
 ---
 title: 倒读,从女人们的情人到《钻石之空气》
-summary: Citit În。Cărtărescu 在 Herăstrău 公园中被朗读。
+summary: 沉浸阅读。卡尔塔雷斯库 在 赫拉斯特劳 公园中被朗读。
 ---
 ![倒读,从女人们的爱人到钻石之空气](/media/2013/04/cartarescu-optzecist-poster-2.jpg)
 
-Citit În。Cărtărescu 在 Herăstrău 公园中被朗读。
+沉浸阅读。卡尔塔雷斯库 在 赫拉斯特劳 公园中被朗读。

@@ -1,8 +1,8 @@
 ---
 title: hiper-valóság superscrieri 2.0
-summary: Citit În érzékszervi performansz a Zilele Superscrieri #2 keretében Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu és Alexandra Scânteianu részvételével.
+summary: Olvas Be érzékszervi performansz a Zilele Superscrieri #2 keretében Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu és Alexandra Scânteianu részvételével.
 ---
-Citit În érzékszervi performansz @Zilele Superscrieri #2
+Olvas Be érzékszervi performansz @Zilele Superscrieri #2
 
 Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu és Alexandra Scânteianu részvételével.
 

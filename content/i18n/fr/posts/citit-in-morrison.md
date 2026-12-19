@@ -1,8 +1,8 @@
 ---
-title: Citit În Morrison
+title: Lu Dans Morrison
 summary: samedi, au Théâtre du Salon.
 ---
-![Citit În Morrison](/media/2013/02/jim-morrison.jpg)
+![Lu Dans Morrison](/media/2013/02/jim-morrison.jpg)
 
 samedi, au Théâtre du Salon.
 

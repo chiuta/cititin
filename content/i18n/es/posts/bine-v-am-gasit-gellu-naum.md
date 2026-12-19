@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Espectáculo poético no visual del laboratorio Citit În.
+title: Qué bien encontraros Gellu Naum
+summary: Espectáculo poético no visual del laboratorio Leído en.
 ---
-Espectáculo poético no visual del laboratorio Citit În.
+Espectáculo poético no visual del laboratorio Leído en.
 
 **Cuándo:** 11 de octubre de 2026, 17:00
 

@@ -8,4 +8,4 @@ Ni kaptas Olga Berar je la violono kaj vizitas en sonĝo sinjoron Gellu.
 
 **Kie:** Show-room Louis Blanc n-ro 10, malantaŭ la Registaro
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Legita en gellu naum](/media/fb/183.jpg)

@@ -1,8 +1,8 @@
 ---
 title: ORB Hakkında
-summary: Eylem şiiri laboratuvarı Citit În ve bu site hakkında.
+summary: Eylem şiiri laboratuvarı Okundu ve bu site hakkında.
 ---
-**ORB**, **Citit În** blogunun makalelerini tek bir yerde toplar — izleyicinin gözleri kapalı okuyup dinlediği, sürükleyici şiir etkinlikleri düzenleyen disiplinlerarası bir eylem şiiri laboratuvarı.
+**ORB**, **Okundu** blogunun makalelerini tek bir yerde toplar — izleyicinin gözleri kapalı okuyup dinlediği, sürükleyici şiir etkinlikleri düzenleyen disiplinlerarası bir eylem şiiri laboratuvarı.
 
 ## Arşiv
 
@@ -16,7 +16,7 @@ cititin.wordpress.com'da yayımlanan eski arşivdeki makaleler, görselleriyle b
 
 ## orb.ro hakkında
 
-orb.ro, Citit În disiplinlerarası sanat laboratuvarının sürükleyici gösteri alanındaki 15 yılı aşkın araştırma ve yapım deneyimine dayanan, kültürel etkinlikler piyasasında eşi olmayan bir markadır. İster tiyatro gösterileri, ister kitap lansmanları, ister ticari markalar için sürükleyici kartvizitler söz konusu olsun, orb.ro tiyatroda şiirselin ve eylemdeki şiirin deneyimini sürekli arar. Etkinliklerimizin imzası, gerçekliğin maskelerinin ötesinde, gerçeğin duyusal algılarını uzlaştırmaktır.
+orb.ro, Okundu disiplinlerarası sanat laboratuvarının sürükleyici gösteri alanındaki 15 yılı aşkın araştırma ve yapım deneyimine dayanan, kültürel etkinlikler piyasasında eşi olmayan bir markadır. İster tiyatro gösterileri, ister kitap lansmanları, ister ticari markalar için sürükleyici kartvizitler söz konusu olsun, orb.ro tiyatroda şiirselin ve eylemdeki şiirin deneyimini sürekli arar. Etkinliklerimizin imzası, gerçekliğin maskelerinin ötesinde, gerçeğin duyusal algılarını uzlaştırmaktır.
 
 > „Ernesto Sábato ve Gellu Naum körlüğü bilinçaltına nüfuz etme imkânı olarak ele alır; ancak bu, Jung'unkinden farklı biçimde kuramlaştırılmış bir bilinçaltıdır. Körlük, Gellu Naum için insanı karanlıktan «arındıran» simya yollarından biri olur.” — Dana Pârvan-Jenaru ([devamını oku](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro, Citit În disiplinlerarası sanat laboratuvarının sürükleyici göste
 
 ## Omul Invizibil
 
-Omul Invizibil (Görünmez Adam), Bükreş'in mahallelerinden simge insanları ve mekânları anlatan sürükleyici bir tiyatro dizisidir. H.G. Wells ve Ralph Ellison'ın aynı adlı romanlarından esinlenen dizi, toplumsal ayrımcılıktan çeşitli kendi kendini baltalama biçimlerine kadar görünmezliğin yönlerini özgürce ele alır. 1. Bölüm – „Cotrocirea”, „Görünmez Oyuncu” atölyesinin izleyicili bir uygulamasıydı (Kasım 2024, Kultur 21, Cotroceni).
+Omul Invizibil (Görünmez Adam), Bükreş'in mahallelerinden simge insanları ve mekânları anlatan sürükleyici bir tiyatro dizisidir. H.G. Wells ve Ralph Ellison'ın aynı adlı romanlarından esinlenen dizi, toplumsal ayrımcılıktan çeşitli kendi kendini baltalama biçimlerine kadar görünmezliğin yönlerini özgürce ele alır. 1. Bölüm – „Gizli Gezinti”, „Görünmez Oyuncu” atölyesinin izleyicili bir uygulamasıydı (Kasım 2024, Kultur 21, Cotroceni).
 
 ## Voyager I İstasyonu
 

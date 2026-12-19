@@ -1,7 +1,7 @@
 ---
-title: Добре дошли в Cluj
-summary: Добре дошли в Cluj за Citit În Rumi, статия на страница 5
+title: Добре дошли в Клуж
+summary: Добре дошли в Клуж за Четено в Руми, статия на страница 5
 ---
-[Добре дошли в Cluj](http://www.transilvanialive.ro/sites/default/files/no222_trreporter.pdf)
+[Добре дошли в Клуж](http://www.transilvanialive.ro/sites/default/files/no222_trreporter.pdf)
 
-за Citit În Rumi, статия на страница 5
+за Четено в Руми, статия на страница 5

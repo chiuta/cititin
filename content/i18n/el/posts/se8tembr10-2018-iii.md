@@ -1,16 +1,16 @@
 ---
 title: se8tembr10 2018 (III)
-summary: η τρίτη έκδοση του μικρο-φεστιβάλ ορατής μουσικής / αόρατου θεάτρου Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+summary: η τρίτη έκδοση του μικρο-φεστιβάλ ορατής μουσικής / αόρατου θεάτρου Όλγα Μπεράρ • Κονσταντίν Μπασίκα • Τζούλι Χέρντον • Τζον Άιβερς • Εμίλ Πλέσκα • Διαβάζεται Σε • Ράντου Νίτσεσκου • Μιρούνα Βλάντα • Σβετλάνα Κιρστιάν • ARCUB • CCRMA
 ---
 η τρίτη έκδοση του μικρο-φεστιβάλ ορατής μουσικής / αόρατου θεάτρου
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Όλγα Μπεράρ • Κονσταντίν Μπασίκα • Τζούλι Χέρντον • Τζον Άιβερς • Εμίλ Πλέσκα • Διαβάζεται Σε • Ράντου Νίτσεσκου • Μιρούνα Βλάντα • Σβετλάνα Κιρστιάν • ARCUB • CCRMA
 
-κέιτερινγκ: Latin Pizza
+κέιτερινγκ: Λατίν Πίτσα
 
-εκτύπωση: Popești Print
+εκτύπωση: Πόπεστι Πριντ
 
-φωτογραφία: Nicolae Burcă
+φωτογραφία: Νικολάε Μπούρκα
 
 ![](/media/2018/11/img_4089.jpg)
 

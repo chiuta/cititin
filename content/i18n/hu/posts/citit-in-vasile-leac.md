@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Olvas Be Vasile Leac
 summary: „A belső film” szerdán 20:00-tól az A46 Venue-ban. A közönség kérésére visszatér a cselekvő költészet.
 ---
 „A belső film” szerdán 20:00-tól az A46 Venue-ban. A közönség kérésére visszatér a cselekvő költészet.
@@ -8,6 +8,6 @@ summary: „A belső film” szerdán 20:00-tól az A46 Venue-ban. A közönség
 
 **Hol:** A46 Venue, Bukarest
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Olvas Be Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Olvas Be Vasile Leac](/media/fb/086.jpg)

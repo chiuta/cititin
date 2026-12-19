@@ -1,8 +1,8 @@
 ---
 title: O ORB
-summary: O Citit În, laboratorium poezji akcji, oraz o tej stronie.
+summary: O Czytane w, laboratorium poezji akcji, oraz o tej stronie.
 ---
-**ORB** gromadzi w jednym miejscu artykuły bloga **Citit În** — transdyscyplinarnego laboratorium poezji akcji, z immersyjnymi wydarzeniami poetyckimi, podczas których publiczność czyta i słucha z zamkniętymi oczami.
+**ORB** gromadzi w jednym miejscu artykuły bloga **Czytane w** — transdyscyplinarnego laboratorium poezji akcji, z immersyjnymi wydarzeniami poetyckimi, podczas których publiczność czyta i słucha z zamkniętymi oczami.
 
 ## Archiwum
 
@@ -16,7 +16,7 @@ Kontakt: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## O orb.ro
 
-orb.ro to unikatowa marka na rynku wydarzeń kulturalnych, oparta na doświadczeniu ponad 15 lat badań i produkcji spektakli immersyjnych interdyscyplinarnego laboratorium artystycznego Citit În. Czy chodzi o spektakle teatralne, premiery książek, czy immersyjne wizytówki dla marek komercyjnych, orb.ro nieustannie poszukuje doświadczenia poetyckości w teatrze i poezji w działaniu. Znakiem rozpoznawczym naszych wydarzeń jest godzenie zmysłowych percepcji rzeczywistości poza maskami realności.
+orb.ro to unikatowa marka na rynku wydarzeń kulturalnych, oparta na doświadczeniu ponad 15 lat badań i produkcji spektakli immersyjnych interdyscyplinarnego laboratorium artystycznego Czytane w. Czy chodzi o spektakle teatralne, premiery książek, czy immersyjne wizytówki dla marek komercyjnych, orb.ro nieustannie poszukuje doświadczenia poetyckości w teatrze i poezji w działaniu. Znakiem rozpoznawczym naszych wydarzeń jest godzenie zmysłowych percepcji rzeczywistości poza maskami realności.
 
 > „Ernesto Sábato i Gellu Naum traktują ślepotę jako możliwość przeniknięcia w podświadomość, jednak inną podświadomość niż ta, którą teoretyzował Jung. Ślepota staje się dla Gellu Nauma jedną z dróg alchemicznych, które «obmywają» człowieka z ciemności.” — Dana Pârvan-Jenaru ([czytaj więcej](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro to unikatowa marka na rynku wydarzeń kulturalnych, oparta na doświadcze
 
 ## Niewidzialny Człowiek
 
-Niewidzialny Człowiek to serial teatru immersyjnego, przedstawiający emblematyczne osoby i miejsca bukareszteńskich dzielnic. Zainspirowany powieściami o tym samym tytule H.G. Wellsa i Ralpha Ellisona, serial swobodnie podejmuje różne oblicza niewidzialności, od dyskryminacji społecznej po rozmaite formy autosabotażu. Odcinek 1 – „Cotrocirea” był pokazem z udziałem publiczności warsztatu „Niewidzialny Aktor” (listopad 2024, Kultur 21, Cotroceni).
+Niewidzialny Człowiek to serial teatru immersyjnego, przedstawiający emblematyczne osoby i miejsca bukareszteńskich dzielnic. Zainspirowany powieściami o tym samym tytule H.G. Wellsa i Ralpha Ellisona, serial swobodnie podejmuje różne oblicza niewidzialności, od dyskryminacji społecznej po rozmaite formy autosabotażu. Odcinek 1 – „Rozpoznanie” był pokazem z udziałem publiczności warsztatu „Niewidzialny Aktor” (listopad 2024, Kultur 21, Cotroceni).
 
 ## Stacja Voyager I
 

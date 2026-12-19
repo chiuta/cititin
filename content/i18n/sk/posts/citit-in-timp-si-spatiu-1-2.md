@@ -1,5 +1,5 @@
 ---
-title: Citit În čas a priestor (1)
+title: Čítané v čas a priestor (1)
 summary: „Žime, hovoríš, v prítomnosti; žime iba v prítomnosti. Ale ja nechcem prítomnosť, chcem skutočnosť; chcem jestvujúce veci, nie čas, ktorý veci meria. Čo je prítomnosť? Niečo, čo je
 ---
 ![plagát-citit-in-čas-a-priestor](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

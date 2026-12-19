@@ -1,16 +1,16 @@
 ---
 title: Sar te ove barvalo thaj uči-zoralo. Scenario katar o Alexandru Macedonski.
-summary: O peršo romanikano filmoskoro scenario interpretisardo katar o Citit În ando Macedonskiane Rata. “Lašo, kamlo, na-ažukerdo, sensoriko, simbolisticano… sas o filmoskoro scenario khelto bi-dikhlo petko seri…
+summary: O peršo romanikano filmoskoro scenario interpretisardo katar o Ćitino Ande ando Macedonskiane Rata. “Lašo, kamlo, na-ažukerdo, sensoriko, simbolisticano… sas o filmoskoro scenario khelto bi-dikhlo petko seri…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
 
-O peršo romanikano filmoskoro scenario interpretisardo katar o Citit În ando Macedonskiane Rata.
+O peršo romanikano filmoskoro scenario interpretisardo katar o Ćitino Ande ando Macedonskiane Rata.
 
 “Lašo, kamlo, na-ažukerdo, sensoriko, simbolisticano… sas o filmoskoro scenario khelto bi-dikhlo petko seri…
 
-Sas e Oktombriski Rat thaj amen… [Citit În](https://www.facebook.com/CititIn) o filmoskoro scenario ćindo katar o Macedonski, ´Sar te ove barvalo thaj uči-zoralo´, sikado ando avantpremiera le publikake, 100 berš pala sar sas ćindo. Prin o sensoriko teatro thaj le aktorengo ažutipen arakhlam sar ka dikhelas kava scenario te sas čhindo varekana filmoske. Le phandle jakhenca, le 20 dikhne ćhive pale e scenario ko ekrano le fantazijako thaj, aleso, sakone šaj ine te ćirdel e ćitipen thaj e sensorikane efekti kerde le aktorenca, prin metodi bi-intruzive.
+Sas e Oktombriski Rat thaj amen… [Ćitino Ande](https://www.facebook.com/CititIn) o filmoskoro scenario ćindo katar o Macedonski, ´Sar te ove barvalo thaj uči-zoralo´, sikado ando avantpremiera le publikake, 100 berš pala sar sas ćindo. Prin o sensoriko teatro thaj le aktorengo ažutipen arakhlam sar ka dikhelas kava scenario te sas čhindo varekana filmoske. Le phandle jakhenca, le 20 dikhne ćhive pale e scenario ko ekrano le fantazijako thaj, aleso, sakone šaj ine te ćirdel e ćitipen thaj e sensorikane efekti kerde le aktorenca, prin metodi bi-intruzive.
 
-Jekh teatro le granicako, o teatro-laboratoriumo ´Citit În´, sikadas e plastiko le ćindine textengo le [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski). O literatura leskiri šaj te paruvel-pe lokhes interdisciplinarano shukar la andrune le fraziengo bare simbolenca, simtimaenca thaj semnenca.
+Jekh teatro le granicako, o teatro-laboratoriumo ´Ćitino Ande´, sikadas e plastiko le ćindine textengo le [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski). O literatura leskiri šaj te paruvel-pe lokhes interdisciplinarano shukar la andrune le fraziengo bare simbolenca, simtimaenca thaj semnenca.
 
 ´Kasavko ni kana ćivdem ando miro džipen´ phenav me, phende o dikhne save sas pe peršo drom ko kasavko teatro. E sukcesija kale spektakoloski si katar o aktora: [Adrian Ciglenean](https://www.facebook.com/adrian.ciglenean), [Ruxandra Coman](https://www.facebook.com/ruxandra.coman.18), Răzvan Ropotan thaj [Olga Berar](https://www.facebook.com/olga.berar) la violinaha late pherdi significacije, lašes akordisardi andre ande kava text. Bari parikarav lenge kaj pakjan ande kala bijaćipen, kaj keren kala bijaćipen ande Romanija sa bareder berš, kaj si entuziazmo te nakhen e 2D granici jekhe puranone textoski save anel peste but provokaciji savore manušenge.
 
@@ -24,7 +24,7 @@ Pe jek vrema,
 
 Irina Macedonski
 
-P.S. Džan thaj ko aver spektakola le laboratoriumoski le teatroski ´Citit În´. Rodas maj but kathe: [https://cititin.wordpress.com/](https://cititin.wordpress.com/)thaj kathe: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)”
+P.S. Džan thaj ko aver spektakola le laboratoriumoski le teatroski ´Ćitino Ande´. Rodas maj but kathe: [https://cititin.wordpress.com/](https://cititin.wordpress.com/)thaj kathe: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)”
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 

@@ -14,9 +14,9 @@ Samozrejme, že prijímame dary !
 
 🙂
 
-![citit în päť – pondelok 19. novembra, Casa Carol 53, o 21:00](/media/fb/019.jpg)
+![Čítané v päť – pondelok 19. novembra, Casa Carol 53, o 21:00](/media/fb/019.jpg)
 
-![citit în päť – pondelok 19. novembra, Casa Carol 53, o 21:00](/media/fb/324.jpg)
+![Čítané v päť – pondelok 19. novembra, Casa Carol 53, o 21:00](/media/fb/324.jpg)
 
 
-![citit în päť – pondelok 19. novembra, Casa Carol 53, o 21:00](/media/fb/325.jpg)
+![Čítané v päť – pondelok 19. novembra, Casa Carol 53, o 21:00](/media/fb/325.jpg)

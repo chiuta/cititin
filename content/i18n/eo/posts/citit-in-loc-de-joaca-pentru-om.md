@@ -1,5 +1,5 @@
 ---
-title: Citit În – ludejo por homo
+title: Legita En – ludejo por homo
 summary: Malferma laboratoria sesio.
 ---
 Malferma laboratoria sesio.

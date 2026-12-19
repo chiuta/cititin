@@ -1,8 +1,8 @@
 ---
 title: Collations sensorielles II
-summary: Samedi et dimanche (28, 29 juillet), Tete-a-Tete a accueilli au parc Herăstrău le deuxième pique-nique sensoriel de Citit În.
+summary: Samedi et dimanche (28, 29 juillet), Tete-a-Tete a accueilli au parc Herăstrău le deuxième pique-nique sensoriel de Lu Dans.
 ---
-Samedi et dimanche (28, 29 juillet), Tete-a-Tete a accueilli au parc Herăstrău le deuxième pique-nique sensoriel de Citit În.
+Samedi et dimanche (28, 29 juillet), Tete-a-Tete a accueilli au parc Herăstrău le deuxième pique-nique sensoriel de Lu Dans.
 
 Quoi de plus beau qu’une collation simple et mémorable ? (Un copieux déjeuner entre amis à la mi-août :))
 

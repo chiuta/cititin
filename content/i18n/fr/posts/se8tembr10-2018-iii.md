@@ -4,7 +4,7 @@ summary: la troisième édition du micro-festival de musique vue / théâtre inv
 ---
 la troisième édition du micro-festival de musique vue / théâtre invisible
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Lu Dans • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 
 catering : Latin Pizza
 

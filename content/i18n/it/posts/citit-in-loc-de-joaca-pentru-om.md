@@ -1,5 +1,5 @@
 ---
-title: Citit În – parco giochi per l'essere umano
+title: Letto In – parco giochi per l'essere umano
 summary: Sessione aperta di laboratorio.
 ---
 Sessione aperta di laboratorio.

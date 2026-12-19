@@ -1,6 +1,6 @@
 ---
 title: Testemunhos
-summary: Testemunhos dos participantes de O Homem Invisível e o percurso do episódio 1 – Cotrocirea.
+summary: Testemunhos dos participantes de O Homem Invisível e o percurso do episódio 1 – O Vasculhar.
 ---
 O que dizem os participantes sobre a experiência **O Homem Invisível**, a nossa série de teatro imersivo.
 
@@ -12,8 +12,8 @@ O que dizem os participantes sobre a experiência **O Homem Invisível**, a noss
 
 [▶ Testemunhos O Homem Invisível 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
-## Percurso dos participantes – Episódio 1: Cotrocirea
+## Percurso dos participantes – Episódio 1: O Vasculhar
 
-[▶ O Homem Invisível – Episódio 1: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+[▶ O Homem Invisível – Episódio 1: O Vasculhar](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
 
 Mais materiais: [Multimédia](#/pagina/media) · [Eventos](#/eticheta/eveniment) · [Reservas](#/pagina/rezervari)

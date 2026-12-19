@@ -1,5 +1,5 @@
 ---
-title: citit în sorescu – orb 04
+title: ćitino ande sorescu – orb 04
 summary: Performans le poetikane teatroskoro ko orb than, orb 04 andar o ciklo le ververakere prezentacijenge. Mukhlo andre dži ko 35 thana, ko rezervacija.
 ---
 Performans le poetikane teatroskoro ko orb than, orb 04 andar o ciklo le ververakere prezentacijenge. Mukhlo andre dži ko 35 thana, ko rezervacija.

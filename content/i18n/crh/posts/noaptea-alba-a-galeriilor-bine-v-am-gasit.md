@@ -10,13 +10,13 @@ Aqqında añlatırsıñız ve inanılmaysıñız bir immersiv po(h)etik tiyatro 
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Aq Galereyalar Gecesi – Bine. V-am găsit. Şartlar ve kaideler.](/media/fb/032.jpg)
+![Aq Galereyalar Gecesi – Yahşı. Sizni tapqanmen. Şartlar ve kaideler.](/media/fb/032.jpg)
 
-![Aq Galereyalar Gecesi – Bine. V-am găsit. Şartlar ve kaideler.](/media/fb/034.jpg)
+![Aq Galereyalar Gecesi – Yahşı. Sizni tapqanmen. Şartlar ve kaideler.](/media/fb/034.jpg)
 
 
-![Aq Galereyalar Gecesi – Bine. V-am găsit. Şartlar ve kaideler.](/media/fb/008.jpg)
+![Aq Galereyalar Gecesi – Yahşı. Sizni tapqanmen. Şartlar ve kaideler.](/media/fb/008.jpg)
 
-![Aq Galereyalar Gecesi – Bine. V-am găsit. Şartlar ve kaideler.](/media/fb/009.png)
+![Aq Galereyalar Gecesi – Yahşı. Sizni tapqanmen. Şartlar ve kaideler.](/media/fb/009.png)
 
-![Aq Galereyalar Gecesi – Bine. V-am găsit. Şartlar ve kaideler.](/media/fb/031.jpg)
+![Aq Galereyalar Gecesi – Yahşı. Sizni tapqanmen. Şartlar ve kaideler.](/media/fb/031.jpg)

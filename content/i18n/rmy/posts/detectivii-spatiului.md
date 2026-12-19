@@ -10,7 +10,7 @@ Atelijer le Adrian Bănuță, Știință & Tehnică.
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Detectivii Spațiului](/media/fb/022.jpg)
+![Detektivura le Kosmososkere](/media/fb/022.jpg)
 
 
-![Detectivii Spațiului](/media/fb/023.jpg)
+![Detektivura le Kosmososkere](/media/fb/023.jpg)

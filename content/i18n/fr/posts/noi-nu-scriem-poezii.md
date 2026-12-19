@@ -2,7 +2,7 @@
 title: nous n’écrivons pas de poèmes, nous lisons des poèmes d’action (✨mircea cărtărescu)
 summary: À chaque instant, quelque part dans l’Univers, quelqu’un n’écrit pas de poème. La situation ne peut plus continuer ainsi à l’Athénée populaire de Focșani, vendredi entre 18 h et 19 h 15.
 ---
-![affiche Citit în Cărtărescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
+![affiche Lu dans Cărtărescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 
 À chaque instant, quelque part dans l’Univers, quelqu’un n’écrit pas de poème. La situation ne peut plus continuer ainsi à l’Athénée populaire de Focșani, vendredi entre 18 h et 19 h 15.
 

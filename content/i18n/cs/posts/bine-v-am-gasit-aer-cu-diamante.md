@@ -1,8 +1,8 @@
 ---
 title: Dobrý den, našli jsme vás. VZDUCH S DIAMANTY
-summary: Nevizuální poetické představení laboratoře Citit În.
+summary: Nevizuální poetické představení laboratoře Čteno v.
 ---
-Nevizuální poetické představení laboratoře Citit În.
+Nevizuální poetické představení laboratoře Čteno v.
 
 **Kdy:** 25. října 2026, 17:00
 

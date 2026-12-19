@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Czytane w gellu naum
 summary: Chwytamy Olgę Berar za skrzypce i składamy panu Gellu wizytę we śnie.
 ---
 Chwytamy Olgę Berar za skrzypce i składamy panu Gellu wizytę we śnie.
@@ -8,4 +8,4 @@ Chwytamy Olgę Berar za skrzypce i składamy panu Gellu wizytę we śnie.
 
 **Gdzie:** Show-room Louis Blanc nr 10, za Rządem
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Czytane w gellu naum](/media/fb/183.jpg)

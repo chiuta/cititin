@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Citit În laboratuvarının görsel olmayan şiir gösterisi.
+title: Merhaba. Sizi Buldum Nina Cassian
+summary: Okundu laboratuvarının görsel olmayan şiir gösterisi.
 ---
-Citit În laboratuvarının görsel olmayan şiir gösterisi.
+Okundu laboratuvarının görsel olmayan şiir gösterisi.
 
 **Ne zaman:** 18 Ekim 2026, 17:00
 
@@ -10,4 +10,4 @@ Citit În laboratuvarının görsel olmayan şiir gösterisi.
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Merhaba. Sizi Buldum Nina Cassian](/media/fb/151.jpg)

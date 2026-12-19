@@ -6,6 +6,6 @@ summary: «Entonces llegó el abejorro. Y mientras volaba, vestido con sus marav
 
 “Tú, abejorro”, le dije, “¿no ves que delante de ti hay un cristal y que, por su culpa, el camino que crees libre es solo una ilusión? Como ves a través de él, no puedes ver. La simplicidad del error te detiene y te derriba al suelo. Así nos pasa también a nosotros: tropezamos, cegados por las transparencias. Prueba tú también un poco más a la derecha o más a la izquierda, por donde te parezca que no habría nada…”
 
-![citit in Naum copia](/media/2016/07/citit-in-naum-copy.jpg)
+![leído en Naum copia](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

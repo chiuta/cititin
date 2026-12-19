@@ -1,5 +1,5 @@
 ---
-title: artyourselfgallery.ro + ginphoto.ro에서 citit în
+title: artyourselfgallery.ro + ginphoto.ro에서 속 읽기
 summary: 
 ---
 ![](/media/2015/08/dsc8179.jpg)

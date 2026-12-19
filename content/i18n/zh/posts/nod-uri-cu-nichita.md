@@ -1,5 +1,5 @@
 ---
-title: 与 Nichita 的结
+title: 与 尼基塔 的结
 summary: “不要让它流出你想让它流出的东西！不要让它落下你想让它落下的东西！不要让你想让它死去的东西在它里面死去，君王啊！”——结2
 ---
 ![](/media/2024/11/1.-citit-in-nichita-jpg-qr.jpg)

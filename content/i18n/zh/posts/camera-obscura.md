@@ -3,13 +3,13 @@ title: Camera Obscura
 summary: 2025年10月19日星期日,17:30,哲学系——三位诗人,三位画家,五十个内心空间。
 ---
 **2025年10月19日星期日 · 17:30 · 1小时30分**
-哲学系,布加勒斯特 Splaiul Independenței 204号
+哲学系,布加勒斯特 独立河滨路 204号
 
 **在诗意的光中,我们捕捉三位路过的诗人,并在五十个内心空间里得到三位画家的倒影。耶,又有新的盲区!**
 
-- 诗人:Kira Valentina、Cosmina Moroșan、Mircea Andrei Florea
-- 画家:BenTereZ、Radu Carp、Danny Greenhalgh
-- Citit în / orb.ro:Olga Berar、Luiza Ghindă、Mihai Dulea、Alexandru Pribeagu、Adrian Ciglenean
-- 1001 arte:Victor Briceag、Cristian Cojanu
+- 诗人:基拉·瓦伦蒂娜、科斯米娜·莫罗尚、米尔恰·安德烈·弗洛雷亚
+- 画家:BenTereZ、拉杜·卡尔普、丹尼·格林哈尔
+- 沉浸阅读 / orb.ro:奥尔加·贝拉尔、路易莎·金达、米哈伊·杜莱亚、亚历山德鲁·普里贝亚古、阿德里安·奇格莱尼安
+- 1001 arte:维克托·布里恰格、克里斯蒂安·科亚努
 
 [预订你的座位](mailto:teatruimersiv@gmail.com?subject=Rezervare%20Camera%20Obscura)

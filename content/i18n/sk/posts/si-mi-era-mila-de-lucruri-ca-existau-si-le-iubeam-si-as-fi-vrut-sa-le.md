@@ -1,10 +1,10 @@
 ---
 title: a bolo mi ľúto vecí, že existujú, a miloval som ich, a chcel som ich brániť
-summary: Citit În Nichita Stănescu, performatívny portrét, senzoricky rozšírený – poetické divadlo
+summary: Čítané v Nichita Stănescu, performatívny portrét, senzoricky rozšírený – poetické divadlo
 ---
 ![](/media/2023/03/nichita_1_v6.jpg)
 
-Citit În Nichita Stănescu, performatívny portrét, senzoricky rozšírený – poetické divadlo
+Čítané v Nichita Stănescu, performatívny portrét, senzoricky rozšírený – poetické divadlo
 
 [odkaz na udalosť](https://fb.me/e/xPwRvKJ9)
 

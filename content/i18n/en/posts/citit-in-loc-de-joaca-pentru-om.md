@@ -1,5 +1,5 @@
 ---
-title: Citit În – a playground for humans
+title: Read In – a playground for humans
 summary: An open laboratory session.
 ---
 An open laboratory session.

@@ -1,5 +1,5 @@
 ---
-title: citit în cinq – lundi 19 novembre, Casa Carol 53, 21 h 00
+title: lu dans cinq – lundi 19 novembre, Casa Carol 53, 21 h 00
 summary: Trois acteurs, un violon, Nichita Stănescu. Toi, tu fermes simplement les yeux et tu lis. Pas vers l’extérieur, mais à l’intérieur de toi.
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)
@@ -14,9 +14,9 @@ Bien sûr, nous acceptons les dons !
 
 🙂
 
-![Citit în cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/019.jpg)
+![Lu dans cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/019.jpg)
 
-![Citit în cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/324.jpg)
+![Lu dans cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/324.jpg)
 
 
-![Citit în cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/325.jpg)
+![Lu dans cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/325.jpg)

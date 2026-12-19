@@ -1,5 +1,5 @@
 ---
-title: citit în liliana maria ursu
+title: olvas be liliana maria ursu
 summary: A hiány tárggyá válik. Kemény, éles tárggyá. Veszélyessé. Nincs neve, nincs szaga. Nem azonosítható, és mégis, te is nagyon jól tudod, a szobában vékony árnyékot hagy, amely az estével nő. lin
 ---
 A hiány tárggyá válik. Kemény, éles tárggyá. Veszélyessé.

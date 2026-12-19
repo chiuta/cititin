@@ -1,8 +1,8 @@
 ---
 title: “Ćer e derav e paješ e deravesqe”
-summary: si o anav amare nevi predstavakoro e teatrosqo simturenqo-labirinto tala o anav “Citit În”. Avka, “Ćer e derav e paješ e deravesqe” ando Parko Herăstrău ko 10, 11 thaj 12 avgusto 🙂 Vaš rezervacije,
+summary: si o anav amare nevi predstavakoro e teatrosqo simturenqo-labirinto tala o anav “Ćitino Ande”. Avka, “Ćer e derav e paješ e deravesqe” ando Parko Herăstrău ko 10, 11 thaj 12 avgusto 🙂 Vaš rezervacije,
 ---
-si o anav amare nevi predstavakoro e teatrosqo simturenqo-labirinto tala o anav “Citit În”.
+si o anav amare nevi predstavakoro e teatrosqo simturenqo-labirinto tala o anav “Ćitino Ande”.
 
 Avka, “Ćer e derav e paješ e deravesqe” ando Parko Herăstrău ko 10, 11 thaj 12 avgusto 🙂
 

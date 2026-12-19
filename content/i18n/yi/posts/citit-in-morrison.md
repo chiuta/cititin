@@ -1,10 +1,10 @@
 ---
-title: Citit În Morrison
-summary: שבת, אין Teatrul de Sufragerie. די פּרטים פֿון דעם געשעעניש דאָ: http://www.facebook.com/events/597133500300652/
+title: געלייענט אין מאָריסאָן
+summary: שבת, אין דער סאַלאָן־טעאַטער. די פּרטים פֿון דעם געשעעניש דאָ: http://www.facebook.com/events/597133500300652/
 ---
-![Citit În מאָריסאָן](/media/2013/02/jim-morrison.jpg)
+![געלייענט אין מאָריסאָן](/media/2013/02/jim-morrison.jpg)
 
-שבת, אין Teatrul de Sufragerie.    
+שבת, אין דער סאַלאָן־טעאַטער.    
 
 די פּרטים פֿון דעם געשעעניש דאָ:    
 

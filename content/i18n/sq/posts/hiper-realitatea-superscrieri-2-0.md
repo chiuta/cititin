@@ -1,8 +1,8 @@
 ---
 title: hiper-realiteti superscrieri 2.0
-summary: performancë shqisore Citit În @Ditët Superscrieri #2 me Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu dhe Alexandra Scânteianu. Fondacioni Friends for Friends, faleminderit!
+summary: performancë shqisore Lexuar Në @Ditët Superscrieri #2 me Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu dhe Alexandra Scânteianu. Fondacioni Friends for Friends, faleminderit!
 ---
-performancë shqisore Citit În @Ditët Superscrieri #2
+performancë shqisore Lexuar Në @Ditët Superscrieri #2
 
 me Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu dhe Alexandra Scânteianu.
 

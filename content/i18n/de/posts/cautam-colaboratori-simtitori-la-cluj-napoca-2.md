@@ -16,4 +16,4 @@ Um uns von der Ernsthaftigkeit deiner Absichten zu überzeugen, schick deinen Na
 
 2) was war das letzte gelungene Geschenk, das du dir selbst gemacht hast?  
 
-Komm dann am 20. MAI um 19:00 Uhr zum Treffen Citit În Voluntari in der Strada Baba Novac Nr. 16 im Drumul Ceaiului, damit wir den Grundstein legen
+Komm dann am 20. MAI um 19:00 Uhr zum Treffen Gelesen In Voluntari in der Strada Baba Novac Nr. 16 im Drumul Ceaiului, damit wir den Grundstein legen

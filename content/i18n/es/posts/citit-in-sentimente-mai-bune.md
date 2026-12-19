@@ -1,5 +1,5 @@
 ---
-title: Citit en mejores sentimientos
+title: Leído en mejores sentimientos
 summary: Teatro poético. Teatro ciego. Teatro sumersivo.
 ---
 Teatro poético. Teatro ciego. Teatro sumersivo.
@@ -8,4 +8,4 @@ Teatro poético. Teatro ciego. Teatro sumersivo.
 
 **Dónde:** Strada Louis Blanc nr. 10, Bucarest
 
-![Citit în mejores sentimientos](/media/fb/255.jpg)
+![Leído în mejores sentimientos](/media/fb/255.jpg)

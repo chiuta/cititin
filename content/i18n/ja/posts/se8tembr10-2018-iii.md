@@ -4,13 +4,13 @@ summary: 見える音楽/見えない演劇のマイクロ・フェスティバ�
 ---
 見える音楽/見えない演劇のマイクロ・フェスティバル、第3回
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+オルガ・ベラル • コンスタンティン・バシカ • ジュリー・ハーンドン • ジョン・アイヴァーズ • エミル・プレシュカ • 読み入り • ラドゥ・ニツェスク • ミルナ・ヴラダ • スヴェトラーナ・クルステアン • ARCUB • CCRMA
 
-ケータリング: Latin Pizza
+ケータリング: ラテン・ピザ
 
-印刷: Popești Print
+印刷: ポペシュティ・プリント
 
-写真: Nicolae Burcă
+写真: ニコラエ・ブルカ
 
 ![](/media/2018/11/img_4089.jpg)
 

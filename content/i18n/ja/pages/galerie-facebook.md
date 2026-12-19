@@ -1,8 +1,8 @@
 ---
 title: Facebookギャラリー
-summary: Facebookページ Voyager I • Citit În • orb.ro のアーカイブの画像、2012–2026年。
+summary: Facebookページ ボイジャー1号 • 読み入り • orb.ro のアーカイブの画像、2012–2026年。
 ---
-Facebookページ Voyager I • Citit În • orb.ro のアーカイブの画像、2012–2026年。
+Facebookページ ボイジャー1号 • 読み入り • orb.ro のアーカイブの画像、2012–2026年。
 
 ![Facebookギャラリー](/media/fb/020.png)
 

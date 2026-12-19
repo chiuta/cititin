@@ -1,9 +1,9 @@
 ---
-title: Teona likes Morrison.
-summary: Teona likes Morrison. Teona нè сака 🙂 и нè рецензира.
+title: Теона likes Morrison.
+summary: Теона likes Morrison. Теона нè сака 🙂 и нè рецензира.
 ---
-[Teona likes Morrison.](https://web.archive.org/web/20240221211611/http://www.sub25.ro/arte/teona-likes-morrison-pe-intuneric-1741.html)
+[Теона likes Morrison.](https://web.archive.org/web/20240221211611/http://www.sub25.ro/arte/teona-likes-morrison-pe-intuneric-1741.html)
 
-Teona нè сака 🙂 и нè рецензира.
+Теона нè сака 🙂 и нè рецензира.
 
 ![Теона го сака Морисон.](/media/fb/297.jpg)

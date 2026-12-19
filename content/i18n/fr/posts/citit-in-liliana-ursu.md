@@ -1,5 +1,5 @@
 ---
-title: citit în liliana ursu
+title: lu dans liliana ursu
 summary: Spectacle de théâtre-laboratoire de style grotowskien, de théâtre po(h)étique dans l’esprit de Naum et de théâtre radiophonique au sens où tu arrives avec ton appareil ambulant et nous te branchons
 ---
 ![](/media/2024/10/1.-jpeg-citit-in-liliana-ursu.jpg)

@@ -1,8 +1,8 @@
 ---
 title: Galerie na Facebooku
-summary: Obrázky z archivu facebookové stránky Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Obrázky z archivu facebookové stránky Voyager I • Čteno v • orb.ro, 2012–2026.
 ---
-Obrázky z archivu facebookové stránky Voyager I • Citit În • orb.ro, 2012–2026.
+Obrázky z archivu facebookové stránky Voyager I • Čteno v • orb.ro, 2012–2026.
 
 ![Galerie na Facebooku](/media/fb/020.png)
 

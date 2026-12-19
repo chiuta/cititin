@@ -1,12 +1,12 @@
 ---
 title: 献给拼花地板的十四行诗
-summary: 与 Alexandru Pribeagu 和 Adrian Ciglenean 一起——我们直接走进拼花地板。
+summary: 与 亚历山德鲁·普里贝亚古 和 阿德里安·奇格莱尼安 一起——我们直接走进拼花地板。
 ---
-与 Alexandru Pribeagu 和 Adrian Ciglenean 一起——我们直接走进拼花地板。
+与 亚历山德鲁·普里贝亚古 和 阿德里安·奇格莱尼安 一起——我们直接走进拼花地板。
 
 **时间：** 2025年7月2日
 
-**地点：** Louis Blanc 街10号展厅，政府大楼后面
+**地点：** 路易·布朗 街10号展厅，政府大楼后面
 
 ![木地板十四行诗](/media/fb/069.jpg)
 

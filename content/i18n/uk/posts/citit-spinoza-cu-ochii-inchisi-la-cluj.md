@@ -1,16 +1,16 @@
 ---
 title: Прочитаний Спіноза із заплющеними очима в Клужі.
-summary: Цілуємо Piaţa Muzeului. https://www.facebook.com/events/1498938723761951/
+summary: Цілуємо Площа Музею. https://www.facebook.com/events/1498938723761951/
 ---
 ![афіша Спіноза](/media/2015/10/afis-spinoza.jpg)
 
-Цілуємо Piaţa Muzeului.
+Цілуємо Площа Музею.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 
-![Citit Спіноза із заплющеними очима в Клужі.](/media/fb/110.jpg)
+![Читано в Спіноза із заплющеними очима в Клужі.](/media/fb/110.jpg)
 
-![Citit Спіноза із заплющеними очима в Клужі.](/media/fb/195.jpg)
+![Читано в Спіноза із заплющеними очима в Клужі.](/media/fb/195.jpg)
 
 
-![Citit Спіноза із заплющеними очима в Клужі.](/media/fb/197.jpg)
+![Читано в Спіноза із заплющеними очима в Клужі.](/media/fb/197.jpg)

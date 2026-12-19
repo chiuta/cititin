@@ -1,8 +1,8 @@
 ---
 title: завиривали смо и ми
-summary: фотографија: mihai dudoiu @mihai_du2u
+summary: фотографија: Михај Дудоју @mihai_du2u
 ---
-фотографија: mihai dudoiu @mihai_du2u
+фотографија: Михај Дудоју @mihai_du2u
 
 - ![](/media/2024/10/524c7071-5211-4ab3-ab28-6f8cf21bb5e6-1.jpg) **
 - ![](/media/2024/10/whatsapp-image-2024-10-13-at-11.52.53-1.jpeg) **

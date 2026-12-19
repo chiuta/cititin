@@ -4,7 +4,7 @@ summary: a látott zene / láthatatlan színház mikrofesztivál harmadik kiadá
 ---
 a látott zene / láthatatlan színház mikrofesztivál harmadik kiadása
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Olvas Be • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 
 catering: Latin Pizza
 

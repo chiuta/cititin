@@ -1,8 +1,8 @@
 ---
 title: hiper-realidade superscrieri 2.0
-summary: performance sensorial Citit În @Zilele Superscrieri #2 com Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu e Alexandra Scânteianu. Fundação Friends for Friends, obrigado!
+summary: performance sensorial Lido em @Zilele Superscrieri #2 com Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu e Alexandra Scânteianu. Fundação Friends for Friends, obrigado!
 ---
-performance sensorial Citit În @Zilele Superscrieri #2
+performance sensorial Lido em @Zilele Superscrieri #2
 
 com Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu e Alexandra Scânteianu.
 

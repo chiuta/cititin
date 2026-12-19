@@ -1,5 +1,5 @@
 ---
-title: Citit În temps et espace (1)
+title: Lu Dans temps et espace (1)
 summary: « Vis, dis-tu, dans le présent ;
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

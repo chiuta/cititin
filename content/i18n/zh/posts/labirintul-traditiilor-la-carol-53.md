@@ -1,9 +1,9 @@
 ---
-title: Carol 53 的传统迷宫
-summary: Labirint 剧团和 A-Maze me! 协会邀请您明天（7月25日星期四）下午6点起在 Carol 53 观看以传统及其如何定义我们为主题的感官迷宫剧场展示。
+title: 卡罗尔53号 的传统迷宫
+summary: 迷宫 剧团和 A-Maze me! 协会邀请您明天（7月25日星期四）下午6点起在 卡罗尔53号 观看以传统及其如何定义我们为主题的感官迷宫剧场展示。
 ---
-![Carol 53 的传统迷宫](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
-Labirint 剧团和 A-Maze me! 协会邀请您明天（7月25日星期四）下午6点起在 Carol 53 观看以传统及其如何定义我们为主题的感官迷宫剧场展示。
+![卡罗尔53号 的传统迷宫](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
+迷宫 剧团和 A-Maze me! 协会邀请您明天（7月25日星期四）下午6点起在 卡罗尔53号 观看以传统及其如何定义我们为主题的感官迷宫剧场展示。
 
 该展示属于“Traditions define You”项目，由 @Asociaţia Turistică Ghizii României 和 Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction 发起并实施。
 

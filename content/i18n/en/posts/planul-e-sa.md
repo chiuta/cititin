@@ -8,4 +8,4 @@ summary: - we perform ion barbu a couple of steps from the house where, 90 years
 
 - we perform ion barbu right on his own street, to slip under the eyelids of his poetic universe and bring the mathematics of the senses to life;
 
-- we take 30 spectators with us, convince them to pay the 55-lei ticket, and drip poetic theatre onto “the depth of the calm crest”, so they feel like a poet for an hour and dream us: Luiza Ghindă, Adina Iftime, Mihai Dulea, Mara Țibuleac, Valentina Chiriță, Olga Berar, Adrian Ciglenean – Citit În.
+- we take 30 spectators with us, convince them to pay the 55-lei ticket, and drip poetic theatre onto “the depth of the calm crest”, so they feel like a poet for an hour and dream us: Luiza Ghindă, Adina Iftime, Mihai Dulea, Mara Țibuleac, Valentina Chiriță, Olga Berar, Adrian Ciglenean – Read In.

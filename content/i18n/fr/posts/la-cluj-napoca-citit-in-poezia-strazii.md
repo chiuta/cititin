@@ -1,5 +1,5 @@
 ---
-title: À Cluj-Napoca, citit în la poésie de la rue.
+title: À Cluj-Napoca, lu dans la poésie de la rue.
 summary: détails de l’événement ici :
 ---
 ![affiche 4](/media/2013/02/afis-4.jpg)

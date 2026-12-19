@@ -16,4 +16,4 @@ Niyetlerinin ciddiyetine bizi ikna etmek için, adını ve telefon numaranı şu
 
 2) kendine yaptığın son başarılı hediye neydi?  
 
-Sonra 20 MAYIS'ta saat 19:00'da, Baba Novac Caddesi no. 16'da, Drumul Ceaiului'de yapılacak Citit În Gönüllüler buluşmasına gel, temel taşını birlikte koyalım
+Sonra 20 MAYIS'ta saat 19:00'da, Baba Novac Caddesi no. 16'da, Drumul Ceaiului'de yapılacak Okundu Gönüllüler buluşmasına gel, temel taşını birlikte koyalım

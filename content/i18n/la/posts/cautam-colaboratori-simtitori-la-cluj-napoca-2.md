@@ -16,4 +16,4 @@ Ut nobis de serietate propositi tui persuadeas, nomen et numerum telephoni tui m
 
 2) quod fuit ultimum donum bene successum, quod tibi dedisti?  
 
-Deinde veni die XX MAII hora 19:00 ad conventum Citit În Voluntari, qui fiet in via Baba Novac nr. 16 apud Drumul Ceaiului, ut lapidem fundamentalem ponamus
+Deinde veni die XX MAII hora 19:00 ad conventum Lectum In Voluntari, qui fiet in via Baba Novac nr. 16 apud Drumul Ceaiului, ut lapidem fundamentalem ponamus

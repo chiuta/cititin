@@ -1,8 +1,8 @@
 ---
 title: quando lemos (em), os poetas escrevem-nos versos
-summary: Para o Citit În Iv, o Ingénuo, temos: • Poesia nunca lida até agora • 4 performers, 35 cadeiras e um poeta (o próprio Iv) 💫 link do evento
+summary: Para o Lido em Iv, o Ingénuo, temos: • Poesia nunca lida até agora • 4 performers, 35 cadeiras e um poeta (o próprio Iv) 💫 link do evento
 ---
-Para o Citit În Iv, o Ingénuo, temos:
+Para o Lido em Iv, o Ingénuo, temos:
 
 • Poesia nunca lida até agora
 

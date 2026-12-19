@@ -16,4 +16,4 @@ Para convencernos de la seriedad de tus intenciones, envía tu nombre y tu núme
 
 2) ¿cuál fue el último regalo acertado que te hiciste a ti mismo?  
 
-Luego ven el 20 de MAYO a las 19:00 al encuentro Citit În Voluntari, que tendrá lugar en la calle Baba Novac nr. 16, en Drumul Ceaiului, para poner la primera piedra
+Luego ven el 20 de MAYO a las 19:00 al encuentro Leído en Voluntari, que tendrá lugar en la calle Baba Novac nr. 16, en Drumul Ceaiului, para poner la primera piedra

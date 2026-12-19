@@ -1,10 +1,10 @@
 ---
 title: Sensation in der Apotheke!
-summary: Cluj-Napoca! Citit În und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen einführenden Workshop zu sensorischem Labyrinth-Theater.
+summary: Cluj-Napoca! Gelesen In und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen einführenden Workshop zu sensorischem Labyrinth-Theater.
 ---
 ![Bild](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen **einführenden Workshop zu sensorischem Labyrinth-Theater.**
+Cluj-Napoca! Gelesen In und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen **einführenden Workshop zu sensorischem Labyrinth-Theater.**
 
 Teilnahmegebühr: 80 RON. Anmeldung und Details bei Laura 0744.185.949 und per E-Mail: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ siehe unten in den Kommentaren Details zu Trainer und Methode.
 >
 > Über den Trainer:
 > 
-> Adrian Ciglenean gehört zur Compagnie für sensorisches Labyrinth-Theater Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean gehört zur Compagnie für sensorisches Labyrinth-Theater Gelesen In (https://cititin.wordpress.com/)
 > 
 > und ist der Initiator der Bewegung des sensorischen Labyrinth-Theaters in Rumänien.
 > 

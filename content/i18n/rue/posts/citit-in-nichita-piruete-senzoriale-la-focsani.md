@@ -1,12 +1,12 @@
 ---
-title: Citit În Nichita – чуттьовы піруєты у Focșani
-summary: по 6 роках лабіринт вертат ся домів до Focșani за руку з Nichita. Citit În Nichita в Ateneul Mr.Ghe.Pastia Focșani, в четверь 6 юна, од 18:00 Детайлы подїї: https://www.facebook.com/even
+title: Чітане В Нікіта – чуттьовы піруєты у Фокшань
+summary: по 6 роках лабіринт вертат ся домів до Фокшань за руку з Нікіта. Чітане В Нікіта в Атеней Ґ. Пастія Фокшань, в четверь 6 юна, од 18:00 Детайлы подїї: https://www.facebook.com/even
 ---
-![Citit În Нікіта - чутьовы піруеты у Фокшанах](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
+![Чітане В Нікіта - чутьовы піруеты у Фокшанах](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
 
-по 6 роках лабіринт вертат ся домів до Focșani за руку з Nichita.
+по 6 роках лабіринт вертат ся домів до Фокшань за руку з Нікіта.
 
-Citit În Nichita в Ateneul Mr.Ghe.Pastia Focșani, в четверь 6 юна, од 18:00
+Чітане В Нікіта в Атеней Ґ. Пастія Фокшань, в четверь 6 юна, од 18:00
 
 Детайлы подїї:
 

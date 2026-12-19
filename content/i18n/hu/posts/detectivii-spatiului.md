@@ -10,7 +10,7 @@ Műhelyfoglalkozás Adrian Bănuțával, Știință & Tehnică.
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Detectivii Spațiului](/media/fb/022.jpg)
+![A Tér Detektívjei](/media/fb/022.jpg)
 
 
-![Detectivii Spațiului](/media/fb/023.jpg)
+![A Tér Detektívjei](/media/fb/023.jpg)

@@ -1,5 +1,5 @@
 ---
-title: artyourselfgallery.ro と ginphoto.ro での Citit În
+title: artyourselfgallery.ro と ginphoto.ro での 読み入り
 summary: 
 ---
 ![](/media/2015/08/dsc8179.jpg)

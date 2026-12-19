@@ -7,7 +7,7 @@ source: https://cititin.wordpress.com/cum-ne-gasesti/
 
 **Yer ayırtmalar ve Voyager I istansiyası içün e-poçta:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**Citit În içün e-poçta:** cititin23@gmail.com
+**Oqu İçinde içün e-poçta:** cititin23@gmail.com
 
 **Adres:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([harita](#/pagina/rezervari))
 

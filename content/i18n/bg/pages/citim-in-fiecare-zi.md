@@ -1,9 +1,9 @@
 ---
 title: 👀
-summary: снимани от Nicolae Burcă в ArtYourself Gallery 2016 сензорни стихотворения 2011 в Carol 53 сряда, 08.08.2012 – you didn’t see me for a while вторник, 07.08.2012 – the anatomy of
+summary: снимани от Николае Бурка в Галерия „АртЮрселф“ 2016 сензорни стихотворения 2011 в Carol 53 сряда, 08.08.2012 – you didn’t see me for a while вторник, 07.08.2012 – the anatomy of
 source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 ---
-снимани от [Nicolae Burcă](http://www.ginphoto.ro) в ArtYourself Gallery 2016
+снимани от [Николае Бурка](http://www.ginphoto.ro) в Галерия „АртЮрселф“ 2016
 
 ![3](/media/2018/02/3.jpg)
 
@@ -33,7 +33,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![](/media/2012/07/anatomy.jpg)
 
-понеделник, 06.08.2012 – „невероятни разстояния“, Cristina Ivan (București) и Răzvan Ropotan (Paris)
+понеделник, 06.08.2012 – „невероятни разстояния“, Кристина Иван (Букурещ) и Разван Ропотан (Париж)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -41,7 +41,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![](/media/2012/07/luni3.jpg)
 
-неделя, 05.08.2012 –  „невероятни разстояния“, Cristina Ivan (București) и Răzvan Ropotan (Paris)
+неделя, 05.08.2012 –  „невероятни разстояния“, Кристина Иван (Букурещ) и Разван Ропотан (Париж)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -49,7 +49,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![](/media/2012/07/duminica3.jpg)
 
-събота, 4.08.2012 – „невероятни разстояния“, Cristina Ivan (București) и Răzvan Ropotan (Paris)
+събота, 4.08.2012 – „невероятни разстояния“, Кристина Иван (Букурещ) и Разван Ропотан (Париж)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -57,7 +57,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![](/media/2012/07/sambata3.jpg)
 
-петък, 03.08.2012 – „невероятни разстояния“, Cristina Ivan (București) и Răzvan Ropotan (Paris)
+петък, 03.08.2012 – „невероятни разстояния“, Кристина Иван (Букурещ) и Разван Ропотан (Париж)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -65,7 +65,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![](/media/2012/07/vineri3.jpg)
 
-четвъртък, 02.08.2012 – „невероятни разстояния“, Cristina Ivan (București) и Răzvan Ropotan (Paris)
+четвъртък, 02.08.2012 – „невероятни разстояния“, Кристина Иван (Букурещ) и Разван Ропотан (Париж)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -73,7 +73,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![](/media/2012/07/joi3.jpg)
 
-сряда, 01.08.2012 – „невероятни разстояния“, Cristina Ivan (București) и Răzvan Ropotan (Paris)
+сряда, 01.08.2012 – „невероятни разстояния“, Кристина Иван (Букурещ) и Разван Ропотан (Париж)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -81,7 +81,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![](/media/2012/07/miercuri3.jpg)
 
-вторник, 31.07.2012 – „невероятни разстояния“, Cristina Ivan (București) и Răzvan Ropotan (Paris)
+вторник, 31.07.2012 – „невероятни разстояния“, Кристина Иван (Букурещ) и Разван Ропотан (Париж)
 
 ![](/media/2012/07/marti3.jpg)
 

@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Oqu İçinde Vasile Leac
 summary: „İç film” çarşambada saat 20:00’den A46 Venue’de. Halqnıñ talebi ile areket şiiri qayta.
 ---
 “İç film” çarşambada saat 20:00’den A46 Venue’de. Halqnıñ talebi ile areket şiiri qayta.
@@ -8,6 +8,6 @@ summary: „İç film” çarşambada saat 20:00’den A46 Venue’de. Halqnıñ
 
 **Yer:** A46 Venue, București
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Oqu İçinde Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Oqu İçinde Vasile Leac](/media/fb/086.jpg)

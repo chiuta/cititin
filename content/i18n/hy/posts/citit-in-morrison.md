@@ -1,10 +1,10 @@
 ---
-title: Citit În Morrison
-summary: շաբաթ օրը՝ Teatrul de Sufragerie-ում։ Միջոցառման մանրամասներն այստեղ՝ http://www.facebook.com/events/597133500300652/
+title: Կարդացված Մորրիսոն
+summary: շաբաթ օրը՝ Հյուրասենյակի թատրոնում։ Միջոցառման մանրամասներն այստեղ՝ http://www.facebook.com/events/597133500300652/
 ---
-![Citit În Մորրիսոն](/media/2013/02/jim-morrison.jpg)
+![Կարդացված Մորրիսոն](/media/2013/02/jim-morrison.jpg)
 
-շաբաթ օրը՝ Teatrul de Sufragerie-ում։  
+շաբաթ օրը՝ Հյուրասենյակի թատրոնում։  
 
 Միջոցառման մանրամասներն այստեղ՝  
 

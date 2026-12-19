@@ -1,5 +1,5 @@
 ---
-title: Citit În tempo e spazio (1)
+title: Letto In tempo e spazio (1)
 summary: “Vivi, dici, nel presente; vivi solo nel presente. Ma io non voglio il presente, voglio la realtà; voglio le cose che esistono, non il tempo che misura le cose. Che cos'è il presente? È qualcosa…
 ---
 ![locandina-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

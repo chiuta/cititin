@@ -1,14 +1,14 @@
 ---
-title: Citit În Ora le Romanake. Pale. Aver ora le Romanake. Sa e ore le Romanake :)
+title: Ćitino Ande Ora le Romanake. Pale. Aver ora le Romanake. Sa e ore le Romanake :)
 summary: Pe akharipen le ućitelosko thaj lašo amalesko Victor Iacobescu katar o Nacionalno Kolegijo Radu Greceanu Slatina ćhivas pe o than jekh maj purani gindo ande nevo format. Teatro thaj sensorikani poezija ko ora le Romanake la klasaki IX-B.
 ---
-![Citit În Ora de Română. Pale. Aver ora e romanengi. Sa le orenge e romanengo :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Ćitino Ande Ora de Română. Pale. Aver ora e romanengi. Sa le orenge e romanengo :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 La akharipen le ućitelosko thaj lašo amalesko Victor Iacobescu katar o Nacionalno Kolegijo Radu Greceanu Slatina ćhivas pe o than jekh maj purani gindo ande nevo format.
 
 Teatro thaj sensorikani poezija ko ora le Romanake la klasaki IX-B. Avel o Ćitripen thaj, garavdes, adžahas e Chimija 🙂
 
-Jekh koncepto kerdo katar o Citit În ando kolaboracija le asociacijaha A-maze Me
+Jekh koncepto kerdo katar o Ćitino Ande ando kolaboracija le asociacijaha A-maze Me
 
 Detalji pe o eveniment:  
 

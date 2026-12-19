@@ -6,6 +6,6 @@ summary: 探査機ボイジャー1号が地球から1光日の距離に到達し
 
 **日時:** 2026年11月18日 10:00〜22:00
 
-**場所:** Strada Grigore Alexandrescu 14, București
+**場所:** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

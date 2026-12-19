@@ -1,7 +1,7 @@
 ---
-title: Внутренний театр встречает inner theatre @CCRMA Stanford
-summary: перформанс с Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile и Adrian Ciglenean https://www.facebook.com/events/452561218414394
+title: Внутренний театр встречает внутренний театр @ККРМА Стэнфорд
+summary: перформанс с Ольга Берар, Константин Басика, Ли Тодд Лэкс, Алекс Чечиле и Адриан Чигленян https://www.facebook.com/events/452561218414394
 ---
-перформанс с Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile и Adrian Ciglenean
+перформанс с Ольга Берар, Константин Басика, Ли Тодд Лэкс, Алекс Чечиле и Адриан Чигленян
 
 [https://www.facebook.com/events/452561218414394](https://www.facebook.com/events/452561218414394)

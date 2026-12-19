@@ -1,5 +1,5 @@
 ---
-title: Ultima piesă – sinkretisma mergema koncerto
+title: La lasta peco – sinkretisma mergema koncerto
 summary: Sinkretisma mergema koncerto en MINA – Muzeo de la Nova Mergema Arto, Bukareŝto.
 ---
 Sinkretisma mergema koncerto en MINA – Muzeo de la Nova Mergema Arto, Bukareŝto.

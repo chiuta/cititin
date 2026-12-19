@@ -6,8 +6,8 @@ summary: Ողջույն, մարդ, hello, bienvenue։ Կիրակի օրը մեկ
 
 **Երբ.** 2026 թվականի սեպտեմբերի 27
 
-**Որտեղ.** Strada Grigore Alexandrescu 14, București
+**Որտեղ.** Գրիգորե Ալեքսանդրեսկու փողոց 14, Բուխարեստ
 
 Ամրագրումներ և մանրամասներ (WhatsApp)՝ 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Voyager I կայանի դիմավորման ծրագիր](/media/fb/033.jpg)
+![Բարով։ Գտա ձեզ – Voyager I կայանի դիմավորման ծրագիր](/media/fb/033.jpg)

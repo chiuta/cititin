@@ -1,5 +1,5 @@
 ---
-title: citit în pessoa – orb 03
+title: Čitano u pessoa – orb 03
 summary: Performans poetskog kazališta u prostoru orb, orb 03 iz ciklusa ljetnih prezentacija.
 ---
 Performans poetskog kazališta u prostoru orb, orb 03 iz ciklusa ljetnih prezentacija.

@@ -1,10 +1,10 @@
 ---
 title: Senzácia v lekárni!
-summary: Cluj-Napoca! Citit În a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, úvodný workshop senzorického labyrintového divadla.
+summary: Cluj-Napoca! Čítané v a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, úvodný workshop senzorického labyrintového divadla.
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, **úvodný workshop senzorického labyrintového divadla.**
+Cluj-Napoca! Čítané v a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, **úvodný workshop senzorického labyrintového divadla.**
 
 účastnícky poplatok: 80 RON Prihlášky a podrobnosti u Laury 0744.185.949 a e-mailom: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ pozri nižšie, v komentároch, podrobnosti o lektorovi a metóde.
 >
 > O lektorovi:
 > 
-> Adrian Ciglenean je členom senzoricko-labyrintovej divadelnej spoločnosti Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean je členom senzoricko-labyrintovej divadelnej spoločnosti Čítané v (https://cititin.wordpress.com/)
 > 
 > a je iniciátorom hnutia senzorického labyrintového divadla v Rumunsku.
 > 

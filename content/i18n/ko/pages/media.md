@@ -1,12 +1,12 @@
 ---
 title: 미디어
-summary: Omul Invizibil — 참가자 동선, 후기, 플레이리스트와 orb.ro의 미디어 아카이브.
+summary: 보이지 않는 사람 — 참가자 동선, 후기, 플레이리스트와 orb.ro의 미디어 아카이브.
 ---
-## Omul Invizibil
+## 보이지 않는 사람
 
 ### 플레이리스트
 
-안녕하세요, 저는 Omul Invizibil(보이지 않는 사람)입니다. 이건 제 사무실 플레이리스트예요. Give it a try.
+안녕하세요, 저는 보이지 않는 사람입니다. 이건 제 사무실 플레이리스트예요. Give it a try.
 
 [Spotify에서 플레이리스트 듣기](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 
@@ -14,13 +14,13 @@ summary: Omul Invizibil — 참가자 동선, 후기, 플레이리스트와 orb.
 
 ### 초대장: 1화
 
-![Omul Invizibil 1화 초대장](/media/orb/invitatie-ep1.jpg)
+![보이지 않는 사람 1화 초대장](/media/orb/invitatie-ep1.jpg)
 
-1화 초대장은 기사 [intrarea în orb](/articol/intrarea-in-orb/)에도 있습니다.
+1화 초대장은 기사 [실명 속으로의 입장](/articol/intrarea-in-orb/)에도 있습니다.
 
 ### 소개: 1화
 
-![Omul Invizibil 1화 소개](/media/orb/descriere-ep1.jpg)
+![보이지 않는 사람 1화 소개](/media/orb/descriere-ep1.jpg)
 
 
 [Facebook 갤러리](/pagina/galerie-facebook)

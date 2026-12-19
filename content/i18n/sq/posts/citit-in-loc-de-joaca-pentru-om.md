@@ -1,5 +1,5 @@
 ---
-title: Citit În – vend loje për njeriun
+title: Lexuar Në – vend loje për njeriun
 summary: Sesion i hapur laboratori.
 ---
 Sesion i hapur laboratori.

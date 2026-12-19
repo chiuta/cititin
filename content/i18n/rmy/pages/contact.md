@@ -6,7 +6,7 @@ summary: telefono / sms, e-mail, WhatsApp, adresa, newsletter thaj donacie.
 
 **E-mail vaš rezervacie thaj Stacija Voyager I:** [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com)
 
-**E-mail Citit În:** cititin23@gmail.com
+**E-mail Ćitino Ande:** cititin23@gmail.com
 
 **Adresa:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([harta](#/pagina/rezervari))
 

@@ -1,8 +1,8 @@
 ---
-title: Citit În Iv le Naïf à Slatina le 12 mai
+title: Lu Dans Iv le Naïf à Slatina le 12 mai
 summary: un jour nous deviendrons tous des souvenirs,
 ---
-![Citit În Iv le Naïf à Slatina le 12 mai](/media/2013/05/citit-c3aen-iv-slatina.jpg)
+![Lu Dans Iv le Naïf à Slatina le 12 mai](/media/2013/05/citit-c3aen-iv-slatina.jpg)
 
 un jour nous deviendrons tous des souvenirs,
 

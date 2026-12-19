@@ -6,6 +6,6 @@ summary: 沉浸式演出《旅行者，I》的个人路线，时长约60分钟�
 
 **时间：** 2026年11月16日、17日、20日和21日
 
-**地点：** Strada Grigore Alexandrescu 14，布加勒斯特
+**地点：** 格里高雷·亚历山德雷斯库街 14，布加勒斯特
 
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com

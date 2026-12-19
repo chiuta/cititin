@@ -1,10 +1,10 @@
 ---
 title: “Let me walk mute among you, let me meet you with my eyes closed.”
-summary: a sensory poetry performance Citit În Lucian Blaga. At La Colivie!
+summary: a sensory poetry performance Read In Lucian Blaga. At La Colivie!
 ---
 ![poster Blaga](/media/2015/04/afis-blaga.jpg)
 
-a sensory poetry performance Citit În Lucian Blaga. At La Colivie!
+a sensory poetry performance Read In Lucian Blaga. At La Colivie!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

@@ -1,5 +1,5 @@
 ---
-title: Citit în bessere Gefühle
+title: Gelesen In bessere Gefühle
 summary: Poetisches Theater. Blindes Theater. Submersives Theater.
 ---
 Poetisches Theater. Blindes Theater. Submersives Theater.
@@ -8,4 +8,4 @@ Poetisches Theater. Blindes Theater. Submersives Theater.
 
 **Wo:** Strada Louis Blanc Nr. 10, Bukarest
 
-![Citit în bessere Gefühle](/media/fb/255.jpg)
+![Gelesen In bessere Gefühle](/media/fb/255.jpg)

@@ -1,10 +1,10 @@
 ---
-title: Citit În Goga. Slatina 문화센터에서 다시
-summary: Slatina 학생 배우들의 투표에서 Octavian Goga가 Nichita Stănescu, Minulescu, Eminescu를 큰 차이로 눌렀습니다. 누가 믿었겠어요? Goga를 향한 숨은 열정이 낭송, 어루만짐, 느낌 속에서 숨 쉽니다 🙂
+title: 속 읽기 고가. 슬라티나 문화센터에서 다시
+summary: 슬라티나 학생 배우들의 투표에서 옥타비안 고가가 니키타 스트내스쿠, 미눌레스쿠, 에미네스쿠를 큰 차이로 눌렀습니다. 누가 믿었겠어요? 고가를 향한 숨은 열정이 낭송, 어루만짐, 느낌 속에서 숨 쉽니다 🙂
 ---
-![Citit În 고가. 슬라티나 문화센터에서 다시](/media/2013/03/citit-in-goga.jpg)
+![속 읽기 고가. 슬라티나 문화센터에서 다시](/media/2013/03/citit-in-goga.jpg)
 
-Slatina 학생 배우들의 투표에서 Octavian Goga가 Nichita Stănescu, Minulescu, Eminescu를 큰 차이로 눌렀습니다. 누가 믿었겠어요? Goga를 향한 숨은 열정이 낭송, 어루만짐, 느낌 속에서 숨 쉽니다 🙂
+슬라티나 학생 배우들의 투표에서 옥타비안 고가가 니키타 스트내스쿠, 미눌레스쿠, 에미네스쿠를 큰 차이로 눌렀습니다. 누가 믿었겠어요? 고가를 향한 숨은 열정이 낭송, 어루만짐, 느낌 속에서 숨 쉽니다 🙂
 
 행사 자세히 보기:
 

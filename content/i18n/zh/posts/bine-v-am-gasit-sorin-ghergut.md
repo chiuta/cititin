@@ -1,16 +1,16 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț
+title: 好，找到你们了 索林·盖尔古茨
 summary: 非视觉诗歌戏剧演出。
 ---
 非视觉诗歌戏剧演出。
 
 **时间:** 2026年11月15日,17:00
 
-**地点:** 布加勒斯特 Grigore Alexandrescu 街14号
+**地点:** 布加勒斯特 格里高雷·亚历山德雷斯库 街14号
 
 预订和详情(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit 索林·盖尔古](/media/fb/021.jpg)
+![好，找到你们了 索林·盖尔古](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit 索林·盖尔古](/media/fb/002.jpg)
+![好，找到你们了 索林·盖尔古](/media/fb/002.jpg)

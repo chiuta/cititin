@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Gelesen In gellu naum
 summary: Wir schnappen uns Olga Berar an der Geige und statten Herrn Gellu einen Besuch im Traum ab.
 ---
 Wir schnappen uns Olga Berar an der Geige und statten Herrn Gellu einen Besuch im Traum ab.
@@ -8,4 +8,4 @@ Wir schnappen uns Olga Berar an der Geige und statten Herrn Gellu einen Besuch i
 
 **Wo:** Show-room Louis Blanc Nr. 10, hinter der Regierung
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Gelesen In gellu naum](/media/fb/183.jpg)

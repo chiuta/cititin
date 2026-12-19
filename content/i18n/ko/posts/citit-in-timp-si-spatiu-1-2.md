@@ -1,5 +1,5 @@
 ---
-title: Citit În 시간과 공간 (1)
+title: 속 읽기 시간과 공간 (1)
 summary: “현재를 살라고, 당신은 말한다. 오직 현재만 살라고. 그러나 나는 현재를 원하지 않는다, 나는 실재를 원한다. 나는 존재하는 사물을 원하지, 사물을 재는 시간을 원하지 않는다. 현재란 무엇인가? 그것은 과거와 미래에 상대적인 무언가이다.
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
@@ -46,6 +46,6 @@ summary: “현재를 살라고, 당신은 말한다. 오직 현재만 살라고
 
 이것이 지각의 과학이며, 그것은 결코 과학이 아니다.”
 
-Alberto Caeiro
+알베르투 카에이루
 
 [https://www.facebook.com/events/368783466609517/](https://www.facebook.com/events/368783466609517/)

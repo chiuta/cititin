@@ -1,5 +1,5 @@
 ---
-title: Citit În vremja thaj than (1)
+title: Ćitino Ande vremja thaj than (1)
 summary: “Dživ, phenes, ando akanutno; dživ numa ando akanutno. Ali me na kamav o akanutno, kamav e realiteta; kamav e ćaće buča, na e vrama so merinel e buča. So si o akanutno? Si vareso relativno le sarbeste thaj le avutnijake.”
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

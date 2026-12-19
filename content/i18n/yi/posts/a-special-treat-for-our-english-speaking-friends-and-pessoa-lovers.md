@@ -1,8 +1,8 @@
 ---
-title: אַ ספּעציעלער גענוס פֿאַר אונדזערע ענגליש־רעדנדיקע פֿרײַנד און Pessoa־ליבהאָבער
+title: אַ ספּעציעלער גענוס פֿאַר אונדזערע ענגליש־רעדנדיקע פֿרײַנד און פּעסאָאַ־ליבהאָבער
 summary: https://www.facebook.com/events/976443689065064/
 ---
-![pessoa-person](/media/2015/09/pessoa-person.jpg)
+![פּעסאָאַ-person](/media/2015/09/pessoa-person.jpg)
 
   
 

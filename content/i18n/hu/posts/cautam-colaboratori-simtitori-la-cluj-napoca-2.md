@@ -16,4 +16,4 @@ Hogy meggyőzz minket szándékaid komolyságáról, küldd el a neved és a tel
 
 2) mi volt az utolsó sikeres ajándék, amit magadnak adtál?  
 
-Aztán gyere el május 20-án 19:00-ra a Citit În Önkéntesek találkozójára, amely a Baba Novac utca 16. szám alatt lesz, a Drumul Ceaiului-ban, hogy lerakjuk az alapkövet
+Aztán gyere el május 20-án 19:00-ra a Olvas Be Önkéntesek találkozójára, amely a Baba Novac utca 16. szám alatt lesz, a Drumul Ceaiului-ban, hogy lerakjuk az alapkövet

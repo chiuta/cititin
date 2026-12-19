@@ -9,7 +9,7 @@ Fakulteto le Filosofijako, Splaiul Independenței nr. 204, Bukurešti
 
 - Poetura: Kira Valentina, Cosmina Moroșan, Mircea Andrei Florea
 - Ćitrengere: BenTereZ, Radu Carp, Danny Greenhalgh
-- Citit în / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
+- Ćitino ande / orb.ro: Olga Berar, Luiza Ghindă, Mihai Dulea, Alexandru Pribeagu, Adrian Ciglenean
 - 1001 arte: Victor Briceag, Cristian Cojanu
 
 [Ćhiv-ti o than](mailto:teatruimersiv@gmail.com?subject=Rezervare%20Camera%20Obscura)

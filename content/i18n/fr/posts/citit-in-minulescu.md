@@ -1,8 +1,8 @@
 ---
-title: Citit În Minulescu
+title: Lu Dans Minulescu
 summary: Je donne aux fleuves des grâces de reptiles,
 ---
-![Citit În Minulescu](/media/2013/05/minulescu-slatina.jpg)
+![Lu Dans Minulescu](/media/2013/05/minulescu-slatina.jpg)
 
 11 mai, Slatina.
 
@@ -18,4 +18,4 @@ Détails :
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În Minulescu](/media/fb/282.jpg)
+![Lu Dans Minulescu](/media/fb/282.jpg)

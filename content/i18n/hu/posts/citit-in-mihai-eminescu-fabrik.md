@@ -1,5 +1,5 @@
 ---
-title: Citit În Mihai Eminescu @ Fabrik
+title: Olvas Be Mihai Eminescu @ Fabrik
 summary: „A legromantikusabb hely egy randevúhoz M. Eminescuval”, minden szeretetünkkel a papír, a tárgyak és a költői tér iránt. Egy szinte új Eminescu, újraindítva a Fabrikban, a Nemzeti Kultúra Napján.
 ---
 „A legromantikusabb hely egy randevúhoz M. Eminescuval”, minden szeretetünkkel a papír, a tárgyak és a költői tér iránt. Egy szinte új Eminescu, újraindítva a Fabrikban, a Nemzeti Kultúra Napján.
@@ -8,11 +8,11 @@ summary: „A legromantikusabb hely egy randevúhoz M. Eminescuval”, minden sz
 
 **Hol:** Fabrik, Ceremușului utca 3., Bukarest
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Olvas Be Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Olvas Be Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Olvas Be Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Olvas Be Mihai Eminescu @ Fabrik](/media/fb/073.jpg)

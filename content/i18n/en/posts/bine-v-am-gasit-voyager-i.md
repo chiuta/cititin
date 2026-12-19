@@ -10,4 +10,4 @@ Hi, human, hello, bienvenue! We abduct you poetically for an hour on Sunday at t
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Welcome Programme of the Voyager I Station](/media/fb/033.jpg)
+![Well. We Found You – Welcome Programme of the Voyager I Station](/media/fb/033.jpg)

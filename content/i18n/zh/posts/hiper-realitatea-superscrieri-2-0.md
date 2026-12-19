@@ -1,10 +1,10 @@
 ---
 title: 超现实 超写 2.0
-summary: Citit În 感官表演 @Zilele Superscrieri #2，参与者：Olga Berar、Valentina Chiriță、Adrian Ciglenean、Sebastian Diamandi、Ada Mocanu 和 Alexandra Scânteianu。感谢 Friends for Friends 基金会！
+summary: 沉浸阅读 感官表演 @超写日 #2，参与者：奥尔加·贝拉尔、瓦伦蒂娜·基里察、阿德里安·奇格莱尼安、塞巴斯蒂安·迪亚曼迪、阿达·莫卡努 和 亚历山德拉·斯坎泰亚努。感谢 Friends for Friends 基金会！
 ---
-Citit În 感官表演 @Zilele Superscrieri #2
+沉浸阅读 感官表演 @超写日 #2
 
-参与者：Olga Berar、Valentina Chiriță、Adrian Ciglenean、Sebastian Diamandi、Ada Mocanu 和 Alexandra Scânteianu。
+参与者：奥尔加·贝拉尔、瓦伦蒂娜·基里察、阿德里安·奇格莱尼安、塞巴斯蒂安·迪亚曼迪、阿达·莫卡努 和 亚历山德拉·斯坎泰亚努。
 
 感谢 Friends for Friends 基金会！
 

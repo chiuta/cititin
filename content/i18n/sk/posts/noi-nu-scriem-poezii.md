@@ -2,7 +2,7 @@
 title: my nepíšeme básne, čítame akčné básne (✨mircea cărtărescu)
 summary: V každom okamihu niekde vo Vesmíre niekto nenapíše báseň. Takto to už nemôže pokračovať v Ľudovom ateneu vo Focșani, v piatok od 18:00 do 19:15. https://www.facebook.com/events/1670342719909620/
 ---
-![plagát citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
+![plagát Čítané v cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 
 V každom okamihu niekde vo Vesmíre niekto nenapíše báseň. Takto to už nemôže pokračovať v Ľudovom ateneu vo Focșani, v piatok od 18:00 do 19:15.  
 

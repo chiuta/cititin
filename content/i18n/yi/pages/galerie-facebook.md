@@ -1,8 +1,8 @@
 ---
 title: Facebook־גאַלעריע
-summary: בילדער פֿון דעם אַרכיוו פֿון דער Facebook־זײַט Voyager I • Citit În • orb.ro, 2012–2026.
+summary: בילדער פֿון דעם אַרכיוו פֿון דער Facebook־זײַט װױאַדזשער I • געלייענט אין • orb.ro, 2012–2026.
 ---
-בילדער פֿון דעם אַרכיוו פֿון דער Facebook־זײַט Voyager I • Citit În • orb.ro, 2012–2026.
+בילדער פֿון דעם אַרכיוו פֿון דער Facebook־זײַט װױאַדזשער I • געלייענט אין • orb.ro, 2012–2026.
 
 ![Facebook־גאַלעריע](/media/fb/020.png)
 

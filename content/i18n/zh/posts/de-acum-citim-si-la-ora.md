@@ -1,10 +1,10 @@
 ---
 title: 从现在起,我们也在课堂上阅读
-summary: Citit În 罗马尼亚语课,在 Focșani,5月6日12:30,Focșani 的 Spiru Haret 师范高中,应 Ion 老师 Carmen Ion 之邀。活动详情:
+summary: 沉浸阅读 罗马尼亚语课,在 福克沙尼,5月6日12:30,福克沙尼 的 斯皮鲁·哈雷特 师范高中,应 Ion 老师 卡尔门·约恩 之邀。活动详情:
 ---
 ![从现在起我们在课堂上也朗读](/media/2013/06/ora-de-romana-cover.jpg)
 
-Citit În 罗马尼亚语课,在 Focșani,5月6日12:30,Focșani 的 Spiru Haret 师范高中,应 Ion 之邀。Carmen Ion 老师。
+沉浸阅读 罗马尼亚语课,在 福克沙尼,5月6日12:30,福克沙尼 的 斯皮鲁·哈雷特 师范高中,应 Ion 之邀。卡尔门·约恩 老师。
 
 活动详情:
 

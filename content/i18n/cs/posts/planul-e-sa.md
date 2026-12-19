@@ -8,4 +8,4 @@ summary: hrajeme Iona Barbua dva kroky od domu, v němž se Ionu Barbuovi před 
 
 - hrajeme Iona Barbua přímo v jeho ulici, abychom proklouzli pod víčka jeho poetického vesmíru a oživili matematiku smyslů;
 
-- bereme s sebou 30 diváků, přesvědčíme je, aby zaplatili vstupenku za 55 lei, a poeticky jim nakapeme divadlo na „hlubinu klidného hřebene“, aby se na hodinu cítili básníky/básnířkami a snili nás: Luiza Ghindă, Adina Iftime, Mihai Dulea, Mara Țibuleac, Valentina Chiriță, Olga Berar, Adrian Ciglenean – Citit În.
+- bereme s sebou 30 diváků, přesvědčíme je, aby zaplatili vstupenku za 55 lei, a poeticky jim nakapeme divadlo na „hlubinu klidného hřebene“, aby se na hodinu cítili básníky/básnířkami a snili nás: Luiza Ghindă, Adina Iftime, Mihai Dulea, Mara Țibuleac, Valentina Chiriță, Olga Berar, Adrian Ciglenean – Čteno v.

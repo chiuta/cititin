@@ -1,14 +1,14 @@
 ---
-title: Citit În 라임 vs. 플로우, Slatina에서
-summary: 6월 16일 일요일 6시 – 연극과 감각시 공연. 힙합 서정시(Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Citit În이 감각적으로 해석하며, Slatina 학생들과 Victor Iacobescu 선생님이 특별 출연합니다.
+title: 속 읽기 라임 vs. 플로우, 슬라티나에서
+summary: 6월 16일 일요일 6시 – 연극과 감각시 공연. 힙합 서정시(노르제아틱, 키미에, 하르프코드, 빈, 아포릭, 비츠저, 니메니 알투). 속 읽기가 감각적으로 해석하며, 슬라티나 학생들과 빅토르 야코베스쿠 선생님이 특별 출연합니다.
 ---
-![Citit În 슬라티나에서 라임 대 플로우](/media/2013/06/rima-vs-flow-slatina.jpg)
+![속 읽기 슬라티나에서 라임 대 플로우](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 6월 16일 일요일 6시 – 연극과 감각시 공연.  
 
-힙합 서정시(Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’).  
+힙합 서정시(노르제아틱, 키미에, 하르프코드, 빈, 아포릭, 비츠저, 니메니 알투).  
 
-Citit În이 감각적으로 해석하며, Slatina 학생들과 Victor Iacobescu 선생님이 특별 출연합니다.
+속 읽기가 감각적으로 해석하며, 슬라티나 학생들과 빅토르 야코베스쿠 선생님이 특별 출연합니다.
 
 행사 자세히 보기:  
 
@@ -18,4 +18,4 @@ Citit În이 감각적으로 해석하며, Slatina 학생들과 Victor Iacobescu
 
 > **adiciglenean** · 2013-06-13
 >
-> 사진 저작권: Cojocar Vitalie
+> 사진 저작권: 코조카르 비탈리에

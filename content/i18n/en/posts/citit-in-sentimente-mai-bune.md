@@ -1,5 +1,5 @@
 ---
-title: Citit în better feelings
+title: Read In better feelings
 summary: Poetic theatre. Blind theatre. Submersive theatre.
 ---
 Poetic theatre. Blind theatre. Submersive theatre.
@@ -8,4 +8,4 @@ Poetic theatre. Blind theatre. Submersive theatre.
 
 **Where:** 10 Louis Blanc Street, Bucharest
 
-![Citit în better feelings](/media/fb/255.jpg)
+![Read In better feelings](/media/fb/255.jpg)

@@ -1,5 +1,5 @@
 ---
-title: Citit În tempo e espaço (1)
+title: Lido em tempo e espaço (1)
 summary: «Vive, dizes, no presente; vive só no presente. Mas eu não quero o presente, quero a realidade; quero as coisas que existem, não o tempo que as mede. O que é o presente? É algo relativo ao passado e ao futuro…
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

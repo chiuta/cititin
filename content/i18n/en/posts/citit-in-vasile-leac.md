@@ -1,5 +1,5 @@
 ---
-title: Citit În Vasile Leac
+title: Read In Vasile Leac
 summary: “The inner film” on Wednesday from 20:00 at A46 Venue. By popular demand, action poetry returns.
 ---
 “The inner film” on Wednesday from 20:00 at A46 Venue. By popular demand, action poetry returns.
@@ -8,6 +8,6 @@ summary: “The inner film” on Wednesday from 20:00 at A46 Venue. By popular d
 
 **Where:** A46 Venue, Bucharest
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Read In Vasile Leac](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Read In Vasile Leac](/media/fb/086.jpg)

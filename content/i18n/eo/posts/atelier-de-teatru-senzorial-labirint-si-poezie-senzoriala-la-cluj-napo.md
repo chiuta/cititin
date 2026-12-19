@@ -1,10 +1,10 @@
 ---
 title: Laborejo de senta labirinta teatro kaj senta poezio en Cluj-Napoca
-summary: unu el la ŝancoj esplori la sentan labirintan teatron kaj la sentan poetikon. Unu el la ŝancoj fariĝi parto de Citit În 🙂 detaloj pri la evento https://www.facebook.com/events/15294235
+summary: unu el la ŝancoj esplori la sentan labirintan teatron kaj la sentan poetikon. Unu el la ŝancoj fariĝi parto de Legita En 🙂 detaloj pri la evento https://www.facebook.com/events/15294235
 ---
 ![Laborejo de sensa labirinta teatro kaj sensa poezio en Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 
-unu el la ŝancoj esplori la sentan labirintan teatron kaj la sentan poetikon. Unu el la ŝancoj fariĝi parto de Citit În 🙂  
+unu el la ŝancoj esplori la sentan labirintan teatron kaj la sentan poetikon. Unu el la ŝancoj fariĝi parto de Legita En 🙂  
 
 detaloj pri la evento [https://www.facebook.com/events/152942358207186/](https://www.facebook.com/events/152942358207186/)
 

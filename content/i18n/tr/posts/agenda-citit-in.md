@@ -1,16 +1,16 @@
 ---
-title: Citit În Ajandası
-summary: Citit În Ajandası: 28 Mart – Citit În Saf Iv http://www.facebook.com/events/235673879911484/ 30 Mart – Citit În Goga http://www.facebook.com/events/488236034564431/ 2 Nisan – Citit În Nichita
+title: Okundu Ajandası
+summary: Okundu Ajandası: 28 Mart – Okundu Saf Iv http://www.facebook.com/events/235673879911484/ 30 Mart – Okundu Goga http://www.facebook.com/events/488236034564431/ 2 Nisan – Okundu Nichita
 ---
-Citit În Ajandası:  
+Okundu Ajandası:  
 
-28 Mart – Citit În Saf Iv [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 Mart – Okundu Saf Iv [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
-30 Mart – Citit În Goga  
+30 Mart – Okundu Goga  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-2 Nisan – Citit În Nichita http://www.facebook.com/events/633530923340821/  
+2 Nisan – Okundu Nichita http://www.facebook.com/events/633530923340821/  
 
 6 Nisan – Morrison (Oturma Odası Tiyatrosu'nda, onay bekleniyor)  
 

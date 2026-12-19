@@ -1,5 +1,5 @@
 ---
-title: Citit În time and space (1)
+title: Read In time and space (1)
 summary: “Live, you say, in the present;
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

@@ -1,10 +1,10 @@
 ---
 title: „Hagyjatok némán közöttetek járni, hogy csukott szemmel lépjek elétek.”
-summary: Citit În Lucian Blaga érzékszervi költészeti előadás. A Madárkalitkában!
+summary: Olvas Be Lucian Blaga érzékszervi költészeti előadás. A Madárkalitkában!
 ---
 ![Blaga plakát](/media/2015/04/afis-blaga.jpg)
 
-Citit În Lucian Blaga érzékszervi költészeti előadás. A Madárkalitkában (La Colivie)!
+Olvas Be Lucian Blaga érzékszervi költészeti előadás. A Madárkalitkában (La Colivie)!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

@@ -1,10 +1,10 @@
 ---
 title: 보통 공연 전에는 전단을 나눠 주지 않지만…
-summary: …할 때는 기쁜 마음으로 합니다. Brașov에서, Nichita를 위하여. 감사합니다, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …할 때는 기쁜 마음으로 합니다. 브라쇼브에서, 니키타를 위하여. 감사합니다, 라우라 라라, 아나마리아 그러디나리우 & 에글레 미시케
 ---
-…할 때는 기쁜 마음으로 합니다. Brașov에서, Nichita를 위하여.
+…할 때는 기쁜 마음으로 합니다. 브라쇼브에서, 니키타를 위하여.
 
-감[사합니다, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+감[사합니다, 라우라 라라, 아나마리아 그러디나리우 & 에글레 미시케
 
 ![2](/media/2015/08/2.jpg)](https://cititin.wordpress.com/wp-content/uploads/2015/08/2.jpg) ![3](/media/2015/08/3.jpg)
 

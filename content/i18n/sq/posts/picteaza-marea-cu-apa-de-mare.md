@@ -1,8 +1,8 @@
 ---
 title: “Pikturo detin me ujë deti”
-summary: është titulli i shfaqjes sonë të radhës të teatrit shqisor-labirint nën emrin “Citit În”. Pra, “Pikturo detin me ujë deti” në Parkun Herăstrău më 10, 11 dhe 12 gusht 🙂 Për rezervime,
+summary: është titulli i shfaqjes sonë të radhës të teatrit shqisor-labirint nën emrin “Lexuar Në”. Pra, “Pikturo detin me ujë deti” në Parkun Herăstrău më 10, 11 dhe 12 gusht 🙂 Për rezervime,
 ---
-është titulli i shfaqjes sonë të radhës të teatrit shqisor-labirint nën emrin “Citit În”.
+është titulli i shfaqjes sonë të radhës të teatrit shqisor-labirint nën emrin “Lexuar Në”.
 
 Pra, “Pikturo detin me ujë deti” në Parkun Herăstrău më 10, 11 dhe 12 gusht 🙂
 

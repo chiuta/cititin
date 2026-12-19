@@ -1,5 +1,5 @@
 ---
-title: Особливе частуваня про наших англомовных приятелів і любителів Pessoa
+title: Особливе частуваня про наших англомовных приятелів і любителів Пессоа
 summary: https://www.facebook.com/events/976443689065064/
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)

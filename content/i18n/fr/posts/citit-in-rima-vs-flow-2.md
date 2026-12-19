@@ -1,8 +1,8 @@
 ---
-title: Citit În Rime vs. Flow 2
+title: Lu Dans Rime vs. Flow 2
 summary: dans une usine. L’ancienne usine Flacăra de Cluj – lyrique hip-hop unplugged 🙂
 ---
-![Citit În Rimă vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![Lu Dans Rimă vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
 dans une usine. L’ancienne usine Flacăra de Cluj – lyrique hip-hop unplugged 🙂
 

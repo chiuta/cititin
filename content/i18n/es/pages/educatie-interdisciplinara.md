@@ -12,7 +12,7 @@ summary: Nuestro amigo, el caracol Costel, no aparece por ninguna parte. Preocup
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Leemos en cualquier cosa: poetas, poetisas, relatos de ciencia ficción y libros infantiles. Pero sobre todo Citit În Topârceanu, porque “solo un polluelo de herrerillo, en la copa de una haya enana, está con las plumas erizadas y haciéndose el ofendido: ¿Qué será? No es nada. Ha pasado el Rápido…”*
+*Leemos en cualquier cosa: poetas, poetisas, relatos de ciencia ficción y libros infantiles. Pero sobre todo Leído en Topârceanu, porque “solo un polluelo de herrerillo, en la copa de una haya enana, está con las plumas erizadas y haciéndose el ofendido: ¿Qué será? No es nada. Ha pasado el Rápido…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

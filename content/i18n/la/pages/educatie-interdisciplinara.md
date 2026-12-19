@@ -12,7 +12,7 @@ summary: Amicus noster, cochlea Costel, non invenitur. Sollicitati, amici auxili
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Legimus in omnibus: poetas, poetrias, narrationes scientifico-fictivas et libros pro pueris. Sed praesertim Citit În Topârceanu legimus, quia “solus pullus parus, in cacumine fagi nani, cum pennis horrentibus et iratum simulans: Quid sit? Nihil est. Praeteriit Velocissimus…”*
+*Legimus in omnibus: poetas, poetrias, narrationes scientifico-fictivas et libros pro pueris. Sed praesertim Lectum In Topârceanu legimus, quia “solus pullus parus, in cacumine fagi nani, cum pennis horrentibus et iratum simulans: Quid sit? Nihil est. Praeteriit Velocissimus…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

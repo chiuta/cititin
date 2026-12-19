@@ -1,8 +1,8 @@
 ---
 title: „Male das Meer mit Meerwasser“
-summary: so heißt unsere nächste sensorische Labyrinth-Theateraufführung unter dem Namen „Citit În“. Also „Male das Meer mit Meerwasser“ im Herăstrău-Park am 10., 11. und 12. August 🙂
+summary: so heißt unsere nächste sensorische Labyrinth-Theateraufführung unter dem Namen „Gelesen In“. Also „Male das Meer mit Meerwasser“ im Herăstrău-Park am 10., 11. und 12. August 🙂
 ---
-so heißt unsere nächste sensorische Labyrinth-Theateraufführung unter dem Namen „Citit În“.
+so heißt unsere nächste sensorische Labyrinth-Theateraufführung unter dem Namen „Gelesen In“.
 
 Also „Male das Meer mit Meerwasser“ im Herăstrău-Park am 10., 11. und 12. August 🙂
 

@@ -1,10 +1,10 @@
 ---
 title: Sensatio in Pharmacopolio!
-summary: Clusii-Napocae! Citit În et Centrum Resurrectionum pro Communitate ordinant a die X ad diem XVIII Novembris in Museo Pharmaciae, cum auxilio Musei Nationalis Historiae Transilvaniae, officinam introductoriam theatri sensorialis-labyrinthi.
+summary: Clusii-Napocae! Lectum In et Centrum Resurrectionum pro Communitate ordinant a die X ad diem XVIII Novembris in Museo Pharmaciae, cum auxilio Musei Nationalis Historiae Transilvaniae, officinam introductoriam theatri sensorialis-labyrinthi.
 ---
 ![Imago](/media/2012/11/pharmacy-mic1.jpg)
 
-Clusii-Napocae! Citit În et Centrum Resurrectionum pro Communitate ordinant a die X ad diem XVIII Novembris in Museo Pharmaciae, cum auxilio Musei Nationalis Historiae Transilvaniae, **officinam introductoriam theatri sensorialis-labyrinthi.**
+Clusii-Napocae! Lectum In et Centrum Resurrectionum pro Communitate ordinant a die X ad diem XVIII Novembris in Museo Pharmaciae, cum auxilio Musei Nationalis Historiae Transilvaniae, **officinam introductoriam theatri sensorialis-labyrinthi.**
 
 pretium participationis: LXXX RON Inscriptio et singula apud Laura 0744.185.949 et epistula electronica: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ vide infra, in commentariis, singula de formatore et methodo.
 >
 > De formatore:
 > 
-> Adrian Ciglenean pars est societatis theatri-sensorialis labyrinthi Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean pars est societatis theatri-sensorialis labyrinthi Lectum In (https://cititin.wordpress.com/)
 > 
 > et est initiator motus theatri sensorialis-labyrinthi in Romania.
 > 

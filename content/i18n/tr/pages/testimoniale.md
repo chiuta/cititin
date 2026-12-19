@@ -1,6 +1,6 @@
 ---
 title: Tanıklıklar
-summary: Omul Invizibil katılımcılarının tanıklıkları ve 1. bölümün güzergâhı – Cotrocirea.
+summary: Omul Invizibil katılımcılarının tanıklıkları ve 1. bölümün güzergâhı – Gizli Gezinti.
 ---
 Katılımcılar sürükleyici tiyatro dizimiz **Omul Invizibil** deneyimi hakkında ne diyor.
 
@@ -12,8 +12,8 @@ Katılımcılar sürükleyici tiyatro dizimiz **Omul Invizibil** deneyimi hakkı
 
 [▶ Omul Invizibil Tanıklıkları 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
-## Katılımcıların güzergâhı – 1. Bölüm: Cotrocirea
+## Katılımcıların güzergâhı – 1. Bölüm: Gizli Gezinti
 
-[▶ Omul Invizibil – 1. Bölüm: Cotrocirea](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
+[▶ Omul Invizibil – 1. Bölüm: Gizli Gezinti](https://www.youtube.com/watch?v=Y6VTuGdy8O0)
 
 Daha fazla içerik: [Medya](#/pagina/media) · [Etkinlikler](#/eticheta/eveniment) · [Rezervasyonlar](#/pagina/rezervari)

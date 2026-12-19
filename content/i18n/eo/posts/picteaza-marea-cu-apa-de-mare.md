@@ -1,8 +1,8 @@
 ---
 title: “Pentru la maron per mara akvo”
-summary: estas la titolo de nia sekva spektaklo de senspertea labirinta teatro sub la nomo “Citit În”. Do, “Pentru la maron per mara akvo” en la Herăstrău-parko la 10-an, 11-an kaj 12-an de aŭgusto 🙂 Por rezervoj,
+summary: estas la titolo de nia sekva spektaklo de senspertea labirinta teatro sub la nomo “Legita En”. Do, “Pentru la maron per mara akvo” en la Herăstrău-parko la 10-an, 11-an kaj 12-an de aŭgusto 🙂 Por rezervoj,
 ---
-estas la titolo de nia sekva spektaklo de senspertea labirinta teatro sub la nomo “Citit În”.
+estas la titolo de nia sekva spektaklo de senspertea labirinta teatro sub la nomo “Legita En”.
 
 Do, “Pentru la maron per mara akvo” en la Herăstrău-parko la 10-an, 11-an kaj 12-an de aŭgusto 🙂
 

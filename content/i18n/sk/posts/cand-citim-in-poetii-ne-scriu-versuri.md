@@ -1,8 +1,8 @@
 ---
 title: keď čítame (v), básnici nám píšu verše
-summary: Pre Citit În Iv Naivný máme: • Poéziu, ktorá sa dosiaľ nikdy nečítala • 4 performerov, 35 stoličiek a jedného básnika (samotného Iva) 💫 odkaz na udalosť
+summary: Pre Čítané v Iv Naivný máme: • Poéziu, ktorá sa dosiaľ nikdy nečítala • 4 performerov, 35 stoličiek a jedného básnika (samotného Iva) 💫 odkaz na udalosť
 ---
-Pre Citit În Iv Naivný máme:
+Pre Čítané v Iv Naivný máme:
 
 • Poéziu, ktorá sa dosiaľ nikdy nečítala
 

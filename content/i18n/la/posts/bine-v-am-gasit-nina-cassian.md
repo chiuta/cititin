@@ -1,8 +1,8 @@
 ---
 title: Bene. Vos invenimus Nina Cassian
-summary: Spectaculum poeticum non visuale laboratorii Citit În.
+summary: Spectaculum poeticum non visuale laboratorii Lectum In.
 ---
-Spectaculum poeticum non visuale laboratorii Citit În.
+Spectaculum poeticum non visuale laboratorii Lectum In.
 
 **Quando:** XVIII Octobris 2026, 17:00
 

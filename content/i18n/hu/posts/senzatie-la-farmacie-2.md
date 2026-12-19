@@ -1,10 +1,10 @@
 ---
 title: Szenzáció a Gyógyszertárban!
-summary: Kolozsvár! A Citit În és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával bevezető érzékszervi-labirintus színházi műhelyt szervez.
+summary: Kolozsvár! A Olvas Be és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával bevezető érzékszervi-labirintus színházi műhelyt szervez.
 ---
 ![Kép](/media/2012/11/pharmacy-mic1.jpg)
 
-Kolozsvár! A Citit În és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával **bevezető érzékszervi-labirintus színházi műhelyt** szervez.
+Kolozsvár! A Olvas Be és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával **bevezető érzékszervi-labirintus színházi műhelyt** szervez.
 
 részvételi díj: 80 RON. Jelentkezés és részletek Lauránál: 0744.185.949 és e-mail: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ az oktatóról és a módszerről lásd lent, a hozzászólásokban.
 >
 > Az oktatóról:
 > 
-> Adrian Ciglenean a Citit În érzékszervi-labirintus színtársulat tagja (https://cititin.wordpress.com/)
+> Adrian Ciglenean a Olvas Be érzékszervi-labirintus színtársulat tagja (https://cititin.wordpress.com/)
 > 
 > és a romániai érzékszervi-labirintus színházi mozgalom kezdeményezője.
 > 

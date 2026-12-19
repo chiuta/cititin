@@ -6,6 +6,6 @@ summary: “Atunci avilo o bondaro. Thaj sar phirelas ando šukare kaje-parne li
 
 “Tu, bondaro”, phendem leske, “na dikhes ke angla tute si jekh geamo thaj ke anda leste o drom so pačas ke si slobodno si numa jekh iluzija? Ke dikhes prekal leste, na šaj te dikhes. E sasti zabluda tut zadržinel thaj tut cirdel ki phuv. Avka pelam thaj amen: pelas pes, korarde katar e prozračipe. Probuin tu pe ćaćo vaj pe čhavo, kaj dikhes ke naj khanči…”
 
-![citit in naum kopija](/media/2016/07/citit-in-naum-copy.jpg)
+![ćitino ande naum kopija](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

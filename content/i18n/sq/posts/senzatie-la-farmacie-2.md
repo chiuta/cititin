@@ -1,10 +1,10 @@
 ---
 title: Sensacion në Farmaci!
-summary: Cluj-Napoca! Citit În dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një punëtori hyrëse e teatrit shqisor-labirint.
+summary: Cluj-Napoca! Lexuar Në dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një punëtori hyrëse e teatrit shqisor-labirint.
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një **punëtori hyrëse e teatrit shqisor-labirint.**
+Cluj-Napoca! Lexuar Në dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një **punëtori hyrëse e teatrit shqisor-labirint.**
 
 tarifa e pjesëmarrjes: 80 RON Regjistrimi dhe detajet te Laura 0744.185.949 dhe email: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ shihni më poshtë, në komente, detaje për trajnerin dhe metodën.
 >
 > Për trajnerin:
 > 
-> Adrian Ciglenean është pjesë e kompanisë së teatrit shqisor-labirint Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean është pjesë e kompanisë së teatrit shqisor-labirint Lexuar Në (https://cititin.wordpress.com/)
 > 
 > dhe është iniciatori i lëvizjes së teatrit shqisor-labirint në Rumani.
 > 

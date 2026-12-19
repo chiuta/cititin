@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Nina Cassian
-summary: Nevidebla poezia spektaklo de la laboratorio Citit În.
+title: Bone. Mi trovis vin Nina Cassian
+summary: Nevidebla poezia spektaklo de la laboratorio Legita En.
 ---
-Nevidebla poezia spektaklo de la laboratorio Citit În.
+Nevidebla poezia spektaklo de la laboratorio Legita En.
 
 **Kiam:** la 18-an de oktobro 2026, 17:00
 
@@ -10,4 +10,4 @@ Nevidebla poezia spektaklo de la laboratorio Citit În.
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bone. Mi trovis vin Nina Cassian](/media/fb/151.jpg)

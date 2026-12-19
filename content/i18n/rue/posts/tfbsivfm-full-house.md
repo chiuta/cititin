@@ -1,12 +1,12 @@
 ---
 title: TFBșiVFM full house
-summary: Представліня завтра, 2 юлія, імерзівного спектаклю Молодость без старости і Жытя без смерти ся одбудне при закрытім залі. Дякуєме ARCUB за включіня спектаклю до пілотной програмы #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale і нашым партнерам за підтримку.
+summary: Представліня завтра, 2 юлія, імерзівного спектаклю Молодость без старости і Жытя без смерти ся одбудне при закрытім залі. Дякуєме АРКУБ за включіня спектаклю до пілотной програмы #BucurestiReImaginat – Стіпендії ідей про културны проєкты і нашым партнерам за підтримку.
 ---
 Представліня завтра, 2 юлія, імерзівного спектаклю Молодость без старости і Жытя без смерти ся одбудне при закрытім залі.
 
-Дякуєме ARCUB за включіня спектаклю до пілотной програмы #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale і нашым партнерам за підтримку: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
+Дякуєме АРКУБ за включіня спектаклю до пілотной програмы #BucurestiReImaginat – Стіпендії ідей про културны проєкты і нашым партнерам за підтримку: Ентертікс, 5ensi, Арес & Тетра Системс Ґард, ФЕПЕР С.А., Пипера Бізнес Тавер, FIX&PLAY Service GSM, Ґлобалворз, Пінеал Гелскер
 
-TFBșiVFM є серіал імерзівных спектаклів о емблематічных місцях і людях з міста. Перша епізода, Victoriei/Pipera, є продукція Citit În про Teatrul Apropo.
+TFBșiVFM є серіал імерзівных спектаклів о емблематічных місцях і людях з міста. Перша епізода, Вікторіей/Pipera, є продукція Чітане В про Театр Апропо.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

@@ -1,8 +1,8 @@
 ---
-title: Citit În Morrison
+title: Legita En Morrison
 summary: sabate, ĉe Teatrul de Sufragerie. La detaloj de la evento ĉi tie: http://www.facebook.com/events/597133500300652/
 ---
-![Citit În Morrison](/media/2013/02/jim-morrison.jpg)
+![Legita En Morrison](/media/2013/02/jim-morrison.jpg)
 
 sabate, ĉe Teatrul de Sufragerie.  
 

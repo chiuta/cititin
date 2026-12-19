@@ -10,7 +10,7 @@ summary: … որովհետև նրանցն է վերջին պոեզիան, որ�
 
 [https://www.facebook.com/events/149110281944753/](https://www.facebook.com/events/149110281944753/)
 
-Շնորհակալություն, Vali Petridean, ֆոնային պատկերազարդումն օգտագործելու իրավունքի համար  
+Շնորհակալություն, Վալի Պետրիդեան, ֆոնային պատկերազարդումն օգտագործելու իրավունքի համար  
 
 [http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 

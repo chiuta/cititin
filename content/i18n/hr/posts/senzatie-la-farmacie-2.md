@@ -1,10 +1,10 @@
 ---
 title: Senzacija u ljekarni!
-summary: Cluj-Napoca! Citit În i Centar za resurse za zajednicu organiziraju od 10. do 18. studenoga u Muzeju ljekarništva, uz potporu Nacionalnog muzeja povijesti Transilvanije, uvodnu radionicu
+summary: Cluj-Napoca! Čitano u i Centar za resurse za zajednicu organiziraju od 10. do 18. studenoga u Muzeju ljekarništva, uz potporu Nacionalnog muzeja povijesti Transilvanije, uvodnu radionicu
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Citit În i Centar za resurse za zajednicu organiziraju od 10. do 18. studenoga u Muzeju ljekarništva, uz potporu Nacionalnog muzeja povijesti Transilvanije, **uvodnu radionicu senzornog kazališta-labirinta.**
+Cluj-Napoca! Čitano u i Centar za resurse za zajednicu organiziraju od 10. do 18. studenoga u Muzeju ljekarništva, uz potporu Nacionalnog muzeja povijesti Transilvanije, **uvodnu radionicu senzornog kazališta-labirinta.**
 
 kotizacija: 80 RON. Prijave i pojedinosti kod Laure 0744.185.949 i e-mailom: lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ vidi dolje, u komentarima, pojedinosti o treneru i metodi.
 >
 > O treneru:
 > 
-> Adrian Ciglenean član je osjetilno-labirintske kazališne družine Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean član je osjetilno-labirintske kazališne družine Čitano u (https://cititin.wordpress.com/)
 > 
 > i začetnik pokreta osjetilno-labirintskog kazališta u Rumunjskoj.
 > 

@@ -1,7 +1,7 @@
 ---
-title: Բարի գալուստ Cluj
-summary: Բարի գալուստ Cluj՝ Citit În Rumi-ի մասին, հոդվածը 5-րդ էջում
+title: Բարի գալուստ Կլուժ
+summary: Բարի գալուստ Կլուժ՝ Կարդացված Ռումիի մասին, հոդվածը 5-րդ էջում
 ---
-[Բարի գալուստ Cluj](http://www.transilvanialive.ro/sites/default/files/no222_trreporter.pdf)
+[Բարի գալուստ Կլուժ](http://www.transilvanialive.ro/sites/default/files/no222_trreporter.pdf)
 
-Citit În Rumi-ի մասին, հոդվածը 5-րդ էջում
+Կարդացված Ռումիի մասին, հոդվածը 5-րդ էջում

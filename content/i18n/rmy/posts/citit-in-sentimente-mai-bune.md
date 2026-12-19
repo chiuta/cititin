@@ -1,5 +1,5 @@
 ---
-title: Citit în maj lače simtimata
+title: Ćitino ande maj lače simtimata
 summary: Poetikano teatro. Koro teatro. Subersivo teatro.
 ---
 Poetikano teatro. Koro teatro. Subersivo teatro.
@@ -8,4 +8,4 @@ Poetikano teatro. Koro teatro. Subersivo teatro.
 
 **Kaj:** Ulica Louis Blanc nr. 10, Bukurešti
 
-![Citit în maj mište simtimata](/media/fb/255.jpg)
+![Ćitino ande maj mište simtimata](/media/fb/255.jpg)

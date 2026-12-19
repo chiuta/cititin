@@ -1,5 +1,5 @@
 ---
-title: Citit În Üç
+title: Okundu Üç
 summary: 5 Kasım Pazartesi, Casa Carol 53. Saat 21. Davet ediyoruz, nefes alıyoruz, gözlerimizi kapatıyor ve okuyoruz.
 ---
 **5 Kasım Pazartesi, Casa Carol 53. Saat 21. Davet ediyoruz, nefes alıyoruz, gözlerimizi kapatıyor ve okuyoruz.**

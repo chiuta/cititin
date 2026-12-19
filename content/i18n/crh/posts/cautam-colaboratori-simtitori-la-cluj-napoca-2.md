@@ -16,4 +16,4 @@ Niyetleriñniñ cidiyligine bizni inandırmaq içün, adıñnı ve telefon numar
 
 2) özüñe soñki yapqan muvafaqiyetli ediye ne edi?  
 
-Soñra 20 MAYISTA saat 19:00’de Drumul Ceaiului’nda, Baba Novac sokağı 16 No.’da keçecek Citit În Könüllileri areket toplaşuvına kel, temel daşını birge qoyalım
+Soñra 20 MAYISTA saat 19:00’de Drumul Ceaiului’nda, Baba Novac sokağı 16 No.’da keçecek Oqu İçinde Könüllileri areket toplaşuvına kel, temel daşını birge qoyalım

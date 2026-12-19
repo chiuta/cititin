@@ -1,18 +1,18 @@
 ---
-title: Bine. V-am găsit HOTEL COSMOS
-summary: Fractaliaから刊行されVasile Leacが編纂したルーマニアSF詩アンソロジー『Hotel Cosmos』に基づく非視覚的な演劇公演。宇宙ステーションでの、心奪われる日曜日。
+title: ようこそ、見つけました ホテル・コスモス
+summary: Fractaliaから刊行されヴァシレ・レアクが編纂したルーマニアSF詩アンソロジー『ホテル・コスモス』に基づく非視覚的な演劇公演。宇宙ステーションでの、心奪われる日曜日。
 ---
-Fractaliaから刊行されVasile Leacが編纂したルーマニアSF詩アンソロジー『Hotel Cosmos』に基づく非視覚的な演劇公演。宇宙ステーションでの、心奪われる日曜日。
+Fractaliaから刊行されヴァシレ・レアクが編纂したルーマニアSF詩アンソロジー『ホテル・コスモス』に基づく非視覚的な演劇公演。宇宙ステーションでの、心奪われる日曜日。
 
 **日時：** 2026年11月22日 17:00
 
-**場所：** Strada Grigore Alexandrescu 14, București
+**場所：** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約と詳細（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit ホテル・コスモス](/media/fb/018.jpg)
+![ようこそ、見つけました ホテル・コスモス](/media/fb/018.jpg)
 
-![Bine. V-am găsit ホテル・コスモス](/media/fb/312.jpg)
+![ようこそ、見つけました ホテル・コスモス](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit ホテル・コスモス](/media/fb/310.jpg)
+![ようこそ、見つけました ホテル・コスモス](/media/fb/310.jpg)

@@ -1,5 +1,5 @@
 ---
-title: 两次 Topîrceanu，献给小朋友和大朋友
+title: 两次 托帕尔切亚努，献给小朋友和大朋友
 summary: 6月1日我们尽情地过了童年，因为我们5月28日在 Arthub 开门，6月4日关门。有《快车》，也有《小公务员的回答》，《蟋蟀与蚂蚁》，还有《关于一次离婚》——全方位的童年，适合各种口味。
 ---
 6月1日我们尽情地过了童年，因为我们5月28日在 Arthub 开门，6月4日关门。有《快车》，也有《小公务员的回答》，《蟋蟀与蚂蚁》，还有《关于一次离婚》——全方位的童年，适合各种口味。
@@ -8,9 +8,9 @@ summary: 6月1日我们尽情地过了童年，因为我们5月28日在 Arthub �
 
 ![](/media/2023/06/cover-fb-toparceanu.png)
 
-[Topîrceanu 1 活动链接](https://www.facebook.com/events/1310989612841999)
+[托帕尔切亚努 1 活动链接](https://www.facebook.com/events/1310989612841999)
 
-[Topîrceanu 2 活动链接](https://www.facebook.com/events/520864873442754)
+[托帕尔切亚努 2 活动链接](https://www.facebook.com/events/520864873442754)
 
 ![托帕尔切亚努演两场,给小朋友和大朋友](/media/fb/025.jpg)
 

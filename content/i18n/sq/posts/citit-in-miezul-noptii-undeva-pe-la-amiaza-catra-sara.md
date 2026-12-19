@@ -1,8 +1,8 @@
 ---
-title: Citit În Mesnatën diku nga mesdita drejt mbrëmjes.
+title: Lexuar Në Mesnatën diku nga mesdita drejt mbrëmjes.
 summary: Cluj-Napoca. Lansimi i parë shqisor i albumit ever! 🙂 detaje të ngjarjes këtu: https://www.facebook.com/events/439389709483253/
 ---
-![Citit În Mesnata diku rreth mesditës drejt mbrëmjes.](/media/2013/04/miezul-noptii-alb.jpg)
+![Lexuar Në Mesnata diku rreth mesditës drejt mbrëmjes.](/media/2013/04/miezul-noptii-alb.jpg)
 
 Cluj-Napoca. Lansimi i parë shqisor i albumit ever! 🙂
 
@@ -10,4 +10,4 @@ detaje të ngjarjes këtu:
 
 [https://www.facebook.com/events/439389709483253/](https://www.facebook.com/events/439389709483253/)
 
-![Citit În Mesnata diku rreth mesditës drejt mbrëmjes.](/media/fb/283.jpg)
+![Lexuar Në Mesnata diku rreth mesditës drejt mbrëmjes.](/media/fb/283.jpg)

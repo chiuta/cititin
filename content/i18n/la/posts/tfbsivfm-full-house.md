@@ -6,7 +6,7 @@ Repraesentatio cras, die II Iulii, spectaculi immersivi Iuventus sine Senectute 
 
 Gratias agimus ARCUB quod spectaculum in programma pilotum #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale inclusit et sociis nostris pro auxilio: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBetVFM est series spectaculorum immersivorum de locis et hominibus urbis emblematicis. Primum exemplum, Victoriei/Pipera, a Citit În pro Theatro Apropo producitur.
+TFBetVFM est series spectaculorum immersivorum de locis et hominibus urbis emblematicis. Primum exemplum, Victoriei/Pipera, a Lectum In pro Theatro Apropo producitur.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

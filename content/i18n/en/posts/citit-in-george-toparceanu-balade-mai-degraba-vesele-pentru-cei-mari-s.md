@@ -1,5 +1,5 @@
 ---
-title: Citit În George Topârceanu (rather cheerful ballads for grown-ups and little ones)
+title: Read In George Topârceanu (rather cheerful ballads for grown-ups and little ones)
 summary: https://www.facebook.com/events/1423440081293319/
 ---
 ![poster toparceanu final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
@@ -22,9 +22,9 @@ The Express has just gone by…”
 
 G. Topârceanu – The Express
 
-![Citit În George Topârceanu (rather cheerful ballads for grown-ups and children alike)](/media/fb/107.jpg)
+![Read In George Topârceanu (rather cheerful ballads for grown-ups and children alike)](/media/fb/107.jpg)
 
 
-![Citit În George Topârceanu (rather cheerful ballads for grown-ups and children alike)](/media/fb/103.jpg)
+![Read In George Topârceanu (rather cheerful ballads for grown-ups and children alike)](/media/fb/103.jpg)
 
-![Citit În George Topârceanu (rather cheerful ballads for grown-ups and children alike)](/media/fb/106.jpg)
+![Read In George Topârceanu (rather cheerful ballads for grown-ups and children alike)](/media/fb/106.jpg)

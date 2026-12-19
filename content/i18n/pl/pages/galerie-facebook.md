@@ -1,8 +1,8 @@
 ---
 title: Galeria Facebooka
-summary: Obrazy z archiwum strony na Facebooku Voyager I • Citit În • orb.ro, 2012–2026.
+summary: Obrazy z archiwum strony na Facebooku Voyager I • Czytane w • orb.ro, 2012–2026.
 ---
-Obrazy z archiwum strony na Facebooku Voyager I • Citit În • orb.ro, 2012–2026.
+Obrazy z archiwum strony na Facebooku Voyager I • Czytane w • orb.ro, 2012–2026.
 
 ![Galeria Facebooka](/media/fb/020.png)
 

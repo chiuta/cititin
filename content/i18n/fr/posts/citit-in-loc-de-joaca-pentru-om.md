@@ -1,5 +1,5 @@
 ---
-title: Citit În – un terrain de jeu pour l’humain
+title: Lu Dans – un terrain de jeu pour l’humain
 summary: Séance ouverte du laboratoire.
 ---
 Séance ouverte du laboratoire.

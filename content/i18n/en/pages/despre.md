@@ -1,8 +1,8 @@
 ---
 title: About ORB
-summary: ORB gathers in one place the articles of the Citit În blog — a transdisciplinary laboratory of action poetry, with immersive poetic events in which the audience reads and listens with eyes closed.
+summary: ORB gathers in one place the articles of the Read In blog — a transdisciplinary laboratory of action poetry, with immersive poetic events in which the audience reads and listens with eyes closed.
 ---
-**ORB** gathers in one place the articles of the **Citit În** blog — a transdisciplinary laboratory of action poetry, with immersive poetic events in which the audience reads and listens with eyes closed.
+**ORB** gathers in one place the articles of the **Read In** blog — a transdisciplinary laboratory of action poetry, with immersive poetic events in which the audience reads and listens with eyes closed.
 
 ## The archive
 
@@ -16,7 +16,7 @@ Contact: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## About orb.ro
 
-orb.ro is a unique brand on the cultural events market, based on more than 15 years of research and immersive performance production by the interdisciplinary artistic laboratory Citit În. Whether it is theatre performances, book launches or immersive business cards for commercial brands, orb.ro constantly seeks the experience of the poetic in theatre and poetry in action. The hallmark of our events is the reconciliation of the sensory perceptions of the real beyond the masks of reality.
+orb.ro is a unique brand on the cultural events market, based on more than 15 years of research and immersive performance production by the interdisciplinary artistic laboratory Read In. Whether it is theatre performances, book launches or immersive business cards for commercial brands, orb.ro constantly seeks the experience of the poetic in theatre and poetry in action. The hallmark of our events is the reconciliation of the sensory perceptions of the real beyond the masks of reality.
 
 > “Ernesto Sábato and Gellu Naum approach blindness as a way into the subconscious, though a subconscious different from the one theorised by Jung. For Gellu Naum, blindness becomes one of the alchemical paths that ‘wash’ a person of darkness.” — Dana Pârvan-Jenaru ([read more](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
@@ -24,7 +24,7 @@ orb.ro is a unique brand on the cultural events market, based on more than 15 ye
 
 ## The Invisible Man
 
-The Invisible Man is an immersive theatre series profiling emblematic people and places of Bucharest’s neighbourhoods. Inspired by the novels of the same name by H.G. Wells and Ralph Ellison, the series freely explores the facets of invisibility, from social discrimination to various forms of self-sabotage. Episode 1 – “Cotrocirea” was a public showing of the “Invisible Actor” immersive theatre workshop (November 2024, Kultur 21, Cotroceni).
+The Invisible Man is an immersive theatre series profiling emblematic people and places of Bucharest’s neighbourhoods. Inspired by the novels of the same name by H.G. Wells and Ralph Ellison, the series freely explores the facets of invisibility, from social discrimination to various forms of self-sabotage. Episode 1 – “The Rummaging” was a public showing of the “Invisible Actor” immersive theatre workshop (November 2024, Kultur 21, Cotroceni).
 
 ## The Voyager I Station
 

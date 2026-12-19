@@ -1,8 +1,8 @@
 ---
 title: hyper-reality superscrieri 2.0
-summary: sensory performance Citit În @Superscrieri Days 2
+summary: sensory performance Read In @Superscrieri Days 2
 ---
-sensory performance Citit În @Superscrieri Days #2
+sensory performance Read In @Superscrieri Days #2
 
 with Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu and Alexandra Scânteianu.
 

@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit AER CU DIAMANTE
-summary: Citit În laboratoriyasınıñ körmeksiz poetik temaşası.
+title: Yahşı. Sizni tapqanmen ELMASLI HAVA
+summary: Oqu İçinde laboratoriyasınıñ körmeksiz poetik temaşası.
 ---
-Citit În laboratoriyasınıñ körmeksiz poetik temaşası.
+Oqu İçinde laboratoriyasınıñ körmeksiz poetik temaşası.
 
 **Vaqıt:** 25 oktâbr 2026, saat 17:00
 

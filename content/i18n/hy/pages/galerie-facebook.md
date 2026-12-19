@@ -1,8 +1,8 @@
 ---
 title: Facebook-յան պատկերասրահ
-summary: Պատկերներ «Voyager I • Citit În • orb.ro» Facebook-էջի արխիվից, 2012–2026:
+summary: Պատկերներ «Voyager I • Կարդացված • orb.ro» Facebook-էջի արխիվից, 2012–2026:
 ---
-Պատկերներ «Voyager I • Citit În • orb.ro» Facebook-էջի արխիվից, 2012–2026:
+Պատկերներ «Voyager I • Կարդացված • orb.ro» Facebook-էջի արխիվից, 2012–2026:
 
 ![Facebook-յան պատկերասրահ](/media/fb/020.png)
 

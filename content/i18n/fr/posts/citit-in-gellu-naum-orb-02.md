@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Lu dans gellu naum
 summary: Nous attrapons Olga Berar par le violon et rendons visite en rêve à monsieur Gellu.
 ---
 Nous attrapons Olga Berar par le violon et rendons visite en rêve à monsieur Gellu.
@@ -8,4 +8,4 @@ Nous attrapons Olga Berar par le violon et rendons visite en rêve à monsieur G
 
 **Où:** Show-room Louis Blanc no 10, derrière le Gouvernement
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Lu dans gellu naum](/media/fb/183.jpg)

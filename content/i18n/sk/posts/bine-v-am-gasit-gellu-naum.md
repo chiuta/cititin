@@ -1,8 +1,8 @@
 ---
 title: Dobre. Našli sme vás Gellu Naum
-summary: Nevizuálne poetické predstavenie laboratória Citit În.
+summary: Nevizuálne poetické predstavenie laboratória Čítané v.
 ---
-Nevizuálne poetické predstavenie laboratória Citit În.
+Nevizuálne poetické predstavenie laboratória Čítané v.
 
 **Kedy:** 11. októbra 2026, 17:00
 

@@ -16,4 +16,4 @@ Te amen ćhiv-ti pakjan ko tuke ćaćipen, bičhal o anav thaj o telefonoski num
 
 2) savo sas o paluno mišto ćhorbipen so ćhives pe peste?  
 
-Pala kava aves pe 20 MAJO ko 19:00 ora ko khetanipen Citit În Volontari kaj ka ovel ko drom Baba Novac nr. 16 ko Drumul Ceaiului te ćhivas e bunjaki e bazaske
+Pala kava aves pe 20 MAJO ko 19:00 ora ko khetanipen Ćitino Ande Volontari kaj ka ovel ko drom Baba Novac nr. 16 ko Drumul Ceaiului te ćhivas e bunjaki e bazaske

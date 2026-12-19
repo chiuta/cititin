@@ -1,8 +1,8 @@
 ---
 title: Hissiy Atıştırmalar II
-summary: Cumartesi ve pazar Tete-a-Tete Herăstrău Parkında Citit În'niñ ekinci hissiy pikniğine ev sahipligi yaptı. Sade ve unutılmaz bir atıştırmadan daa güzel ne ola bilir? )
+summary: Cumartesi ve pazar Tete-a-Tete Herăstrău Parkında Oqu İçinde'niñ ekinci hissiy pikniğine ev sahipligi yaptı. Sade ve unutılmaz bir atıştırmadan daa güzel ne ola bilir? )
 ---
-Cumartesi ve pazar (28, 29 iyül) Tete-a-Tete Herăstrău Parkında Citit În'niñ ekinci hissiy pikniğine ev sahipligi yaptı.
+Cumartesi ve pazar (28, 29 iyül) Tete-a-Tete Herăstrău Parkında Oqu İçinde'niñ ekinci hissiy pikniğine ev sahipligi yaptı.
 
 Sade ve unutılmaz bir atıştırmadan daa güzel ne ola bilir? (Avgustnıñ ortasında dostlar ile mol bir ögle yemegi :))
 

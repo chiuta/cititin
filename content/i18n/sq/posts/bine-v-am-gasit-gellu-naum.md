@@ -1,8 +1,8 @@
 ---
-title: Bine. V-am găsit Gellu Naum
-summary: Shfaqje poetike jo-vizuale e laboratorit Citit În.
+title: Mirë se ju gjeta Gellu Naum
+summary: Shfaqje poetike jo-vizuale e laboratorit Lexuar Në.
 ---
-Shfaqje poetike jo-vizuale e laboratorit Citit În.
+Shfaqje poetike jo-vizuale e laboratorit Lexuar Në.
 
 **Kur:** 11 tetor 2026, 17:00
 

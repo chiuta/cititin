@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit HOTEL COSMOS
+title: Dobrze Was zastać HOTEL COSMOS
 summary: Niewizualny spektakl teatralny oparty na antologii rumuńskiej poezji science fiction „Hotel Cosmos”, wydanej przez Fractalia i pod redakcją Vasile Leaca. Porywające niedziele na spacji stacjalnej.
 ---
 Niewizualny spektakl teatralny oparty na antologii rumuńskiej poezji science fiction „Hotel Cosmos”, wydanej przez Fractalia i pod redakcją Vasile Leaca. Porywające niedziele na spacji stacjalnej.
@@ -10,9 +10,9 @@ Niewizualny spektakl teatralny oparty na antologii rumuńskiej poezji science fi
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Dobrze Was zastać HOTEL COSMOS](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Dobrze Was zastać HOTEL COSMOS](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Dobrze Was zastać HOTEL COSMOS](/media/fb/310.jpg)

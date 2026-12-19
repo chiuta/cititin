@@ -1,10 +1,10 @@
 ---
 title: Sensation à la Pharmacie !
-summary: Cluj-Napoca ! Citit În et le Centre de ressources pour la communauté organisent du 10 au 18 novembre au Musée de la pharmacie, avec le soutien du Musée national d’histoire de la Transylvanie, un
+summary: Cluj-Napoca ! Lu Dans et le Centre de ressources pour la communauté organisent du 10 au 18 novembre au Musée de la pharmacie, avec le soutien du Musée national d’histoire de la Transylvanie, un
 ---
 ![Image](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca ! Citit În et le Centre de ressources pour la communauté organisent du 10 au 18 novembre au Musée de la pharmacie, avec le soutien du Musée national d’histoire de la Transylvanie, un **atelier d’initiation au théâtre sensoriel-labyrinthe.**
+Cluj-Napoca ! Lu Dans et le Centre de ressources pour la communauté organisent du 10 au 18 novembre au Musée de la pharmacie, avec le soutien du Musée national d’histoire de la Transylvanie, un **atelier d’initiation au théâtre sensoriel-labyrinthe.**
 
 frais de participation : 80 RON Inscription et détails auprès de Laura 0744.185.949 et par e-mail : lauraalicu@yahoo.com
 
@@ -38,7 +38,7 @@ voir plus bas, dans les commentaires, des détails sur le formateur et la métho
 >
 > À propos du formateur :
 > 
-> Adrian Ciglenean fait partie de la compagnie de théâtre sensoriel-labyrinthe Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean fait partie de la compagnie de théâtre sensoriel-labyrinthe Lu Dans (https://cititin.wordpress.com/)
 > 
 > et il est l’initiateur du mouvement de théâtre sensoriel-labyrinthe en Roumanie.
 > 

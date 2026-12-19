@@ -10,4 +10,4 @@ Spectaculum theatri non-visualis cum Adina Iftime, Olga Berar et Adrian Ciglenea
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Moderatio Poetica Festorum](/media/fb/010.jpg)
+![Bene. Vos inveni Moderatio Poetica Festorum](/media/fb/010.jpg)

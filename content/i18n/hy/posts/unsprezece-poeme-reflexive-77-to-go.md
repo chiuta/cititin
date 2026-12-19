@@ -1,10 +1,10 @@
 ---
 title: տասնմեկ ռեֆլեքսիվ բանաստեղծություն (77 to go…)
-summary: զգայական պոեզիայի ներկայացում ArtYourself Gallery-ում՝ No.88 նախագծի շրջանակում https://www.facebook.com/events/1784308445128329/
+summary: զգայական պոեզիայի ներկայացում ԱրթՅորսելֆ պատկերասրահում՝ No.88 նախագծի շրջանակում https://www.facebook.com/events/1784308445128329/
 ---
-![citit in reflexive 3 ազդագիր](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![Կարդացված reflexive 3 ազդագիր](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-զգայական պոեզիայի ներկայացում ArtYourself Gallery-ում՝ [No.88](http://bit.ly/1HYyZBE) նախագծի շրջանակում
+զգայական պոեզիայի ներկայացում ԱրթՅորսելֆ պատկերասրահում՝ [No.88](http://bit.ly/1HYyZBE) նախագծի շրջանակում
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 
@@ -20,4 +20,4 @@ summary: զգայական պոեզիայի ներկայացում ArtYourself Ga
 
 սիրում եմ այն, դա համոզում է ինձ, որ իմը չէ»
 
-Val Chimic
+Վալ Կիմիկ

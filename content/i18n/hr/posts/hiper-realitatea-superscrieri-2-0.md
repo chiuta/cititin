@@ -1,8 +1,8 @@
 ---
 title: hiper-stvarnost superscrieri 2.0
-summary: senzorna izvedba Citit În @Zilele Superscrieri #2 s Olgom Berar, Valentinom Chiriță, Adrianom Ciglenean, Sebastianom Diamandi, Adom Mocanu i Alexandrom Scânteianu. Zaklada Friends for Friends, hvala!
+summary: senzorna izvedba Čitano u @Zilele Superscrieri #2 s Olgom Berar, Valentinom Chiriță, Adrianom Ciglenean, Sebastianom Diamandi, Adom Mocanu i Alexandrom Scânteianu. Zaklada Friends for Friends, hvala!
 ---
-senzorna izvedba Citit În @Zilele Superscrieri #2
+senzorna izvedba Čitano u @Zilele Superscrieri #2
 
 s Olgom Berar, Valentinom Chiriță, Adrianom Ciglenean, Sebastianom Diamandi, Adom Mocanu i Alexandrom Scânteianu.
 

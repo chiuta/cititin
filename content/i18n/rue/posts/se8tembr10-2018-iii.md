@@ -1,16 +1,16 @@
 ---
 title: se8tembr10 2018 (III)
-summary: третя едиція мікро-фестівалю музикы видной / театру невидного Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+summary: третя едиція мікро-фестівалю музикы видной / театру невидного Олґа Берар • Константін Басіка • Джулі Герндон • Джон Айверс • Еміл Плешка • Чітане В • Раду Ніческу • Міруна Влада • Светлана Кирстян • АРКУБ • CCRMA
 ---
 третя едиція мікро-фестівалю музикы видной / театру невидного
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Олґа Берар • Константін Басіка • Джулі Герндон • Джон Айверс • Еміл Плешка • Чітане В • Раду Ніческу • Міруна Влада • Светлана Кирстян • АРКУБ • CCRMA
 
-кейтерінґ: Latin Pizza
+кейтерінґ: Латін Піца
 
-друк: Popești Print
+друк: Попешть Прінт
 
-фото: Nicolae Burcă
+фото: Ніколае Бурке
 
 ![](/media/2018/11/img_4089.jpg)
 

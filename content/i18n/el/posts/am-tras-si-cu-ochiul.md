@@ -1,8 +1,8 @@
 ---
 title: ρίξαμε και μια ματιά
-summary: φωτογραφία του mihai dudoiu @mihai_du2u
+summary: φωτογραφία του μιχάι ντουντόι @mihai_du2u
 ---
-φωτογραφία του mihai dudoiu @mihai_du2u
+φωτογραφία του μιχάι ντουντόι @mihai_du2u
 
 - ![](/media/2024/10/524c7071-5211-4ab3-ab28-6f8cf21bb5e6-1.jpg) **
 - ![](/media/2024/10/whatsapp-image-2024-10-13-at-11.52.53-1.jpeg) **

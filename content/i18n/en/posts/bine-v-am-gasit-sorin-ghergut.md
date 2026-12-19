@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Sorin Gherguț (Well. We found you, Sorin Gherguț)
+title: Well. We Found You Sorin Gherguț
 summary: A non-visual poetic theatre performance.
 ---
 A non-visual poetic theatre performance.
@@ -10,7 +10,7 @@ A non-visual poetic theatre performance.
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Well. We Found You Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Well. We Found You Sorin Gherguț](/media/fb/002.jpg)

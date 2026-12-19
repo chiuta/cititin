@@ -6,7 +6,7 @@ summary: 预订旅行者一号站的座位：节目安排、地址和地图。
 
 ## 旅行者一号站欢迎节目
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[格里高雷·亚历山德雷斯库街 14, 布加勒斯特](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > 如需预订，请发送消息至 [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) 或通过 [WhatsApp](https://wa.me/40721831160) 联系。
 

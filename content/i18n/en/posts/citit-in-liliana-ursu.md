@@ -1,5 +1,5 @@
 ---
-title: citit în liliana ursu
+title: read in liliana ursu
 summary: A laboratory-theatre performance in the Grotowskian style, of po(h)etic theatre in the Naumian spirit, and of radio theatre in the sense that you come with your walking device and we plug you into
 ---
 ![](/media/2024/10/1.-jpeg-citit-in-liliana-ursu.jpg)

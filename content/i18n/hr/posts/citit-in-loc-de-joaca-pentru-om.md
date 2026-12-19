@@ -1,5 +1,5 @@
 ---
-title: Citit În – igralište za čovjeka
+title: Čitano u – igralište za čovjeka
 summary: Otvorena laboratorijska sesija.
 ---
 Otvorena laboratorijska sesija.

@@ -13,7 +13,7 @@ source: https://cititin.wordpress.com/citit-in-jr/
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Biz er neste oquymız: şairlerni, şairelerni, ilmiy-hayaliy ikâyelerni ve bala kitaplarını. Lâkin eñ ziyade Topârceanu'nı Citit În, çünki “doar un pui de pițigoi, într-un vârf de fag pitic, stă cu penele vâlvoi și, făcând pe supăratul: Ce să fie? Nu-i nimic. A trecut Acceleratul…”*
+*Biz er neste oquymız: şairlerni, şairelerni, ilmiy-hayaliy ikâyelerni ve bala kitaplarını. Lâkin eñ ziyade Topârceanu'nı Oqu İçinde, çünki “doar un pui de pițigoi, într-un vârf de fag pitic, stă cu penele vâlvoi și, făcând pe supăratul: Ce să fie? Nu-i nimic. A trecut Acceleratul…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

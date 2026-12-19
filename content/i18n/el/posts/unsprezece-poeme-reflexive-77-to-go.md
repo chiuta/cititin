@@ -1,10 +1,10 @@
 ---
 title: έντεκα στοχαστικά ποιήματα (77 to go…)
-summary: παράσταση αισθητηριακής ποίησης στο πλαίσιο του προγράμματος No.88 στην ArtYourself Gallery https://www.facebook.com/events/1784308445128329/
+summary: παράσταση αισθητηριακής ποίησης στο πλαίσιο του προγράμματος No.88 στην Γκαλερί Άρτ Γιουρσέλφ https://www.facebook.com/events/1784308445128329/
 ---
-![αφίσα citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![αφίσα διαβάζεται σε reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-παράσταση αισθητηριακής ποίησης στο πλαίσιο του προγράμματος [No.88](http://bit.ly/1HYyZBE) στην ArtYourself Gallery
+παράσταση αισθητηριακής ποίησης στο πλαίσιο του προγράμματος [No.88](http://bit.ly/1HYyZBE) στην Γκαλερί Άρτ Γιουρσέλφ
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 
@@ -15,4 +15,4 @@ summary: παράσταση αισθητηριακής ποίησης στο π�
 στο κρεβάτι είναι το ίδιο σώμα ίσως να μου ανήκει  
 το αγαπώ, αυτό με πείθει ότι δεν είναι δικό μου»
 
-Val Chimic
+Χημικό Κύμα

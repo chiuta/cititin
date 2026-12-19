@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Nichita Stănescu
+title: Bien. Nous vous avons trouvé : Nichita Stănescu
 summary: Spectacle de théâtre non visuel avec des textes de Nichita Stănescu, dans la série dominicale de Voyager I.
 ---
 Spectacle de théâtre non visuel avec des textes de Nichita Stănescu, dans la série dominicale de Voyager I.
@@ -10,31 +10,31 @@ Spectacle de théâtre non visuel avec des textes de Nichita Stănescu, dans la 
 
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/016.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/016.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/083.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/083.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/089.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/089.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/130.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/130.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/293.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/293.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/304.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/304.jpg)
 
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/082.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/082.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/129.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/129.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/131.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/131.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/132.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/132.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/294.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/294.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/301.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/301.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/305.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/305.jpg)
 
-![Bine. V-am găsit Nichita Stănescu](/media/fb/306.jpg)
+![Bien. Nous vous avons trouvé : Nichita Stănescu](/media/fb/306.jpg)

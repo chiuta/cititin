@@ -1,8 +1,8 @@
 ---
 title: wenn wir lesen (in), schreiben uns die Dichter Verse
-summary: Für Citit În Iv der Naive haben wir: • Bisher ungelesene Poesie • 4 Performer, 35 Stühle und einen Dichter (Iv selbst) 💫 Link zur Veranstaltung
+summary: Für Gelesen In Iv der Naive haben wir: • Bisher ungelesene Poesie • 4 Performer, 35 Stühle und einen Dichter (Iv selbst) 💫 Link zur Veranstaltung
 ---
-Für Citit În Iv der Naive haben wir:
+Für Gelesen In Iv der Naive haben wir:
 
 • Bisher ungelesene Poesie
 

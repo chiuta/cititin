@@ -1,5 +1,5 @@
 ---
-title: citit în sorescu – orb 04
+title: czytane w sorescu – orb 04
 summary: Performans teatru poetyckiego w przestrzeni orb, orb 04 z cyklu letnich prezentacji. Wstęp wolny do 35 miejsc, po rezerwacji.
 ---
 Performans teatru poetyckiego w przestrzeni orb, orb 04 z cyklu letnich prezentacji. Wstęp wolny do 35 miejsc, po rezerwacji.

@@ -1,5 +1,5 @@
 ---
-title: Citit în meilleurs sentiments
+title: Lu dans meilleurs sentiments
 summary: Théâtre poétique. Théâtre aveugle. Théâtre submersif.
 ---
 Théâtre poétique. Théâtre aveugle. Théâtre submersif.
@@ -8,4 +8,4 @@ Théâtre poétique. Théâtre aveugle. Théâtre submersif.
 
 **Où:** 10 rue Louis Blanc, Bucarest
 
-![Citit în de meilleurs sentiments](/media/fb/255.jpg)
+![Lu dans de meilleurs sentiments](/media/fb/255.jpg)

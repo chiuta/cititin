@@ -10,4 +10,4 @@ Adina Iftime, Olga Berar ve Adrian Ciglenean ile görsel olmayan tiyatro göster
 
 Rezervasyon ve ayrıntılar (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Bayramlar İçin Şiirsel Ayar](/media/fb/010.jpg)
+![Merhaba. Sizi Buldum Bayramlar İçin Şiirsel Ayar](/media/fb/010.jpg)

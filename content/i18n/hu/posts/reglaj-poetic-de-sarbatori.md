@@ -10,4 +10,4 @@ Nem vizuális színházi előadás Adina Iftime, Olga Berar és Adrian Ciglenean
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Ünnepi költői hangolás](/media/fb/010.jpg)
+![Jó, hogy rátok találtam Ünnepi költői hangolás](/media/fb/010.jpg)

@@ -1,14 +1,14 @@
 ---
-title: Citit În Rým vs. Flow ve Slatině
-summary: V neděli 16. června v 6 – představení divadla a smyslové poezie. Hip-hopová lyrika (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Smyslově interpretováno Citit În za mimořádné účasti žáků ze Slatiny a učitele Victora Iacobesca.
+title: Čteno v Rým vs. Flow ve Slatině
+summary: V neděli 16. června v 6 – představení divadla a smyslové poezie. Hip-hopová lyrika (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Smyslově interpretováno Čteno v za mimořádné účasti žáků ze Slatiny a učitele Victora Iacobesca.
 ---
-![Citit În Rým vs. Flow ve Slatině](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Čteno v Rým vs. Flow ve Slatině](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 V neděli 16. června v 6 – představení divadla a smyslové poezie.  
 
 Hip-hopová lyrika (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) .  
 
-Smyslově interpretováno Citit În za mimořádné účasti žáků ze Slatiny a učitele Victora Iacobesca.
+Smyslově interpretováno Čteno v za mimořádné účasti žáků ze Slatiny a učitele Victora Iacobesca.
 
 Podrobnosti o události:  
 

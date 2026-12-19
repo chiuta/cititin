@@ -1,10 +1,10 @@
 ---
 title: podcast Calea Șearpelui I (work in progress) – 20 h 30, jeudi 11.08
-summary: Ce soir, Citit În devient Écouté En.
+summary: Ce soir, Lu Dans devient Écouté En.
 ---
 ![5206gellu-naum-lygia-femeia-care-se-ascunde](/media/2016/08/5206gellu-naum-lygia-femeia-care-se-ascunde.jpg)
 
-Ce soir, Citit În devient Écouté En.
+Ce soir, Lu Dans devient Écouté En.
 
 Retrouvez-nous en ligne avec un podcast en direct avec et sur Calea Șearpelui de Gellu Naum.
 

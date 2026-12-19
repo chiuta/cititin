@@ -1,16 +1,16 @@
 ---
 title: se8tembr10 2018 (III)
-summary: տեսանելի երաժշտության / անտեսանելի թատրոնի միկրո-փառատոնի երրորդ հրատարակությունը՝ Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+summary: տեսանելի երաժշտության / անտեսանելի թատրոնի միկրո-փառատոնի երրորդ հրատարակությունը՝ Օլգա Բերար • Կոնստանտին Բասիկա • Ջուլի Հերնդոն • Ջոն Այվերս • Էմիլ Պլեշկա • Կարդացված • Ռադու Նիցեսկու • Միրունա Վլադա • Սվետլանա Քըրստյան • ARCUB • CCRMA
 ---
 տեսանելի երաժշտության / անտեսանելի թատրոնի միկրո-փառատոնի երրորդ հրատարակությունը
 
-Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Citit În • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
+Օլգա Բերար • Կոնստանտին Բասիկա • Ջուլի Հերնդոն • Ջոն Այվերս • Էմիլ Պլեշկա • Կարդացված • Ռադու Նիցեսկու • Միրունա Վլադա • Սվետլանա Քըրստյան • ARCUB • CCRMA
 
-քեյթերինգ՝ Latin Pizza
+քեյթերինգ՝ Լատին Պիցցա
 
-տպագրություն՝ Popești Print
+տպագրություն՝ Պոպեշտի Փրինթ
 
-լուսանկար՝ Nicolae Burcă
+լուսանկար՝ Նիկոլաե Բուրկա
 
 ![](/media/2018/11/img_4089.jpg)
 

@@ -1,8 +1,8 @@
 ---
-title: Citit În Morrison
+title: Читано во Morrison
 summary: сабота, во Театарот во дневната соба. Деталите за настанот овде: http://www.facebook.com/events/597133500300652/
 ---
-![Citit În Морисон](/media/2013/02/jim-morrison.jpg)
+![Читано во Морисон](/media/2013/02/jim-morrison.jpg)
 
 сабота, во Театарот во дневната соба.  
 

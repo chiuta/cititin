@@ -6,7 +6,7 @@ summary: 大きな子も小さな子も楽しめる宇宙トライアル公演�
 
 **日時:** 2026年10月10日 11:00
 
-**場所:** Strada Grigore Alexandrescu 14, București
+**場所:** グリゴレ・アレクサンドレスク通り14番地, ブカレスト
 
 予約・詳細(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

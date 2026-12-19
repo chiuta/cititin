@@ -1,14 +1,14 @@
 ---
-title: Citit În La Leciono de Rumana. Denove. Alia leciono de rumana. Ĉiuj lecionoj de rumana :)
+title: Legita En La Leciono de Rumana. Denove. Alia leciono de rumana. Ĉiuj lecionoj de rumana :)
 summary: Laŭ invito de la instruisto kaj bona amiko Victor Iacobescu de la Nacia Kolegio Radu Greceanu Slatina ni metas en agon pli malnovan ideon en nova formato. Teatro kaj senta poezio en la leciono de rumana de la klaso IX-B.
 ---
-![Citit În La Rumana Horo. Denove. Alia rumana horo. Ĉiuj rumanaj horoj :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Legita En La Rumana Horo. Denove. Alia rumana horo. Ĉiuj rumanaj horoj :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 Laŭ invito de la instruisto kaj bona amiko Victor Iacobescu de la Nacia Kolegio Radu Greceanu Slatina ni metas en agon pli malnovan ideon en nova formato.
 
 Teatro kaj senta poezio en la leciono de rumana de la klaso IX-B. Sekvas Desegnado kaj, sekrete, ni jam ne povas atendi Kemion 🙂
 
-Koncepto realigita de Citit În kunlabore kun la asocio A-maze Me
+Koncepto realigita de Legita En kunlabore kun la asocio A-maze Me
 
 Detaloj de la evento:  
 

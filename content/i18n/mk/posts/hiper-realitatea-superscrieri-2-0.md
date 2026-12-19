@@ -1,10 +1,10 @@
 ---
 title: хиперреалноста superscrieri 2.0
-summary: сензорен перформанс Citit În @Zilele Superscrieri #2 со Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu и Alexandra Scânteianu. Фондацијата Friends for Friends, благодариме!
+summary: сензорен перформанс Читано во @Zilele Superscrieri #2 со Олга Берар, Валентина Кирице, Адриан Чигленеан, Себастиан Диаманди, Ада Мокану и Александра Скинтејану. Фондацијата Friends for Friends, благодариме!
 ---
-сензорен перформанс Citit În @Zilele Superscrieri #2
+сензорен перформанс Читано во @Zilele Superscrieri #2
 
-со Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu и Alexandra Scânteianu.
+со Олга Берар, Валентина Кирице, Адриан Чигленеан, Себастиан Диаманди, Ада Мокану и Александра Скинтејану.
 
 Фондацијата Friends for Friends, благодариме!
 

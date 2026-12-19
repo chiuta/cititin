@@ -1,5 +1,5 @@
 ---
-title: citit în pessoa – orb 03
+title: read in pessoa – orb 03
 summary: A poetic theatre performance at the orb space, orb 03 of the summer presentations cycle.
 ---
 A poetic theatre performance at the orb space, orb 03 of the summer presentations cycle.

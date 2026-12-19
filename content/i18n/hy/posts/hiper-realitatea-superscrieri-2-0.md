@@ -1,10 +1,10 @@
 ---
-title: գերիրականություն superscrieri 2.0
-summary: Citit În զգայական պերֆորմանս @Zilele Superscrieri #2-ում՝ Olga Berar-ի, Valentina Chiriță-ի, Adrian Ciglenean-ի, Sebastian Diamandi-ի, Ada Mocanu-ի և Alexandra Scânteianu-ի մասնակցությամբ։ Friends for Friends հիմնադրամ, շնորհակալություն։
+title: գերիրականություն սուպերգրություններ 2.0
+summary: Կարդացված զգայական պերֆորմանս @Սուպերգրությունների օրեր #2-ում՝ Օլգա Բերարի, Վալենտինա Կիրիցայի, Ադրիան Չիգլենյանի, Սեբաստիան Դիամանդիի, Ադա Մոկանուի և Ալեքսանդրա Սկընտեյանուի մասնակցությամբ։ Friends for Friends հիմնադրամ, շնորհակալություն։
 ---
-Citit În զգայական պերֆորմանս @Zilele Superscrieri #2
+Կարդացված զգայական պերֆորմանս @Սուպերգրությունների օրեր #2
 
-Olga Berar-ի, Valentina Chiriță-ի, Adrian Ciglenean-ի, Sebastian Diamandi-ի, Ada Mocanu-ի և Alexandra Scânteianu-ի մասնակցությամբ։
+Օլգա Բերարի, Վալենտինա Կիրիցայի, Ադրիան Չիգլենյանի, Սեբաստիան Դիամանդիի, Ադա Մոկանուի և Ալեքսանդրա Սկընտեյանուի մասնակցությամբ։
 
 Friends for Friends հիմնադրամ, շնորհակալություն։
 

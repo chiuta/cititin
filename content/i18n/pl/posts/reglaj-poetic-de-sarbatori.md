@@ -1,5 +1,5 @@
 ---
-title: Bine. V-am găsit Poetyckie Strojenie na Święta
+title: Dobrze Was zastać Poetyckie Strojenie na Święta
 summary: Spektakl teatru niewizualnego z Adiną Iftime, Olgą Berar i Adrianem Ciglenean. „Żebyście i w tym roku nie bali się świąt, my was nastroimy. Masaż – peeling, pasaż – wiraż, miraż – podróż. Wszystko poetycko.”
 ---
 Spektakl teatru niewizualnego z Adiną Iftime, Olgą Berar i Adrianem Ciglenean. „Żebyście i w tym roku nie bali się świąt, my was nastroimy. Masaż – peeling, pasaż – wiraż, miraż – podróż. Wszystko poetycko.”
@@ -10,4 +10,4 @@ Spektakl teatru niewizualnego z Adiną Iftime, Olgą Berar i Adrianem Ciglenean.
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Świąteczna regulacja poetycka](/media/fb/010.jpg)
+![Dobrze Was zastać Świąteczna regulacja poetycka](/media/fb/010.jpg)
