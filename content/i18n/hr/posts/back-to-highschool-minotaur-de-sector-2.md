@@ -8,7 +8,7 @@ I, čak i ako otkrijemo da je trava doista zelenija s druge strane, koliko dalek
 
 Jesi li ikada sanjao da se penješ u prazan tramvaj i da ti se odjednom, sa sjedala rezerviranih za starije osobe, osmjehuje čovjek s glavom bika?
 
-Ako imaš više od 14 godina, učenik si ili nastavnik u jednom od četiriju partnerskih kolegija (Coșbuc, Viteazu, Cantemir ili Școala Centrală) ili ako možeš zapamtiti granice 2. sektora, pozivamo te u subotu, 22. listopada, na ulaz u labirint “Minotaur de Sector 2”. Rezervacije se obavljaju pisanim putem na minotaurdesector@gmail ili porukom na 0721831160.
+Ako imaš više od 14 godina, učenik si ili nastavnik u jednom od četiriju partnerskih kolegija (Coșbuc, Viteazu, Cantemir ili Središnja škola) ili ako možeš zapamtiti granice 2. sektora, pozivamo te u subotu, 22. listopada, na ulaz u labirint “Minotaur 2. sektora”. Rezervacije se obavljaju pisanim putem na minotaurdesector@gmail ili porukom na 0721831160.
 
 Broj mjesta je ograničen. Predstava se prolazi pojedinačno. Dostupni termini za ulaz su 16:00, 16:30 ili 17:00. Trajanje izvedbe: 40’
 

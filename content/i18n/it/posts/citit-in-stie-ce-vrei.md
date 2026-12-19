@@ -1,10 +1,10 @@
 ---
 title: Letto In sai cosa vuoi
-summary: Morrison al buio. Nel salotto del Teatrul de Sufragerie. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts dettagli dell'evento qui: http://www.facebook.com/events/300248336770531/
+summary: Morrison al buio. Nel salotto del Teatro da Salotto. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts dettagli dell'evento qui: http://www.facebook.com/events/300248336770531/
 ---
 ![Letto In sa cosa vuoi](/media/2013/03/morrison.jpg)
 
-Morrison al buio. Nel salotto del Teatrul de Sufragerie.  
+Morrison al buio. Nel salotto del Teatro da Salotto.  
 
 [http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts](http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts)
 

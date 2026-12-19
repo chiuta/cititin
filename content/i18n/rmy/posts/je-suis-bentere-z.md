@@ -6,7 +6,7 @@ Imersivo vernisaj (2 oktombro, e Parni Rat e Galerijenqi; kurator: Cristian Coja
 
 **Kana:** 10, 17 thaj 24 oktombro 2026, 21:00–02:00 (suvremeno bal); 24 oktombro, 21:00 – imersivo finisaj
 
-**Kaj:** Strada Grigore Alexandrescu 14, București
+**Kaj:** Ulica Grigore Alexandrescu 14, Bukurešti
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

@@ -7,7 +7,7 @@ source: http://orb.ro/gallery
 
 ### Плейлист
 
-Здравейте, аз съм Невидимият човек, това е моят плейлист от офиса. Give it a try.
+Здравейте, аз съм Невидимият човек, това е моят плейлист от офиса. Опитайте.
 
 [Слушайте плейлиста в Spotify](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 
@@ -17,7 +17,7 @@ source: http://orb.ro/gallery
 
 ![Покана за Невидимият човек – Епизод 1](/media/orb/invitatie-ep1.jpg)
 
-Поканата за Епизод 1 се намира и в статията [intrarea în orb](/articol/intrarea-in-orb/).
+Поканата за Епизод 1 се намира и в статията [влизане в ORB](/articol/intrarea-in-orb/).
 
 ### Описание: Епизод 1
 

@@ -32,7 +32,7 @@ wtorek, 07.08.2012 – the anatomy of self
 
 ![](/media/2012/07/anatomy.jpg)
 
-poniedziałek, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
+poniedziałek, 06.08.2012 – „nieprawdopodobne odległości”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ poniedziałek, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (Bukare
 
 ![](/media/2012/07/luni3.jpg)
 
-niedziela, 05.08.2012 –  “distanțe improbabile”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
+niedziela, 05.08.2012 –  „nieprawdopodobne odległości”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ niedziela, 05.08.2012 –  “distanțe improbabile”, Cristina Ivan (Bukaresz
 
 ![](/media/2012/07/duminica3.jpg)
 
-sobota, 4.08.2012 – “distanțe improbabile”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
+sobota, 4.08.2012 – „nieprawdopodobne odległości”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ sobota, 4.08.2012 – “distanțe improbabile”, Cristina Ivan (Bukareszt) i R
 
 ![](/media/2012/07/sambata3.jpg)
 
-piątek, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
+piątek, 03.08.2012 – „nieprawdopodobne odległości”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ piątek, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (Bukareszt) i
 
 ![](/media/2012/07/vineri3.jpg)
 
-czwartek, 02.08.2012 - “distanțe improbabile”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
+czwartek, 02.08.2012 - „nieprawdopodobne odległości”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ czwartek, 02.08.2012 - “distanțe improbabile”, Cristina Ivan (Bukareszt) i 
 
 ![](/media/2012/07/joi3.jpg)
 
-środa, 01.08.2012 – “distanțe improbabile”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
+środa, 01.08.2012 – „nieprawdopodobne odległości”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ czwartek, 02.08.2012 - “distanțe improbabile”, Cristina Ivan (Bukareszt) i 
 
 ![](/media/2012/07/miercuri3.jpg)
 
-wtorek, 31.07.2012 – “distanțe improbabile”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
+wtorek, 31.07.2012 – „nieprawdopodobne odległości”, Cristina Ivan (Bukareszt) i Răzvan Ropotan (Paryż)
 
 ![](/media/2012/07/marti3.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Olvas Be George Topârceanu (inkább vidám balladák nagyoknak és kicsiknek)
-summary: https://www.facebook.com/events/1423440081293319/ a tavasz mantrája: ”Doar un pui de pitigoi, Int-un varf de fag pitic Sta cu penele vulvoi Si, facand pe suparatul: -Ce sa fie? Nu-i nimic. A trecut Ac
+summary: https://www.facebook.com/events/1423440081293319/ a tavasz mantrája: „Csak egy kis cinegefióka, Egy törpe bükk csúcsán Borzolt tollal ül, És sértődöttet játszva: – Mi lenne? Semmi. Elment a Gyors
 ---
 ![Topârceanu plakát, végleges 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 
@@ -8,19 +8,19 @@ summary: https://www.facebook.com/events/1423440081293319/ a tavasz mantrája: �
 
 a tavasz mantrája:
 
-”Doar un pui de pitigoi,  
+„Csak egy kis cinegefióka,  
 
-Int-un varf de fag pitic  
+Egy törpe bükk csúcsán  
 
-Sta cu penele vulvoi  
+Borzolt tollal ül,  
 
-Si, facand pe suparatul:  
+És sértődöttet játszva:  
 
--Ce sa fie? Nu-i nimic.  
+– Mi lenne? Semmi.  
 
-A trecut Acceleratul… ”
+Elment a Gyorsvonat…”
 
-G. Topârceanu – Acceleratul
+G. Topârceanu – A gyorsvonat
 
 ![Olvas Be George Topârceanu (inkább vidám balladák nagyoknak és kicsiknek)](/media/fb/107.jpg)
 

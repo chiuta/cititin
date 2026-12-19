@@ -1,10 +1,10 @@
 ---
 title: Simturenqo drago ki Apoteka!
-summary: Cluj-Napoca! Ćitino Ande thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeul Farmaciei, e pomoćijasa le Muzeul Național de Istorie a Transilvaniei jekh uvodno atelijer e teatrosqo simturenqo-labirinto.
+summary: Cluj-Napoca! Ćitino Ande thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeo le Farmacijako, e pomoćijasa le Nacionalo Muzeo e Istorijakoro e Transilvaniakoro jekh uvodno atelijer e teatrosqo simturenqo-labirinto.
 ---
 ![Imaginea](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Ćitino Ande thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeul Farmaciei, e pomoćijasa le Muzeul Național de Istorie a Transilvaniei jekh **uvodno atelijer e teatrosqo simturenqo-labirinto.**
+Cluj-Napoca! Ćitino Ande thaj o Centro e Resursenqo vaš e Komuniteto ćeren maškar o 10-18 noembro ko Muzeo le Farmacijako, e pomoćijasa le Nacionalo Muzeo e Istorijakoro e Transilvaniakoro jekh **uvodno atelijer e teatrosqo simturenqo-labirinto.**
 
 pere e participacijakoro: 80 RON Upisipe thaj detalji ki Laura 0744.185.949 thaj email: lauraalicu@yahoo.com
 

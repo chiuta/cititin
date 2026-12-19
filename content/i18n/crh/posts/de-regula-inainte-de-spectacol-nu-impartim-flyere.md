@@ -1,8 +1,8 @@
 ---
 title: Adetince, temaşadan evel flyer ayırmaymız…
-summary: …lâkin yapqanımızda, sevgi ile yapamız. Brașov’ta, Nichita’nıñ sevgisi içün. Teşekkür ederiz, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …lâkin yapqanımızda, sevgi ile yapamız. Braşov’ta, Nichita’nıñ sevgisi içün. Teşekkür ederiz, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…lâkin yapqanımızda, sevgi ile yapamız. Brașov’ta, Nichita’nıñ sevgisi içün.
+…lâkin yapqanımızda, sevgi ile yapamız. Braşov’ta, Nichita’nıñ sevgisi içün.
 
 Teşekkür [ederiz, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

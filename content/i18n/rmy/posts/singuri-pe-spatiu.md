@@ -6,6 +6,6 @@ Matineo vaš cikne thaj bare čhave, le Luiza Ghindă thaj Olga Berar (14 noembr
 
 **Kana:** 24 oktombro thaj 14 noembro 2026, 11:00
 
-**Kaj:** Strada Grigore Alexandrescu 14, București
+**Kaj:** Ulica Grigore Alexandrescu 14, Bukurešti
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

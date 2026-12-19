@@ -1,8 +1,8 @@
 ---
 title: Di regola, prima dello spettacolo non distribuiamo volantini…
-summary: …ma quando lo facciamo, lo facciamo volentieri. A Brașov, per amore di Nichita. Grazie, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …ma quando lo facciamo, lo facciamo volentieri. A Brasov, per amore di Nichita. Grazie, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…ma quando lo facciamo, lo facciamo volentieri. A Brașov, per amore di Nichita.
+…ma quando lo facciamo, lo facciamo volentieri. A Brasov, per amore di Nichita.
 
 Gra[zie, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

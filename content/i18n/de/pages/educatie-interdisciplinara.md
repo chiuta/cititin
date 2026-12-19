@@ -12,7 +12,7 @@ summary: Unser Freund, die Schnecke Costel, ist unauffindbar. Besorgt bitten sei
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Wir lesen in allem: Dichter, Dichterinnen, Science-Fiction-Erzählungen und Kinderbücher. Aber vor allem lesen wir Gelesen In Topârceanu, denn „doar un pui de pițigoi, într-un vârf de fag pitic, stă cu penele vâlvoi și, făcând pe supăratul: Ce să fie? Nu-i nimic. A trecut Acceleratul…“*
+*Wir lesen in allem: Dichter, Dichterinnen, Science-Fiction-Erzählungen und Kinderbücher. Aber vor allem lesen wir Gelesen In Topârceanu, denn „nur ein Meisenküken, auf dem Wipfel einer Zwergbuche, sitzt mit gesträubten Federn und spielt den Beleidigten: Was ist denn? Nichts. Der Schnellzug ist vorbeigefahren …“*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

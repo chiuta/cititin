@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ro" data-theme="animata">
 <head>
-<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-42tBRjvrsfSV4d2CJawqZS/Ld7mf0vd21RZ/g6nkf3M=' 'sha256-GK45n4EYK8nekW6cd7GV3yDMWNby1VpisIWimfG/F4A=' 'sha256-P+k+fFeqTJc5LSIY0hrjmpt2d7NarAw+HVWnxQczYQ4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-42tBRjvrsfSV4d2CJawqZS/Ld7mf0vd21RZ/g6nkf3M=' 'sha256-GK45n4EYK8nekW6cd7GV3yDMWNby1VpisIWimfG/F4A=' 'sha256-vYNDXuZ9p6Z0Knk1bj2D6cCo77+VR07Tlsm/zECWS30='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -2568,7 +2568,7 @@ const card = p => `<article class="card">
   ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}</a>` : ''}
   <div class="card-body"><p class="meta"><time>${fmt(p.d)}</time> · ${_('{0} min', p.m)}</p>
   <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g, p.k)}</div></article>`;
-const TESTI = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
+const TESTI = [['n5Rn8MejCTc', _('Testimoniale Omul Invizibil')], ['g93ZPRqWT2Q', _('Testimoniale Omul Invizibil 2')]];
 const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
 const postUrl = p => `${cfg.url}${cfg.base || ''}/articol/${p.s}/`;
 function share(title, url) {

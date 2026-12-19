@@ -1,8 +1,8 @@
 ---
-title: Ni serĉas sentantajn kunlaborantojn en Cluj-Napoca
+title: Ni serĉas sentantajn kunlaborantojn en Kluĵo-Napoko
 summary: Se vi volas veni kun ni kaj krei kune senta labirinta teatran spektaklon, jen bona okazo: 20-26 MAJO, en la kadro de la Tagoj de Cluj: kunmetado kaj prezentado de senta itinero
 ---
-![Ni serĉas sentemajn kunlaborantojn en Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Ni serĉas sentemajn kunlaborantojn en Kluĵo-Napoko](/media/2013/05/flyer-13.jpg)
 
 Se vi volas veni kun ni kaj krei kune senta labirinta teatran spektaklon, jen bona okazo:  
 
@@ -16,4 +16,4 @@ Por konvinki nin pri la seriozeco de viaj intencoj, sendu vian nomon kaj telefon
 
 2) kiu estis la lasta sukcesa donaco, kiun vi faris al vi mem?  
 
-Poste venu la 20-an de MAJO je la 19:00 al la renkontiĝo Legita En Voluntari, kiu okazos sur la strato Baba Novac n-ro 16 ĉe Drumul Ceaiului, por meti la fundamentan ŝtonon
+Poste venu la 20-an de MAJO je la 19:00 al la renkontiĝo Legita En Voluntari, kiu okazos sur la strato Baba Novac n-ro 16 ĉe Vojo de la Teo, por meti la fundamentan ŝtonon

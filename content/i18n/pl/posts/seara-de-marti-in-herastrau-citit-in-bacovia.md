@@ -2,7 +2,7 @@
 title: jak zamienić deszczowy wtorkowy wieczór w piękny deszczowy wtorkowy wieczór. Czytane w Bacovia
 summary: 9 kwietnia, godz. 19:30 szczegóły wydarzenia i rezerwacje tutaj: https://www.facebook.com/events/175223285964034/
 ---
-![wtorkowy wieczór w Herăstrău. Czytane w Bacovia](/media/2013/04/afis-bacovia-21.jpg)
+![wtorkowy wieczór w Herastrau. Czytane w Bacovia](/media/2013/04/afis-bacovia-21.jpg)
 
 9 kwietnia, godz. 19:30  
 

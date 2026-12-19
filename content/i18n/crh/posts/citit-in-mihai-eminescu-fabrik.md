@@ -6,7 +6,7 @@ summary: “M. Eminescu ile randevu içün eñ romantik yer”, qâğıtqa, eşy
 
 **Vaqıt:** 18 yanvar 2025, saat 18:30
 
-**Yer:** Fabrik, Ceremușului sokağı 3, București
+**Yer:** Fabrik, Ceremușului sokağı 3, Bükreş
 
 ![Oqu İçinde Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

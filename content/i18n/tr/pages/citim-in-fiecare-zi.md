@@ -32,7 +32,7 @@ salı, 07.08.2012 – the anatomy of self
 
 ![](/media/2012/07/anatomy.jpg)
 
-pazartesi, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (București) ve Răzvan Ropotan (Paris)
+pazartesi, 06.08.2012 – “olası olmayan mesafeler”, Cristina Ivan (Bükreş) ve Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ pazartesi, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (București
 
 ![](/media/2012/07/luni3.jpg)
 
-pazar, 05.08.2012 – “distanțe improbabile”, Cristina Ivan (București) ve Răzvan Ropotan (Paris)
+pazar, 05.08.2012 – “olası olmayan mesafeler”, Cristina Ivan (Bükreş) ve Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ pazar, 05.08.2012 – “distanțe improbabile”, Cristina Ivan (București) ve
 
 ![](/media/2012/07/duminica3.jpg)
 
-cumartesi, 4.08.2012 – “distanțe improbabile”, Cristina Ivan (București) ve Răzvan Ropotan (Paris)
+cumartesi, 4.08.2012 – “olası olmayan mesafeler”, Cristina Ivan (Bükreş) ve Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ cumartesi, 4.08.2012 – “distanțe improbabile”, Cristina Ivan (București)
 
 ![](/media/2012/07/sambata3.jpg)
 
-cuma, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (București) ve Răzvan Ropotan (Paris)
+cuma, 03.08.2012 – “olası olmayan mesafeler”, Cristina Ivan (Bükreş) ve Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ cuma, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (București) ve 
 
 ![](/media/2012/07/vineri3.jpg)
 
-perşembe, 02.08.2012 -“distanțe improbabile”, Cristina Ivan (București) ve Răzvan Ropotan (Paris)
+perşembe, 02.08.2012 -“olası olmayan mesafeler”, Cristina Ivan (Bükreş) ve Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ perşembe, 02.08.2012 -“distanțe improbabile”, Cristina Ivan (București) v
 
 ![](/media/2012/07/joi3.jpg)
 
-çarşamba, 01.08.2012 – “distanțe improbabile”, Cristina Ivan (București) ve Răzvan Ropotan (Paris)
+çarşamba, 01.08.2012 – “olası olmayan mesafeler”, Cristina Ivan (Bükreş) ve Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ perşembe, 02.08.2012 -“distanțe improbabile”, Cristina Ivan (București) v
 
 ![](/media/2012/07/miercuri3.jpg)
 
-salı, 31.07.2012 – “distanțe improbabile”, Cristina Ivan (București) ve Răzvan Ropotan (Paris)
+salı, 31.07.2012 – “olası olmayan mesafeler”, Cristina Ivan (Bükreş) ve Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/marti3.jpg)
 

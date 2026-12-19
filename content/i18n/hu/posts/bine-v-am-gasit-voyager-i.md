@@ -1,5 +1,5 @@
 ---
-title: Bine v-am găsit – Program de Întâmpinare al Stației Voyager I
+title: Jó, hogy rátok találtam – A Voyager I állomás üdvözlőprogramja
 summary: Szia, ember, hello, bienvenue! Egy órára költőien elrabolunk vasárnap a Voyager I állomásra. Az állomás hírlevelére és a programfrissítésekre való feliratkozáshoz küldj üzenetet „mă abonez” szöveggel. Az optimális működéshez feltöltheted az állomást adományokkal, vagy meghívhatod magad egy kávéra.
 ---
 Szia, ember, hello, bienvenue! Egy órára költőien elrabolunk vasárnap a Voyager I állomásra. Az állomás hírlevelére és a programfrissítésekre való feliratkozáshoz küldj üzenetet „mă abonez” szöveggel. Az optimális működéshez feltöltheted az állomást adományokkal, vagy meghívhatod magad egy kávéra.
@@ -10,4 +10,4 @@ Szia, ember, hello, bienvenue! Egy órára költőien elrabolunk vasárnap a Voy
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – A Voyager I állomás üdvözlőprogramja](/media/fb/033.jpg)
+![Jó, hogy rátok találtam – A Voyager I állomás üdvözlőprogramja](/media/fb/033.jpg)

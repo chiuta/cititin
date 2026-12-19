@@ -1,5 +1,5 @@
 ---
-title: Nichita ile Brașov'da
+title: Nichita ile Braşov'da
 summary: Open Heart çay evinin güzel lounge'unda şiirselin kanatlarına üflüyoruz. Görünmüyor. Düğüm 14 – Onda görünmüyor, çünkü o utangaç, ve kendi bakışıyla örtünüyor, – ve saklanıyor. – Sende de
 ---
 ![](/media/2015/08/img_3415.jpg)

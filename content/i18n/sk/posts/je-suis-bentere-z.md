@@ -6,7 +6,7 @@ Pohlcujúca vernisáž (2. októbra, Biela noc galérií; kurátor: Cristian Coj
 
 **Kedy:** 10., 17. a 24. októbra 2026, 21:00–02:00 (súčasný ples); 24. októbra, 21:00 – pohlcujúca finisáž
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

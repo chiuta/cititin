@@ -6,7 +6,7 @@ Kurz pre začiatočníkov pre tých, ktorí pracujú v divadle alebo v umeleckej
 
 **Kedy:** 2., 4., 9. a 11. apríla 2025
 
-**Kde:** Strada Plantelor 4, Bukurešť
+**Kde:** ulica Plantelor 4, Bukurešť
 
 ![Kurz sociálnych sietí pre umelcov](/media/fb/067.jpg)
 

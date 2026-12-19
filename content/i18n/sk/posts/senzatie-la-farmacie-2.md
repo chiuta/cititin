@@ -1,10 +1,10 @@
 ---
 title: Senzácia v lekárni!
-summary: Cluj-Napoca! Čítané v a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, úvodný workshop senzorického labyrintového divadla.
+summary: Kluž-Napoca! Čítané v a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, úvodný workshop senzorického labyrintového divadla.
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Čítané v a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, **úvodný workshop senzorického labyrintového divadla.**
+Kluž-Napoca! Čítané v a Centrum zdrojov pre komunitu organizujú v dňoch 10.–18. novembra v Lekárenskom múzeu, s podporou Národného múzea dejín Transylvánie, **úvodný workshop senzorického labyrintového divadla.**
 
 účastnícky poplatok: 80 RON Prihlášky a podrobnosti u Laury 0744.185.949 a e-mailom: lauraalicu@yahoo.com
 

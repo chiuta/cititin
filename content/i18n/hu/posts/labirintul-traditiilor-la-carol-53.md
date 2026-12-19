@@ -6,7 +6,7 @@ summary: A Labirint Színtársulat és az A-Maze me! Egyesület holnap (csütör
 
 A Labirint Színtársulat és az A-Maze me! Egyesület holnap (csütörtök, július 25.) 18 órától a Carol 53-ban érzékszervi-labirintus színházi bemutatóra hív, amelynek témája a hagyományok és az, ahogyan meghatároznak bennünket.
 
-A bemutató a „Traditions define You” projekt része, amelyet az @Asociaţia Turistică Ghizii României és az Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction kezdeményezett és valósít meg.
+A bemutató a „Traditions define You” projekt része, amelyet az @Románia Idegenvezetőinek Turisztikai Egyesülete és az Kezdeményezések és Folyamatos Fejlődés Egyesület -4A-ction kezdeményezett és valósít meg.
 
 Foglalás: 0727.420.109.
 

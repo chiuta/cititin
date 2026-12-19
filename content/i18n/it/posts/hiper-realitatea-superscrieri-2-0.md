@@ -1,12 +1,12 @@
 ---
 title: iper-realtà superscrieri 2.0
-summary: performance sensoriale Letto In @Zilele Superscrieri #2 con Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu e Alexandra Scânteianu. Fundatia Friends for Friends, grazie!
+summary: performance sensoriale Letto In @Zilele Superscrieri #2 con Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu e Alexandra Scânteianu. Fondazione Friends for Friends, grazie!
 ---
 performance sensoriale Letto In @Zilele Superscrieri #2
 
 con Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu e Alexandra Scânteianu.
 
-Fundatia Friends for Friends, grazie!
+Fondazione Friends for Friends, grazie!
 
 Dettagli e prenotazioni nel link:
 

@@ -32,6 +32,6 @@ Strada Grigore Alexandrescu 14, Bucarest. Prenotazioni: teatruimersiv@gmail.com 
 
 ## Partner e collaborazioni
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Museo del Contadino Rumeno, Casa editrice Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Archivio dei nostri eventi: [cititin.wordpress.com](https://cititin.wordpress.com/).

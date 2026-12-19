@@ -8,11 +8,11 @@ summary: Amaro amal, o melco Costel, nai arakhlo. Darande, leskere amala mangen 
 
 ![](/media/2015/10/afis-citit-in-apolodor.jpg)
 
-*Sa e lumja ašundas pal Apolodor, o cino tenori andar o Labrador. Ali nesave si kola so čače phirde leha pe vapori, ki Mississippi vaj ki Sahara. Kado spektakli si jekh unikalo šajipe vaš e čhave te dikhen pe peskiri morči o lono balval le oceanoskoro, te šunen jekh afrikano slono jekh metro dur thaj te sungen o leuștean le Dunareskoro. Jekh kondicia: te phanden e jakha thaj te putaren mishto e nakha thaj e kan. E thovde vasta si jekh avantaža.*
+*Sa e lumja ašundas pal Apolodor, o cino tenori andar o Labrador. Ali nesave si kola so čače phirde leha pe vapori, ki Mississippi vaj ki Sahara. Kado spektakli si jekh unikalo šajipe vaš e čhave te dikhen pe peskiri morči o lono balval le oceanoskoro, te šunen jekh afrikano slono jekh metro dur thaj te sungen o levistiko le Dunareskoro. Jekh kondicia: te phanden e jakha thaj te putaren mishto e nakha thaj e kan. E thovde vasta si jekh avantaža.*
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Genas ande sa: poeturya, poetese, științifico-fantastikane povestiri thaj kenvi vaš čhave. Ali maj but Genas Ande Topârceanu, ke „numa jekh cino pițigoi, ando vurf le cine fagoskoro, bešel e pirenca ćhordine, thaj kerel pe xoljarno: So te ovel? Ništo. Nakhlo o Accelerat…”*
+*Genas ande sa: poeturya, poetese, nauko-fantastikane povestiri thaj kenvi vaš čhave. Ali maj but Genas Ande Topârceanu, ke „numa jekh cino čirikloro, ando vurf le cine fagoskoro, bešel e pirenca ćhordine, thaj kerel pe xoljarno: So te ovel? Ništo. Nakhlo o Accelerat…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

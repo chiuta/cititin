@@ -6,7 +6,7 @@ summary: Rezervir jekh than ki Stacija Voyager I: programa, adresa thaj harta.
 
 ## Programa le Primipeskiri la Stacijakiri Voyager I
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Ulica Grigore Alexandrescu 14, Bukurešti](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Vaš rezervacie šaj bičhales jekh mesažo ko [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) vaj ko [WhatsApp](https://wa.me/40721831160).
 

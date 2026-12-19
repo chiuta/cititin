@@ -1,10 +1,10 @@
 ---
 title: “让我在你们中间哑然行走，闭着眼睛迎面走向你们。”
-summary: 沉浸阅读 感官诗歌演出 卢奇安·布拉加。在 Colivie！https://www.facebook.com/events/1546049528757067/ 这里是我的家。那边是太阳和有蜂箱的花园。
+summary: 沉浸阅读 感官诗歌演出 卢奇安·布拉加。在 笼子！https://www.facebook.com/events/1546049528757067/ 这里是我的家。那边是太阳和有蜂箱的花园。
 ---
 ![海报 布拉加](/media/2015/04/afis-blaga.jpg)
 
-沉浸阅读 感官诗歌演出 卢奇安·布拉加。在 Colivie！
+沉浸阅读 感官诗歌演出 卢奇安·布拉加。在 笼子！
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

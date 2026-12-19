@@ -6,7 +6,7 @@ Teatrda yaki sanat saasında çalışqanlar içün başlanğıç derecesindeki k
 
 **Vaqıt:** 2, 4, 9 ve 11 aprel 2025
 
-**Yer:** Plantelor sokağı 4 No., București
+**Yer:** Plantelor sokağı 4 No., Bükreş
 
 ![Sanatkârlar içün Sosyal Medya Kursu](/media/fb/067.jpg)
 

@@ -8,7 +8,7 @@ summary: telefono / SMS, retpoŝto, WhatsApp, adreso, informilo kaj donacoj.
 
 **Retpoŝto de Legita En:** cititin23@gmail.com
 
-**Adreso:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([mapo](#/pagina/rezervari))
+**Adreso:** Strato Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([mapo](#/pagina/rezervari))
 
 **Informilo:** por aboni la informilon de la stacio kaj la ĝisdatigojn de la programo, sendu mesaĝon kun la teksto „mă abonez”.
 
@@ -19,7 +19,7 @@ Rezervoj: [Rezervi lokon](#/pagina/rezervari).
 
 ## Stacio Voyager I
 
-„Stacio Voyager I” estas la nomo, sub kiu ni akceptas nian publikon: ni poezie forrabas vin dum unu horo, dimanĉe, ĉe Strada Grigore Alexandrescu 14, Bukareŝto. Pri la stacio, ĝia programo kaj kiel rezervi lokon vi trovos informojn en la paĝoj [Rezervoj](#/pagina/rezervari) kaj [Eventoj](#/eticheta/eveniment).
+„Stacio Voyager I” estas la nomo, sub kiu ni akceptas nian publikon: ni poezie forrabas vin dum unu horo, dimanĉe, ĉe Strato Grigore Alexandrescu 14, Bukareŝto. Pri la stacio, ĝia programo kaj kiel rezervi lokon vi trovos informojn en la paĝoj [Rezervoj](#/pagina/rezervari) kaj [Eventoj](#/eticheta/eveniment).
 
 La videaĵo disponeblas en la rumana, angla kaj franca, en versioj 2D kaj 3D.
 

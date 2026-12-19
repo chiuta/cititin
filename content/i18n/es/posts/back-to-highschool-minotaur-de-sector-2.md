@@ -8,7 +8,7 @@ Y, aunque descubramos que, efectivamente, la hierba es más verde al otro lado, 
 
 ¿Alguna vez has soñado que subías a un tranvía vacío y, de repente, desde los asientos reservados a los mayores, te sonreía un hombre con cabeza de toro?
 
-Si tienes más de 14 años, eres alumno o profesor de uno de los cuatro colegios asociados (Coșbuc, Viteazu, Cantemir o Școala Centrală) o si puedes memorizar los límites del sector 2, te invitamos el sábado 22 de octubre a la entrada del laberinto “Minotaur de Sector 2”. Las reservas se hacen por escrito en minotaurdesector@gmail o por mensaje al 0721831160.
+Si tienes más de 14 años, eres alumno o profesor de uno de los cuatro colegios asociados (Coșbuc, Viteazu, Cantemir o Escuela Central) o si puedes memorizar los límites del sector 2, te invitamos el sábado 22 de octubre a la entrada del laberinto “Minotaur de Sector 2”. Las reservas se hacen por escrito en minotaurdesector@gmail o por mensaje al 0721831160.
 
 Plazas limitadas. El espectáculo se recorre de forma individual. Los horarios de entrada disponibles son 16:00, 16:30 o 17:00. Duración de la presentación: 40’
 

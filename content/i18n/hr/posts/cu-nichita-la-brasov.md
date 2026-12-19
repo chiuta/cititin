@@ -1,5 +1,5 @@
 ---
-title: s Nichitom u Braşovu
+title: s Nichitom u Brašovu
 summary: u lijepom loungeu čajanke Open Heart puhnemo poetskom u krila. Ne vidi se. Čvor 14 – Kod nje se ne vidi jer je ona sramežljiva, i pokriva se vlastitim pogledom, – i skriva se. – Ni kod tebe 
 ---
 ![](/media/2015/08/img_3415.jpg)

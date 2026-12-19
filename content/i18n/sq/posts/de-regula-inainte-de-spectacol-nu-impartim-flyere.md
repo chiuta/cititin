@@ -1,8 +1,8 @@
 ---
 title: Zakonisht, para shfaqjes nuk ndajmë flyera…
-summary: …por kur e bëjmë, e bëjmë me dashuri. Në Brașov, për hir të Nichitës. Faleminderit, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …por kur e bëjmë, e bëjmë me dashuri. Në Brashov, për hir të Nichitës. Faleminderit, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…por kur e bëjmë, e bëjmë me dashuri. Në Brașov, për hir të Nichitës.
+…por kur e bëjmë, e bëjmë me dashuri. Në Brashov, për hir të Nichitës.
 
 Fal[enderit, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

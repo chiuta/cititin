@@ -1,9 +1,9 @@
 ---
-title: orf eu și eu ridice
-summary: orfeu și euridice, eine sensorische Performance über die Jagd nach dem Bild und die Sehnsucht nach Inhalt. Im Teatrul Apropo. https://m.facebook.com/events/903203933400531
+title: orf eu und eu ridice
+summary: orfeu und euridice, eine sensorische Performance über die Jagd nach dem Bild und die Sehnsucht nach Inhalt. Im Theater Apropo. https://m.facebook.com/events/903203933400531
 ---
-orf**eu și eu**ridice, eine sensorische Performance über die Jagd nach dem Bild und die Sehnsucht nach Inhalt. Im Teatrul Apropo.
+orf**eu und eu**ridice, eine sensorische Performance über die Jagd nach dem Bild und die Sehnsucht nach Inhalt. Im Theater Apropo.
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu și eu ridice](/media/fb/172.jpg)
+![orf eu und eu ridice](/media/fb/172.jpg)

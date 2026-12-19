@@ -1,12 +1,12 @@
 ---
 title: TFBiVFM full house
-summary: Jutrzejsze przedstawienie, 2 lipca, imersyjnego spektaklu Tinerețe fără Bătrânețe și Viață fără de Moarte odbywa się przy wyprzedanej sali. Dziękujemy ARCUB za włączenie spektaklu do programu pilotażowego #BucurestiReImaginat
+summary: Jutrzejsze przedstawienie, 2 lipca, imersyjnego spektaklu Młodość bez Starości i Życie bez Śmierci odbywa się przy wyprzedanej sali. Dziękujemy ARCUB za włączenie spektaklu do programu pilotażowego #BucurestiReImaginat
 ---
-Jutrzejsze przedstawienie, 2 lipca, imersyjnego spektaklu Tinerețe fără Bătrânețe și Viață fără de Moarte odbywa się przy wyprzedanej sali.
+Jutrzejsze przedstawienie, 2 lipca, imersyjnego spektaklu Młodość bez Starości i Życie bez Śmierci odbywa się przy wyprzedanej sali.
 
-Dziękujemy ARCUB za włączenie spektaklu do programu pilotażowego #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale oraz naszym partnerom za wsparcie: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
+Dziękujemy ARCUB za włączenie spektaklu do programu pilotażowego #BucurestiReImaginat – Stypendia Pomysłów dla Projektów Kulturalnych oraz naszym partnerom za wsparcie: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBșiVFM to serial spektakli imersyjnych o emblematycznych miejscach i ludziach miasta. Pierwszy odcinek, Victoriei/Pipera, jest produkowany przez Czytane w dla Teatrul Apropo.
+TFBșiVFM to serial spektakli imersyjnych o emblematycznych miejscach i ludziach miasta. Pierwszy odcinek, Victoriei/Pipera, jest produkowany przez Czytane w dla Teatru Apropo.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

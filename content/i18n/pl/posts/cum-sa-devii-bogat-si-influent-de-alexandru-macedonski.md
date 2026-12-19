@@ -14,7 +14,7 @@ Teatr pogranicza, laboratorium teatralne ´Czytane w´, udowodniło plastycznoś
 
 ´Czegoś takiego w życiu nie przeżyłam´ powiedziałam ja, powiedzieli widzowie będący po raz pierwszy w kontakcie z takim teatrem. Sukces tego spektaklu zawdzięczamy aktorom: [Adrian Ciglenean](https://www.facebook.com/adrian.ciglenean), [Ruxandra Coman](https://www.facebook.com/ruxandra.coman.18), Răzvan Ropotan i [Olga Berar](https://www.facebook.com/olga.berar) ze swoimi skrzypcami pełnymi sensów, doskonale nastrojonymi w głębi tego tekstu. Bardzo im dziękuję, że uwierzyli w to szaleństwo, że od kilku lat robią to szaleństwo w Rumunii, że z entuzjazmem przekraczają dwuwymiarowe granice starego tekstu, który sam w sobie niesie wiele wyzwań dla każdego człowieka.
 
-Bardzo dziękuję zespołowi [Ceai la Vlaicu](https://www.facebook.com/ceailavlaicu), Mihaiowi-Danielowi Gheorghe i [Ovidiu Brazdau](https://www.facebook.com/ovidiu.psy), wraz ze wszystkimi widzami, którzy mieli odwagę wyruszyć w taką przygodę na pograniczu literatury, dramaturgii i kinematografii.
+Bardzo dziękuję zespołowi [Herbata u Vlaicu](https://www.facebook.com/ceailavlaicu), Mihaiowi-Danielowi Gheorghe i [Ovidiu Brazdau](https://www.facebook.com/ovidiu.psy), wraz ze wszystkimi widzami, którzy mieli odwagę wyruszyć w taką przygodę na pograniczu literatury, dramaturgii i kinematografii.
 
 Sukces tego spektaklu zachęcił nas do wznowienia go w tym sezonie i zapraszam do udziału przy najbliższej okazji. ´Jest tyle scenariuszy, ilu widzów´ powinno stać się mottem tego wydarzenia :)
 

@@ -6,8 +6,8 @@ Selâm, insan, hello, bienvenue! Seni bazar künü bir saatke Voyager I istasyon
 
 **Vaqıt:** 27 sentâbr 2026
 
-**Yer:** Grigore Alexandrescu sokağı 14, București
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Voyager I İstasyonınıñ Qarşılav Programı](/media/fb/033.jpg)
+![Yahşı. Sizni tapqanmen – Voyager I İstasyonınıñ Qarşılav Programı](/media/fb/033.jpg)

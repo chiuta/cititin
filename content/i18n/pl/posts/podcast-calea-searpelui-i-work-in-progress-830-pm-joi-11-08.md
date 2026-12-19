@@ -12,11 +12,11 @@ A więc Droga Węża I (work in progress) od 20:30 do 21:30 tutaj:
 
 tutaj [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![podcast Calea Șearpelui I (work in progress) – 20:30, czwartek 11.08](/media/fb/182.jpg)
+![podcast Droga Węża I (work in progress) – 20:30, czwartek 11.08](/media/fb/182.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 20:30, czwartek 11.08](/media/fb/186.jpg)
+![podcast Droga Węża I (work in progress) – 20:30, czwartek 11.08](/media/fb/186.jpg)
 
 
-![podcast Calea Șearpelui I (work in progress) – 20:30, czwartek 11.08](/media/fb/184.jpg)
+![podcast Droga Węża I (work in progress) – 20:30, czwartek 11.08](/media/fb/184.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 20:30, czwartek 11.08](/media/fb/185.jpg)
+![podcast Droga Węża I (work in progress) – 20:30, czwartek 11.08](/media/fb/185.jpg)

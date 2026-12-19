@@ -1,8 +1,8 @@
 ---
 title: Obično prije predstave ne dijelimo letke…
-summary: …ali kad to činimo, činimo to rado. U Braşovu, zbog Nichite. Hvala, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …ali kad to činimo, činimo to rado. U Brašovu, zbog Nichite. Hvala, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…ali kad to činimo, činimo to rado. U Braşovu, zbog Nichite.
+…ali kad to činimo, činimo to rado. U Brašovu, zbog Nichite.
 
 Hv[ala, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

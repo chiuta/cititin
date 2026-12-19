@@ -6,7 +6,7 @@ summary: Labirint Tiyatro Topluluğu ve A-Maze me! Derneği sizi yarın (25 Temm
 
 Labirint Tiyatro Topluluğu ve A-Maze me! Derneği sizi yarın (25 Temmuz perşembe) saat 18:00'den itibaren Carol 53'te, gelenekler ve onların bizi nasıl tanımladığı temalı bir duyusal-labirent tiyatro sunumuna davet ediyor.
 
-Sunum, “Traditions define You” projesinin bir parçasıdır ve @Asociaţia Turistică Ghizii României ile Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction tarafından başlatılıp yürütülmektedir.
+Sunum, “Traditions define You” projesinin bir parçasıdır ve @Romanya Rehberleri Turizm Derneği ile Girişimler ve Sürekli Gelişim Derneği -4A-ction tarafından başlatılıp yürütülmektedir.
 
 Rezervasyon için: 0727.420.109.
 

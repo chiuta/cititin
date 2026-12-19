@@ -6,7 +6,7 @@ summary: „La plej romantika loko por rendevuo kun M. Eminescu”, kun tuta amo
 
 **Kiam:** la 18-an de januaro 2025, 18:30
 
-**Kie:** Fabrik, Strada Ceremușului 3, Bukareŝto
+**Kie:** Fabrik, Strato Ceremușului 3, Bukareŝto
 
 ![Legita En Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

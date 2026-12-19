@@ -1,8 +1,8 @@
 ---
 title: Normalerweise verteilen wir vor der Vorstellung keine Flyer…
-summary: …aber wenn wir es tun, dann mit Liebe. In Brașov, aus Liebe zu Nichita. Danke, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …aber wenn wir es tun, dann mit Liebe. In Kronstadt, aus Liebe zu Nichita. Danke, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…aber wenn wir es tun, dann mit Liebe. In Brașov, aus Liebe zu Nichita.
+…aber wenn wir es tun, dann mit Liebe. In Kronstadt, aus Liebe zu Nichita.
 
 Da[nke, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

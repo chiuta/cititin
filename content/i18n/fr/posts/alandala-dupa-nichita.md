@@ -6,9 +6,9 @@ summary: https://www.facebook.com/events/774673355982902/
 
 samedi à 19 h
 
-”pieri din mintea mea!  
+« pars de mon esprit !  
 
-revino-mi în inimă!”  
+reviens dans mon cœur ! »  
 
 [https://www.facebook.com/events/774673355982902/](https://www.facebook.com/events/774673355982902/?ref=3&ref_newsfeed_story_type=regular&source=3&source_newsfeed_story_type=regular)
 

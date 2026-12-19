@@ -7,7 +7,7 @@ source: http://orb.ro/
 
 ## Voyager I istansiyasınıñ Qarşılav Programması
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Grigore Alexandrescu sokağı 14, Bükreş](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Yer ayırtmaq içün [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) adresine yaki [WhatsApp](https://wa.me/40721831160) üzerinden mektüp yollay bilesiñiz.
 

@@ -8,7 +8,7 @@ I nawet jeśli odkryjemy, że rzeczywiście trawa jest bardziej zielona po drugi
 
 Czy śniło ci się kiedyś, że wsiadasz do pustego tramwaju i nagle z miejsc dla osób starszych uśmiecha się do ciebie człowiek z głową byka?
 
-Jeśli masz ponad 14 lat, jesteś uczniem lub nauczycielem w jednym z czterech szkół partnerskich (Coșbuc, Viteazu, Cantemir lub Școala Centrală) albo jeśli potrafisz zapamiętać granice sektora 2, zapraszamy cię w sobotę 22 października do wejścia w labirynt „Minotaur Sektora 2”. Rezerwacje przyjmujemy pisemnie pod adresem minotaurdesector@gmail lub wiadomością na numer 0721831160.
+Jeśli masz ponad 14 lat, jesteś uczniem lub nauczycielem w jednym z czterech szkół partnerskich (Coșbuc, Viteazu, Cantemir lub Szkoła Centralna) albo jeśli potrafisz zapamiętać granice sektora 2, zapraszamy cię w sobotę 22 października do wejścia w labirynt „Minotaur Sektora 2”. Rezerwacje przyjmujemy pisemnie pod adresem minotaurdesector@gmail lub wiadomością na numer 0721831160.
 
 Liczba miejsc ograniczona. Spektakl przechodzi się indywidualnie. Dostępne godziny wejścia: 16:00, 16:30 lub 17:00. Czas trwania: 40’
 

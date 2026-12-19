@@ -1,8 +1,8 @@
 ---
 title: Detetives do Espaço
-summary: Oficina com Adrian Bănuță, Știință & Tehnică.
+summary: Oficina com Adrian Bănuță, Ciência & Técnica.
 ---
-Oficina com Adrian Bănuță, Știință & Tehnică.
+Oficina com Adrian Bănuță, Ciência & Técnica.
 
 **Quando:** 14 de novembro de 2026, 12:00
 

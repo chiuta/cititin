@@ -1,10 +1,10 @@
 ---
 title: mbyll sytë. lexo. shfaqje-lexim. promovim libri.
-summary: Me ftesën e shtëpisë botuese Humanitas dhe të mikut tonë të padukshëm, Ivcel Naiv, të shtunën, më 20 maj, promovuam romanin e tij të ri: Eu te-am făcut, eu te omor. Ishte diçka si “nëse nuk e ke parë shfaqjen, lexo librin”, por ndoshta, nëse e lexoni librin, do të dëshironi të mos e shihni shfaqjen.
+summary: Me ftesën e shtëpisë botuese Humanitas dhe të mikut tonë të padukshëm, Ivcel Naiv, të shtunën, më 20 maj, promovuam romanin e tij të ri: Unë të bëra, unë të vras. Ishte diçka si “nëse nuk e ke parë shfaqjen, lexo librin”, por ndoshta, nëse e lexoni librin, do të dëshironi të mos e shihni shfaqjen.
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-Me ftesën e shtëpisë botuese [Humanitas](https://humanitas.ro/) dhe të mikut tonë të padukshëm, [Ivcel Naiv](https://ivcelnaiv.ro/), të shtunën, më 20 maj, promovuam romanin e tij të ri: Eu te-am făcut, eu te omor. Ishte diçka si “nëse nuk e ke parë shfaqjen, lexo librin”, por ndoshta, nëse e lexoni librin, do të dëshironi të mos e shihni shfaqjen. Sepse me sy të mbyllur shihet shumë më mirë.
+Me ftesën e shtëpisë botuese [Humanitas](https://humanitas.ro/) dhe të mikut tonë të padukshëm, [Ivcel Naiv](https://ivcelnaiv.ro/), të shtunën, më 20 maj, promovuam romanin e tij të ri: Unë të bëra, unë të vras. Ishte diçka si “nëse nuk e ke parë shfaqjen, lexo librin”, por ndoshta, nëse e lexoni librin, do të dëshironi të mos e shihni shfaqjen. Sepse me sy të mbyllur shihet shumë më mirë.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean și DJ Nirolf – Florin Piersic Jr.
 

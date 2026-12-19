@@ -1,9 +1,9 @@
 ---
 title: Camera Obscura
-summary: Kurke 19 oktombro 2025 · 17:30 · 1h 30 Fakulteto le Filosofijako, Splaiul Independenței nr. 204, Bukurešti
+summary: Kurke 19 oktombro 2025 · 17:30 · 1h 30 Fakulteto le Filosofijako, Splaiul e Nezavisimostiqo nr. 204, Bukurešti
 ---
 **Kurke 19 oktombro 2025 · 17:30 · 1h 30**
-Fakulteto le Filosofijako, Splaiul Independenței nr. 204, Bukurešti
+Fakulteto le Filosofijako, Splaiul e Nezavisimostiqo nr. 204, Bukurešti
 
 **Ando svetlo le poetikano gabas ando perdipen trin poetura thaj ladžas ando pinźe-deš andrune thana e peršorđi dikhipen le trin ćitrengere. yay, nevi kotora le koripnaskere!**
 

@@ -6,7 +6,7 @@ Dadaisma matineo por grandaj kaj malgrandaj infanoj.
 
 **Kiam:** la 28-an de novembro 2026
 
-**Kie:** Strada Grigore Alexandrescu 14, Bukareŝto
+**Kie:** Strato Grigore Alexandrescu 14, Bukareŝto
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

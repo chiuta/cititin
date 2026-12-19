@@ -20,7 +20,7 @@ ve aşuvlanğan kibi körünip:
 
 Akseleratı keçti… ”
 
-G. Topârceanu – Acceleratul
+G. Topârceanu – Tez Poyız
 
 ![Oqu İçinde George Topârceanu (büyükler ve kiçikler içün şen baladalar)](/media/fb/107.jpg)
 

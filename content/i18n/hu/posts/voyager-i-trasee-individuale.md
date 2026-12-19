@@ -6,7 +6,7 @@ A „Voyager, I” immerzív előadás kb. 60 perces egyéni útvonalai. nov. 16
 
 **Mikor:** 2026. november 16., 17., 20. és 21.
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

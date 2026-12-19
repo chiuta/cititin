@@ -6,7 +6,7 @@ summary: „Najbardziej romantyczne miejsce na randkę z M. Eminescu”, z cał�
 
 **Kiedy:** 18 stycznia 2025, 18:30
 
-**Gdzie:** Fabrik, Strada Ceremușului 3, Bukareszt
+**Gdzie:** Fabrik, Strada Ceremuszului 3, Bukareszt
 
 ![Czytane w Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

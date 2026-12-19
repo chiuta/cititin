@@ -8,7 +8,7 @@ summary: telefon / SMS, e-mail, WhatsApp, cím, hírlevél és adományok.
 
 **Olvas Be e-mail:** cititin23@gmail.com
 
-**Cím:** Strada Grigore Alexandrescu 14, București, 1. kerület, 010622 ([térkép](#/pagina/rezervari))
+**Cím:** Grigore Alexandrescu utca 14., Bukarest, 1. kerület, 010622 ([térkép](#/pagina/rezervari))
 
 **Hírlevél:** az állomás hírlevelére és a program frissítéseire való feliratkozáshoz küldj egy üzenetet „feliratkozom” szöveggel.
 
@@ -19,15 +19,15 @@ Foglalás: [Helyfoglalás](#/pagina/rezervari).
 
 ## Voyager I állomás
 
-A „Voyager I állomás” az a név, amely alatt fogadjuk a közönséget: egy órára költői módon elrabolunk, vasárnaponként, a Strada Grigore Alexandrescu 14 szám alatt, Bukarestben. Az állomásról, a programjáról és a helyfoglalásról a [Foglalások](#/pagina/rezervari) és az [Események](#/eticheta/eveniment) oldalakon olvashatsz.
+A „Voyager I állomás” az a név, amely alatt fogadjuk a közönséget: egy órára költői módon elrabolunk, vasárnaponként, a Grigore Alexandrescu utca 14. szám alatt, Bukarestben. Az állomásról, a programjáról és a helyfoglalásról a [Foglalások](#/pagina/rezervari) és az [Események](#/eticheta/eveniment) oldalakon olvashatsz.
 
 A videó román, angol és francia nyelven érhető el, 2D és 3D változatban.
 
-### Română
+### Román
 
-[▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
+[▶ Voyager – Hírnökök a csillagok felé (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 
-[▶ Voyager – Mesagerii spre stele (3D SBS, 6 min)](https://videos.trom.tf/w/05ebf20d-1728-4664-90fb-00c617bc6967)
+[▶ Voyager – Hírnökök a csillagok felé (3D SBS, 6 min)](https://videos.trom.tf/w/05ebf20d-1728-4664-90fb-00c617bc6967)
 
 ### English
 

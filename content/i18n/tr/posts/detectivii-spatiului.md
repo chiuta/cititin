@@ -1,8 +1,8 @@
 ---
 title: Uzay Dedektifleri
-summary: Adrian Bănuță ile atölye, Știință & Tehnică.
+summary: Adrian Bănuță ile atölye, Bilim ve Teknik.
 ---
-Adrian Bănuță ile atölye, Știință & Tehnică.
+Adrian Bănuță ile atölye, Bilim ve Teknik.
 
 **Ne zaman:** 14 Kasım 2026, 12:00
 

@@ -12,6 +12,6 @@ március 30. – Olvas Be Goga
 
 április 2. – Olvas Be Nichita http://www.facebook.com/events/633530923340821/  
 
-április 6. – Morrison (a Teatrul de Sufragerie-ben, megerősítés alatt)  
+április 6. – Morrison (a Nappali Színházban, megerősítés alatt)  
 
 május – érzéki labirintusszínházi bemutató: „Vanya bácsi”

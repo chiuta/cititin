@@ -1,5 +1,5 @@
 ---
-title: 26.02.2023 – dia de primavera, carnaval, lăsata secului
+title: 26.02.2023 – dia de primavera, carnaval, véspera do jejum
 summary: um dia, uma hora, um lugar. poesia. lemos melhor. link do evento, reservas e detalhes em cititin23@gmail.com
 ---
 ![](/media/2023/02/0.-citit-in-primavara-1.jpg)

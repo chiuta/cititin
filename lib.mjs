@@ -34,7 +34,34 @@ function inline(t) {
 const MD_T = {
   ro: { ext: '(se deschide într-o filă nouă)', play: '▶ Redă videoclipul', playAria: 'Redă videoclipul YouTube (se încarcă la click)' },
   en: { ext: '(opens in a new tab)', play: '▶ Play the video', playAria: 'Play the YouTube video (loads on click)' },
-  fr: { ext: '(s’ouvre dans un nouvel onglet)', play: '▶ Lire la vidéo', playAria: 'Lire la vidéo YouTube (se charge au clic)' }
+  fr: { ext: '(s’ouvre dans un nouvel onglet)', play: '▶ Lire la vidéo', playAria: 'Lire la vidéo YouTube (se charge au clic)' },
+  it: { ext: '(si apre in una nuova scheda)', play: '▶ Riproduci il video', playAria: 'Riproduci il video YouTube (si carica al clic)' },
+  es: { ext: '(se abre en una pestaña nueva)', play: '▶ Reproducir el vídeo', playAria: 'Reproducir el vídeo de YouTube (se carga al hacer clic)' },
+  pt: { ext: '(abre num novo separador)', play: '▶ Reproduzir o vídeo', playAria: 'Reproduzir o vídeo do YouTube (carrega ao clicar)' },
+  de: { ext: '(öffnet in einem neuen Tab)', play: '▶ Video abspielen', playAria: 'YouTube-Video abspielen (wird erst beim Klick geladen)' },
+  hu: { ext: '(új lapon nyílik meg)', play: '▶ Videó lejátszása', playAria: 'A YouTube-videó lejátszása (kattintásra töltődik be)' },
+  uk: { ext: '(відкривається в новій вкладці)', play: '▶ Відтворити відео', playAria: 'Відтворити відео з YouTube (завантажується після кліку)' },
+  ru: { ext: '(открывается в новой вкладке)', play: '▶ Воспроизвести видео', playAria: 'Воспроизвести видео YouTube (загружается по клику)' },
+  bg: { ext: '(отваря се в нов подпрозорец)', play: '▶ Пусни видеото', playAria: 'Пусни видеото от YouTube (зарежда се при щракване)' },
+  sr: { ext: '(отвара се у новој картици)', play: '▶ Пусти видео', playAria: 'Пусти YouTube видео (учитава се при клику)' },
+  mk: { ext: '(се отвора во нов таб)', play: '▶ Пушти го видеото', playAria: 'Пушти го видеото од YouTube (се вчитува при клик)' },
+  pl: { ext: '(otwiera się w nowej karcie)', play: '▶ Odtwórz wideo', playAria: 'Odtwórz wideo z YouTube (ładuje się po kliknięciu)' },
+  cs: { ext: '(otevře se na nové kartě)', play: '▶ Přehrát video', playAria: 'Přehrát video z YouTube (načte se po kliknutí)' },
+  sk: { ext: '(otvorí sa na novej karte)', play: '▶ Prehrať video', playAria: 'Prehrať video z YouTube (načíta sa po kliknutí)' },
+  hr: { ext: '(otvara se u novoj kartici)', play: '▶ Reproduciraj video', playAria: 'Reproduciraj YouTube video (učitava se klikom)' },
+  sq: { ext: '(hapet në një skedë të re)', play: '▶ Luaj videon', playAria: 'Luaj videon e YouTube (ngarkohet me klikim)' },
+  el: { ext: '(ανοίγει σε νέα καρτέλα)', play: '▶ Αναπαραγωγή βίντεο', playAria: 'Αναπαραγωγή βίντεο YouTube (φορτώνεται με κλικ)' },
+  hy: { ext: '(բացվում է նոր ներդիրում)', play: '▶ Նվագարկել տեսանյութը', playAria: 'Նվագարկել YouTube-ի տեսանյութը (բեռնվում է սեղմելիս)' },
+  tr: { ext: '(yeni sekmede açılır)', play: '▶ Videoyu oynat', playAria: 'YouTube videosunu oynat (tıklayınca yüklenir)' },
+  crh: { ext: '(yañı sekmede açıla)', play: '▶ Videoyı oynat', playAria: 'YouTube videosını oynat (basqanda yüklenir)' },
+  rmy: { ext: '(putrel pe ek nevo sekmento)', play: '▶ Zumav o video', playAria: 'Zumav o YouTube video (ladinel pe kana klikines)' },
+  rue: { ext: '(отворює ся в новій вкладці)', play: '▶ Пустити відео', playAria: 'Пустити відео з YouTube (загружат ся по клику)' },
+  yi: { ext: '(עפֿנט זיך אין אַ נײַעם טאַב)', play: '▶ שפּילן דעם ווידעאָ', playAria: 'שפּילן דעם יוטובּ־ווידעאָ (לאָדט זיך בײַם קליק)' },
+  eo: { ext: '(malfermiĝas en nova langeto)', play: '▶ Ludi la videon', playAria: 'Ludi la YouTube-videon (ŝarĝiĝas per klako)' },
+  la: { ext: '(in nova tabella aperitur)', play: '▶ Video ludere', playAria: 'Video YouTube ludere (ad clic oneratur)' },
+  ja: { ext: '(新しいタブで開きます)', play: '▶ 動画を再生', playAria: 'YouTube動画を再生(クリックで読み込み)' },
+  ko: { ext: '(새 탭에서 열림)', play: '▶ 동영상 재생', playAria: 'YouTube 동영상 재생 (클릭 시 로드)' },
+  zh: { ext: '(在新标签页中打开)', play: '▶ 播放视频', playAria: '播放 YouTube 视频(点击后加载)' }
 };
 let LS = MD_T.ro;
 export function md(src, lang = 'ro') {
@@ -58,7 +85,7 @@ export function md(src, lang = 'ro') {
     if (l.startsWith('>')) {
       const buf = [];
       while (i < lines.length && lines[i].startsWith('>')) buf.push(lines[i++].replace(/^>\s?/, ''));
-      out.push(`<blockquote>${md(buf.join('\n'))}</blockquote>`); continue;
+      out.push(`<blockquote>${md(buf.join('\n'), lang)}</blockquote>`); continue;
     }
     if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
       const ordered = /^\s*\d+\./.test(l); const buf = [];

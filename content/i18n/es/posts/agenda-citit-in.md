@@ -12,6 +12,6 @@ Agenda de Leído en:
 
 2 de abril – Leído en Nichita http://www.facebook.com/events/633530923340821/  
 
-6 de abril – Morrison (en el Teatrul de Sufragerie, pendiente de confirmación)  
+6 de abril – Morrison (en el Teatro de la Sala de Estar, pendiente de confirmación)  
 
 Mes de mayo – estreno de teatro sensorial-laberinto “Tío Vania”

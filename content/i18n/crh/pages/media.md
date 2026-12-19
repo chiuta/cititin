@@ -16,7 +16,7 @@ Iştirakçilerniñ yolu ve pikirleri şimdi [Pikirler](#/pagina/testimoniale) sa
 
 ![Körünmez Adam – 1-nci qısımnıñ davetiyesi](/media/orb/invitatie-ep1.jpg)
 
-1-nci qısımnıñ davetiyesi [intrarea în orb](/articol/intrarea-in-orb/) makalesinde de bar.
+1-nci qısımnıñ davetiyesi [körlükke kiriş](/articol/intrarea-in-orb/) makalesinde de bar.
 
 ### Tasvir: 1-nci qısım
 

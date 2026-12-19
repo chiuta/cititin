@@ -3,7 +3,7 @@ title: Camera Obscura
 summary: Nedeľa 19. októbra 2025, 17:30, Filozofická fakulta — traja básnici, traja maliari, päťdesiat vnútorných priestorov.
 ---
 **Nedeľa 19. októbra 2025 · 17:30 · 1 h 30**
-Filozofická fakulta, Splaiul Independenței č. 204, Bukurešť
+Filozofická fakulta, nábrežie Independenței č. 204, Bukurešť
 
 **V svetle poetična zachytávame mimochodom troch básnikov a v päťdesiatich vnútorných priestoroch získavame obrátený obraz troch maliarov. yay, nové časti slepoty!**
 

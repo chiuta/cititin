@@ -1,5 +1,5 @@
 ---
-title: Le Grand Livre——Apolo 之书……DA!DA!
+title: 大书——阿波洛 之书……DA!DA!
 summary: 为大小朋友准备的达达主义演出。
 ---
 为大小朋友准备的达达主义演出。

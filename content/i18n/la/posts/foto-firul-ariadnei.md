@@ -1,8 +1,8 @@
 ---
 title: Foto-filum Ariadnae
-summary: Ante XV annos Minotaurum in Focșani per cornua prehendebam cum XL discipulis ex tribus lyceis, V studentibus ex UNATC et una studente Roboticae (ut videtur). Iam nescio utrum e somnio theatri labyrinthi expergefacti simus an in eum intraverimus.
+summary: Ante XV annos Minotaurum in Focsania per cornua prehendebam cum XL discipulis ex tribus lyceis, V studentibus ex UNATC et una studente Roboticae (ut videtur). Iam nescio utrum e somnio theatri labyrinthi expergefacti simus an in eum intraverimus.
 ---
-Ante XV annos Minotaurum in [Focșani](http://minotaurdefocsani.blogspot.com) per cornua prehendebam cum XL discipulis ex tribus lyceis, V studentibus ex UNATC et una studente Roboticae (ut videtur). Iam nescio utrum e somnio theatri labyrinthi expergefacti simus an in eum intraverimus. Quod certe scio est cum illis pueris theatrum immersivum in Romania incepisse.
+Ante XV annos Minotaurum in [Focsania](http://minotaurdefocsani.blogspot.com) per cornua prehendebam cum XL discipulis ex tribus lyceis, V studentibus ex UNATC et una studente Roboticae (ut videtur). Iam nescio utrum e somnio theatri labyrinthi expergefacti simus an in eum intraverimus. Quod certe scio est cum illis pueris theatrum immersivum in Romania incepisse.
 
 Post multos flexus et angulos (rursus) filum Ariadnae in ore tenentes Bucharestiae, in sectore II, expergefacti sumus. Id ad digitum minimum XII discipulorum ex quattuor lyceis alligavi et eos in Praetorium urbanum dimisi. Nicolae Burcă lucem accendit ne fulgur (blitz) excitaretur, et ecce quid evenerit:
 

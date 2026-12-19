@@ -1,12 +1,12 @@
 ---
 title: Detektivi svemira
-summary: Radionica s Adrianom Bănuțăm, Știință & Tehnică.
+summary: Radionica s Adrianom Bănuțăm, Znanost i tehnika.
 ---
-Radionica s Adrianom Bănuțăm, Știință & Tehnică.
+Radionica s Adrianom Bănuțăm, Znanost i tehnika.
 
 **Kada:** 14. studenoga 2026., 12:00
 
-**Gdje:** Strada Grigore Alexandrescu 14, Bukurešt
+**Gdje:** Ulica Grigore Alexandrescu 14, Bukurešt
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

@@ -8,7 +8,7 @@ summary: telefon / SMS, e-pošta, WhatsApp, adresa, bilten i donacije.
 
 **E-pošta Čitano u:** cititin23@gmail.com
 
-**Adresa:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([karta](#/pagina/rezervari))
+**Adresa:** Ulica Grigore Alexandrescu 14, Bukurešt, Sektor 1, 010622 ([karta](#/pagina/rezervari))
 
 **Bilten:** za pretplatu na bilten postaje i obavijesti o programu pošaljite poruku s tekstom „mă abonez”.
 
@@ -19,15 +19,15 @@ Rezervacije: [Rezerviraj mjesto](#/pagina/rezervari).
 
 ## Postaja Voyager I
 
-„Postaja Voyager I” naziv je pod kojim primamo publiku: poetski vas otimamo na jedan sat, nedjeljom, u Strada Grigore Alexandrescu 14, București. O postaji, njezinu programu i načinu rezervacije mjesta pročitajte na stranicama [Rezervacije](#/pagina/rezervari) i [Događaji](#/eticheta/eveniment).
+„Postaja Voyager I” naziv je pod kojim primamo publiku: poetski vas otimamo na jedan sat, nedjeljom, u Ulica Grigore Alexandrescu 14, Bukurešt. O postaji, njezinu programu i načinu rezervacije mjesta pročitajte na stranicama [Rezervacije](#/pagina/rezervari) i [Događaji](#/eticheta/eveniment).
 
 Videozapis je dostupan na rumunjskom, engleskom i francuskom, u 2D i 3D verziji.
 
-### Română
+### Rumunjski
 
-[▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
+[▶ Voyager – Glasnici prema zvijezdama (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 
-[▶ Voyager – Mesagerii spre stele (3D SBS, 6 min)](https://videos.trom.tf/w/05ebf20d-1728-4664-90fb-00c617bc6967)
+[▶ Voyager – Glasnici prema zvijezdama (3D SBS, 6 min)](https://videos.trom.tf/w/05ebf20d-1728-4664-90fb-00c617bc6967)
 
 ### English
 

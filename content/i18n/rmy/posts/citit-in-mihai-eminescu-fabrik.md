@@ -6,7 +6,7 @@ summary: „O maj romantikano than vaš jekh date le M. Eminescuha”, sa e kami
 
 **Kana:** 18 januaro 2025, 18:30
 
-**Kaj:** Fabrik, Ulica Ceremușului 3, Bukurešti
+**Kaj:** Fabrik, Ulica Ceremušului 3, Bukurešti
 
 ![Ćitino Ande Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

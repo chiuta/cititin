@@ -28,10 +28,10 @@ Omul Invizibil (Görünmez Adam), Bükreş'in mahallelerinden simge insanları v
 
 ## Voyager I İstasyonu
 
-Strada Grigore Alexandrescu 14, București. Rezervasyon: teatruimersiv@gmail.com veya WhatsApp 0721 831 160.
+Strada Grigore Alexandrescu 14, Bükreş. Rezervasyon: teatruimersiv@gmail.com veya WhatsApp 0721 831 160.
 
 ## Ortaklar ve iş birlikleri
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Romanya Köylüsü Müzesi, Humanitas Yayınevi, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Etkinliklerimizin arşivi: [cititin.wordpress.com](https://cititin.wordpress.com/).

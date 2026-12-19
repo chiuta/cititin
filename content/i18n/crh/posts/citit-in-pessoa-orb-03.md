@@ -1,5 +1,5 @@
 ---
-title: citit în pessoa – orb 03
+title: Oqu İçinde pessoa – orb 03
 summary: Orb mekânında poetik teatr performansı, yaz takdimleri tsiklinden orb 03.
 ---
 Orb mekânında poetik teatr performansı, yaz takdimleri tsiklinden orb 03.

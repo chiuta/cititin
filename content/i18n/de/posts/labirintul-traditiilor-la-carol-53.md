@@ -6,7 +6,7 @@ summary: Die Theaterkompanie Labirint und der Verein A-Maze me! laden Sie morgen
 
 Die Theaterkompanie Labirint und der Verein A-Maze me! laden Sie morgen (Donnerstag, 25. Juli) ab 18 Uhr im Carol 53 zu einer Präsentation sensorischen Labyrinth-Theaters zum Thema Traditionen ein und dazu, wie sie uns definieren.
 
-Die Präsentation ist Teil des Projekts „Traditions define You“ und wird von @Asociaţia Turistică Ghizii României und der Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction initiiert und durchgeführt.
+Die Präsentation ist Teil des Projekts „Traditions define You“ und wird von @Asociaţia Turistică Ghizii României und der Verein für Initiativen und kontinuierliche Entwicklung -4A-ction initiiert und durchgeführt.
 
 Für Reservierungen: 0727.420.109.
 

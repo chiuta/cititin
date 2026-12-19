@@ -1,5 +1,5 @@
 ---
-title: citit în sorescu – orb 04
+title: Oqu İçinde sorescu – orb 04
 summary: Orb mekânında poetik teatr performansı, yaz takdimleri tsiklinden orb 04. Kirüv 35 yer ile sıñırlı, rezervasyon ile bedava.
 ---
 Orb mekânında poetik teatr performansı, yaz takdimleri tsiklinden orb 04. Kirüv 35 yer ile sıñırlı, rezervasyon ile bedava.

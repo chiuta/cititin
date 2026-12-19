@@ -6,7 +6,7 @@ Imerzivni vernisaž (2. listopada, Bijela noć galerija; kustos: Cristian Cojanu
 
 **Kada:** 10., 17. i 24. listopada 2026., 21:00–02:00 (suvremeni ples); 24. listopada, 21:00 – imerzivni finisaž
 
-**Gdje:** Strada Grigore Alexandrescu 14, Bukurešt
+**Gdje:** Ulica Grigore Alexandrescu 14, Bukurešt
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

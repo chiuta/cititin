@@ -28,7 +28,7 @@ Homo Invisibilis est series theatri immersivi quae homines locaque insignia ex v
 
 ## Statio Voyager I
 
-Strada Grigore Alexandrescu 14, București. Reservationes: teatruimersiv@gmail.com vel WhatsApp 0721 831 160.
+Via Grigore Alexandrescu 14, Bucarestiae. Reservationes: teatruimersiv@gmail.com vel WhatsApp 0721 831 160.
 
 ## Socii et collaborationes
 

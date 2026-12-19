@@ -1,5 +1,5 @@
 ---
-title: Bine v-am găsit – Program Powitalny Stacji Voyager I
+title: Dobrze Was zastać – Program Powitalny Stacji Voyager I
 summary: Cześć, człowieku, hello, bienvenue! Porywamy cię poetycko na godzinę w niedzielę na stację Voyager I. Aby zapisać się do newslettera stacji i otrzymywać aktualizacje programu, wyślij wiadomość o treści „mă abonez”. Dla
 ---
 Cześć, człowieku, hello, bienvenue! Porywamy cię poetycko na godzinę w niedzielę na stację Voyager I. Aby zapisać się do newslettera stacji i otrzymywać aktualizacje programu, wyślij wiadomość o treści „mă abonez”. Dla optymalnego działania możesz naładować stację darowiznami albo zaprosić się sam na kawę.
@@ -10,4 +10,4 @@ Cześć, człowieku, hello, bienvenue! Porywamy cię poetycko na godzinę w nied
 
 Rezerwacje i szczegóły (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Program powitalny Stacji Voyager I](/media/fb/033.jpg)
+![Dobrze Was zastać – Program powitalny Stacji Voyager I](/media/fb/033.jpg)

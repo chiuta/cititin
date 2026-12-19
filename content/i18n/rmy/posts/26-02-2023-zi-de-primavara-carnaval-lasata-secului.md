@@ -1,5 +1,5 @@
 ---
-title: 26.02.2023 – jekh dive e vesnako, karnavalo, lăsata secului
+title: 26.02.2023 – jekh dive e vesnako, karnavalo, o Mukhipen le Mas
 summary: jekh dive, jekh ora, jekh than. poezija. ćitas maj mišto. linko o eveniment, rezervacije thaj detalji ko cititin23@gmail.com
 ---
 ![](/media/2023/02/0.-citit-in-primavara-1.jpg)

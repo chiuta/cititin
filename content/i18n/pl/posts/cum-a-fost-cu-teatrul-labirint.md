@@ -1,8 +1,8 @@
 ---
 title: jak było z teatrem labiryntem
-summary: (od)opowiedziane po 10 latach przez wiecznego nastolatka. Trzymajcie się wątku, teraz muzeum chłopa, a potem minotaur! Z Focșani. https://goo.gl/S1vkUf
+summary: (od)opowiedziane po 10 latach przez wiecznego nastolatka. Trzymajcie się wątku, teraz muzeum chłopa, a potem minotaur! Z Fokszan. https://goo.gl/S1vkUf
 ---
-(od)opowiedziane po 10 latach przez wiecznego nastolatka. Trzymajcie się wątku, teraz muzeum chłopa, a potem minotaur! Z Focșani.
+(od)opowiedziane po 10 latach przez wiecznego nastolatka. Trzymajcie się wątku, teraz muzeum chłopa, a potem minotaur! Z Fokszan.
 
 [https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
 

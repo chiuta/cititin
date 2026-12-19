@@ -6,7 +6,7 @@ Koncerto le Nidal Ștefan Hamad Al-Essa ki stanica Voyager I, e bileturenca ko u
 
 **Kana:** 6 dekembro 2026, katar e 17:00
 
-**Kaj:** Strada Grigore Alexandrescu 14, București
+**Kaj:** Ulica Grigore Alexandrescu 14, Bukurešti
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

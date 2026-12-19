@@ -1,10 +1,10 @@
 ---
 title: Sensacja w Aptece!
-summary: Cluj-Napoca! Czytane w i Centrul de Resurse pentru Comunitate organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, wprowadzające warsztaty teatru sensorycznego-labiryntu.
+summary: Cluj-Napoca! Czytane w i Centrum Zasobów dla Społeczności organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, wprowadzające warsztaty teatru sensorycznego-labiryntu.
 ---
 ![Obraz](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Czytane w i Centrul de Resurse pentru Comunitate organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, **wprowadzające warsztaty teatru sensorycznego-labiryntu.**
+Cluj-Napoca! Czytane w i Centrum Zasobów dla Społeczności organizują w dniach 10–18 listopada w Muzeum Farmacji, przy wsparciu Narodowego Muzeum Historii Transylwanii, **wprowadzające warsztaty teatru sensorycznego-labiryntu.**
 
 opłata za udział: 80 RON. Zapisy i szczegóły u Laury, 0744.185.949, oraz e-mail: lauraalicu@yahoo.com
 

@@ -1,10 +1,10 @@
 ---
 title: “Denizi deniz suyuyla boya”
-summary: “Okundu” adı altındaki bir sonraki duyusal-labirent tiyatro oyunumuzun adıdır. Yani “Denizi deniz suyuyla boya” 10, 11 ve 12 Ağustos'ta Herăstrău Parkı'nda 🙂 Rezervasyon için,
+summary: “Okundu” adı altındaki bir sonraki duyusal-labirent tiyatro oyunumuzun adıdır. Yani “Denizi deniz suyuyla boya” 10, 11 ve 12 Ağustos'ta Herastrau Parkı'nda 🙂 Rezervasyon için,
 ---
 “Okundu” adı altındaki bir sonraki duyusal-labirent tiyatro oyunumuzun adıdır.
 
-Yani “Denizi deniz suyuyla boya” 10, 11 ve 12 Ağustos'ta Herăstrău Parkı'nda 🙂
+Yani “Denizi deniz suyuyla boya” 10, 11 ve 12 Ağustos'ta Herastrau Parkı'nda 🙂
 
 Rezervasyon için bize cititin@gmail.com adresinden ya da 0722.648.969 numaralı telefondan ulaşabilirsiniz
 

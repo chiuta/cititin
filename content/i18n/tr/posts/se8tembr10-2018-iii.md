@@ -8,7 +8,7 @@ Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleș
 
 catering: Latin Pizza
 
-baskı: Popești Print
+baskı: Popeşti Print
 
 fotoğraf: Nicolae Burcă
 

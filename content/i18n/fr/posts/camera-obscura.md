@@ -1,9 +1,9 @@
 ---
 title: Camera Obscura
-summary: Dimanche 19 octobre 2025 · 17 h 30 · 1 h 30 Faculté de philosophie, Splaiul Independenței n° 204, Bucarest
+summary: Dimanche 19 octobre 2025 · 17 h 30 · 1 h 30 Faculté de philosophie, quai de l’Indépendance n° 204, Bucarest
 ---
 **Dimanche 19 octobre 2025 · 17 h 30 · 1 h 30**
-Faculté de philosophie, Splaiul Independenței n° 204, Bucarest
+Faculté de philosophie, quai de l’Indépendance n° 204, Bucarest
 
 **À la lumière du poétique, nous surprenons au passage trois poètes et obtenons, dans cinquante espaces intérieurs, l’image renversée de trois peintres. yay, de nouvelles parts de cécité !**
 

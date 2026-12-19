@@ -1,8 +1,8 @@
 ---
 title: Por norma, antes do espetáculo não distribuímos flyers…
-summary: …mas quando o fazemos, fazêmo-lo com gosto. Em Brașov, por amor a Nichita. Obrigado, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …mas quando o fazemos, fazêmo-lo com gosto. Em Brasov, por amor a Nichita. Obrigado, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…mas quando o fazemos, fazêmo-lo com gosto. Em Brașov, por amor a Nichita.
+…mas quando o fazemos, fazêmo-lo com gosto. Em Brasov, por amor a Nichita.
 
 Ob[rigado, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

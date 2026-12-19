@@ -2,7 +2,7 @@
 title: Hľadáme cítiacich spolupracovníkov v Cluji-Napoca
 summary: Ak sa chceš pridať k nám a spoločne vytvoriť zmyslové divadelné predstavenie-labyrint, tu je dobrá príležitosť:
 ---
-![Hľadáme vnímavých spolupracovníkov v Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Hľadáme vnímavých spolupracovníkov v Kluž-Napoca](/media/2013/05/flyer-13.jpg)
 
 Ak sa chceš pridať k nám a spoločne vytvoriť zmyslové divadelné predstavenie-labyrint, tu je dobrá príležitosť:  
 
@@ -16,4 +16,4 @@ Aby si nás presvedčil o vážnosti svojich úmyslov, pošli svoje meno a telef
 
 2) aký bol posledný vydarený darček, ktorý si urobil sám sebe?  
 
-Potom príď 20. MÁJA o 19:00 na stretnutie Čítané v Dobrovoľníci, ktoré sa uskutoční na ulici Baba Novac č. 16 v Drumul Ceaiului, aby sme položili základný kameň
+Potom príď 20. MÁJA o 19:00 na stretnutie Čítané v Dobrovoľníci, ktoré sa uskutoční na ulici Baba Novac č. 16 v Čajová cesta, aby sme položili základný kameň

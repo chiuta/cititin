@@ -6,7 +6,7 @@ Spectaculum theatri po(h)etici immersivi de quo narrabitis nec credemini. Termin
 
 **Quando:** II et IV Octobris MMXXVI
 
-**Ubi:** Strada Grigore Alexandrescu 14, București
+**Ubi:** Via Grigore Alexandrescu 14, Bucarestiae
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

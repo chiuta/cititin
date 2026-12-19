@@ -1,12 +1,12 @@
 ---
 title: hiper-realeco superskriboj 2.0
-summary: senspertea performanco Legita En @Tagoj de Superskriboj #2 kun Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu kaj Alexandra Scânteianu. Fundația Friends for Friends, ni dankas!
+summary: senspertea performanco Legita En @Tagoj de Superskriboj #2 kun Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu kaj Alexandra Scânteianu. Fundacio Friends for Friends, ni dankas!
 ---
 senspertea performanco Legita En @Tagoj de Superskriboj #2
 
 kun Olga Berar, Valentina Chiriță, Adrian Ciglenean, Sebastian Diamandi, Ada Mocanu kaj Alexandra Scânteianu.
 
-Fundația Friends for Friends, ni dankas!
+Fundacio Friends for Friends, ni dankas!
 
 Detaloj kaj rezervoj en la ligilo:
 

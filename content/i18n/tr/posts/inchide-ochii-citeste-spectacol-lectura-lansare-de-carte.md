@@ -1,10 +1,10 @@
 ---
 title: gözlerini kapat. oku. okuma-gösterisi. kitap lansmanı.
-summary: Humanitas yayınevinin ve görünmez dostumuz Ivcel Naiv'in daveti üzerine, 20 Mayıs cumartesi günü onun yeni Romanını tanıttık: Eu te-am făcut, eu te omor. Bir tür “gösteriyi görmediysen kitabı oku” gibiydi
+summary: Humanitas yayınevinin ve görünmez dostumuz Ivcel Naiv'in daveti üzerine, 20 Mayıs cumartesi günü onun yeni Romanını tanıttık: Seni Ben Yarattım, Seni Ben Öldürürüm. Bir tür “gösteriyi görmediysen kitabı oku” gibiydi
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-[Humanitas](https://humanitas.ro/) yayınevinin ve görünmez dostumuz [Ivcel Naiv](https://ivcelnaiv.ro/)'in daveti üzerine, 20 Mayıs cumartesi günü onun yeni Romanını tanıttık: Eu te-am făcut, eu te omor. Bir tür “gösteriyi görmediysen kitabı oku” gibiydi, ama belki kitabı okursanız gösteriyi görmemeyi isteyeceksiniz. Çünkü gözler kapalıyken çok daha iyi görülür.
+[Humanitas](https://humanitas.ro/) yayınevinin ve görünmez dostumuz [Ivcel Naiv](https://ivcelnaiv.ro/)'in daveti üzerine, 20 Mayıs cumartesi günü onun yeni Romanını tanıttık: Seni Ben Yarattım, Seni Ben Öldürürüm. Bir tür “gösteriyi görmediysen kitabı oku” gibiydi, ama belki kitabı okursanız gösteriyi görmemeyi isteyeceksiniz. Çünkü gözler kapalıyken çok daha iyi görülür.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean ve DJ Nirolf – Florin Piersic Jr.
 

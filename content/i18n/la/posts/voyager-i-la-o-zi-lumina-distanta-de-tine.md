@@ -6,6 +6,6 @@ Portae Apertae Voyager I pro omnibus qui soli celebrare nolunt sondam spatialem 
 
 **Quando:** XVIII Novembris MMXXVI, ab hora X:00 ad XXII:00
 
-**Ubi:** Strada Grigore Alexandrescu 14, București
+**Ubi:** Via Grigore Alexandrescu 14, Bucarestiae
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

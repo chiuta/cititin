@@ -6,7 +6,7 @@ Koncert Nidala Ștefana Hamada Al-Essa na postaji Voyager I, s ulaznicama na ula
 
 **Kada:** 6. prosinca 2026., od 17:00
 
-**Gdje:** Strada Grigore Alexandrescu 14, Bukurešt
+**Gdje:** Ulica Grigore Alexandrescu 14, Bukurešt
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

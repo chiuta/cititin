@@ -1,12 +1,12 @@
 ---
 title: Vama Vechéről és létezésünk más vámjairól
-summary: Labirintus-érzékszervi színházi előadás Vama Vechében, július 29. és augusztus 4. között. A tenger által megáldott minden egyes napon. Köszönjük a támogatást a Papa la Şoni, az Incubator 107, a Drumul Ceaiului és a La Pescărie helyeknek.
+summary: Labirintus-érzékszervi színházi előadás Vama Vechében, július 29. és augusztus 4. között. A tenger által megáldott minden egyes napon. Köszönjük a támogatást a Papa Șoninál, az Incubator 107, a Drumul Ceaiului és a A Halbolt helyeknek.
 ---
 ![nagy Labirintus plakát, finálé](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Labirintus-érzékszervi színházi előadás Vama Vechében, július 29. és augusztus 4. között. A tenger által megáldott minden egyes napon.
 
-Köszönjük a támogatást a Papa la Şoni, az Incubator 107, a Drumul Ceaiului és a La Pescărie helyeknek.
+Köszönjük a támogatást a Papa Șoninál, az Incubator 107, a Drumul Ceaiului és a A Halbolt helyeknek.
 
 Az esemény részletei:  
 

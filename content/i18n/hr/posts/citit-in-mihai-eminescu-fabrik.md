@@ -6,7 +6,7 @@ summary: „Najromantičnije mjesto za spoj s M. Eminescuom”, sa svom ljubavlj
 
 **Kada:** 18. siječnja 2025., 18:30
 
-**Gdje:** Fabrik, Strada Ceremușului 3, Bukurešt
+**Gdje:** Fabrik, Ulica Ceremușului 3, Bukurešt
 
 ![Čitano u Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

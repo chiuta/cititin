@@ -14,7 +14,7 @@ summary: 沉浸阅读 在 马切敦斯基 之夜期间演绎的第一部罗马�
 
 “这样的事我一辈子都没经历过”,我这样说,第一次体验这种戏剧的观众们也这样说。这场演出的成功要归功于演员们: [阿德里安·奇格莱尼安](https://www.facebook.com/adrian.ciglenean), [鲁克桑德拉·科曼](https://www.facebook.com/ruxandra.coman.18)、拉兹万·罗波坦 和 [奥尔加·贝拉尔](https://www.facebook.com/olga.berar) 和她那把充满意义、与这篇文本内部调得恰到好处的小提琴。我衷心感谢他们相信这份疯狂,在罗马尼亚做这份疯狂已有数年,并满怀热情地跨越一篇古老文本的二维边界——这篇文本本身就给每个人带来许多挑战。
 
-非常感谢 [Ceai la Vlaicu](https://www.facebook.com/ceailavlaicu) 的团队,感谢 米哈伊-丹尼尔·格奥尔基 和 [奥维迪乌·布拉兹道](https://www.facebook.com/ovidiu.psy),以及所有勇敢踏上这场介于文学、戏剧与电影之间的边界冒险的观众。
+非常感谢 [弗拉伊库茶馆](https://www.facebook.com/ceailavlaicu) 的团队,感谢 米哈伊-丹尼尔·格奥尔基 和 [奥维迪乌·布拉兹道](https://www.facebook.com/ovidiu.psy),以及所有勇敢踏上这场介于文学、戏剧与电影之间的边界冒险的观众。
 
 这场演出的成功鼓励我们在本演出季重演,我邀请你们下次参加。“有多少观众,就有多少剧本”,应当成为这个活动的座右铭 :)
 

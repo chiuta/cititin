@@ -12,6 +12,6 @@ Agenda Ćitino Ande:
 
 2 aprilo – Ćitino Ande Nichita http://www.facebook.com/events/633530923340821/  
 
-6 aprilo – Morrison (ko Teatrul de Sufragerie, ando than te pakjaripen)  
+6 aprilo – Morrison (ko Teatro e Bešibnaskiri Odaja, ando than te pakjaripen)  
 
 O mesek majo – premiera le sensoriko-labirintoski teatro “O Bačo Vania”

@@ -1,8 +1,8 @@
 ---
 title: TFBșiVFM full house
-summary: Yarın, 2 iyülde Tinerețe fără Bătrânețe și Viață fără de Moarte immersiv oyunınıñ temsili qapalı kirişler ile keçe. Oyunnı #BucurestiReImaginat – Medeniy Layihalar içün Fikir Burslarınıñ pilot programına kirsetkeni içün ARCUB'qa ve destek içün şeriklerimizge teşekkür etemiz: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
+summary: Yarın, 2 iyülde Qartlıqsız Yaşlıq ve Ölümsüz Ömür immersiv oyunınıñ temsili qapalı kirişler ile keçe. Oyunnı #BucurestiReImaginat – Medeniy Layihalar içün Fikir Burslarınıñ pilot programına kirsetkeni içün ARCUB'qa ve destek içün şeriklerimizge teşekkür etemiz: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 ---
-Yarın, 2 iyülde Tinerețe fără Bătrânețe și Viață fără de Moarte immersiv oyunınıñ temsili qapalı kirişler ile keçe.
+Yarın, 2 iyülde Qartlıqsız Yaşlıq ve Ölümsüz Ömür immersiv oyunınıñ temsili qapalı kirişler ile keçe.
 
 Oyunnı #BucurestiReImaginat – Medeniy Layihalar içün Fikir Burslarınıñ pilot programına kirsetkeni içün ARCUB'qa ve destek içün şeriklerimizge teşekkür etemiz: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 

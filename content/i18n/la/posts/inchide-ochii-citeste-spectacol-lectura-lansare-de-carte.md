@@ -1,10 +1,10 @@
 ---
 title: claude oculos. lege. spectaculum-lectio. editio libri.
-summary: Ad invitationem editoris Humanitas et amici nostri invisi, Ivcel Naiv, sabbato XX Maii novum eius Romanum edidimus: Eu te-am făcut, eu te omor. Fuit quasi “si spectaculum non vidistis, librum legite”, sed fortasse, si librum legeritis, spectaculum non videre velitis.
+summary: Ad invitationem editoris Humanitas et amici nostri invisi, Ivcel Naiv, sabbato XX Maii novum eius Romanum edidimus: Ego te feci, ego te interficio. Fuit quasi “si spectaculum non vidistis, librum legite”, sed fortasse, si librum legeritis, spectaculum non videre velitis.
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-Ad invitationem editoris [Humanitas](https://humanitas.ro/) et amici nostri invisi, [Ivcel Naiv](https://ivcelnaiv.ro/), sabbato XX Maii novum eius Romanum edidimus: Eu te-am făcut, eu te omor. Fuit quasi “si spectaculum non vidistis, librum legite”, sed fortasse, si librum legeritis, spectaculum non videre velitis. Quia clausis oculis multo melius videtur.
+Ad invitationem editoris [Humanitas](https://humanitas.ro/) et amici nostri invisi, [Ivcel Naiv](https://ivcelnaiv.ro/), sabbato XX Maii novum eius Romanum edidimus: Ego te feci, ego te interficio. Fuit quasi “si spectaculum non vidistis, librum legite”, sed fortasse, si librum legeritis, spectaculum non videre velitis. Quia clausis oculis multo melius videtur.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean et DJ Nirolf – Florin Piersic Jr.
 

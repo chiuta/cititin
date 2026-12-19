@@ -6,7 +6,7 @@ summary: “Számomra a tér egyfajta realitásteszt. Minél jobban ismered, ann
 
 az interjú további része [itt](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![Citit în feeder interjú](/media/fb/178.jpg)
+![Olvas Be feeder interjú](/media/fb/178.jpg)
 
 
-![Citit în feeder interjú](/media/fb/177.jpg)
+![Olvas Be feeder interjú](/media/fb/177.jpg)

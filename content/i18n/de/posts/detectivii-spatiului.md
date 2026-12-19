@@ -6,7 +6,7 @@ Workshop mit Adrian Bănuță, Wissenschaft & Technik.
 
 **Wann:** 14. November 2026, 12:00
 
-**Wo:** Strada Grigore Alexandrescu 14, București
+**Wo:** Strada Grigore Alexandrescu 14, Bukarest
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

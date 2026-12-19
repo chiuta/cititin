@@ -1,10 +1,10 @@
 ---
 title: Spinoza letto a occhi chiusi a Cluj.
-summary: Baciata Piața Muzeului. https://www.facebook.com/events/1498938723761951/
+summary: Baciata Piazza del Museo. https://www.facebook.com/events/1498938723761951/
 ---
 ![locandina Spinoza](/media/2015/10/afis-spinoza.jpg)
 
-Baciata Piața Muzeului.
+Baciata Piazza del Museo.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 

@@ -6,7 +6,7 @@ summary: 見えない男 — 参加者のルート、お客様の声、プレイ
 
 ### プレイリスト
 
-こんにちは、見えない男です。これはオフィスで聴いているプレイリストです。Give it a try.
+こんにちは、見えない男です。これはオフィスで聴いているプレイリストです。ぜひ試してみてください.
 
 [Spotifyでプレイリストを聴く](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 
@@ -16,7 +16,7 @@ summary: 見えない男 — 参加者のルート、お客様の声、プレイ
 
 ![見えない男 エピソード1の招待状](/media/orb/invitatie-ep1.jpg)
 
-エピソード1の招待状は、記事[intrarea în orb](/articol/intrarea-in-orb/)にも掲載しています。
+エピソード1の招待状は、記事[ORBへの入口](/articol/intrarea-in-orb/)にも掲載しています。
 
 ### 紹介: エピソード1
 

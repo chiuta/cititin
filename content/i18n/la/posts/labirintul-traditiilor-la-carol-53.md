@@ -6,7 +6,7 @@ summary: Societas Theatri Labyrinthi et Consociatio A-Maze me! vos invitant cras
 
 Societas Theatri Labyrinthi et Consociatio A-Maze me! vos invitant cras (die Iovis, XXV Iulii) ab hora VI p.m. apud Carol 53 ad exhibitionem theatri sensorialis-labyrinthi de traditionibus eisque quomodo nos definiant.
 
-Exhibitio pars est inceptus “Traditions define You” et ab @Asociaţia Turistică Ghizii României et Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction incohatur et geritur.
+Exhibitio pars est inceptus “Traditions define You” et ab @Consociatio Touristica Ductorum Romaniae et Consociatio pro Inceptis et Progressu Continuo -4A-ction incohatur et geritur.
 
 Ad reservationes: 0727.420.109.
 

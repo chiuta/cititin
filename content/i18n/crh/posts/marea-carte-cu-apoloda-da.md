@@ -6,7 +6,7 @@ Büyük ve kiçik balalar içün dadaist matine.
 
 **Vaqıt:** 2026 senesi 28 noyabr
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

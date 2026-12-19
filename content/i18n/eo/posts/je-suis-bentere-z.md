@@ -6,7 +6,7 @@ Mergema vernisaĝo (la 2-an de oktobro, Blanka Nokto de la Galerioj; kuratoro: C
 
 **Kiam:** la 10-an, 17-an kaj 24-an de oktobro 2026, 21:00–02:00 (nuntempa balo); la 24-an de oktobro, 21:00 – mergema finiĝo
 
-**Kie:** Strada Grigore Alexandrescu 14, Bukareŝto
+**Kie:** Strato Grigore Alexandrescu 14, Bukareŝto
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

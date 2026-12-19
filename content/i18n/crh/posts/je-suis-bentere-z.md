@@ -6,7 +6,7 @@ summary: İmmersiv vernisaj (2 oktyabr, Galereyalarnıñ Aq Kecesi; kurator: Cri
 
 **Vaqıt:** 2026 senesi 10, 17 ve 24 oktyabr, 21:00–02:00 (zamanaviy bal); 24 oktyabr, 21:00 – immersiv finisaj
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

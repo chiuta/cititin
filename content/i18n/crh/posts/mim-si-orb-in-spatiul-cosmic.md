@@ -6,7 +6,7 @@ Büyük ve kiçik balalar içün uzaylıq sınav oyunı.
 
 **Vaqıt:** 2026 senesi 10 oktyabr, 11:00
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

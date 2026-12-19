@@ -1,10 +1,10 @@
 ---
 title: Lu Dans Rime vs. Flow 2
-summary: dans une usine. L’ancienne usine Flacăra de Cluj – lyrique hip-hop unplugged 🙂
+summary: dans une usine. L’ancienne usine La Flamme de Cluj – lyrique hip-hop unplugged 🙂
 ---
-![Lu Dans Rimă vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![Lu Dans Rime vs Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
-dans une usine. L’ancienne usine Flacăra de Cluj – lyrique hip-hop unplugged 🙂
+dans une usine. L’ancienne usine La Flamme de Cluj – lyrique hip-hop unplugged 🙂
 
 Détails de l’événement ici :
 

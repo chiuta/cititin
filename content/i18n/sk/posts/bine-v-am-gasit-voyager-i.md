@@ -6,7 +6,7 @@ Ahoj, človeče, hello, bienvenue! Poeticky ťa unesieme na hodinu v nedeľu na 
 
 **Kedy:** 27. septembra 2026
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

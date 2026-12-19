@@ -1,12 +1,12 @@
 ---
-title: Читано в Книга про Apolodor. за Геллу Наум у Фокшані
-summary: Найбільший читач — це знову Apolodor. https://www.facebook.com/events/637498596352641/
+title: Читано в Книга про Аполодор. за Геллу Наум у Фокшані
+summary: Найбільший читач — це знову Аполодор. https://www.facebook.com/events/637498596352641/
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 
 Найбільший читач
 
-— це знову Apolodor.
+— це знову Аполодор.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 

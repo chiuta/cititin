@@ -24,11 +24,11 @@ summary: 摄影：尼古拉·布尔卡，艺术自我画廊 2016
 
 [![1](/media/2012/07/1.jpg)](https://cititin.wordpress.com/citim-in-fiecare-zi/attachment/1/)
 
-2012年8月8日，星期三——you didn’t see me for a while
+2012年8月8日，星期三——你有一阵子没见到我了
 
 ![](/media/2012/07/sleeping-2.jpg)
 
-2012年8月7日，星期二——the anatomy of self
+2012年8月7日，星期二——自我的解剖
 
 ![](/media/2012/07/anatomy.jpg)
 

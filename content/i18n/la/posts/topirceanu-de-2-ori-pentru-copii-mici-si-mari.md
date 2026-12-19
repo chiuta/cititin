@@ -1,8 +1,8 @@
 ---
 title: Topîrceanu bis, pro pueris parvis et magnis
-summary: die I Iunii pueritiam egimus quantum fieri potuit, quia ianuam apud Arthub die XXVIII Maii aperuimus et die IV Iunii clausimus. Fuit et “Acceleratul” et “Răspunsul micilor funcționari”, “Greierele și furnica” sed et “Despre un divorț” – pueritiae undique et omnibus gustibus.
+summary: die I Iunii pueritiam egimus quantum fieri potuit, quia ianuam apud Arthub die XXVIII Maii aperuimus et die IV Iunii clausimus. Fuit et “Tramen Celere” et “Responsum minorum officialium”, “Gryllus et formica” sed et “De divortio” – pueritiae undique et omnibus gustibus.
 ---
-die I Iunii pueritiam egimus quantum fieri potuit, quia ianuam apud Arthub die XXVIII Maii aperuimus et die IV Iunii clausimus. Fuit et “Acceleratul” et “Răspunsul micilor funcționari”, “Greierele și furnica” sed et “Despre un divorț” – pueritiae undique et omnibus gustibus.
+die I Iunii pueritiam egimus quantum fieri potuit, quia ianuam apud Arthub die XXVIII Maii aperuimus et die IV Iunii clausimus. Fuit et “Tramen Celere” et “Responsum minorum officialium”, “Gryllus et formica” sed et “De divortio” – pueritiae undique et omnibus gustibus.
 
 ![](/media/2023/06/1.-cover-fb-citit-in-topirceanu.png)
 

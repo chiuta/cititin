@@ -6,7 +6,7 @@ Nicht-visuelle Theateraufführung mit Adina Iftime, Olga Berar und Adrian Ciglen
 
 **Wann:** 13. Dezember 2026, 17:00
 
-**Wo:** Strada Grigore Alexandrescu 14, București
+**Wo:** Strada Grigore Alexandrescu 14, Bukarest
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

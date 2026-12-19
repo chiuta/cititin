@@ -6,7 +6,7 @@ summary: Espectáculo de teatro sensorial-laberinto en Vama Veche del 29 de juli
 
 Espectáculo de teatro sensorial-laberinto en Vama Veche del 29 de julio al 4 de agosto. Cada día bendecido por el mar.
 
-Gracias a Papa la Şoni, Incubator 107,  Drumul Ceaiului y La Pescărie por su apoyo.
+Gracias a Papa la Şoni, Incubator 107,  Drumul Ceaiului y La Pescadería por su apoyo.
 
 Detalles del evento:  
 

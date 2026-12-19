@@ -1,10 +1,10 @@
 ---
 title: Sensation in der Apotheke!
-summary: Cluj-Napoca! Gelesen In und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen einführenden Workshop zu sensorischem Labyrinth-Theater.
+summary: Klausenburg! Gelesen In und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen einführenden Workshop zu sensorischem Labyrinth-Theater.
 ---
 ![Bild](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Gelesen In und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen **einführenden Workshop zu sensorischem Labyrinth-Theater.**
+Klausenburg! Gelesen In und das Ressourcenzentrum für die Gemeinschaft veranstalten vom 10. bis 18. November im Apothekenmuseum, mit Unterstützung des Nationalen Museums für Geschichte Siebenbürgens, einen **einführenden Workshop zu sensorischem Labyrinth-Theater.**
 
 Teilnahmegebühr: 80 RON. Anmeldung und Details bei Laura 0744.185.949 und per E-Mail: lauraalicu@yahoo.com
 

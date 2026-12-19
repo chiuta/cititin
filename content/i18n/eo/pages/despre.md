@@ -28,10 +28,10 @@ La Nevidebla Homo (Omul Invizibil) estas serio de mergiĝa teatro, kiu profilas 
 
 ## Stacio Voyager I
 
-Strada Grigore Alexandrescu 14, București. Rezervoj: teatruimersiv@gmail.com aŭ WhatsApp 0721 831 160.
+Strato Grigore Alexandrescu 14, București. Rezervoj: teatruimersiv@gmail.com aŭ WhatsApp 0721 831 160.
 
 ## Partneroj kaj kunlaboroj
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeo de la Rumana Kamparano, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Arkivo de niaj eventoj: [cititin.wordpress.com](https://cititin.wordpress.com/).

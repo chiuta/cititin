@@ -1,5 +1,5 @@
 ---
-title: Citit în jobb érzések
+title: Olvas Be jobb érzések
 summary: Költői színház. Vak színház. Szubmerzív színház.
 ---
 Költői színház. Vak színház. Szubmerzív színház.
@@ -8,4 +8,4 @@ Költői színház. Vak színház. Szubmerzív színház.
 
 **Hol:** Louis Blanc utca 10. sz., Bukarest
 
-![Citit în jobb érzések](/media/fb/255.jpg)
+![Olvas Be jobb érzések](/media/fb/255.jpg)

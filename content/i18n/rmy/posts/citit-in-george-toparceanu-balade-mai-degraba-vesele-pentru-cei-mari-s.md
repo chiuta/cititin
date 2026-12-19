@@ -18,9 +18,9 @@ Si, facand pe suparatul:
 
 -Ce sa fie? Nu-i nimic.  
 
-A trecut Acceleratul… ”
+A trecut O Sigano Voz… ”
 
-G.Topârceanu – Acceleratul
+G.Topârceanu – O Sigano Voz
 
 ![Ćitino Ande George Topârceanu (balade maj but veseli vaš le bare thaj le cikne)](/media/fb/107.jpg)
 

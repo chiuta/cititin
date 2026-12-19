@@ -1,12 +1,12 @@
 ---
 title: Az Űr nyomozói
-summary: Műhelyfoglalkozás Adrian Bănuțával, Știință & Tehnică.
+summary: Műhelyfoglalkozás Adrian Bănuțával, Tudomány és Technika.
 ---
-Műhelyfoglalkozás Adrian Bănuțával, Știință & Tehnică.
+Műhelyfoglalkozás Adrian Bănuțával, Tudomány és Technika.
 
 **Mikor:** 2026. november 14., 12:00
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

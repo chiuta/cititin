@@ -1,8 +1,8 @@
 ---
 title: si ishte me teatrin labirint
-summary: (ri)treguar pas 10 vitesh nga një adoleshent i përjetshëm. Qëndroni në fije, vijon muzeu i fshatarit e pastaj minotauri! Nga Focșani. https://goo.gl/S1vkUf
+summary: (ri)treguar pas 10 vitesh nga një adoleshent i përjetshëm. Qëndroni në fije, vijon muzeu i fshatarit e pastaj minotauri! Nga Fokshani. https://goo.gl/S1vkUf
 ---
-(ri)treguar pas 10 vitesh nga një adoleshent i përjetshëm. Qëndroni në fije, vijon muzeu i fshatarit e pastaj minotauri! Nga Focșani.
+(ri)treguar pas 10 vitesh nga një adoleshent i përjetshëm. Qëndroni në fije, vijon muzeu i fshatarit e pastaj minotauri! Nga Fokshani.
 
 [https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
 

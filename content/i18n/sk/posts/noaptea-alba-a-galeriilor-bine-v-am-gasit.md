@@ -6,7 +6,7 @@ Pohlcujúci po(h)etický divadelný performance, o ktorom budete rozprávať a n
 
 **Kedy:** 2. a 4. októbra 2026
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

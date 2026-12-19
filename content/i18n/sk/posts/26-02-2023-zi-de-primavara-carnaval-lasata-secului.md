@@ -1,5 +1,5 @@
 ---
-title: 26.02.2023 – jarný deň, karneval, lăsata secului
+title: 26.02.2023 – jarný deň, karneval, zapusty
 summary: jeden deň, jedna hodina, jedno miesto. poézia. čítame lepšie. odkaz na udalosť, rezervácie a podrobnosti na cititin23@gmail.com
 ---
 ![](/media/2023/02/0.-citit-in-primavara-1.jpg)

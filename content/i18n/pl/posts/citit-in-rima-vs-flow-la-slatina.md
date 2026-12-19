@@ -2,7 +2,7 @@
 title: Czytane w Rym vs. Flow w Slatinie
 summary: W niedzielę 16 czerwca o godz. 18 – spektakl teatru i poezji sensorycznej. Liryka hip-hopowa (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’). Interpretowana sensorycznie przez Czytane w przy niezwykłym udziale uczniów ze Slatiny i profesora Victora Iacobescu.
 ---
-![Czytane w Rimă vs. Flow w Slatinie](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Czytane w Rym vs. Flow w Slatinie](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 W niedzielę 16 czerwca o godz. 18 – spektakl teatru i poezji sensorycznej.  
 

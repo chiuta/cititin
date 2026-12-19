@@ -1,8 +1,8 @@
 ---
 title: Foto-Ariadnefaden
-summary: Vor 15 Jahren packten wir in Focșani den Minotaurus bei den Hörnern, gemeinsam mit 40 Schülern aus 3 Gymnasien, 5 Studenten der UNATC und einer Robotik-Studentin (glaube ich). Ich weiß gar nicht mehr, ob wir aus dem Traum vom Labyrinth-Theater erwacht sind oder in einen hineingeraten.
+summary: Vor 15 Jahren packten wir in Fokschan den Minotaurus bei den Hörnern, gemeinsam mit 40 Schülern aus 3 Gymnasien, 5 Studenten der UNATC und einer Robotik-Studentin (glaube ich). Ich weiß gar nicht mehr, ob wir aus dem Traum vom Labyrinth-Theater erwacht sind oder in einen hineingeraten.
 ---
-Vor 15 Jahren packten wir in [Focșani](http://minotaurdefocsani.blogspot.com) den Minotaurus bei den Hörnern, gemeinsam mit 40 Schülern aus 3 Gymnasien, 5 Studenten der UNATC und einer Robotik-Studentin (glaube ich). Ich weiß gar nicht mehr, ob wir aus dem Traum vom Labyrinth-Theater erwacht sind oder in einen hineingeraten. Sicher weiß ich nur, dass mit diesen Kindern das immersive Theater in Rumänien begann.
+Vor 15 Jahren packten wir in [Fokschan](http://minotaurdefocsani.blogspot.com) den Minotaurus bei den Hörnern, gemeinsam mit 40 Schülern aus 3 Gymnasien, 5 Studenten der UNATC und einer Robotik-Studentin (glaube ich). Ich weiß gar nicht mehr, ob wir aus dem Traum vom Labyrinth-Theater erwacht sind oder in einen hineingeraten. Sicher weiß ich nur, dass mit diesen Kindern das immersive Theater in Rumänien begann.
 
 Viele Kurven und Blickwinkel später sind wir (wieder) mit dem Ariadnefaden im Mund aufgewacht, ausgerechnet in Bukarest, im Sektor 2. Wir haben ihn um den kleinen Finger von 12 Schülern aus 4 Gymnasien gewickelt und ihnen den Weg ins Rathaus freigegeben. Nicolae Burcă machte das Licht an, damit der Blitz nicht auslöst, und seht, was dabei herausgekommen ist:
 

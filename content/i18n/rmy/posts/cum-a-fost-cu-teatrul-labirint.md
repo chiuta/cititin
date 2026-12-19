@@ -1,8 +1,8 @@
 ---
 title: sar sas le labirinto teatroha
-summary: (pale)phendo pala 10 berš katar jekh bi-agorako terno. Ačhen pe e tel, avel o Muzeo le Ćerhenengo thaj pala kava o minotauro! Katar o Focșani. https://goo.gl/S1vkUf
+summary: (pale)phendo pala 10 berš katar jekh bi-agorako terno. Ačhen pe e tel, avel o Muzeo le Ćerhenengo thaj pala kava o minotauro! Katar o Fokšani. https://goo.gl/S1vkUf
 ---
-(pale)phendo pala 10 berš katar jekh bi-agorako terno. Ačhen pe e tel, avel o Muzeo le Ćerhenengo thaj pala kava o minotauro! Katar o Focșani.
+(pale)phendo pala 10 berš katar jekh bi-agorako terno. Ačhen pe e tel, avel o Muzeo le Ćerhenengo thaj pala kava o minotauro! Katar o Fokšani.
 
 [https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
 

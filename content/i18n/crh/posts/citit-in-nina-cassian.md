@@ -1,5 +1,5 @@
 ---
-title: citit în nina cassian
+title: Oqu İçinde nina cassian
 summary: “Biz Mallarmé’niñ taraftarları edik (…). Biz sanatta avangardist edik, etrafımızdaki çoq başqaları kibi: Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, başqa yerlerden olğanlar: Tristan Tzara, Éluard, Breton, Jarry. *Minotaure*’daki suretler, Kandinsky, Mayakovski’niñ şiirleri ve yeniliklerniñ her şekli bizni sevindire edi.”
 ---
 “Biz Mallarmé’niñ taraftarları edik (…). Biz sanatta avangardist edik, etrafımızdaki çoq başqaları kibi: Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, başqa yerlerden olğanlar: Tristan Tzara, Éluard, Breton, Jarry. *Minotaure*’daki suretler, Kandinsky, Mayakovski’niñ şiirleri ve yeniliklerniñ her şekli bizni sevindire edi.”

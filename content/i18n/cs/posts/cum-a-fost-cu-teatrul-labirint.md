@@ -1,8 +1,8 @@
 ---
 title: jak to bylo s divadlem-labyrintem
-summary: (znovu)vyprávěno po 10 letech věčným dospívajícím. Zůstaňte na lince, následuje Muzeum rolníka a pak Minotaur! Z Focșani. https://goo.gl/S1vkUf
+summary: (znovu)vyprávěno po 10 letech věčným dospívajícím. Zůstaňte na lince, následuje Muzeum rolníka a pak Minotaur! Z Fokšany. https://goo.gl/S1vkUf
 ---
-(znovu)vyprávěno po 10 letech věčným dospívajícím. Zůstaňte na lince, následuje Muzeum rolníka a pak Minotaur! Z Focșani.
+(znovu)vyprávěno po 10 letech věčným dospívajícím. Zůstaňte na lince, následuje Muzeum rolníka a pak Minotaur! Z Fokšany.
 
 [https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
 

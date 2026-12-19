@@ -1,8 +1,8 @@
 ---
 title: Foto-nić Ariadny
-summary: 15 lat temu chwytaliśmy byka za rogi, czyli Minotaura, w Focșani, razem z 40 uczniami z 3 liceów, 5 studentami z UNATC i studentką robotyki (chyba). Już nawet nie wiem, czy obudziliśmy się ze snu o teatrze-labiryncie, czy w jeden z nich weszliśmy.
+summary: 15 lat temu chwytaliśmy byka za rogi, czyli Minotaura, w Fokszanach, razem z 40 uczniami z 3 liceów, 5 studentami z UNATC i studentką robotyki (chyba). Już nawet nie wiem, czy obudziliśmy się ze snu o teatrze-labiryncie, czy w jeden z nich weszliśmy.
 ---
-15 lat temu chwytaliśmy Minotaura za rogi w [Focșani](http://minotaurdefocsani.blogspot.com), razem z 40 uczniami z 3 liceów, 5 studentami z UNATC i studentką robotyki (chyba). Już nawet nie wiem, czy obudziliśmy się ze snu o teatrze-labiryncie, czy w jeden z nich weszliśmy. Wiem na pewno, że wraz z tymi dziećmi zaczął się w Rumunii teatr imersyjny.
+15 lat temu chwytaliśmy Minotaura za rogi w [Fokszanach](http://minotaurdefocsani.blogspot.com), razem z 40 uczniami z 3 liceów, 5 studentami z UNATC i studentką robotyki (chyba). Już nawet nie wiem, czy obudziliśmy się ze snu o teatrze-labiryncie, czy w jeden z nich weszliśmy. Wiem na pewno, że wraz z tymi dziećmi zaczął się w Rumunii teatr imersyjny.
 
 Po wielu zakrętach i zakamarkach obudziliśmy się (znowu) z nicią Ariadny w ustach, tym razem w Bukareszcie, w sektorze 2. Przywiązaliśmy ją do małego palca 12 uczniów z 4 liceów i puściliśmy ich w Ratuszu. Nicolae Burcă zapalił światło, żeby nie uruchomiła się lampa błyskowa, i oto co z tego wyszło:
 

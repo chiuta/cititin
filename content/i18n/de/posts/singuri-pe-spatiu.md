@@ -6,6 +6,6 @@ Matinee für kleine und große Kinder, mit Luiza Ghindă und Olga Berar (14. Nov
 
 **Wann:** 24. Oktober und 14. November 2026, 11:00
 
-**Wo:** Strada Grigore Alexandrescu 14, București
+**Wo:** Strada Grigore Alexandrescu 14, Bukarest
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

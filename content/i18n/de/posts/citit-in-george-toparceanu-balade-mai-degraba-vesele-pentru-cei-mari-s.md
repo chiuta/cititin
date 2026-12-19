@@ -1,6 +1,6 @@
 ---
 title: Gelesen In George Topârceanu (eher fröhliche Balladen für Große und Kleine)
-summary: https://www.facebook.com/events/1423440081293319/ Mantra des Frühlings: „Doar un pui de pitigoi, Int-un varf de fag pitic Sta cu penele vulvoi Si, facand pe suparatul: -Ce sa fie? Nu-i nimic. A trecut Ac
+summary: https://www.facebook.com/events/1423440081293319/ Mantra des Frühlings: „Nur ein Meisenküken, auf dem Wipfel einer Zwergbuche sitzt mit gesträubten Federn und spielt den Beleidigten: – Was ist denn? Nichts. Der Schnellzug …“
 ---
 ![Plakat Topârceanu, final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 
@@ -8,19 +8,19 @@ summary: https://www.facebook.com/events/1423440081293319/ Mantra des Frühlings
 
 Mantra des Frühlings:
 
-„Doar un pui de pitigoi,  
+„Nur ein Meisenküken,  
 
-Int-un varf de fag pitic  
+auf dem Wipfel einer Zwergbuche  
 
-Sta cu penele vulvoi  
+sitzt mit gesträubten Federn  
 
-Si, facand pe suparatul:  
+und spielt den Beleidigten:  
 
--Ce sa fie? Nu-i nimic.  
+– Was ist denn? Nichts.  
 
-A trecut Acceleratul… “
+Der Schnellzug ist vorbeigefahren …“
 
-G.Topârceanu – Acceleratul
+G. Topârceanu – Der Schnellzug
 
 ![Gelesen In George Topârceanu (eher heitere Balladen für Groß und Klein)](/media/fb/107.jpg)
 

@@ -14,4 +14,4 @@ summary: „делумно боја“? „коридор:и“ „само бо
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> стабилизатори и фиксатори

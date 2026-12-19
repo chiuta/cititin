@@ -6,7 +6,7 @@ summary: Divadelní společnost Labirint a spolek A-Maze me! vás zvou zítra (v
 
 Divadelní společnost Labirint a spolek A-Maze me! vás zvou zítra (ve čtvrtek 25. července) od 18:00 do Carol 53 na představení smyslového divadla-labyrintu na téma tradic a toho, jak nás definují.
 
-Představení je součástí projektu „Traditions define You“, který iniciovaly a realizují @Asociaţia Turistică Ghizii României a Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction.
+Představení je součástí projektu „Traditions define You“, který iniciovaly a realizují @Turistická asociace Průvodci Rumunska a Asociace pro iniciativy a trvalý rozvoj -4A-ction.
 
 Rezervace: 0727.420.109.
 

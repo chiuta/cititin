@@ -1,16 +1,16 @@
 ---
 title: onze poèmes des années quatre-vingt (66 to go…)
-summary: Trestii și corpuri cerești
+summary: Roseaux et corps célestes
 ---
 ![affiche Cristina avec la date en plus grand](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
 
-“Sunt fructul căzut  
+« Je suis le fruit tombé  
 
-Sunt căderea fructificată  
+Je suis la chute fructifiée  
 
-Trestii și corpuri cerești  
+Roseaux et corps célestes  
 
-Corpuri cerești și trestii.”
+Corps célestes et roseaux. »
 
 M. Cărtărescu est ici :
 

@@ -6,7 +6,7 @@ Nyitott Kapuk a Voyager I-en mindazoknak, akik nem akarnak egyedül ünnepelni, 
 
 **Mikor:** 2026. november 18., 10:00–22:00
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

@@ -6,7 +6,7 @@ Voyager I istasyonında Nidal Ștefan Hamad Al-Essa ile konçert, kirişte bilet
 
 **Vaqıt:** 2026 senesi 6 dekabr, saat 17:00'den
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

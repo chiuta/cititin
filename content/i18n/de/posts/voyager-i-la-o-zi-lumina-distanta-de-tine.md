@@ -6,6 +6,6 @@ Tag der offenen Tür auf Voyager I für alle, die nicht allein feiern wollen, da
 
 **Wann:** 18. November 2026, 10:00–22:00
 
-**Wo:** Strada Grigore Alexandrescu 14, București
+**Wo:** Strada Grigore Alexandrescu 14, Bukarest
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

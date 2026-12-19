@@ -6,7 +6,7 @@ summary: Reserva una plaza en la Estación Voyager I: programa, dirección y map
 
 ## Programa de Bienvenida de la Estación Voyager I
 
-> **[Strada Grigore Alexandrescu 14, Bucarest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Calle Grigore Alexandrescu 14, Bucarest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Para reservas puedes enviar un mensaje a [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) o por [WhatsApp](https://wa.me/40721831160).
 

@@ -1,8 +1,8 @@
 ---
 title: Topîrceanu dos veces, para niños pequeños y grandes
-summary: el 1 de junio hicimos de niños todo lo que se pudo porque abrimos la puerta en Arthub el 28 de mayo y la cerramos el 4 de junio. Estuvo «Acceleratul» pero también «Răspunsul micilor funcționari», «Greierele și furnica» y también
+summary: el 1 de junio hicimos de niños todo lo que se pudo porque abrimos la puerta en Arthub el 28 de mayo y la cerramos el 4 de junio. Estuvo «El Expreso» pero también «La respuesta de los pequeños funcionarios», «La cigarra y la hormiga» y también
 ---
-el 1 de junio hicimos de niños todo lo que se pudo porque abrimos la puerta en Arthub el 28 de mayo y la cerramos el 4 de junio. Estuvo «Acceleratul» pero también «Răspunsul micilor funcționari», «Greierele și furnica» y también «Despre un divorț» – infancias de punta a punta y para todos los gustos.
+el 1 de junio hicimos de niños todo lo que se pudo porque abrimos la puerta en Arthub el 28 de mayo y la cerramos el 4 de junio. Estuvo «El Expreso» pero también «La respuesta de los pequeños funcionarios», «La cigarra y la hormiga» y también «Sobre un divorcio» – infancias de punta a punta y para todos los gustos.
 
 ![](/media/2023/06/1.-cover-fb-citit-in-topirceanu.png)
 

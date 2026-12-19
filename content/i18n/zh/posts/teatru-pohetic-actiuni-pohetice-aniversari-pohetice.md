@@ -1,5 +1,5 @@
 ---
-title: 诗意（pohetic）戏剧 • 诗意行动 • 诗意庆典
+title: 诗意戏剧 • 诗意行动 • 诗意庆典
 summary: 我们在 unteatru 尽己所能地庆祝了 盖卢 先生的生日：有猫 莉娅，有轻微的偏头痛，没有喧闹。米哈伊·杜多尤 悄悄为我们拍照，没有闪光灯，只有快门声……
 ---
 ![](/media/2023/08/citit-in-gellu-naum-insta.jpg)

@@ -18,6 +18,6 @@ In parallel, in 2011 I founded in Bucharest the artistic laboratory for informal
 
 In 2016 the laboratory proposed the concept of **inner theatre**, formulated together with Olga Berar and presented in 2017 in a workshop and 2 performances at Stanford University, mediated by our colleague and friend, the composer Constantin Basica, and funded by the Romanian Cultural Institute in New York.  The emblematic performances of this period are “Bei Gellu Naum Gelessen” at the Literaturhaus Berlin, at the invitation of the Romanian Cultural Institute in Berlin, and “Pessoa”
 
-In 2020–2022, starting from a series of collaborations with Teatrul Apropo and Radu Popescu, the laboratory completed its team with the performers Luiza Ghindă, Valentina Chiriță, Alis Nină, Mara Țibuleac, Sabina Lisievici, Mihai Dulea, Ruxandra Rădulescu, Sidonia Doica, George Niculaide and Costin Zamfir. In 2023 a new series of weekly presentations began: “Read In …”
+In 2020–2022, starting from a series of collaborations with Apropo Theatre and Radu Popescu, the laboratory completed its team with the performers Luiza Ghindă, Valentina Chiriță, Alis Nină, Mara Țibuleac, Sabina Lisievici, Mihai Dulea, Ruxandra Rădulescu, Sidonia Doica, George Niculaide and Costin Zamfir. In 2023 a new series of weekly presentations began: “Read In …”
 
 *Adrian Ciglenean, founder of Read In*

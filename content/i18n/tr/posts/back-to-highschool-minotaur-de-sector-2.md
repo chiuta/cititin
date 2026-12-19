@@ -8,7 +8,7 @@ Ve çimenlerin gerçekten öbür tarafta daha yeşil olduğunu keşfetsek bile, 
 
 Hiç boş bir tramvaya bindiğini ve birdenbire yaşlılara ayrılmış koltuklardan boğa başlı bir adamın sana gülümsediğini düşledin mi?
 
-14 yaşın üzerindeyseniz, dört ortak lisenin (Coșbuc, Viteazu, Cantemir veya Școala Centrală) birinde öğrenci ya da öğretmenseniz veya 2. sektörün sınırlarını ezberleyebiliyorsanız, sizi 22 Ekim Cumartesi günü “Minotaur de Sector 2” labirentinin girişine davet ediyoruz. Rezervasyonlar minotaurdesector@gmail adresine yazılı olarak veya 0721831160 numarasına mesajla yapılır.
+14 yaşın üzerindeyseniz, dört ortak lisenin (Coșbuc, Viteazu, Cantemir veya Merkez Okulu) birinde öğrenci ya da öğretmenseniz veya 2. sektörün sınırlarını ezberleyebiliyorsanız, sizi 22 Ekim Cumartesi günü “Minotaur de Sector 2” labirentinin girişine davet ediyoruz. Rezervasyonlar minotaurdesector@gmail adresine yazılı olarak veya 0721831160 numarasına mesajla yapılır.
 
 Kontenjan sınırlıdır. Gösteri tek tek gezilir. Giriş için uygun saat aralıkları 16:00, 16:30 veya 17:00'dir. Sunum süresi: 40’
 

@@ -2,7 +2,7 @@
 title: Lu Dans Rime vs. Flow à Slatina
 summary: Dimanche 16 juin à 18 h – spectacle de théâtre et de poésie sensorielle.
 ---
-![Lu Dans Rimă vs. Flow à Slatina](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Lu Dans Rime vs Flow à Slatina](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 Dimanche 16 juin à 18 h – spectacle de théâtre et de poésie sensorielle.
 

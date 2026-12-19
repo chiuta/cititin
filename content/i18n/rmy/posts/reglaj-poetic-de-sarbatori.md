@@ -6,7 +6,7 @@ Predstava e na-dikhle teatrosqi le Adina Iftime, Olga Berar thaj Adrian Ciglenea
 
 **Kana:** 13 dekembro 2026, 17:00
 
-**Kaj:** Strada Grigore Alexandrescu 14, București
+**Kaj:** Ulica Grigore Alexandrescu 14, Bukurešti
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

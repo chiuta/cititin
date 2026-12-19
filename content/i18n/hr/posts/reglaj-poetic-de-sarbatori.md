@@ -6,7 +6,7 @@ Nevizualna kazališna predstava s Adinom Iftime, Olgom Berar i Adrianom Ciglenea
 
 **Kada:** 13. prosinca 2026., 17:00
 
-**Gdje:** Strada Grigore Alexandrescu 14, Bukurešt
+**Gdje:** Ulica Grigore Alexandrescu 14, Bukurešt
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

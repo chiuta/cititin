@@ -8,7 +8,7 @@ summary: phone / SMS, email, WhatsApp, address, newsletter and donations.
 
 **Email Read In:** cititin23@gmail.com
 
-**Address:** Strada Grigore Alexandrescu 14, Bucharest, Sector 1, 010622 ([map](#/pagina/rezervari))
+**Address:** Grigore Alexandrescu Street 14, Bucharest, Sector 1, 010622 ([map](#/pagina/rezervari))
 
 **Newsletter:** to subscribe to the station's newsletter and programme updates, send a message with the text “mă abonez” (“I subscribe”).
 
@@ -19,7 +19,7 @@ Bookings: [Book a seat](#/pagina/rezervari).
 
 ## Voyager I Station
 
-“Voyager I Station” is the name under which we welcome our audience: we abduct you poetically for an hour on Sundays at Strada Grigore Alexandrescu 14, Bucharest. You will find the station, its programme and how to book a seat on the [Bookings](#/pagina/rezervari) and [Events](#/eticheta/eveniment) pages.
+“Voyager I Station” is the name under which we welcome our audience: we abduct you poetically for an hour on Sundays at Grigore Alexandrescu Street 14, Bucharest. You will find the station, its programme and how to book a seat on the [Bookings](#/pagina/rezervari) and [Events](#/eticheta/eveniment) pages.
 
 The video is available in Romanian, English and French, in 2D and 3D versions.
 

@@ -6,11 +6,11 @@ Kion diras la partoprenantoj pri la sperto **La Nevidebla Homo**, nia serio de m
 
 ## Atestoj pri La Nevidebla Homo
 
-[▶ Testimoniale Omul Invizibil](https://www.youtube.com/watch?v=n5Rn8MejCTc)
+[▶ Atestoj: La Nevidebla Homo](https://www.youtube.com/watch?v=n5Rn8MejCTc)
 
 ## Atestoj pri La Nevidebla Homo 2
 
-[▶ Testimoniale Omul Invizibil 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
+[▶ Atestoj: La Nevidebla Homo 2](https://www.youtube.com/watch?v=g93ZPRqWT2Q)
 
 ## La vojo de la partoprenantoj – Epizodo 1: La Ŝtelpaŝado
 

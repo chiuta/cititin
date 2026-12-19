@@ -24,11 +24,11 @@ summary: фотографирани од Николае Бурке во Гале
 
 [![1](/media/2012/07/1.jpg)](https://cititin.wordpress.com/citim-in-fiecare-zi/attachment/1/)
 
-среда, 08.08.2012 – you didn’t see me for a while
+среда, 08.08.2012 – не си ме видел веќе долго
 
 ![](/media/2012/07/sleeping-2.jpg)
 
-вторник, 07.08.2012 – the anatomy of self
+вторник, 07.08.2012 – анатомија на себе
 
 ![](/media/2012/07/anatomy.jpg)
 

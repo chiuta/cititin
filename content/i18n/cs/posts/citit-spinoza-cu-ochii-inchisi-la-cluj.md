@@ -1,10 +1,10 @@
 ---
 title: Čteme Spinozu se zavřenýma očima v Kluži.
-summary: Pusa Piața Muzeului. https://www.facebook.com/events/1498938723761951/
+summary: Pusa Muzejní náměstí. https://www.facebook.com/events/1498938723761951/
 ---
 ![plakát spinoza](/media/2015/10/afis-spinoza.jpg)
 
-Pusa Piața Muzeului.
+Pusa Muzejní náměstí.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 

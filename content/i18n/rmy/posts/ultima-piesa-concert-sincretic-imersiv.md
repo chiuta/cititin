@@ -1,12 +1,12 @@
 ---
 title: E Palutni Pjesa – imersivo sinkretikano koncerto
-summary: Imersivo sinkretikano koncerto ko MINA – Muzeul Artei Noi Imersive, București.
+summary: Imersivo sinkretikano koncerto ko MINA – Muzeo e Nevi Imersivone Artaqo, Bukurešti.
 ---
-Imersivo sinkretikano koncerto ko MINA – Muzeul Artei Noi Imersive, București.
+Imersivo sinkretikano koncerto ko MINA – Muzeo e Nevi Imersivone Artaqo, Bukurešti.
 
 **Kana:** 18 septembro 2025
 
-**Kaj:** MINA – Muzeul Artei Noi Imersive, București
+**Kaj:** MINA – Muzeo e Nevi Imersivone Artaqo, Bukurešti
 
 ![E agoruni pjesa – sinkretikano imersivno koncerto](/media/fb/001.png)
 

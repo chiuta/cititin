@@ -1,5 +1,5 @@
 ---
-title: 詩的(pohetic)演劇・詩的行為・詩的記念祭
+title: 詩的演劇・詩的行為・詩的記念祭
 summary: 私たちなりのやり方で、unteatruにてゲッル氏を祝いました。猫のリア、軽い偏頭痛、大騒ぎなし。
 ---
 ![](/media/2023/08/citit-in-gellu-naum-insta.jpg)

@@ -20,7 +20,7 @@ Et, offensum simulans:
 
 Transiit Accelerator… ”
 
-G.Topârceanu – Acceleratul
+G.Topârceanu – Tramen Celere
 
 ![Lectum In George Topârceanu (carmina narrativa potius hilaria maioribus et minoribus)](/media/fb/107.jpg)
 

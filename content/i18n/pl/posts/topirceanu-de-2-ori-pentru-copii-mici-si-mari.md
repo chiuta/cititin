@@ -1,8 +1,8 @@
 ---
 title: Topîrceanu dwa razy, dla małych i dużych dzieci
-summary: 1 czerwca byliśmy dziećmi, na ile się dało, bo drzwi w Arthub otworzyliśmy 28 maja, a zamknęliśmy 4 czerwca. Był „Acceleratul”, ale też „Răspunsul micilor funcționari”, „Greierele și furnica” i „Despre un divorț” – dzieciństwo na całej linii i dla każdego gustu.
+summary: 1 czerwca byliśmy dziećmi, na ile się dało, bo drzwi w Arthub otworzyliśmy 28 maja, a zamknęliśmy 4 czerwca. Był „Pośpieszny”, ale też „Odpowiedź małych urzędników”, „Świerszcz i mrówka” i „O rozwodzie” – dzieciństwo na całej linii i dla każdego gustu.
 ---
-1 czerwca byliśmy dziećmi, na ile się dało, bo drzwi w Arthub otworzyliśmy 28 maja, a zamknęliśmy 4 czerwca. Był „Acceleratul”, ale też „Răspunsul micilor funcționari”, „Greierele și furnica” i „Despre un divorț” – dzieciństwo na całej linii i dla każdego gustu.
+1 czerwca byliśmy dziećmi, na ile się dało, bo drzwi w Arthub otworzyliśmy 28 maja, a zamknęliśmy 4 czerwca. Był „Pośpieszny”, ale też „Odpowiedź małych urzędników”, „Świerszcz i mrówka” i „O rozwodzie” – dzieciństwo na całej linii i dla każdego gustu.
 
 ![](/media/2023/06/1.-cover-fb-citit-in-topirceanu.png)
 

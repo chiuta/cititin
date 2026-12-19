@@ -28,10 +28,10 @@ Der Unsichtbare Mensch (Omul Invizibil) ist eine immersive Theaterserie, die emb
 
 ## Station Voyager I
 
-Strada Grigore Alexandrescu 14, București. Reservierungen: teatruimersiv@gmail.com oder WhatsApp 0721 831 160.
+Strada Grigore Alexandrescu 14, Bukarest. Reservierungen: teatruimersiv@gmail.com oder WhatsApp 0721 831 160.
 
 ## Partner und Kooperationen
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Museum des Rumänischen Bauern, Verlag Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Archiv unserer Veranstaltungen: [cititin.wordpress.com](https://cititin.wordpress.com/).

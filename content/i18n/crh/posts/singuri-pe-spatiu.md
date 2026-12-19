@@ -6,6 +6,6 @@ Kiçik ve büyük balalar içün matine, Luiza Ghindă ve Olga Berar ile (14 noy
 
 **Vaqıt:** 2026 senesi 24 oktyabr ve 14 noyabr, 11:00
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

@@ -16,4 +16,4 @@ Abys nás přesvědčil o vážnosti svých úmyslů, pošli své jméno a telef
 
 2) jaký byl poslední povedený dárek, který sis dal(a)?  
 
-Pak přijď 20. KVĚTNA v 19:00 na setkání Čteno v Voluntari, které se bude konat na ulici Baba Novac č. 16 v Drumul Ceaiului, abychom položili základní kámen
+Pak přijď 20. KVĚTNA v 19:00 na setkání Čteno v Dobrovolníki, které se bude konat na ulici Baba Novac č. 16 v Drumul Ceaiului, abychom položili základní kámen

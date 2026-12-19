@@ -1,10 +1,10 @@
 ---
 title: Od teď čteme i v hodině
-summary: Čteno v Hodina rumunštiny, ve Focșani, 6. května ve 12:30 na Pedagogickém lyceu Spiru Haret ve Focșani, na pozvání paní Ion. Učitelka Carmen Ion. Podrobnosti o události: https://www.facebook.com/events/367659076669
+summary: Čteno v Hodina rumunštiny, ve Fokšany, 6. května ve 12:30 na Pedagogickém lyceu Spiru Haret ve Fokšany, na pozvání paní Ion. Učitelka Carmen Ion. Podrobnosti o události: https://www.facebook.com/events/367659076669
 ---
 ![Od teď čteme i ve škole](/media/2013/06/ora-de-romana-cover.jpg)
 
-Čteno v Hodina rumunštiny, ve Focșani, 6. května ve 12:30 na Pedagogickém lyceu Spiru Haret ve Focșani, na pozvání paní Ion. Učitelka Carmen Ion.
+Čteno v Hodina rumunštiny, ve Fokšany, 6. května ve 12:30 na Pedagogickém lyceu Spiru Haret ve Fokšany, na pozvání paní Ion. Učitelka Carmen Ion.
 
 Podrobnosti o události:
 

@@ -12,6 +12,6 @@ Axhenda Lexuar Në:
 
 2 prill – Lexuar Në Nichita http://www.facebook.com/events/633530923340821/  
 
-6 prill – Morrison (në Teatrul de Sufragerie, në pritje të konfirmimit)  
+6 prill – Morrison (në Teatri i Dhomës së Ndenjes, në pritje të konfirmimit)  
 
 Në maj – premierë teatri shqisor-labirint “Xha Vanja”

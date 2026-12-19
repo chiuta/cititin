@@ -1,10 +1,10 @@
 ---
-title: Okundu Morrison, Fringe Festival'de, Iași
-summary: Okundu ve Oturma Odası Tiyatrosu'nun duyusal şiir akşamı. Pazar günü, Iași'de. Herkese ulaşsın diye iki kez 🙂 etkinlik ayrıntıları: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+title: Okundu Morrison, Fringe Festival'de, Yaş
+summary: Okundu ve Oturma Odası Tiyatrosu'nun duyusal şiir akşamı. Pazar günü, Yaş'ta. Herkese ulaşsın diye iki kez 🙂 etkinlik ayrıntıları: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
 ---
 ![Okundu Morrison, Iaşi'deki Fringe Festival'de](/media/2013/06/morrison.jpg)
 
-Okundu ve Oturma Odası Tiyatrosu'nun duyusal şiir akşamı. Pazar günü, Iași'de. Herkese ulaşsın diye iki kez 🙂
+Okundu ve Oturma Odası Tiyatrosu'nun duyusal şiir akşamı. Pazar günü, Yaş'ta. Herkese ulaşsın diye iki kez 🙂
 
 etkinlik ayrıntıları:  
 

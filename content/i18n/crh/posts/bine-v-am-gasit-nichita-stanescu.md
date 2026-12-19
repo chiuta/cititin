@@ -6,7 +6,7 @@ Voyager I’deki bazar serilerinde Nichita Stănescu metinleri menen körmeksiz 
 
 **Vaqıt:** 29 noyabr 2026, saat 17:00
 
-**Yer:** Grigore Alexandrescu sokağı 14, București
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

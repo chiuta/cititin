@@ -8,7 +8,7 @@ summary: telefone / SMS, e-mail, WhatsApp, endereço, newsletter e donativos.
 
 **E-mail Lido em:** cititin23@gmail.com
 
-**Endereço:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([mapa](#/pagina/rezervari))
+**Endereço:** Strada Grigore Alexandrescu 14, Bucareste, Sectorul 1, 010622 ([mapa](#/pagina/rezervari))
 
 **Newsletter:** para subscrever a newsletter da estação e as atualizações do programa, envie uma mensagem com o texto «mă abonez».
 

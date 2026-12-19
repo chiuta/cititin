@@ -6,7 +6,7 @@ Angle e kurke e Koreskri garavas amen e sombata rat thaj ćeras svetko e kurke p
 
 **Kana:** 16 maj 2026, 19:30 thaj 17 maj 2026, 17:30
 
-**Kaj:** Curtea Space Gallery, București
+**Kaj:** Curtea Space Gallery, Bukurešti
 
 ![Kurke le Koreskoro – po(h)etikano teatro](/media/fb/043.jpg)
 

@@ -1,8 +1,8 @@
 ---
 title: Topîrceanu eki kere, kiçik ve büyük balalar içün
-summary: 1 iyün içün mümkün olğan qadar balalıq yaşadıq, çünki Arthub'nıñ qapusını 28 mayısta açtıq ve 4 iyünde qapattıq. “Acceleratul” da, “Răspunsul micilor funcționari” de, “Greierele și furnica” da, “Despre un divorț” de bar edi – er zevqqa balalıq.
+summary: 1 iyün içün mümkün olğan qadar balalıq yaşadıq, çünki Arthub'nıñ qapusını 28 mayısta açtıq ve 4 iyünde qapattıq. “Tez Poyız” da, “Kiçik memurlarnıñ cevabı” de, “Çekirtke ve qarınca” da, “Bir boşanuv aqqında” de bar edi – er zevqqa balalıq.
 ---
-1 iyün içün mümkün olğan qadar balalıq yaşadıq, çünki Arthub'nıñ qapusını 28 mayısta açtıq ve 4 iyünde qapattıq. “Acceleratul” da, “Răspunsul micilor funcționari” de, “Greierele și furnica” da, “Despre un divorț” de bar edi – er zevqqa balalıq.
+1 iyün içün mümkün olğan qadar balalıq yaşadıq, çünki Arthub'nıñ qapusını 28 mayısta açtıq ve 4 iyünde qapattıq. “Tez Poyız” da, “Kiçik memurlarnıñ cevabı” de, “Çekirtke ve qarınca” da, “Bir boşanuv aqqında” de bar edi – er zevqqa balalıq.
 
 ![](/media/2023/06/1.-cover-fb-citit-in-topirceanu.png)
 

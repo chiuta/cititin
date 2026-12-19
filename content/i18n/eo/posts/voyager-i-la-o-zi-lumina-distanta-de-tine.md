@@ -6,6 +6,6 @@ Malfermitaj Pordoj Voyager I por ĉiuj, kiuj ne volas festi solaj la atingon de 
 
 **Kiam:** la 18-an de novembro 2026, 10:00–22:00
 
-**Kie:** Strada Grigore Alexandrescu 14, Bukareŝto
+**Kie:** Strato Grigore Alexandrescu 14, Bukareŝto
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

@@ -6,7 +6,7 @@ summary: „Locus amantissimus pro congressu cum M. Eminescu”, cum toto amore 
 
 **Quando:** XVIII Ianuarii 2025, 18:30
 
-**Ubi:** Fabrik, Via Ceremușului 3, Bucarestiae
+**Ubi:** Fabrik, Via Ceremus 3, Bucarestiae
 
 ![Lectum In Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

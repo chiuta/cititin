@@ -8,7 +8,7 @@ A i kdyby se ukázalo, že tráva je na druhé straně opravdu zelenější, jak
 
 Zdálo se ti někdy, že nastupuješ do prázdné tramvaje a z míst vyhrazených pro seniory se na tebe najednou usmívá člověk s hlavou býka?
 
-Pokud ti je přes 14 let, jsi žák nebo učitel na jedné ze čtyř partnerských škol (Coșbuc, Viteazu, Cantemir nebo Școala Centrală) nebo si dokážeš zapamatovat hranice 2. sektoru, zveme tě v sobotu 22. října ke vstupu do labyrintu „Minotaur ze Sektoru 2“. Rezervace se provádějí písemně na minotaurdesector@gmail nebo zprávou na 0721831160.
+Pokud ti je přes 14 let, jsi žák nebo učitel na jedné ze čtyř partnerských škol (Coșbuc, Viteazu, Cantemir nebo Centrální škola) nebo si dokážeš zapamatovat hranice 2. sektoru, zveme tě v sobotu 22. října ke vstupu do labyrintu „Minotaur ze Sektoru 2“. Rezervace se provádějí písemně na minotaurdesector@gmail nebo zprávou na 0721831160.
 
 Počet míst je omezený. Představením se prochází jednotlivě. Dostupné časy vstupu jsou 16:00, 16:30 nebo 17:00. Délka představení: 40’
 

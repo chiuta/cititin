@@ -12,6 +12,6 @@ Program Čítané v:
 
 2. apríla – Čítané v Nichita http://www.facebook.com/events/633530923340821/  
 
-6. apríla – Morrison (v Teatrul de Sufragerie, potvrdenie prebieha)  
+6. apríla – Morrison (v Obývačkové divadlo, potvrdenie prebieha)  
 
 Mesiac máj – premiéra zmyslového divadla-labyrintu „Ujo Váňa“

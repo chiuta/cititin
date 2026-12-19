@@ -1,5 +1,5 @@
 ---
-title: mit Nichita in Brașov
+title: mit Nichita in Kronstadt
 summary: in der schönen Lounge des Teehauses Open Heart hauchen wir dem Poetischen in die Flügel. Man sieht es nicht. Knoten 14 – Bei ihr sieht man es nicht, weil sie schüchtern ist, und sich mit ihrem eigenen Blick bedeckt, – und sich versteckt. – Auch 
 ---
 ![](/media/2015/08/img_3415.jpg)

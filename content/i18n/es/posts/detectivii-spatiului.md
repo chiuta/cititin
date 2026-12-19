@@ -1,12 +1,12 @@
 ---
 title: Los Detectives del Espacio
-summary: Taller con Adrian Bănuță, Știință & Tehnică.
+summary: Taller con Adrian Bănuță, Ciencia y Técnica.
 ---
-Taller con Adrian Bănuță, Știință & Tehnică.
+Taller con Adrian Bănuță, Ciencia y Técnica.
 
 **Cuándo:** 14 de noviembre de 2026, 12:00
 
-**Dónde:** Strada Grigore Alexandrescu 14, Bucarest
+**Dónde:** Calle Grigore Alexandrescu 14, Bucarest
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

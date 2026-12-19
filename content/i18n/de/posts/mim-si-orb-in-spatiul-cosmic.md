@@ -6,7 +6,7 @@ Eine Raumprobe-Aufführung für große und kleine Kinder.
 
 **Wann:** 10. Oktober 2026, 11:00
 
-**Wo:** Strada Grigore Alexandrescu 14, București
+**Wo:** Strada Grigore Alexandrescu 14, Bukarest
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

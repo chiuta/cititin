@@ -1,10 +1,10 @@
 ---
 title: Четене на Спиноза със затворени очи в Клуж.
-summary: Целуваме Piața Muzeului. https://www.facebook.com/events/1498938723761951/
+summary: Целуваме Площадът на музея. https://www.facebook.com/events/1498938723761951/
 ---
 ![афиш Спиноза](/media/2015/10/afis-spinoza.jpg)
 
-Целуваме Piața Muzeului.
+Целуваме Площадът на музея.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 

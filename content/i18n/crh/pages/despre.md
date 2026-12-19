@@ -28,10 +28,10 @@ Körünmez Adam — Bükreş mahallelerinden alâmetli insanlar ve yerlerni tan�
 
 ## Voyager I istansiyası
 
-Strada Grigore Alexandrescu 14, București. Yer ayırtmalar: teatruimersiv@gmail.com yaki WhatsApp 0721 831 160.
+Grigore Alexandrescu sokağı 14, Bükreş. Yer ayırtmalar: teatruimersiv@gmail.com yaki WhatsApp 0721 831 160.
 
 ## Şerikler ve işbirlikleri
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Rumın Köylü Muzeyi, Humanitas Neşriyatı, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Tedbirlerimizniñ arhivi: [cititin.wordpress.com](https://cititin.wordpress.com/).

@@ -1,6 +1,6 @@
 ---
 title: Okundu Japon Şiiri. Japon Bahçesi'nin yanında (obvious-lee:)
-summary: Yuvalar yapıldı çalıların içinde ötüyor çıtkuşları Okundu Japon Şiiri. 9 Mayıs. Saat 7.30. Herăstrău Parkı etkinlik ayrıntıları https://www.facebook.com/events/187410098078491/
+summary: Yuvalar yapıldı çalıların içinde ötüyor çıtkuşları Okundu Japon Şiiri. 9 Mayıs. Saat 7.30. Herastrau Parkı etkinlik ayrıntıları https://www.facebook.com/events/187410098078491/
 ---
 ![Okundu Japon Şiiri. Japon Bahçesi'nin yanında (belli ki :)](/media/2013/05/poezie-japonezc483.jpg)
 
@@ -10,7 +10,7 @@ Yuvalar yapıldı
 
 çalıların içinde
 
-Okundu Japon Şiiri. 9 Mayıs. Saat 7.30. Herăstrău Parkı
+Okundu Japon Şiiri. 9 Mayıs. Saat 7.30. Herastrau Parkı
 
 etkinlik ayrıntıları  
 

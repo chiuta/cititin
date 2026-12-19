@@ -1,8 +1,8 @@
 ---
 title: Genellikle gösteriden önce el ilanı dağıtmayız…
-summary: …ama dağıttığımızda içtenlikle dağıtırız. Brașov'da, Nichita aşkına. Teşekkürler, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …ama dağıttığımızda içtenlikle dağıtırız. Braşov'da, Nichita aşkına. Teşekkürler, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…ama dağıttığımızda içtenlikle dağıtırız. Brașov'da, Nichita aşkına.
+…ama dağıttığımızda içtenlikle dağıtırız. Braşov'da, Nichita aşkına.
 
 Te[şekkürler, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

@@ -1,8 +1,8 @@
 ---
 title: Sar sa, angle o spektakolo na ćhivas flyere…
-summary: …ali kana keras les, keras les e ilestar. Ko Brașov, vaš o Nichita. Parikaras, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …ali kana keras les, keras les e ilestar. Ko Brašov, vaš o Nichita. Parikaras, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…ali kana keras les, keras les e ilestar. Ko Brașov, vaš o Nichita.
+…ali kana keras les, keras les e ilestar. Ko Brašov, vaš o Nichita.
 
 Parika[ras tumenge, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

@@ -6,7 +6,7 @@ Dominicae Caeci obviam sabbato vespere nos parabimus et dominica post meridiem c
 
 **Quando:** XVI Maii MMXXVI, hora XIX:30, et XVII Maii MMXXVI, hora XVII:30
 
-**Ubi:** Curtea Space Gallery, București
+**Ubi:** Curtea Space Gallery, Bucarestiae
 
 ![Dominica Caeci – theatrum po(h)eticum](/media/fb/043.jpg)
 

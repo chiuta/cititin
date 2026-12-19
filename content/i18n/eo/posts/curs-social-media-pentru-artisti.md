@@ -6,7 +6,7 @@ Kurso de komenca nivelo por tiuj, kiuj laboras en teatro aŭ en la arta kampo: k
 
 **Kiam:** la 2-an, 4-an, 9-an kaj 11-an de aprilo 2025
 
-**Kie:** Strada Plantelor 4, Bukareŝto
+**Kie:** Strato Plantelor 4, Bukareŝto
 
 ![Kurso pri Socia Amaskomunikado por Artistoj](/media/fb/067.jpg)
 

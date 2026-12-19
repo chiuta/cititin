@@ -1,8 +1,8 @@
 ---
 title: I Detective dello Spazio
-summary: Laboratorio con Adrian Bănuță, Știință & Tehnică.
+summary: Laboratorio con Adrian Bănuță, Scienza & Tecnica.
 ---
-Laboratorio con Adrian Bănuță, Știință & Tehnică.
+Laboratorio con Adrian Bănuță, Scienza & Tecnica.
 
 **Quando:** 14 novembre 2026, 12:00
 

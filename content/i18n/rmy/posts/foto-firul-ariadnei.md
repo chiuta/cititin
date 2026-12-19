@@ -1,8 +1,8 @@
 ---
 title: Foto-o sastro e Ariadnakoro
-summary: Dži 15 berš palal lijam e Minotauros katar e šingora ando Focșani, jekhethane e 40 sikljovenca katar 3 liceje, 5 studentura katar UNATC thaj jekh studentka ki Robotika (sar si). Naj man ni džanav te uštilam katar o sune e teatrosqo-labirinto vaj te
+summary: Dži 15 berš palal lijam e Minotauros katar e šingora ando Fokšani, jekhethane e 40 sikljovenca katar 3 liceje, 5 studentura katar UNATC thaj jekh studentka ki Robotika (sar si). Naj man ni džanav te uštilam katar o sune e teatrosqo-labirinto vaj te
 ---
-Dži 15 berš palal lijam e Minotauros katar e šingora ando [Focșani](http://minotaurdefocsani.blogspot.com), jekhethane e 40 sikljovenca katar 3 liceje, 5 studentura katar UNATC thaj jekh studentka ki Robotika (sar si). Naj man ni džanav te uštilam katar o sune e teatrosqo-labirinto vaj te arakhlam ame ande jekh. So džanav sigur si ke jekhethane e kodola ćhavorenca ašilo o teatro imersivo ande Rumunija.
+Dži 15 berš palal lijam e Minotauros katar e šingora ando [Fokšani](http://minotaurdefocsani.blogspot.com), jekhethane e 40 sikljovenca katar 3 liceje, 5 studentura katar UNATC thaj jekh studentka ki Robotika (sar si). Naj man ni džanav te uštilam katar o sune e teatrosqo-labirinto vaj te arakhlam ame ande jekh. So džanav sigur si ke jekhethane e kodola ćhavorenca ašilo o teatro imersivo ande Rumunija.
 
 Pala but kerde thaj kuntje amen ušćam (nanaj) e sastrosa e Ariadnakoro ando muj ando Bukureśti, ko sektori 2. Phandlam les ko cikno angušt e 12 sikljovenqo katar 4 liceje thaj mukhlam len ande Primarija. O Nicolae Burcă ćerdas e svetlo te na lel pe o blicos thaj dikh so nikljas:
 

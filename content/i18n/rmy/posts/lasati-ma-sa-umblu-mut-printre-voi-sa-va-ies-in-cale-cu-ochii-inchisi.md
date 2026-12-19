@@ -26,7 +26,7 @@ e gradinen e manušesqe,
 
 vaš o ćeri kaj bareas,  
 
-vaš e mrzla thaj e perdipe, e dukh thaj e răstigniri  
+vaš e mrzla thaj e perdipe, e dukh thaj e mudaripe pe krsto  
 
 thaj angle sa vaš e bari nakhipe.  
 

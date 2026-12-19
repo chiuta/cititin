@@ -12,6 +12,6 @@ Agenda Letto In:
 
 2 aprile – Letto In Nichita http://www.facebook.com/events/633530923340821/  
 
-6 aprile – Morrison (al Teatrul de Sufragerie, in attesa di conferma)  
+6 aprile – Morrison (al Teatro da Salotto, in attesa di conferma)  
 
 Mese di maggio – prima del teatro sensoriale-labirinto “Zio Vanja”

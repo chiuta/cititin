@@ -10,7 +10,7 @@ E articolura andar e purani arhiva, ćhivde pe cititin.wordpress.com, si lile sa
 
 ## Sar si kerdo kado sajto
 
-Jekh statiko sajto, bi cookie-ură thaj bi dikhipe pala tute, ćhido pe GitHub Pages. E neve articolura ramon pe ande jekh lokalo administrativo panelo thaj ćhiven pe prekal jekh jekhutni buton.
+Jekh statiko sajto, bi cookie-ura thaj bi dikhipe pala tute, ćhido pe GitHub Pages. E neve articolura ramon pe ande jekh lokalo administrativo panelo thaj ćhiven pe prekal jekh jekhutni buton.
 
 Kontakto: [alexio@trom.tf](mailto:alexio@trom.tf).
 
@@ -24,14 +24,14 @@ orb.ro si jekh unikalo brando ando bazari le kulturalone evenimenturengo, kerdo 
 
 ## O Nevidimo Manuš
 
-O Nevidimo Manuš si jekh serialo le imersivone teatroskoro so sikavel manušen thaj thana emblematikane andar e kvartalura le Bukureštiskere. Inspirimo andar e romanura jekhe-navenca le H.G. Wells thaj le Ralph Ellison, o serialo lel e fațete le nevidimaskere e voljaha, katar e sociali diskriminacia dži ki aver forme le korkore-phagipeskere. O Episodo 1 – „O Phirdipe” sas jekh aplikacia le publikoha le atelieroskoro „O Nevidimo Aktoro” (novembri 2024, Kultur 21, Cotroceni).
+O Nevidimo Manuš si jekh serialo le imersivone teatroskoro so sikavel manušen thaj thana emblematikane andar e kvartalura le Bukureštiskere. Inspirimo andar e romanura jekhe-navenca le H.G. Wells thaj le Ralph Ellison, o serialo lel e muja le nevidimaskere e voljaha, katar e sociali diskriminacia dži ki aver forme le korkore-phagipeskere. O Episodo 1 – „O Phirdipe” sas jekh aplikacia le publikoha le atelieroskoro „O Nevidimo Aktoro” (novembri 2024, Kultur 21, Cotroceni).
 
 ## Stacija Voyager I
 
-Strada Grigore Alexandrescu 14, București. Rezervacie: teatruimersiv@gmail.com vaj WhatsApp 0721 831 160.
+Ulica Grigore Alexandrescu 14, Bukurešti. Rezervacie: teatruimersiv@gmail.com vaj WhatsApp 0721 831 160.
 
 ## Parteneri thaj kolaboracie
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeo le Romane Gavešće Manušengoro, Izdavačko Kher Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Arhiva amare evenimenturengi: [cititin.wordpress.com](https://cititin.wordpress.com/).

@@ -6,7 +6,7 @@ summary: „Vendi më romantik për një takim me M. Eminescu”, me gjithë das
 
 **Kur:** 18 janar 2025, 18:30
 
-**Ku:** Fabrik, Rruga Ceremușului 3, Bukuresht
+**Ku:** Fabrik, Rruga Ceremuș 3, Bukuresht
 
 ![Lexuar Në Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

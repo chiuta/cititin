@@ -6,6 +6,6 @@ Otvorena vrata Voyagera I za sve koji ne žele sami slaviti dostizanje udaljenos
 
 **Kada:** 18. studenoga 2026., 10:00–22:00
 
-**Gdje:** Strada Grigore Alexandrescu 14, Bukurešt
+**Gdje:** Ulica Grigore Alexandrescu 14, Bukurešt
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

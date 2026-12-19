@@ -28,7 +28,7 @@ Az Omul Invizibil (A Láthatatlan Ember) egy immerzív színházi sorozat, amely
 
 ## Voyager I állomás
 
-Strada Grigore Alexandrescu 14, București. Foglalás: teatruimersiv@gmail.com vagy WhatsApp 0721 831 160.
+Grigore Alexandrescu utca 14., Bukarest. Foglalás: teatruimersiv@gmail.com vagy WhatsApp 0721 831 160.
 
 ## Partnerek és együttműködések
 

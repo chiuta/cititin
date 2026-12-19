@@ -6,7 +6,7 @@ summary: Reservieren Sie einen Platz in der Station Voyager I: Programm, Adresse
 
 ## Empfangsprogramm der Station Voyager I
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Strada Grigore Alexandrescu 14, Bukarest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Für Reservierungen können Sie eine Nachricht an [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) oder per [WhatsApp](https://wa.me/40721831160) senden.
 

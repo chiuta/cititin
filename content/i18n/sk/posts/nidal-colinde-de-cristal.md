@@ -6,7 +6,7 @@ Koncert s Nidalom Ștefanom Hamadom Al-Essom na stanici Voyager I, so vstupenkam
 
 **Kedy:** 6. decembra 2026, od 17:00
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

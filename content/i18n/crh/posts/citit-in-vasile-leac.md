@@ -6,7 +6,7 @@ summary: „İç film” çarşambada saat 20:00’den A46 Venue’de. Halqnıñ
 
 **Vaqıt:** 23 avgust 2023, saat 20:00
 
-**Yer:** A46 Venue, București
+**Yer:** A46 Venue, Bükreş
 
 ![Oqu İçinde Vasile Leac](/media/fb/085.jpg)
 

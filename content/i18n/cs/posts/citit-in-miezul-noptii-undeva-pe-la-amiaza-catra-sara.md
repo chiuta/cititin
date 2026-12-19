@@ -2,7 +2,7 @@
 title: Čteno v O půlnoci někdy kolem poledne k večeru.
 summary: Cluj-Napoca. První smyslový křest alba vůbec! 🙂 podrobnosti o události zde: https://www.facebook.com/events/439389709483253/
 ---
-![Čteno v Miezul Nopții někdy kolem poledne k večeru.](/media/2013/04/miezul-noptii-alb.jpg)
+![Čteno v Půlnoc někdy kolem poledne k večeru.](/media/2013/04/miezul-noptii-alb.jpg)
 
 Cluj-Napoca. První smyslový křest alba vůbec! 🙂
 
@@ -10,4 +10,4 @@ podrobnosti o události zde:
 
 [https://www.facebook.com/events/439389709483253/](https://www.facebook.com/events/439389709483253/)
 
-![Čteno v Miezul Nopții někdy kolem poledne k večeru.](/media/fb/283.jpg)
+![Čteno v Půlnoc někdy kolem poledne k večeru.](/media/fb/283.jpg)

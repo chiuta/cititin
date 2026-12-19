@@ -1,5 +1,5 @@
 ---
-title: com Nichita em Brașov
+title: com Nichita em Brasov
 summary: no belo lounge da casa de chá Open Heart sopramos nas asas do poético. Não se vê. Nó 14 – Nela não se vê porque ela é tímida, e cobre-se com o seu próprio olhar, – e esconde-se. – Em ti também
 ---
 ![](/media/2015/08/img_3415.jpg)

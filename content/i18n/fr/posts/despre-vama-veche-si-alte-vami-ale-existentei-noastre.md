@@ -6,7 +6,7 @@ summary: Spectacle de théâtre sensoriel-labyrinthe à Vama Veche du 29 juillet
 
 Spectacle de théâtre sensoriel-labyrinthe à Vama Veche du 29 juillet au 4 août. Chaque jour béni par la mer.
 
-Merci à Papa la Şoni, Incubator 107,  Drumul Ceaiului et La Pescărie pour leur soutien.
+Merci à Papa la Şoni, Incubator 107,  Drumul Ceaiului et La Poissonnerie pour leur soutien.
 
 Détails de l’événement :
 

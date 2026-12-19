@@ -2,7 +2,7 @@
 title: Topîrceanu kétszer, kis és nagy gyerekeknek
 summary: június 1-jén addig gyerekeskedtünk, amíg lehetett, mert május 28-án kinyitottuk az ajtót az Arthubban, és június 4-én bezártuk.
 ---
-június 1-jén addig gyerekeskedtünk, amíg lehetett, mert május 28-án kinyitottuk az ajtót az Arthubban, és június 4-én bezártuk. Volt „Acceleratul” (A gyorsvonat) és „Răspunsul micilor funcționari” (A kis hivatalnokok válasza), „Greierele și furnica” (A tücsök és a hangya) és „Despre un divorț” (Egy válásról) – gyerekeskedés végig és minden ízlésnek.
+június 1-jén addig gyerekeskedtünk, amíg lehetett, mert május 28-án kinyitottuk az ajtót az Arthubban, és június 4-én bezártuk. Volt „A gyorsvonat” és „A kis hivatalnokok válasza”, „A tücsök és a hangya” és „Egy válásról” – gyerekeskedés végig és minden ízlésnek.
 
 ![](/media/2023/06/1.-cover-fb-citit-in-topirceanu.png)
 

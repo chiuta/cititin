@@ -1,10 +1,10 @@
 ---
 title: közlerińi yum. oqu. oqulma oyunı. kitap tanıtması.
-summary: Humanitas neşriyatınıñ ve körünmez dostumız Ivcel Naiv'niñ davetine köre, 20 mayıs cumartesi künü onıñ yañı romanını tanıttıq: Eu te-am făcut, eu te omor. Bu, “oyunnı körmegen olsañız, kitapnı oquñ” kibi bir şey edi.
+summary: Humanitas neşriyatınıñ ve körünmez dostumız Ivcel Naiv'niñ davetine köre, 20 mayıs cumartesi künü onıñ yañı romanını tanıttıq: Seni men yarattım, seni men öldiremen. Bu, “oyunnı körmegen olsañız, kitapnı oquñ” kibi bir şey edi.
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-[Humanitas](https://humanitas.ro/) neşriyatınıñ ve körünmez dostumız [Ivcel Naiv](https://ivcelnaiv.ro/)'niñ davetine köre, 20 mayıs cumartesi künü onıñ yañı romanını tanıttıq: Eu te-am făcut, eu te omor. Bu, “oyunnı körmegen olsañız, kitapnı oquñ” kibi bir şey edi, amma, mümkün, kitapnı oqusañız oyunnı körmemek isteyceksiz. Çünki közler yumuq olğanda çoq daa yahşı körüne.
+[Humanitas](https://humanitas.ro/) neşriyatınıñ ve körünmez dostumız [Ivcel Naiv](https://ivcelnaiv.ro/)'niñ davetine köre, 20 mayıs cumartesi künü onıñ yañı romanını tanıttıq: Seni men yarattım, seni men öldiremen. Bu, “oyunnı körmegen olsañız, kitapnı oquñ” kibi bir şey edi, amma, mümkün, kitapnı oqusañız oyunnı körmemek isteyceksiz. Çünki közler yumuq olğanda çoq daa yahşı körüne.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean ve DJ Nirolf – Florin Piersic Jr.
 

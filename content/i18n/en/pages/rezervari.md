@@ -7,7 +7,7 @@ source: http://orb.ro/
 
 ## Welcome Programme of Voyager I Station
 
-> **[Strada Grigore Alexandrescu 14, Bucharest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Grigore Alexandrescu Street 14, Bucharest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > To book, send a message to [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) or on [WhatsApp](https://wa.me/40721831160).
 

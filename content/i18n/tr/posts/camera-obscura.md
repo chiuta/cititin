@@ -3,7 +3,7 @@ title: Camera Obscura
 summary: 19 Ekim 2025 Pazar, 17:30, Felsefe Fakültesi — üç şair, üç ressam, elli iç mekân.
 ---
 **19 Ekim 2025 Pazar · 17:30 · 1 sa 30 dk**
-Felsefe Fakültesi, Splaiul Independenței no. 204, Bükreş
+Felsefe Fakültesi, Bağımsızlık Rıhtımı no. 204, Bükreş
 
 **Şiirselin ışığında üç şairi geçerken yakalıyor ve elli iç mekânda üç ressamın ters dönmüş imgesini elde ediyoruz. yay, yeni körlük parçaları!**
 

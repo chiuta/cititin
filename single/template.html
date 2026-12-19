@@ -238,7 +238,7 @@ const card = p => `<article class="card">
   ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}</a>` : ''}
   <div class="card-body"><p class="meta"><time>${fmt(p.d)}</time> · ${_('{0} min', p.m)}</p>
   <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g, p.k)}</div></article>`;
-const TESTI = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
+const TESTI = [['n5Rn8MejCTc', _('Testimoniale Omul Invizibil')], ['g93ZPRqWT2Q', _('Testimoniale Omul Invizibil 2')]];
 const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
 const postUrl = p => `${cfg.url}${cfg.base || ''}/articol/${p.s}/`;
 function share(title, url) {

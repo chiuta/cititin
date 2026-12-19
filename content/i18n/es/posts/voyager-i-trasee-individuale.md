@@ -6,6 +6,6 @@ Recorridos individuales de aprox. 60 minutos del espectáculo inmersivo «Voyage
 
 **Cuándo:** 16, 17, 20 y 21 de noviembre de 2026
 
-**Dónde:** Strada Grigore Alexandrescu 14, Bucarest
+**Dónde:** Calle Grigore Alexandrescu 14, Bucarest
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

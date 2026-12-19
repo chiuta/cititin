@@ -1,12 +1,12 @@
 ---
 title: Detektivura e kosmosqo
-summary: Atelijer le Adrian Bănuță, Știință & Tehnică.
+summary: Atelijer le Adrian Bănuță, Nauka & Tehnika.
 ---
-Atelijer le Adrian Bănuță, Știință & Tehnică.
+Atelijer le Adrian Bănuță, Nauka & Tehnika.
 
 **Kana:** 14 noembro 2026, 12:00
 
-**Kaj:** Strada Grigore Alexandrescu 14, București
+**Kaj:** Ulica Grigore Alexandrescu 14, Bukurešti
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

@@ -1,8 +1,8 @@
 ---
 title: Foto-Ariadnina nit
-summary: Před 15 lety jsme ve Focșani chytali Minotaura za rohy spolu se 40 žáky ze 3 lyceí, 5 studenty z UNATC a jednou studentkou robotiky (prý).
+summary: Před 15 lety jsme ve Fokšany chytali Minotaura za rohy spolu se 40 žáky ze 3 lyceí, 5 studenty z UNATC a jednou studentkou robotiky (prý).
 ---
-Před 15 lety jsme chytali Minotaura za rohy ve [Focșani](http://minotaurdefocsani.blogspot.com) spolu se 40 žáky ze 3 lyceí, 5 studenty z UNATC a jednou studentkou robotiky (prý). Už ani nevím, jestli jsme se probudili ze snu o divadle-labyrintu, nebo jsme do nějakého vstoupili. Jisté je, že s těmi dětmi začalo v Rumunsku imerzivní divadlo.
+Před 15 lety jsme chytali Minotaura za rohy ve [Fokšany](http://minotaurdefocsani.blogspot.com) spolu se 40 žáky ze 3 lyceí, 5 studenty z UNATC a jednou studentkou robotiky (prý). Už ani nevím, jestli jsme se probudili ze snu o divadle-labyrintu, nebo jsme do nějakého vstoupili. Jisté je, že s těmi dětmi začalo v Rumunsku imerzivní divadlo.
 
 Po mnoha zákrutách a úhlech jsme se (znovu) probudili s Ariadninou nití v ústech až v Bukurešti, v sektoru 2. Uvázali jsme ji na malíček 12 žákům ze 4 lyceí a pustili je do radnice. Nicolae Burcă rozsvítil světlo, aby se nespustil blesk, a podívejte, co z toho vzešlo:
 

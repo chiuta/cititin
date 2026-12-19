@@ -12,7 +12,7 @@ summary: Naszego przyjaciela, ślimaka Costela, nigdzie nie można znaleźć. Za
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Czytamy we wszystkim: poetów, poetki, opowiadania science fiction i książki dla dzieci. Ale przede wszystkim Citim În Topârceanu, bo “doar un pui de pițigoi, într-un vârf de fag pitic, stă cu penele vâlvoi și, făcând pe supăratul: Ce să fie? Nu-i nimic. A trecut Acceleratul…”*
+*Czytamy we wszystkim: poetów, poetki, opowiadania science fiction i książki dla dzieci. Ale przede wszystkim Czytamy w Topârceanu, bo „tylko pisklę sikorki, na czubku karłowatego buka, siedzi z piórkami najeżonymi i, udając obrażonego: Co ma być? Nic. Przejechał Pośpieszny…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

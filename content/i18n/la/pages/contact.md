@@ -8,7 +8,7 @@ summary: telephonum / SMS, epistula electronica, WhatsApp, inscriptio, nuntii et
 
 **Epistula electronica Lectum In:** cititin23@gmail.com
 
-**Inscriptio:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([tabula](#/pagina/rezervari))
+**Inscriptio:** Via Grigore Alexandrescu 14, Bucarestiae, Sector I, 010622 ([tabula](#/pagina/rezervari))
 
 **Nuntii:** ut nuntiis stationis et programmatis novitatibus subscribas, mitte nuntium cum verbis „mă abonez”.
 
@@ -19,7 +19,7 @@ Reservationes: [Locum reserva](#/pagina/rezervari).
 
 ## Statio Voyager I
 
-„Statio Voyager I” est nomen sub quo publicum excipimus: te poetice per unam horam rapimus, die Dominico, in Strada Grigore Alexandrescu 14, București. De statione, eius programmate et quomodo locum reserves, in paginis [Reservationes](#/pagina/rezervari) et [Eventus](#/eticheta/eveniment) invenies.
+„Statio Voyager I” est nomen sub quo publicum excipimus: te poetice per unam horam rapimus, die Dominico, in Via Grigore Alexandrescu 14, Bucarestiae. De statione, eius programmate et quomodo locum reserves, in paginis [Reservationes](#/pagina/rezervari) et [Eventus](#/eticheta/eveniment) invenies.
 
 Pellicula praesto est Romanice, Anglice et Gallice, in formis 2D et 3D.
 

@@ -9,7 +9,7 @@ source: https://cititin.wordpress.com/cum-ne-gasesti/
 
 **Oqu İçinde içün e-poçta:** cititin23@gmail.com
 
-**Adres:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([harita](#/pagina/rezervari))
+**Adres:** Grigore Alexandrescu sokağı 14, Bükreş, 1-nci Sektor, 010622 ([harita](#/pagina/rezervari))
 
 **Newsletter:** istansiyanıñ newsletterine ve programma yañalıqlarına yazılmaq içün «mă abonez» metinli mektüp yollañız.
 
@@ -20,11 +20,11 @@ Yer ayırtmalar: [Yer ayırt](#/pagina/rezervari).
 
 ## Voyager I istansiyası
 
-«Voyager I istansiyası» — biz tamaşacılarnı qarşılağan addır: sizni bir saat şiirlik ile alıp ketemiz, pazar künleri, Strada Grigore Alexandrescu 14, București adresinde. Istansiya, onıñ programması ve yer nasıl ayırtılğanı aqqında [Yer ayırtmalar](#/pagina/rezervari) ve [Tedbirler](#/eticheta/eveniment) saifelerinde tapasıñız.
+«Voyager I istansiyası» — biz tamaşacılarnı qarşılağan addır: sizni bir saat şiirlik ile alıp ketemiz, pazar künleri, Grigore Alexandrescu sokağı 14, Bükreş adresinde. Istansiya, onıñ programması ve yer nasıl ayırtılğanı aqqında [Yer ayırtmalar](#/pagina/rezervari) ve [Tedbirler](#/eticheta/eveniment) saifelerinde tapasıñız.
 
 Videoroliq romen, ingliz ve fransuz tillerinde, 2D ve 3D versiyalarında mevcuttır.
 
-### Română
+### Rumınça
 
 [▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 

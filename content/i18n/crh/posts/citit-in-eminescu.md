@@ -1,5 +1,5 @@
 ---
-title: citit în eminescu
-summary: cititîn 2023, duyğu brunçlarınıñ yañı serisi, yañı insanlar, aynı eminescu. 15 yanvarnı öpetim, Luceafărnı öpetim.
+title: Oqu İçinde eminescu
+summary: Oqu İçinde 2023, duyğu brunçlarınıñ yañı serisi, yañı insanlar, aynı eminescu. 15 yanvarnı öpetim, Çolpannı öpetim.
 ---
-cititîn 2023, duyğu brunçlarınıñ yañı serisi, yañı insanlar, aynı eminescu. 15 yanvarnı öpetim, Luceafărnı öpetim.
+Oqu İçinde 2023, duyğu brunçlarınıñ yañı serisi, yañı insanlar, aynı eminescu. 15 yanvarnı öpetim, Çolpannı öpetim.

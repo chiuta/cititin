@@ -1,10 +1,10 @@
 ---
 title: cierra los ojos. lee. espectáculo-lectura. presentación de libro.
-summary: Por invitación de la editorial Humanitas y de nuestro amigo invisible, Ivcel Naiv, presentamos el sábado 20 de mayo su nueva novela: Eu te-am făcut, eu te omor. Fue una especie de «si no viste el espectáculo, lee el libro»
+summary: Por invitación de la editorial Humanitas y de nuestro amigo invisible, Ivcel Naiv, presentamos el sábado 20 de mayo su nueva novela: Yo te hice, yo te mato. Fue una especie de «si no viste el espectáculo, lee el libro»
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-Por invitación de la editorial [Humanitas](https://humanitas.ro/) y de nuestro amigo invisible, [Ivcel Naiv](https://ivcelnaiv.ro/), presentamos el sábado 20 de mayo su nueva novela: Eu te-am făcut, eu te omor. Fue una especie de «si no viste el espectáculo, lee el libro», pero, posiblemente, si lees el libro querrás no ver el espectáculo. Porque con los ojos cerrados se ve mucho mejor.
+Por invitación de la editorial [Humanitas](https://humanitas.ro/) y de nuestro amigo invisible, [Ivcel Naiv](https://ivcelnaiv.ro/), presentamos el sábado 20 de mayo su nueva novela: Yo te hice, yo te mato. Fue una especie de «si no viste el espectáculo, lee el libro», pero, posiblemente, si lees el libro querrás no ver el espectáculo. Porque con los ojos cerrados se ve mucho mejor.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean y DJ Nirolf – Florin Piersic Jr.
 

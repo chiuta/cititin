@@ -6,7 +6,7 @@ summary: ¡Hola, humano, hello, bienvenue! Te raptamos poéticamente durante una
 
 **Cuándo:** 27 de septiembre de 2026
 
-**Dónde:** Strada Grigore Alexandrescu 14, Bucarest
+**Dónde:** Calle Grigore Alexandrescu 14, Bucarest
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

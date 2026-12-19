@@ -6,6 +6,6 @@ Individualne staze u trajanju od otprilike 60 minuta imerzivne predstave „Voya
 
 **Kada:** 16., 17., 20. i 21. studenoga 2026.
 
-**Gdje:** Strada Grigore Alexandrescu 14, Bukurešt
+**Gdje:** Ulica Grigore Alexandrescu 14, Bukurešt
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

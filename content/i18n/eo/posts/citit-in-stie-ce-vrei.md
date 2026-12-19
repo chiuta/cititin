@@ -1,10 +1,10 @@
 ---
 title: Citit En scias kion vi volas
-summary: Morrison en la mallumo. En la salono de Teatrul de Sufragerie. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts detaloj de la evento ĉi tie: http://www.facebook.com/events/300248336770531/
+summary: Morrison en la mallumo. En la salono de Salona Teatro. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts detaloj de la evento ĉi tie: http://www.facebook.com/events/300248336770531/
 ---
 ![Legita En sciu kion vi volas](/media/2013/03/morrison.jpg)
 
-Morrison en la mallumo. En la salono de Teatrul de Sufragerie.  
+Morrison en la mallumo. En la salono de Salona Teatro.  
 
 [http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts](http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts)
 

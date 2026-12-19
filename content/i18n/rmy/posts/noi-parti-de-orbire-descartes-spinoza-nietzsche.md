@@ -6,7 +6,7 @@ O ćirdipe e serijakoro „camera obscura: nevi kotora e koripesqi” ko Fakulte
 
 **Kana:** 16 noembro (Descartes), 23 noembro (Spinoza) thaj 30 noembro 2025 (Nietzsche)
 
-**Kaj:** Fakulteto e Filozofijakoro, Universiteto andar București
+**Kaj:** Fakulteto e Filozofijakoro, Universiteto andar Bukurešti
 
 ![neve kotora e koripnaske: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
 

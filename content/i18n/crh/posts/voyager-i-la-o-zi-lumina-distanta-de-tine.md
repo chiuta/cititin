@@ -6,6 +6,6 @@ Voyager 1 uzaylıq sondasınıñ Yerden bir ışıq künü mesafesine yetişkeni
 
 **Vaqıt:** 2026 senesi 18 noyabr, 10:00–22:00
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

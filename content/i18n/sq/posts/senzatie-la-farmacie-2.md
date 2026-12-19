@@ -1,10 +1,10 @@
 ---
 title: Sensacion në Farmaci!
-summary: Cluj-Napoca! Lexuar Në dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një punëtori hyrëse e teatrit shqisor-labirint.
+summary: Kluzh-Napoka! Lexuar Në dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një punëtori hyrëse e teatrit shqisor-labirint.
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Lexuar Në dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një **punëtori hyrëse e teatrit shqisor-labirint.**
+Kluzh-Napoka! Lexuar Në dhe Qendra e Burimeve për Komunitetin organizojnë gjatë 10-18 nëntorit në Muzeun e Farmacisë, me mbështetjen e Muzeut Kombëtar të Historisë së Transilvanisë një **punëtori hyrëse e teatrit shqisor-labirint.**
 
 tarifa e pjesëmarrjes: 80 RON Regjistrimi dhe detajet te Laura 0744.185.949 dhe email: lauraalicu@yahoo.com
 

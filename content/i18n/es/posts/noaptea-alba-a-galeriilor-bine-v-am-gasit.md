@@ -6,7 +6,7 @@ Un performance de teatro po(h)ético inmersivo del que contarán y no les creer�
 
 **Cuándo:** 2 y 4 de octubre de 2026
 
-**Dónde:** Strada Grigore Alexandrescu 14, Bucarest
+**Dónde:** Calle Grigore Alexandrescu 14, Bucarest
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

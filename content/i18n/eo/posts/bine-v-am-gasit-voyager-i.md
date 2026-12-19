@@ -6,7 +6,7 @@ Saluton, homo, hello, bienvenue! Ni rabas vin poezie por unu horo dimanĉe sur l
 
 **Kiam:** la 27-an de septembro 2026
 
-**Kie:** Strada Grigore Alexandrescu 14, Bukareŝto
+**Kie:** Strato Grigore Alexandrescu 14, Bukareŝto
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

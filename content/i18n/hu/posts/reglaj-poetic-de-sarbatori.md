@@ -6,7 +6,7 @@ Nem vizuális színházi előadás Adina Iftime, Olga Berar és Adrian Ciglenean
 
 **Mikor:** 2026. december 13., 17:00
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

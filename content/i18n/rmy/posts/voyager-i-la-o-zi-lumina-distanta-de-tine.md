@@ -6,6 +6,6 @@ Putrde Vudara Voyager I vaš sa kon na kamel te svetkolel korkoro e ašipe e kos
 
 **Kana:** 18 noembro 2026, 10:00–22:00
 
-**Kaj:** Strada Grigore Alexandrescu 14, București
+**Kaj:** Ulica Grigore Alexandrescu 14, Bukurešti
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

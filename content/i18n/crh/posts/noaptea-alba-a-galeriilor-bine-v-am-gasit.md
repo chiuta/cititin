@@ -6,7 +6,7 @@ Aqqında añlatırsıñız ve inanılmaysıñız bir immersiv po(h)etik tiyatro 
 
 **Vaqıt:** 2026 senesi 2 ve 4 oktyabr
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

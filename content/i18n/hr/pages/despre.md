@@ -28,10 +28,10 @@ Nevidljivi čovjek serija je imerzivnog kazališta koja portretira znamenite lju
 
 ## Postaja Voyager I
 
-Strada Grigore Alexandrescu 14, București. Rezervacije: teatruimersiv@gmail.com ili WhatsApp 0721 831 160.
+Ulica Grigore Alexandrescu 14, Bukurešt. Rezervacije: teatruimersiv@gmail.com ili WhatsApp 0721 831 160.
 
 ## Partneri i suradnje
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzej rumunjskog seljaka, Izdavačka kuća Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Arhiva naših događaja: [cititin.wordpress.com](https://cititin.wordpress.com/).

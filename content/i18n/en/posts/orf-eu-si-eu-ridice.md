@@ -1,8 +1,8 @@
 ---
-title: orf eu și eu ridice
-summary: orfeu și euridice, a sensory performance about the chase after the image and the longing for content. At Teatrul Apropo.
+title: orf eu and eu ridice
+summary: orpheus and eurydice, a sensory performance about the chase after the image and the longing for content. At Apropo Theatre.
 ---
-orf**eu și eu**ridice, a sensory performance about the chase after the image and the longing for content. At Teatrul Apropo.
+orf**eu and eu**ridice, a sensory performance about the chase after the image and the longing for content. At Apropo Theatre.
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 

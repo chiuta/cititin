@@ -6,7 +6,7 @@ Nevizuálne divadelné predstavenie s textmi Nichitu Stănescua v nedeľnej sér
 
 **Kedy:** 29. novembra 2026, 17:00
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

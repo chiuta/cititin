@@ -6,7 +6,7 @@ summary: Kompania e Teatrit Labirint dhe Shoqata A-Maze me! ju ftojnë nesër (e
 
 Kompania e Teatrit Labirint dhe Shoqata A-Maze me! ju ftojnë nesër (e enjte, 25 korrik) nga ora 6 pasdite te Carol 53 në një prezantim teatri shqisor-labirint me temë traditat dhe mënyrën si na përcaktojnë.
 
-Prezantimi është pjesë e projektit “Traditions define You” dhe është iniciuar e zhvilluar nga @Asociaţia Turistică Ghizii României dhe Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction.
+Prezantimi është pjesë e projektit “Traditions define You” dhe është iniciuar e zhvilluar nga @Shoqata Turistike Udhërrëfyesit e Rumanisë dhe Shoqata për Nisma dhe Zhvillim të Vazhdueshëm -4A-ction.
 
 Për rezervime: 0727.420.109.
 

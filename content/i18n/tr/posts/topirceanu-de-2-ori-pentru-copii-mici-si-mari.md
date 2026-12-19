@@ -1,8 +1,8 @@
 ---
 title: İki kez Topîrceanu, küçük ve büyük çocuklar için
-summary: 1 Haziran'da elimizden geldiğince çocukluk yaşadık, çünkü Arthub'da kapıyı 28 Mayıs'ta açtık ve 4 Haziran'da kapattık. “Acceleratul” da vardı, “Răspunsul micilor funcționari” da, “Greierele și furnica” da, “Despre un divorț” da
+summary: 1 Haziran'da elimizden geldiğince çocukluk yaşadık, çünkü Arthub'da kapıyı 28 Mayıs'ta açtık ve 4 Haziran'da kapattık. “Ekspres” da vardı, “Küçük Memurların Yanıtı” da, “Cırcır Böceği ile Karınca” da, “Bir Boşanma Üzerine” da
 ---
-1 Haziran'da elimizden geldiğince çocukluk yaşadık, çünkü Arthub'da kapıyı 28 Mayıs'ta açtık ve 4 Haziran'da kapattık. “Acceleratul” da vardı, “Răspunsul micilor funcționari” da, “Greierele și furnica” da, “Despre un divorț” da – baştan sona ve her zevke göre çocukluklar.
+1 Haziran'da elimizden geldiğince çocukluk yaşadık, çünkü Arthub'da kapıyı 28 Mayıs'ta açtık ve 4 Haziran'da kapattık. “Ekspres” da vardı, “Küçük Memurların Yanıtı” da, “Cırcır Böceği ile Karınca” da, “Bir Boşanma Üzerine” da – baştan sona ve her zevke göre çocukluklar.
 
 ![](/media/2023/06/1.-cover-fb-citit-in-topirceanu.png)
 

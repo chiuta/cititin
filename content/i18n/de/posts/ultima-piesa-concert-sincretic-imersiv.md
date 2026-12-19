@@ -1,12 +1,12 @@
 ---
 title: Das letzte Stück – synkretisches immersives Konzert
-summary: Synkretisches immersives Konzert im MINA – Museum der Neuen Immersiven Kunst, București.
+summary: Synkretisches immersives Konzert im MINA – Museum der Neuen Immersiven Kunst, Bukarest.
 ---
-Synkretisches immersives Konzert im MINA – Museum der Neuen Immersiven Kunst, București.
+Synkretisches immersives Konzert im MINA – Museum der Neuen Immersiven Kunst, Bukarest.
 
 **Wann:** 18. September 2025
 
-**Wo:** MINA – Museum der Neuen Immersiven Kunst, București
+**Wo:** MINA – Museum der Neuen Immersiven Kunst, Bukarest
 
 ![Das letzte Stück – immersives synkretisches Konzert](/media/fb/001.png)
 

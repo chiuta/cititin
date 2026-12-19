@@ -1,6 +1,6 @@
 ---
 title: Thursday with Gellu Naum, the bumblebee’s Thursday
-summary: “Atunci a venit bondarul. Și cum zbura înveșmântat în minunatele lui dungi galbene-cafenii s-a năpustit deodată, zbârnâind, în geamul peretelui dinspre apus al verandei. Se căznea disperat să treacă
+summary: “Then the bumblebee came. And as it flew, clad in its wonderful yellow-brown stripes, it suddenly hurled itself, buzzing, against the pane of the veranda’s western wall. It struggled desperately to get through
 ---
 “Then the bumblebee came. And as it flew, clad in its wonderful yellow-brown stripes, it suddenly hurled itself, buzzing, against the pane of the veranda’s western wall. It struggled desperately to get through. It clung with its claws, spun in place, fell… Beyond that pane, on the seemingly free horizon, the sun floated drowned in an orange light. That was where the bumblebee was determined to get. And it struck so hard that I felt sorry for it.
 

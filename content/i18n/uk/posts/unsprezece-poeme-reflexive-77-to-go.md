@@ -1,10 +1,10 @@
 ---
-title: одинадцять рефлексивних поем (77 to go…)
-summary: вистава сенсорної поезії в рамках проєкту No.88 в Галерея ArtYourself https://www.facebook.com/events/1784308445128329/ «відчиняю вікно і стаю частиною світу щойно вийшов з-під душу
+title: одинадцять рефлексивних поем (77 залишилося…)
+summary: вистава сенсорної поезії в рамках проєкту №88 в Галерея ArtYourself https://www.facebook.com/events/1784308445128329/ «відчиняю вікно і стаю частиною світу щойно вийшов з-під душу
 ---
-![афіша citit in рефлексивні 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![афіша читано в рефлексивні 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-вистава сенсорної поезії в рамках проєкту [No.88](http://bit.ly/1HYyZBE) в Галерея ArtYourself
+вистава сенсорної поезії в рамках проєкту [№88](http://bit.ly/1HYyZBE) в Галерея ArtYourself
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

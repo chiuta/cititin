@@ -6,7 +6,7 @@ summary: Rezervirajte mjesto na postaji Voyager I: program, adresa i karta.
 
 ## Program dočeka postaje Voyager I
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Ulica Grigore Alexandrescu 14, Bukurešt](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Za rezervacije možete poslati poruku na [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) ili preko [WhatsAppa](https://wa.me/40721831160).
 

@@ -8,7 +8,7 @@ E, mesmo que descubramos que a relva é de facto mais verde do outro lado, até 
 
 Já sonhaste que entrabas num elétrico vazio e, de repente, dos lugares reservados aos idosos, te sorri um homem com cabeça de touro?
 
-Se tens mais de 14 anos, és aluno ou professor de um dos quatro colégios parceiros (Coșbuc, Viteazu, Cantemir ou Școala Centrală) ou se consegues decorar os limites do setor 2, convidamos-te para sábado, 22 de outubro, à entrada do labirinto «Minotaur de Sector 2». As reservas fazem-se por escrito para minotaurdesector@gmail ou por mensagem para 0721831160.
+Se tens mais de 14 anos, és aluno ou professor de um dos quatro colégios parceiros (Coșbuc, Viteazu, Cantemir ou Escola Central) ou se consegues decorar os limites do setor 2, convidamos-te para sábado, 22 de outubro, à entrada do labirinto «Minotaur de Sector 2». As reservas fazem-se por escrito para minotaurdesector@gmail ou por mensagem para 0721831160.
 
 Lugares limitados. O espetáculo é percorrido individualmente. Os horários de entrada disponíveis são 16:00, 16:30 ou 17:00. Duração da apresentação: 40’
 

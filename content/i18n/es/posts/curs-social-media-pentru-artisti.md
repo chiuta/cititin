@@ -6,7 +6,7 @@ Curso de nivel principiante para quienes trabajan en el teatro o en el ámbito a
 
 **Cuándo:** 2, 4, 9 y 11 de abril de 2025
 
-**Dónde:** Strada Plantelor 4, Bucarest
+**Dónde:** Calle Plantelor 4, Bucarest
 
 ![Curso de redes sociales para artistas](/media/fb/067.jpg)
 

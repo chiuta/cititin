@@ -1,5 +1,5 @@
 ---
-title: alandala за Nichita
+title: абияк за Нічіта
 summary: у суботу о 7 «зникни з мого розуму! повернися в моє серце!» https://www.facebook.com/events/774673355982902/
 ---
 ![афіша аландала](/media/2015/05/afis-alandala.jpg)

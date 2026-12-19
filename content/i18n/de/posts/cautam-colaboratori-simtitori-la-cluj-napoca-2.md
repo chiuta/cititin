@@ -1,12 +1,12 @@
 ---
-title: Wir suchen fühlende Mitwirkende in Cluj-Napoca
-summary: Wenn du mit uns zusammen ein sinnliches Labyrinth-Theaterstück schaffen möchtest, ist hier eine gute Gelegenheit: 20.–26. MAI, im Rahmen der Zilele Clujului: Aufbau und Darstellung eines sinnlichen Parcours
+title: Wir suchen fühlende Mitwirkende in Klausenburg
+summary: Wenn du mit uns zusammen ein sinnliches Labyrinth-Theaterstück schaffen möchtest, ist hier eine gute Gelegenheit: 20.–26. MAI, im Rahmen der Zilele Klausenburgului: Aufbau und Darstellung eines sinnlichen Parcours
 ---
-![Wir suchen fühlende Mitwirkende in Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Wir suchen fühlende Mitwirkende in Klausenburg](/media/2013/05/flyer-13.jpg)
 
 Wenn du mit uns zusammen ein sinnliches Labyrinth-Theaterstück schaffen möchtest, ist hier eine gute Gelegenheit:  
 
-20.–26. MAI, im Rahmen der Zilele Clujului:  
+20.–26. MAI, im Rahmen der Zilele Klausenburgului:  
 
 Aufbau und Darstellung eines sinnlichen Parcours, der „den Weg des Bürgers von vor der Steinzeit zum Kubikstein und bis zum Bordstein“ darstellt, mit öffentlichen Vorstellungen am 25. und 26. MAI.  
 
@@ -16,4 +16,4 @@ Um uns von der Ernsthaftigkeit deiner Absichten zu überzeugen, schick deinen Na
 
 2) was war das letzte gelungene Geschenk, das du dir selbst gemacht hast?  
 
-Komm dann am 20. MAI um 19:00 Uhr zum Treffen Gelesen In Voluntari in der Strada Baba Novac Nr. 16 im Drumul Ceaiului, damit wir den Grundstein legen
+Komm dann am 20. MAI um 19:00 Uhr zum Treffen Gelesen In Voluntari in der Strada Baba Novac Nr. 16 im Teeweg, damit wir den Grundstein legen

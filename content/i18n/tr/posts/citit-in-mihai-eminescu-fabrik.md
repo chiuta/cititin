@@ -6,7 +6,7 @@ summary: „M. Eminescu ile bir buluşma için en romantik yer”, kâğıda, ne
 
 **Ne zaman:** 18 Ocak 2025, 18:30
 
-**Nerede:** Fabrik, Strada Ceremușului 3, Bükreş
+**Nerede:** Fabrik, Strada Ceremuşului 3, Bükreş
 
 ![Okundu Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

@@ -6,7 +6,7 @@ Immerzív megnyitó (október 2., Galériák Fehér Éjszakája; kurátor: Crist
 
 **Mikor:** 2026. október 10., 17. és 24., 21:00–02:00 (kortárs bál); október 24., 21:00 – immerzív zárás
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

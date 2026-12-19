@@ -6,6 +6,6 @@ Matinée pro pueris parvis et magnis, cum Luiza Ghindă et Olga Berar (XIV Novem
 
 **Quando:** XXIV Octobris et XIV Novembris MMXXVI, hora XI:00
 
-**Ubi:** Strada Grigore Alexandrescu 14, București
+**Ubi:** Via Grigore Alexandrescu 14, Bucarestiae
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

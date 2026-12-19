@@ -1,6 +1,6 @@
 ---
 title: 👀
-summary: снимани от Николае Бурка в Галерия „АртЮрселф“ 2016 сензорни стихотворения 2011 в Carol 53 сряда, 08.08.2012 – you didn’t see me for a while вторник, 07.08.2012 – the anatomy of
+summary: снимани от Николае Бурка в Галерия „АртЮрселф“ 2016 сензорни стихотворения 2011 в Карол 53 сряда, 08.08.2012 – не си ме виждал отдавна вторник, 07.08.2012 – анатомия на
 source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 ---
 снимани от [Николае Бурка](http://www.ginphoto.ro) в Галерия „АртЮрселф“ 2016
@@ -13,7 +13,7 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 ![2](/media/2018/02/2.jpg)
 
-сензорни стихотворения 2011 в Carol 53
+сензорни стихотворения 2011 в Карол 53
 
 ![2](/media/2012/07/2.jpg)
 
@@ -25,11 +25,11 @@ source: https://cititin.wordpress.com/citim-in-fiecare-zi/
 
 [![1](/media/2012/07/1.jpg)](https://cititin.wordpress.com/citim-in-fiecare-zi/attachment/1/)
 
-сряда, 08.08.2012 – you didn’t see me for a while
+сряда, 08.08.2012 – не си ме виждал отдавна
 
 ![](/media/2012/07/sleeping-2.jpg)
 
-вторник, 07.08.2012 – the anatomy of self
+вторник, 07.08.2012 – анатомия на себе си
 
 ![](/media/2012/07/anatomy.jpg)
 

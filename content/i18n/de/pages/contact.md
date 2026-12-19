@@ -8,9 +8,9 @@ summary: Telefon / SMS, E-Mail, WhatsApp, Adresse, Newsletter und Spenden.
 
 **E-Mail Gelesen In:** cititin23@gmail.com
 
-**Adresse:** Strada Grigore Alexandrescu 14, București, Sektor 1, 010622 ([Karte](#/pagina/rezervari))
+**Adresse:** Strada Grigore Alexandrescu 14, Bukarest, Sektor 1, 010622 ([Karte](#/pagina/rezervari))
 
-**Newsletter:** Um den Newsletter der Station und die Programmupdates zu abonnieren, senden Sie eine Nachricht mit dem Text „mă abonez“.
+**Newsletter:** Um den Newsletter der Station und die Programmupdates zu abonnieren, senden Sie eine Nachricht mit dem Text „mă abonez“ („ich abonniere“).
 
 **Die Station unterstützen:** Sie können die Station mit Spenden aufladen oder sich selbst zu einem Kaffee einladen ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
 
@@ -19,7 +19,7 @@ Reservierungen: [Platz reservieren](#/pagina/rezervari).
 
 ## Station Voyager I
 
-„Station Voyager I“ ist der Name, unter dem wir unser Publikum empfangen: Wir entführen Sie sonntags eine Stunde lang poetisch, in der Strada Grigore Alexandrescu 14, București. Alles über die Station, ihr Programm und wie Sie einen Platz reservieren, finden Sie auf den Seiten [Reservierungen](#/pagina/rezervari) und [Veranstaltungen](#/eticheta/eveniment).
+„Station Voyager I“ ist der Name, unter dem wir unser Publikum empfangen: Wir entführen Sie sonntags eine Stunde lang poetisch, in der Strada Grigore Alexandrescu 14, Bukarest. Alles über die Station, ihr Programm und wie Sie einen Platz reservieren, finden Sie auf den Seiten [Reservierungen](#/pagina/rezervari) und [Veranstaltungen](#/eticheta/eveniment).
 
 Das Video ist auf Rumänisch, Englisch und Französisch verfügbar, jeweils in 2D und 3D.
 

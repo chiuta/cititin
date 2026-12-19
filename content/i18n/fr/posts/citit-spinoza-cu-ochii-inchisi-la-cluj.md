@@ -1,10 +1,10 @@
 ---
 title: Lu Spinoza les yeux fermés à Cluj.
-summary: Embrassé la Piața Muzeului.
+summary: Embrassé la place du Musée.
 ---
 ![affiche Spinoza](/media/2015/10/afis-spinoza.jpg)
 
-Embrassé la Piața Muzeului.
+Embrassé la place du Musée.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 

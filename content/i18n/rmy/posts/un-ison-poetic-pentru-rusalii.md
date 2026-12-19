@@ -6,7 +6,7 @@ Poetikano sikavipe ko Curtea Space Gallery, angle e Rusalii.
 
 **Kana:** 30 maj 2026
 
-**Kaj:** Curtea Space Gallery, București
+**Kaj:** Curtea Space Gallery, Bukurešti
 
 ![jekh poetikano ison (vaš e Rusalii)](/media/fb/042.jpg)
 

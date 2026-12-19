@@ -32,7 +32,7 @@ dies Martis, 07.08.2012 – the anatomy of self
 
 ![](/media/2012/07/anatomy.jpg)
 
-dies Lunae, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (București) et Răzvan Ropotan (Paris)
+dies Lunae, 06.08.2012 – “distantiae improbabiles”, Cristina Ivan (Bucarestia) et Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ dies Lunae, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (Bucureșt
 
 ![](/media/2012/07/luni3.jpg)
 
-dies Dominicus, 05.08.2012 –  “distanțe improbabile”, Cristina Ivan (București) et Răzvan Ropotan (Paris)
+dies Dominicus, 05.08.2012 –  “distantiae improbabiles”, Cristina Ivan (Bucarestia) et Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ dies Dominicus, 05.08.2012 –  “distanțe improbabile”, Cristina Ivan (Bucu
 
 ![](/media/2012/07/duminica3.jpg)
 
-dies Saturni, 4.08.2012 – “distanțe improbabile”, Cristina Ivan (București) et Răzvan Ropotan (Paris)
+dies Saturni, 4.08.2012 – “distantiae improbabiles”, Cristina Ivan (Bucarestia) et Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ dies Saturni, 4.08.2012 – “distanțe improbabile”, Cristina Ivan (Bucureș
 
 ![](/media/2012/07/sambata3.jpg)
 
-dies Veneris, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (București) et Răzvan Ropotan (Paris)
+dies Veneris, 03.08.2012 – “distantiae improbabiles”, Cristina Ivan (Bucarestia) et Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ dies Veneris, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (Bucure�
 
 ![](/media/2012/07/vineri3.jpg)
 
-dies Iovis, 02.08.2012 -“distanțe improbabile”, Cristina Ivan (București) et Răzvan Ropotan (Paris)
+dies Iovis, 02.08.2012 -“distantiae improbabiles”, Cristina Ivan (Bucarestia) et Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ dies Iovis, 02.08.2012 -“distanțe improbabile”, Cristina Ivan (București) 
 
 ![](/media/2012/07/joi3.jpg)
 
-dies Mercurii, 01.08.2012 – “distanțe improbabile”, Cristina Ivan (București) et Răzvan Ropotan (Paris)
+dies Mercurii, 01.08.2012 – “distantiae improbabiles”, Cristina Ivan (Bucarestia) et Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ dies Mercurii, 01.08.2012 – “distanțe improbabile”, Cristina Ivan (Bucure
 
 ![](/media/2012/07/miercuri3.jpg)
 
-dies Martis, 31.07.2012 – “distanțe improbabile”, Cristina Ivan (București) et Răzvan Ropotan (Paris)
+dies Martis, 31.07.2012 – “distantiae improbabiles”, Cristina Ivan (Bucarestia) et Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/marti3.jpg)
 

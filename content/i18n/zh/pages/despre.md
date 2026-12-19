@@ -32,6 +32,6 @@ orb.ro 是文化活动市场上独一无二的品牌，建立在跨学科艺术�
 
 ## 合作与协作
 
-Literaturhaus 柏林、CCRMA（斯坦福大学）、International Museum Theatre Alliance、曼彻斯特大学、罗马尼亚农民博物馆、Editura Humanitas、IKEA、L’Oréal、FEPSA、Untold Music Festival。
+文学之家 柏林、CCRMA（斯坦福大学）、国际博物馆戏剧联盟、曼彻斯特大学、罗马尼亚农民博物馆、胡马尼塔斯 出版社、IKEA、L’Oréal、FEPSA、Untold Music Festival。
 
 我们的活动档案：[cititin.wordpress.com](https://cititin.wordpress.com/)。

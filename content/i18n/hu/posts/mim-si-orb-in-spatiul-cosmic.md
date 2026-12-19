@@ -6,7 +6,7 @@ summary: Űrpróba-előadás nagy és kis gyerekeknek.
 
 **Mikor:** 2026. október 10., 11:00
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

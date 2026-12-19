@@ -8,7 +8,7 @@ summary: telefon / SMS, e-posta, WhatsApp, adres, bülten ve bağışlar.
 
 **Okundu e-posta:** cititin23@gmail.com
 
-**Adres:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([harita](#/pagina/rezervari))
+**Adres:** Strada Grigore Alexandrescu 14, Bükreş, Sectorul 1, 010622 ([harita](#/pagina/rezervari))
 
 **Bülten:** istasyonun bültenine ve program güncellemelerine abone olmak için “mă abonez” (“abone oluyorum”) metniyle bir mesaj gönderin.
 
@@ -19,11 +19,11 @@ Rezervasyonlar: [Yer ayırt](#/pagina/rezervari).
 
 ## Voyager I İstasyonu
 
-„Voyager I İstasyonu”, seyircimizi karşıladığımız adın kendisidir: pazar günleri bir saatliğine, Strada Grigore Alexandrescu 14, București adresinde sizi şiirsel biçimde kaçırıyoruz. İstasyon, programı ve yer ayırtma hakkında bilgiyi [Rezervasyonlar](#/pagina/rezervari) ve [Etkinlikler](#/eticheta/eveniment) sayfalarında bulabilirsiniz.
+„Voyager I İstasyonu”, seyircimizi karşıladığımız adın kendisidir: pazar günleri bir saatliğine, Strada Grigore Alexandrescu 14, Bükreş adresinde sizi şiirsel biçimde kaçırıyoruz. İstasyon, programı ve yer ayırtma hakkında bilgiyi [Rezervasyonlar](#/pagina/rezervari) ve [Etkinlikler](#/eticheta/eveniment) sayfalarında bulabilirsiniz.
 
 Video Romence, İngilizce ve Fransızca olarak, 2D ve 3D sürümlerle mevcuttur.
 
-### Română
+### Romence
 
 [▶ Voyager – Mesagerii spre stele (2D, 6 dk)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 

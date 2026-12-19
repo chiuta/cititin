@@ -6,7 +6,7 @@ summary: „Najromantickejšie miesto na rande s M. Eminescom“, s celou lásko
 
 **Kedy:** 18. januára 2025, 18:30
 
-**Kde:** Fabrik, Strada Ceremușului 3, Bukurešť
+**Kde:** Fabrik, ulica Ceremușului 3, Bukurešť
 
 ![Čítané v Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

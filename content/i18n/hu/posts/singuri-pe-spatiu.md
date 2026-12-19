@@ -6,7 +6,7 @@ Matiné kis és nagy gyerekeknek, Luiza Ghindă és Olga Berar közreműködés�
 
 **Mikor:** 2026. október 24. és november 14., 11:00
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

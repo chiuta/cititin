@@ -6,7 +6,7 @@ Nevidebla teatra spektaklo surbaze de la antologio de rumana sciencfikcia poezio
 
 **Kiam:** la 22-an de novembro 2026, 17:00
 
-**Kie:** Strada Grigore Alexandrescu 14, Bukareŝto
+**Kie:** Strato Grigore Alexandrescu 14, Bukareŝto
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

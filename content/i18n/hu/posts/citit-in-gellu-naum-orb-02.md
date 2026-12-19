@@ -1,5 +1,5 @@
 ---
-title: Citit în gellu naum
+title: Olvas Be gellu naum
 summary: Elkapjuk Olga Berart a hegedűjénél fogva, és álomban meglátogatjuk Gellu urat.
 ---
 Elkapjuk Olga Berart a hegedűjénél fogva, és álomban meglátogatjuk Gellu urat.
@@ -8,4 +8,4 @@ Elkapjuk Olga Berart a hegedűjénél fogva, és álomban meglátogatjuk Gellu u
 
 **Hol:** Louis Blanc utca 10. sz. bemutatóterem, a Kormány épülete mögött
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Olvas Be gellu naum](/media/fb/183.jpg)

@@ -1,10 +1,10 @@
 ---
 title: La ŝtono krevas en kvar kaj parolas. Senspertea labirinta teatro sabate, la 16-an
-summary: en Cluj-Napoca, en la kadro de 77 H’art Filling. Detaloj kaj rezervoj ĉi tie: http://www.facebook.com/events/408145999279990/
+summary: en Kluĵo-Napoko, en la kadro de 77 H’art Filling. Detaloj kaj rezervoj ĉi tie: http://www.facebook.com/events/408145999279990/
 ---
 ![La ŝtono krevas en kvar kaj parolas. Sensa labirinta teatro sabate, la 16-an](/media/2013/02/afis-piatra.jpg)
 
-en Cluj-Napoca, en la kadro de 77 H’art Filling.  
+en Kluĵo-Napoko, en la kadro de 77 H’art Filling.  
 
 Detaloj kaj rezervoj ĉi tie:  
 

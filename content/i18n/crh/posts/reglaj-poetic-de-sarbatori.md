@@ -6,7 +6,7 @@ Adina Iftime, Olga Berar ve Adrian Ciglenean ile körünmegen tiyatro oyunı. «
 
 **Vaqıt:** 2026 senesi 13 dekabr, 17:00
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

@@ -1,5 +1,5 @@
 ---
-title: 26.02.2023 – ein Frühlingstag, Karneval, Lăsata Secului
+title: 26.02.2023 – ein Frühlingstag, Karneval, Fastenbeginn
 summary: ein Tag, eine Stunde, ein Ort. Poesie. wir lesen besser. Link zur Veranstaltung, Reservierungen und Details unter cititin23@gmail.com
 ---
 ![](/media/2023/02/0.-citit-in-primavara-1.jpg)

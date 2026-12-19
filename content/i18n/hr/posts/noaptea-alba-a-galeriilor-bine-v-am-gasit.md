@@ -6,7 +6,7 @@ Imerzivna po(h)etska kazališna izvedba o kojoj ćete pričati, a neće vam vjer
 
 **Kada:** 2. i 4. listopada 2026.
 
-**Gdje:** Strada Grigore Alexandrescu 14, Bukurešt
+**Gdje:** Ulica Grigore Alexandrescu 14, Bukurešt
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

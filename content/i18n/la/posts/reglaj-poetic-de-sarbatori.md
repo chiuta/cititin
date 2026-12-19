@@ -6,7 +6,7 @@ Spectaculum theatri non-visualis cum Adina Iftime, Olga Berar et Adrian Ciglenea
 
 **Quando:** XIII Decembris MMXXVI, hora XVII:00
 
-**Ubi:** Strada Grigore Alexandrescu 14, București
+**Ubi:** Via Grigore Alexandrescu 14, Bucarestiae
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

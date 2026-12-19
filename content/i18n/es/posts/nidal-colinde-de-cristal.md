@@ -6,7 +6,7 @@ Concierto con Nidal Ștefan Hamad Al-Essa en la estación Voyager I, con entrada
 
 **Cuándo:** 6 de diciembre de 2026, desde las 17:00
 
-**Dónde:** Strada Grigore Alexandrescu 14, Bucarest
+**Dónde:** Calle Grigore Alexandrescu 14, Bucarest
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

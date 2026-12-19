@@ -1,10 +1,10 @@
 ---
 title: Citit Spinoza me sy mbyllur në Cluj.
-summary: U puth Piaţa Muzeului. https://www.facebook.com/events/1498938723761951/
+summary: U puth Sheshi i Muzeut. https://www.facebook.com/events/1498938723761951/
 ---
 ![afishe spinoza](/media/2015/10/afis-spinoza.jpg)
 
-U puth Piaţa Muzeului.
+U puth Sheshi i Muzeut.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 

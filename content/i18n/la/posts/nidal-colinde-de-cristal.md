@@ -6,7 +6,7 @@ Concentus cum Nidal Ștefan Hamad Al-Essa in statione Voyager I, cum tesseris ad
 
 **Quando:** VI Decembris MMXXVI, ab hora XVII:00
 
-**Ubi:** Strada Grigore Alexandrescu 14, București
+**Ubi:** Via Grigore Alexandrescu 14, Bucarestiae
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

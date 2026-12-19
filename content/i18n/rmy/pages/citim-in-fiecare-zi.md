@@ -24,15 +24,15 @@ senzoriale poezii 2011 ko Carol 53
 
 [![1](/media/2012/07/1.jpg)](https://cititin.wordpress.com/citim-in-fiecare-zi/attachment/1/)
 
-mercuri, 08.08.2012 – you didn’t see me for a while
+srida, 08.08.2012 – you didn’t see me for a while
 
 ![](/media/2012/07/sleeping-2.jpg)
 
-marți, 07.08.2012 – the anatomy of self
+utorniko, 07.08.2012 – the anatomy of self
 
 ![](/media/2012/07/anatomy.jpg)
 
-luni, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (București) thaj Răzvan Ropotan (Paris)
+ponedeljniko, 06.08.2012 – “bi-šajdimaske durimata”, Cristina Ivan (Bukurešti) thaj Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/luni1.jpg)
 
@@ -40,7 +40,7 @@ luni, 06.08.2012 – “distanțe improbabile”, Cristina Ivan (București) tha
 
 ![](/media/2012/07/luni3.jpg)
 
-kurke, 05.08.2012 –  “distanțe improbabile”, Cristina Ivan (București) thaj Răzvan Ropotan (Paris)
+kurke, 05.08.2012 –  “bi-šajdimaske durimata”, Cristina Ivan (Bukurešti) thaj Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/duminica1.jpg)
 
@@ -48,7 +48,7 @@ kurke, 05.08.2012 –  “distanțe improbabile”, Cristina Ivan (București) 
 
 ![](/media/2012/07/duminica3.jpg)
 
-šonbata, 4.08.2012 – “distanțe improbabile”, Cristina Ivan (București) thaj Răzvan Ropotan (Paris)
+šonbata, 4.08.2012 – “bi-šajdimaske durimata”, Cristina Ivan (Bukurešti) thaj Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/sambata1.jpg)
 
@@ -56,7 +56,7 @@ kurke, 05.08.2012 –  “distanțe improbabile”, Cristina Ivan (București) 
 
 ![](/media/2012/07/sambata3.jpg)
 
-vineri, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (București) thaj Răzvan Ropotan (Paris)
+paraštuj, 03.08.2012 – “bi-šajdimaske durimata”, Cristina Ivan (Bukurešti) thaj Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/vineri1.jpg)
 
@@ -64,7 +64,7 @@ vineri, 03.08.2012 – “distanțe improbabile”, Cristina Ivan (București) t
 
 ![](/media/2012/07/vineri3.jpg)
 
-joi, 02.08.2012 -“distanțe improbabile”, Cristina Ivan (București) thaj Răzvan Ropotan (Paris)
+četvrtko, 02.08.2012 -“bi-šajdimaske durimata”, Cristina Ivan (Bukurešti) thaj Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/joi1.jpg)
 
@@ -72,7 +72,7 @@ joi, 02.08.2012 -“distanțe improbabile”, Cristina Ivan (București) thaj R�
 
 ![](/media/2012/07/joi3.jpg)
 
-mercuri, 01.08.2012 – “distanțe improbabile”, Cristina Ivan (București) thaj Răzvan Ropotan (Paris)
+srida, 01.08.2012 – “bi-šajdimaske durimata”, Cristina Ivan (Bukurešti) thaj Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/miercuri1.jpg)
 
@@ -80,7 +80,7 @@ mercuri, 01.08.2012 – “distanțe improbabile”, Cristina Ivan (București) 
 
 ![](/media/2012/07/miercuri3.jpg)
 
-marți, 31.07.2012 – “distanțe improbabile”, Cristina Ivan (București) thaj Răzvan Ropotan (Paris)
+utorniko, 31.07.2012 – “bi-šajdimaske durimata”, Cristina Ivan (Bukurešti) thaj Răzvan Ropotan (Paris)
 
 ![](/media/2012/07/marti3.jpg)
 
@@ -88,7 +88,7 @@ marți, 31.07.2012 – “distanțe improbabile”, Cristina Ivan (București) t
 
 ![](/media/2012/07/marti1.jpg)
 
-luni, 30.07.2012
+ponedeljniko, 30.07.2012
 
 ![](/media/2012/07/victors-playground-ii.jpg)
 
@@ -100,6 +100,6 @@ kurke, 29.07.2012
 
 ![](/media/2012/07/symptc3b4me-no-1.jpg)
 
-vineri, 27.07.2012
+paraštuj, 27.07.2012
 
 ![](/media/2012/07/place-to-be.jpg)

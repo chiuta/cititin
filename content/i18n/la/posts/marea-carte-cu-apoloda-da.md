@@ -6,7 +6,7 @@ Matinée dadaistica pro pueris magnis et parvis.
 
 **Quando:** XXVIII Novembris MMXXVI
 
-**Ubi:** Strada Grigore Alexandrescu 14, București
+**Ubi:** Via Grigore Alexandrescu 14, Bucarestiae
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

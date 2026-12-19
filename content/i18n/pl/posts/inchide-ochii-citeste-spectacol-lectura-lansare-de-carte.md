@@ -1,10 +1,10 @@
 ---
 title: zamknij oczy. czytaj. spektakl-lektura. premiera książki.
-summary: Na zaproszenie wydawnictwa Humanitas i naszego niewidzialnego przyjaciela, Ivcela Naiva, w sobotę 20 maja zaprezentowaliśmy jego nową powieść: Eu te-am făcut, eu te omor. Było to coś w rodzaju „jeśli nie widzieliście spektaklu, przeczytajcie książkę”, ale być może
+summary: Na zaproszenie wydawnictwa Humanitas i naszego niewidzialnego przyjaciela, Ivcela Naiva, w sobotę 20 maja zaprezentowaliśmy jego nową powieść: Ja cię stworzyłem, ja cię zabiję. Było to coś w rodzaju „jeśli nie widzieliście spektaklu, przeczytajcie książkę”, ale być może
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-Na zaproszenie wydawnictwa [Humanitas](https://humanitas.ro/) i naszego niewidzialnego przyjaciela, [Ivcela Naiva](https://ivcelnaiv.ro/), w sobotę 20 maja zaprezentowaliśmy jego nową powieść: Eu te-am făcut, eu te omor. Było to coś w rodzaju „jeśli nie widzieliście spektaklu, przeczytajcie książkę”, ale możliwe, że po przeczytaniu książki zechcecie nie oglądać spektaklu. Bo z zamkniętymi oczami widzi się o wiele lepiej.
+Na zaproszenie wydawnictwa [Humanitas](https://humanitas.ro/) i naszego niewidzialnego przyjaciela, [Ivcela Naiva](https://ivcelnaiv.ro/), w sobotę 20 maja zaprezentowaliśmy jego nową powieść: Ja cię stworzyłem, ja cię zabiję. Było to coś w rodzaju „jeśli nie widzieliście spektaklu, przeczytajcie książkę”, ale możliwe, że po przeczytaniu książki zechcecie nie oglądać spektaklu. Bo z zamkniętymi oczami widzi się o wiele lepiej.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean i DJ Nirolf – Florin Piersic Jr.
 

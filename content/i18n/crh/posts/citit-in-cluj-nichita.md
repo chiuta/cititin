@@ -1,10 +1,10 @@
 ---
-title: Oqu İçinde Cluj: Nichita.
-summary: bazar künü Cluj Napoca’da, Piano Cazola’da. tedbir tafsilâtı mında: http://www.facebook.com/events/514805235238184/
+title: Oqu İçinde Kolojvar: Nichita.
+summary: bazar künü Kolojvar-Napoka’da, Piano Cazola’da. tedbir tafsilâtı mında: http://www.facebook.com/events/514805235238184/
 ---
-![Oqu İçinde Cluj: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
+![Oqu İçinde Kolojvar: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
 
-bazar künü Cluj Napoca’da, Piano Cazola’da.  
+bazar künü Kolojvar-Napoka’da, Piano Cazola’da.  
 
 tedbir tafsilâtı mında:  
 

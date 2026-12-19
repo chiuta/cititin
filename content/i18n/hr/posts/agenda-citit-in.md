@@ -12,6 +12,6 @@ Agenda Čitano u:
 
 2. travnja – Čitano u Nichita http://www.facebook.com/events/633530923340821/  
 
-6. travnja – Morrison (u Teatrul de Sufragerie, potvrda u tijeku)  
+6. travnja – Morrison (u Kazalište dnevne sobe, potvrda u tijeku)  
 
 Mjesec svibanj – premijera osjetilno-labirintskog kazališta “Ujak Vanja”

@@ -1,5 +1,5 @@
 ---
-title: Nichita ile Brașov’ta
+title: Nichita ile Braşov’ta
 summary: Open Heart çayhanesiniñ güzel lounge’ında poetikniñ qanatlarına üfleymiz. Körünmey. Düğüm 14 – Onda körünmey, çünki o utancaq, ve öz baqışı ile örtüne, – ve gizlene.
 ---
 ![](/media/2015/08/img_3415.jpg)

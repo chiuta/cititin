@@ -1,8 +1,8 @@
 ---
 title: milyen volt a labirintusszínházzal
-summary: (újra)elmesélte 10 év után egy örök kamasz. Maradjatok a fonalon, következik a Parasztmúzeum, aztán a minotaurusz! Focșani által. https://goo.gl/S1vkUf
+summary: (újra)elmesélte 10 év után egy örök kamasz. Maradjatok a fonalon, következik a Parasztmúzeum, aztán a minotaurusz! Foksány által. https://goo.gl/S1vkUf
 ---
-(újra)elmesélte 10 év után egy örök kamasz. Maradjatok a fonalon, következik a Parasztmúzeum, aztán a minotaurusz! Focșani által.
+(újra)elmesélte 10 év után egy örök kamasz. Maradjatok a fonalon, következik a Parasztmúzeum, aztán a minotaurusz! Foksány által.
 
 [https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
 

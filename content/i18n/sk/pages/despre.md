@@ -28,10 +28,10 @@ Neviditeľný človek je seriál imerzívneho divadla, ktorý približuje ľudí
 
 ## Stanica Voyager I
 
-Strada Grigore Alexandrescu 14, Bukurešť. Rezervácie: teatruimersiv@gmail.com alebo WhatsApp 0721 831 160.
+ulica Grigore Alexandrescu 14, Bukurešť. Rezervácie: teatruimersiv@gmail.com alebo WhatsApp 0721 831 160.
 
 ## Partneri a spolupráce
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Múzeum rumunského roľníka, Vydavateľstvo Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Archív našich udalostí: [cititin.wordpress.com](https://cititin.wordpress.com/).

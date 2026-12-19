@@ -6,6 +6,6 @@ Poetické divadlo. Slepé divadlo. Submerzívne divadlo.
 
 **Kedy:** 30. júla 2025
 
-**Kde:** Strada Louis Blanc č. 10, Bukurešť
+**Kde:** ulica Louis Blanc č. 10, Bukurešť
 
 ![Čítané v lepšie city](/media/fb/255.jpg)

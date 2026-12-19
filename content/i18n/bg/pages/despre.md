@@ -32,6 +32,6 @@ orb.ro е уникална марка на пазара на културни с
 
 ## Партньори и сътрудничества
 
-Литератюрхаус Берлин, CCRMA (Станфордски университет), International Museum Theatre Alliance, The University of Manchester, Музеят на румънския селянин, издателство Хуманитас, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Литератюрхаус Берлин, CCRMA (Станфордски университет), Международен алианс на музейния театър, Университетът в Манчестър, Музеят на румънския селянин, издателство Хуманитас, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Архив на нашите събития: [cititin.wordpress.com](https://cititin.wordpress.com/).

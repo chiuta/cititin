@@ -6,7 +6,7 @@ Workshop s Adrianom Bănuțom, Veda a technika.
 
 **Kedy:** 14. novembra 2026, 12:00
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

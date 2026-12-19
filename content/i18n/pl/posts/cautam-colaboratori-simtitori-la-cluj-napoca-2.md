@@ -16,4 +16,4 @@ Aby przekonać nas o powadze swoich zamiarów, wyślij swoje imię i nazwisko or
 
 2) jaki był ostatni udany prezent, który sam sobie zrobiłeś?  
 
-Potem przyjdź 20 MAJA o godzinie 19:00 na spotkanie Czytane w Voluntari, które odbędzie się przy strada Baba Novac nr 16 w Drumul Ceaiului, by położyć kamień węgielny
+Potem przyjdź 20 MAJA o godzinie 19:00 na spotkanie Czytane w Voluntari, które odbędzie się przy strada Baba Novac nr 16 w Droga Herbaty, by położyć kamień węgielny

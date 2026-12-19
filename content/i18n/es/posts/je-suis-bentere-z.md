@@ -6,7 +6,7 @@ Vernissage inmersivo (2 de octubre, Noche Blanca de las Galerías; curador: Cris
 
 **Cuándo:** 10, 17 y 24 de octubre de 2026, 21:00–02:00 (baile contemporáneo); 24 de octubre, 21:00 – clausura inmersiva
 
-**Dónde:** Strada Grigore Alexandrescu 14, Bucarest
+**Dónde:** Calle Grigore Alexandrescu 14, Bucarest
 
 Reservas y detalles (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

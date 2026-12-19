@@ -1,10 +1,10 @@
 ---
 title: fecha os olhos. lê. espetáculo-leitura. lançamento de livro.
-summary: A convite da editora Humanitas e do nosso amigo invisível, Ivcel Naiv, lançámos no sábado, 20 de maio, o seu novo romance: Eu te-am făcut, eu te omor. Foi uma espécie de «se não viste o espetáculo, lê o livro», mas, possivelmente, se leres o livro vais querer não ver o espetáculo.
+summary: A convite da editora Humanitas e do nosso amigo invisível, Ivcel Naiv, lançámos no sábado, 20 de maio, o seu novo romance: Eu fiz-te, eu mato-te. Foi uma espécie de «se não viste o espetáculo, lê o livro», mas, possivelmente, se leres o livro vais querer não ver o espetáculo.
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-A convite da editora [Humanitas](https://humanitas.ro/) e do nosso amigo invisível, [Ivcel Naiv](https://ivcelnaiv.ro/), lançámos no sábado, 20 de maio, o seu novo romance: Eu te-am făcut, eu te omor. Foi uma espécie de «se não viste o espetáculo, lê o livro», mas, possivelmente, se leres o livro vais querer não ver o espetáculo. Porque de olhos fechados vê-se muito melhor.
+A convite da editora [Humanitas](https://humanitas.ro/) e do nosso amigo invisível, [Ivcel Naiv](https://ivcelnaiv.ro/), lançámos no sábado, 20 de maio, o seu novo romance: Eu fiz-te, eu mato-te. Foi uma espécie de «se não viste o espetáculo, lê o livro», mas, possivelmente, se leres o livro vais querer não ver o espetáculo. Porque de olhos fechados vê-se muito melhor.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean e DJ Nirolf – Florin Piersic Jr.
 

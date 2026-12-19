@@ -1,10 +1,10 @@
 ---
 title: zatvori oči. čitaj. predstava-čitanje. predstavljanje knjige.
-summary: Na poziv izdavačke kuće Humanitas i našeg nevidljivog prijatelja, Ivcela Naiva, u subotu 20. svibnja predstavili smo njegov novi roman: Eu te-am făcut, eu te omor. Bilo je to nešto poput “ako niste vidjeli predstavu, pročitajte knjigu”, ali moguće je da ćete, ako pročitate knjigu, poželjeti ne vidjeti predstavu.
+summary: Na poziv izdavačke kuće Humanitas i našeg nevidljivog prijatelja, Ivcela Naiva, u subotu 20. svibnja predstavili smo njegov novi roman: Ja sam te stvorio, ja ću te ubiti. Bilo je to nešto poput “ako niste vidjeli predstavu, pročitajte knjigu”, ali moguće je da ćete, ako pročitate knjigu, poželjeti ne vidjeti predstavu.
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-Na poziv izdavačke kuće [Humanitas](https://humanitas.ro/) i našeg nevidljivog prijatelja, [Ivcela Naiva](https://ivcelnaiv.ro/), u subotu 20. svibnja predstavili smo njegov novi roman: Eu te-am făcut, eu te omor. Bilo je to nešto poput “ako niste vidjeli predstavu, pročitajte knjigu”, ali moguće je da ćete, ako pročitate knjigu, poželjeti ne vidjeti predstavu. Jer se zatvorenih očiju vidi mnogo bolje.
+Na poziv izdavačke kuće [Humanitas](https://humanitas.ro/) i našeg nevidljivog prijatelja, [Ivcela Naiva](https://ivcelnaiv.ro/), u subotu 20. svibnja predstavili smo njegov novi roman: Ja sam te stvorio, ja ću te ubiti. Bilo je to nešto poput “ako niste vidjeli predstavu, pročitajte knjigu”, ali moguće je da ćete, ako pročitate knjigu, poželjeti ne vidjeti predstavu. Jer se zatvorenih očiju vidi mnogo bolje.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean i DJ Nirolf – Florin Piersic Jr.
 

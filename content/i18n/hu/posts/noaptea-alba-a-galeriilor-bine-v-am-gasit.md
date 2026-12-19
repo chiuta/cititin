@@ -6,7 +6,7 @@ Immerzív po(h)etikus színházi performansz, amelyről mesélni fogtok, és nem
 
 **Mikor:** 2026. október 2. és 4.
 
-**Hol:** Strada Grigore Alexandrescu 14, Bukarest
+**Hol:** Grigore Alexandrescu utca 14., Bukarest
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

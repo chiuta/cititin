@@ -6,7 +6,7 @@ Immersive Vernissage (2. Oktober, Lange Nacht der Galerien; Kurator: Cristian Co
 
 **Wann:** 10., 17. und 24. Oktober 2026, 21:00–02:00 (zeitgenössischer Ball); 24. Oktober, 21:00 – immersive Finissage
 
-**Wo:** Strada Grigore Alexandrescu 14, București
+**Wo:** Strada Grigore Alexandrescu 14, Bukarest
 
 Reservierungen und Details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

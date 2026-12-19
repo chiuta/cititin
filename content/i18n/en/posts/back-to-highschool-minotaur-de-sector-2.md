@@ -8,7 +8,7 @@ And even if we discover that the grass really is greener on the other side, how 
 
 Have you ever dreamed that you board an empty tram and suddenly, from the seats reserved for the elderly, a man with a bull’s head smiles at you?
 
-If you are over 14, a pupil or teacher at one of the four partner colleges (Coșbuc, Viteazu, Cantemir or Școala Centrală), or if you can memorise the borders of Sector 2, we invite you on Saturday 22 October to the entrance of the labyrinth “Minotaur of Sector 2”. Reservations are made in writing at minotaurdesector@gmail or by message to 0721831160.
+If you are over 14, a pupil or teacher at one of the four partner colleges (Coșbuc, Viteazu, Cantemir or Central School), or if you can memorise the borders of Sector 2, we invite you on Saturday 22 October to the entrance of the labyrinth “Minotaur of Sector 2”. Reservations are made in writing at minotaurdesector@gmail or by message to 0721831160.
 
 Limited places. The performance is walked through individually. Available entry slots are 16:00, 16:30 or 17:00. Duration: 40’
 

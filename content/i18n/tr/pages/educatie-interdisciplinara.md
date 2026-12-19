@@ -8,11 +8,11 @@ summary: Arkadaşımız salyangoz Costel bir türlü bulunamıyor. Endişeli ark
 
 ![](/media/2015/10/afis-citit-in-apolodor.jpg)
 
-*Apolodor'u, Labrador'un küçük tenorunu herkes duymuştur. Ama onunla gerçekten vapura binip Mississippi'ye ya da Sahra Çölü'ne yolculuk edenler azdır. Bu gösteri, çocuklara okyanusun tuzlu havasını kendi tenlerinde hissetmeleri, bir Afrika filini bir metre uzaktan duymaları ve Tuna'nın lavantasının (leuștean) kokusunu almaları için eşsiz bir fırsattır. Tek şart: gözlerini kapatıp burunlarını ve kulaklarını iyice açmak. Yıkanmış eller bir avantajdır.*
+*Apolodor'u, Labrador'un küçük tenorunu herkes duymuştur. Ama onunla gerçekten vapura binip Mississippi'ye ya da Sahra Çölü'ne yolculuk edenler azdır. Bu gösteri, çocuklara okyanusun tuzlu havasını kendi tenlerinde hissetmeleri, bir Afrika filini bir metre uzaktan duymaları ve Tuna'nın dağ kerevizinin kokusunu almaları için eşsiz bir fırsattır. Tek şart: gözlerini kapatıp burunlarını ve kulaklarını iyice açmak. Yıkanmış eller bir avantajdır.*
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Her şeyin içinde okuruz: şairler, kadın şairler, bilimkurgu öyküleri ve çocuk kitapları. Ama en çok Topârceanu'nun içinde okuruz (Citim În Topârceanu), çünkü “doar un pui de pițigoi, într-un vârf de fag pitic, stă cu penele vâlvoi și, făcând pe supăratul: Ce să fie? Nu-i nimic. A trecut Acceleratul…”*
+*Her şeyin içinde okuruz: şairler, kadın şairler, bilimkurgu öyküleri ve çocuk kitapları. Ama en çok Topârceanu'nun içinde okuruz (Citim În Topârceanu), çünkü “bodur bir kayın dalında yalnızca bir ardıç kuşu yavrusu, tüyleri kabarık, küsmüş gibi yaparak: Ne olacak? Bir şey yok. Ekspres geçti…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

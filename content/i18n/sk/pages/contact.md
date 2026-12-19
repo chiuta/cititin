@@ -8,7 +8,7 @@ summary: telefón / SMS, e-mail, WhatsApp, adresa, newsletter a dary.
 
 **E-mail Čítané v:** cititin23@gmail.com
 
-**Adresa:** Strada Grigore Alexandrescu 14, Bukurešť, Sektor 1, 010622 ([mapa](#/pagina/rezervari))
+**Adresa:** ulica Grigore Alexandrescu 14, Bukurešť, Sektor 1, 010622 ([mapa](#/pagina/rezervari))
 
 **Newsletter:** ak sa chcete prihlásiť na newsletter stanice a na aktualizácie programu, pošlite správu s textom „mă abonez“.
 
@@ -19,7 +19,7 @@ Rezervácie: [Rezervovať miesto](#/pagina/rezervari).
 
 ## Stanica Voyager I
 
-„Stanica Voyager I“ je názov, pod ktorým prijímame svoje publikum: poeticky vás uneseme na hodinu, v nedeľu, na Strada Grigore Alexandrescu 14 v Bukurešti. O stanici, jej programe a o tom, ako si rezervovať miesto, sa dozviete na stránkach [Rezervácie](#/pagina/rezervari) a [Udalosti](#/eticheta/eveniment).
+„Stanica Voyager I“ je názov, pod ktorým prijímame svoje publikum: poeticky vás uneseme na hodinu, v nedeľu, na ulica Grigore Alexandrescu 14 v Bukurešti. O stanici, jej programe a o tom, ako si rezervovať miesto, sa dozviete na stránkach [Rezervácie](#/pagina/rezervari) a [Udalosti](#/eticheta/eveniment).
 
 Video je dostupné v rumunčine, angličtine a francúzštine, vo verziách 2D a 3D.
 

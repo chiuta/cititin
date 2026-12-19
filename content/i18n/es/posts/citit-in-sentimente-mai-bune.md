@@ -6,6 +6,6 @@ Teatro poético. Teatro ciego. Teatro sumersivo.
 
 **Cuándo:** 30 de julio de 2025
 
-**Dónde:** Strada Louis Blanc nr. 10, Bucarest
+**Dónde:** Calle Louis Blanc nr. 10, Bucarest
 
-![Leído în mejores sentimientos](/media/fb/255.jpg)
+![Leído en mejores sentimientos](/media/fb/255.jpg)

@@ -24,4 +24,4 @@ Daniel Vraciu’nıñ yazğan şiiri dinî şiir degil, şairlerden umut etilgen
 
 ![](/media/2024/11/0a7e908c-101c-4a43-89c5-86c5f4dfa7f4.jpg)
 
-[Sfinții Voievozi kilisesi](https://moovitapp.com/index/ro/transport_public-Biserica_Sf_Voievozi-București-site_29231172-2960)
+[Azizler Voyevodalar kilisesi](https://moovitapp.com/index/ro/transport_public-Biserica_Sf_Voievozi-București-site_29231172-2960)

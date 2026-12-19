@@ -1,10 +1,10 @@
 ---
 title: zavri oči. čítaj. spektákl-čítanie. uvedenie knihy.
-summary: Na pozvanie vydavateľstva Humanitas a nášho neviditeľného priateľa Ivcela Naiva sme v sobotu 20. mája uviedli jeho nový román: Eu te-am făcut, eu te omor (Ja som ťa stvoril, ja ťa zabijem).
+summary: Na pozvanie vydavateľstva Humanitas a nášho neviditeľného priateľa Ivcela Naiva sme v sobotu 20. mája uviedli jeho nový román: Ja som ťa stvoril, ja ťa zabijem.
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-Na pozvanie vydavateľstva [Humanitas](https://humanitas.ro/) a nášho neviditeľného priateľa [Ivcela Naiva](https://ivcelnaiv.ro/) sme v sobotu 20. mája uviedli jeho nový román: Eu te-am făcut, eu te omor (Ja som ťa stvoril, ja ťa zabijem). Bolo to také „ak ste nevideli predstavenie, prečítajte si knihu“, ale možno, ak si knihu prečítate, budete si priať nevidieť predstavenie. Lebo so zavretými očami sa vidí oveľa lepšie.
+Na pozvanie vydavateľstva [Humanitas](https://humanitas.ro/) a nášho neviditeľného priateľa [Ivcela Naiva](https://ivcelnaiv.ro/) sme v sobotu 20. mája uviedli jeho nový román: Ja som ťa stvoril, ja ťa zabijem. Bolo to také „ak ste nevideli predstavenie, prečítajte si knihu“, ale možno, ak si knihu prečítate, budete si priať nevidieť predstavenie. Lebo so zavretými očami sa vidí oveľa lepšie.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean a DJ Nirolf – Florin Piersic Jr.
 

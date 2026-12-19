@@ -1,11 +1,11 @@
 ---
-title: Вічна невинність (Порту, Pessoa)
-summary: To love is eternal innocence, And the only innocence is not to think… https://www.facebook.com/events/233245980132695/
+title: Вічна невинність (Порту, Пессоа)
+summary: Любити — це вічна невинність, і єдина невинність — не думати… https://www.facebook.com/events/233245980132695/
 ---
-![Вічна невинність (Порту, Pessoa)](/media/2014/02/pessoa-cover-socool.jpg)
+![Вічна невинність (Порту, Пессоа)](/media/2014/02/pessoa-cover-socool.jpg)
 
-To love is eternal innocence,  
+Любити — це вічна невинність,  
 
-And the only innocence is not to think…
+І єдина невинність — не думати…
 
 [https://www.facebook.com/events/233245980132695/](https://www.facebook.com/events/233245980132695/)

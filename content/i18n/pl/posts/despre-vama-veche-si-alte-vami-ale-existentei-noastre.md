@@ -1,12 +1,12 @@
 ---
 title: O Vama Veche i innych komorach celnych naszej egzystencji
-summary: Spektakl teatru sensorycznego-labiryntu w Vama Veche między 29 lipca a 4 sierpnia. Każdego dnia pobłogosławionego przez morze. Dziękujemy Papa la Şoni, Incubator 107, Drumul Ceaiului i La Pescărie za wsparcie.
+summary: Spektakl teatru sensorycznego-labiryntu w Vama Veche między 29 lipca a 4 sierpnia. Każdego dnia pobłogosławionego przez morze. Dziękujemy Papa u Şoni, Incubator 107, Droga Herbaty i W Sklepie Rybnym za wsparcie.
 ---
 ![plakat Wielki finał labiryntu](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Spektakl teatru sensorycznego-labiryntu w Vama Veche między 29 lipca a 4 sierpnia. Każdego dnia pobłogosławionego przez morze.
 
-Dziękujemy Papa la Şoni, Incubator 107, Drumul Ceaiului i La Pescărie za wsparcie.
+Dziękujemy Papa u Şoni, Incubator 107, Droga Herbaty i W Sklepie Rybnym za wsparcie.
 
 Szczegóły wydarzenia:  
 

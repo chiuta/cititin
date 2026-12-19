@@ -6,6 +6,6 @@ Matiné pre malé aj veľké deti, s Luizou Ghindă a Olgou Berar (14. novembra)
 
 **Kedy:** 24. októbra a 14. novembra 2026, 11:00
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

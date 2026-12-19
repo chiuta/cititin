@@ -6,6 +6,6 @@ summary: „Voyager, I” immersiv oyunınıñ taqriben 60 daqqa devam etken şa
 
 **Vaqıt:** 2026 senesi 16, 17, 20 ve 21 noyabr
 
-**Yer:** Strada Grigore Alexandrescu 14, Bükreş
+**Yer:** Grigore Alexandrescu sokağı 14, Bükreş
 
 Rezervasyon ve tafsilât (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com

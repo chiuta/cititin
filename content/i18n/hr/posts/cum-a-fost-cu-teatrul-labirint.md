@@ -1,8 +1,8 @@
 ---
 title: kako je bilo s kazalištem labirintom
-summary: (ponovno) ispripovijedao nakon 10 godina vječni adolescent. Ostanite na niti, slijedi Muzej seljaka, a zatim minotaur! Iz Focşanija. https://goo.gl/S1vkUf
+summary: (ponovno) ispripovijedao nakon 10 godina vječni adolescent. Ostanite na niti, slijedi Muzej seljaka, a zatim minotaur! Iz Focșanija. https://goo.gl/S1vkUf
 ---
-(ponovno) ispripovijedao nakon 10 godina vječni adolescent. Ostanite na niti, slijedi Muzej seljaka, a zatim minotaur! Iz Focşanija.
+(ponovno) ispripovijedao nakon 10 godina vječni adolescent. Ostanite na niti, slijedi Muzej seljaka, a zatim minotaur! Iz Focșanija.
 
 [https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
 

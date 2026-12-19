@@ -8,7 +8,7 @@ summary: telefono / sms, e-mail, WhatsApp, adresa, newsletter thaj donacie.
 
 **E-mail Ćitino Ande:** cititin23@gmail.com
 
-**Adresa:** Strada Grigore Alexandrescu 14, București, Sectorul 1, 010622 ([harta](#/pagina/rezervari))
+**Adresa:** Ulica Grigore Alexandrescu 14, Bukurešti, Sectorul 1, 010622 ([harta](#/pagina/rezervari))
 
 **Newsletter:** te abones ko newsletter la stacijakoro thaj ki neve informacie pal i programa, bičhal jekh mesažo le tekstosa „mă abonez”.
 
@@ -19,11 +19,11 @@ Rezervacie: [Rezervir jekh than](#/pagina/rezervari).
 
 ## Stacija Voyager I
 
-„Stacija Voyager I” si o nav pale savo primas amare manušen: čoras tut poetikones jekh ora, k-e kurke, ki Strada Grigore Alexandrescu 14, București. Pal e stacija, la programa thaj sar te rezervires jekh than arakhes ko paginy [Rezervacie](#/pagina/rezervari) thaj [Evenimentura](#/eticheta/eveniment).
+„Stacija Voyager I” si o nav pale savo primas amare manušen: čoras tut poetikones jekh ora, k-e kurke, ki Ulica Grigore Alexandrescu 14, Bukurešti. Pal e stacija, la programa thaj sar te rezervires jekh than arakhes ko paginy [Rezervacie](#/pagina/rezervari) thaj [Evenimentura](#/eticheta/eveniment).
 
 O video si ande romani, engleziki thaj franciziki chib, ande versie 2D thaj 3D.
 
-### Română
+### Romanikani
 
 [▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 

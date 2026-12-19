@@ -6,7 +6,7 @@ Dadaistická matiné pre veľkých aj malých.
 
 **Kedy:** 28. novembra 2026
 
-**Kde:** Strada Grigore Alexandrescu 14, Bukurešť
+**Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 
 Rezervácie a podrobnosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

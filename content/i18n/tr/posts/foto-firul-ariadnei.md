@@ -1,8 +1,8 @@
 ---
 title: Foto-Ariadne'nin ipi
-summary: 15 yıl önce Focșani'de, 3 liseden 40 öğrenci, UNATC'den 5 öğrenci ve (sanırım) Robotik okuyan bir öğrenciyle birlikte Minotor'u boynuzlarından yakalamıştık. Labirent tiyatrosu rüyasından uyandık mı, yoksa
+summary: 15 yıl önce Focşani'de, 3 liseden 40 öğrenci, UNATC'den 5 öğrenci ve (sanırım) Robotik okuyan bir öğrenciyle birlikte Minotor'u boynuzlarından yakalamıştık. Labirent tiyatrosu rüyasından uyandık mı, yoksa
 ---
-15 yıl önce Minotor'u [Focșani](http://minotaurdefocsani.blogspot.com)'de, 3 liseden 40 öğrenci, UNATC'den 5 öğrenci ve (sanırım) Robotik okuyan bir öğrenciyle birlikte boynuzlarından yakalamıştık. Labirent tiyatrosu rüyasından uyandık mı, yoksa onun içine mi girdik, artık bilmiyorum. Kesin bildiğim şey, Romanya'da sürükleyici tiyatronun o çocuklarla birlikte başladığı.
+15 yıl önce Minotor'u [Focşani](http://minotaurdefocsani.blogspot.com)'de, 3 liseden 40 öğrenci, UNATC'den 5 öğrenci ve (sanırım) Robotik okuyan bir öğrenciyle birlikte boynuzlarından yakalamıştık. Labirent tiyatrosu rüyasından uyandık mı, yoksa onun içine mi girdik, artık bilmiyorum. Kesin bildiğim şey, Romanya'da sürükleyici tiyatronun o çocuklarla birlikte başladığı.
 
 Pek çok dönemeç ve açıdan sonra kendimizi (yine) Ariadne'nin ipi ağzımızda, tam Bükreş'te, 2. sektörde bulduk. İpi 4 liseden 12 öğrencinin küçük parmağına doladık ve onları Belediye Binası'na saldık. Nicolae Burcă flaş patlamasın diye ışığı yaktı ve işte ortaya çıkan sonuç:
 

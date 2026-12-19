@@ -6,7 +6,7 @@ summary: Kazališna družina Labirint i udruga A-Maze me! pozivaju vas sutra (č
 
 Kazališna družina Labirint i udruga A-Maze me! pozivaju vas sutra (četvrtak, 25. srpnja) od 18 sati u Carol 53 na prikaz senzornog kazališta-labirinta na temu tradicija i načina na koji nas one određuju.
 
-Prikaz je dio projekta “Traditions define You”, a pokrenuli su ga i provode @Asociaţia Turistică Ghizii României i Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction.
+Prikaz je dio projekta “Traditions define You”, a pokrenuli su ga i provode @Turistička udruga Vodiči Rumunjske i Udruga za inicijative i kontinuirani razvoj -4A-ction.
 
 Za rezervacije: 0727.420.109.
 

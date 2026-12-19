@@ -6,7 +6,7 @@ summary: Foglalj helyet a Voyager I állomáson: program, cím és térkép.
 
 ## A Voyager I állomás fogadóprogramja
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Grigore Alexandrescu utca 14., Bukarest](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Foglaláshoz küldhetsz üzenetet a [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) címre vagy [WhatsAppon](https://wa.me/40721831160).
 

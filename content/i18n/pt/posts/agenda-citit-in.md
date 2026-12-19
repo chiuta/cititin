@@ -12,6 +12,6 @@ Agenda Lido em:
 
 2 de abril – Lido em Nichita http://www.facebook.com/events/633530923340821/  
 
-6 de abril – Morrison (no Teatrul de Sufragerie, a aguardar confirmação)  
+6 de abril – Morrison (no Teatro de Sala de Estar, a aguardar confirmação)  
 
 Em maio – estreia do teatro sensorial-labirinto «O Tio Vânia»

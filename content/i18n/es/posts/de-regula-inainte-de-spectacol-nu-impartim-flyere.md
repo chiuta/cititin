@@ -1,8 +1,8 @@
 ---
 title: Por regla general, antes del espectáculo no repartimos flyers…
-summary: …pero cuando lo hacemos, es con cariño. En Brașov, por cariño a Nichita. Gracias, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …pero cuando lo hacemos, es con cariño. En Brasov, por cariño a Nichita. Gracias, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…pero cuando lo hacemos, es con cariño. En Brașov, por cariño a Nichita.
+…pero cuando lo hacemos, es con cariño. En Brasov, por cariño a Nichita.
 
 Gra[cias, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

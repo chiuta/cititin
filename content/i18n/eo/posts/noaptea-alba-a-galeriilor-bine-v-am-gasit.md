@@ -6,7 +6,7 @@ Mergema po(h)ezia teatra performanco pri kiu vi rakontos kaj oni ne kredos al vi
 
 **Kiam:** la 2-an kaj 4-an de oktobro 2026
 
-**Kie:** Strada Grigore Alexandrescu 14, Bukareŝto
+**Kie:** Strato Grigore Alexandrescu 14, Bukareŝto
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 

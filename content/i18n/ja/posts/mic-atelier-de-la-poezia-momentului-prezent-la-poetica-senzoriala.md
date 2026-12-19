@@ -2,7 +2,7 @@
 title: 小さなワークショップ。今この瞬間の詩から感覚の詩学へ。
 summary: https://www.facebook.com/events/461122700721959/
 ---
-![atelier](/media/2015/05/atelier.jpg)
+![アトリエ](/media/2015/05/atelier.jpg)
 
 [https://www.facebook.com/events/461122700721959/](https://www.facebook.com/events/461122700721959/)
 

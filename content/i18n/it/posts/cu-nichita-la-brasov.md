@@ -1,5 +1,5 @@
 ---
-title: con Nichita a Brașov
+title: con Nichita a Brasov
 summary: nel bel lounge della sala da tè Open Heart soffiamo sulle ali del poetico. Non si vede. Nodo 14 – In lei non si vede perché lei è timida, e si copre con il suo stesso sguardo, – e si nasconde. – Neanche in te si vede,
 ---
 ![](/media/2015/08/img_3415.jpg)

@@ -6,7 +6,7 @@ summary: Locum reserva in Statione Voyager I: ordo, inscriptio et tabula geograp
 
 ## Ordo Receptionis Stationis Voyager I
 
-> **[Strada Grigore Alexandrescu 14, București](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
+> **[Via Grigore Alexandrescu 14, Bucarestiae](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >
 > Ad reservationes nuntium mittere potestis ad [teatruimersiv@gmail.com](mailto:teatruimersiv@gmail.com) vel per [WhatsApp](https://wa.me/40721831160).
 

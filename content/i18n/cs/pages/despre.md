@@ -32,6 +32,6 @@ Strada Grigore Alexandrescu 14, Bukurešť. Rezervace: teatruimersiv@gmail.com n
 
 ## Partneři a spolupráce
 
-Literaturhaus Berlin, CCRMA (Stanfordova univerzita), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanfordova univerzita), International Museum Theatre Alliance, The University of Manchester, Muzeum rumunského rolníka, Nakladatelství Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Archiv našich událostí: [cititin.wordpress.com](https://cititin.wordpress.com/).

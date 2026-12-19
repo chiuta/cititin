@@ -6,7 +6,7 @@ summary: La Compagnia di Teatro Labirint e l'Associazione A-Maze me! vi invitano
 
 La Compagnia di Teatro Labirint e l'Associazione A-Maze me! vi invitano domani (giovedì 25 luglio) dalle ore 18 al Carol 53 a una presentazione di teatro sensoriale-labirinto sul tema delle tradizioni e del modo in cui ci definiscono.
 
-La presentazione fa parte del progetto «Traditions define You» ed è ideata e realizzata da @Asociaţia Turistică Ghizii României e Asociaţia pentru Iniţiative şi Dezvoltare Continuă -4A-ction.
+La presentazione fa parte del progetto «Traditions define You» ed è ideata e realizzata da @Associazione Turistica Guide di Romania e Associazione per le Iniziative e lo Sviluppo Continuo -4A-ction.
 
 Per prenotazioni: 0727.420.109.
 

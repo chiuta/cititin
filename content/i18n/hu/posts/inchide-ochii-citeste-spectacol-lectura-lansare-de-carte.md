@@ -1,10 +1,10 @@
 ---
 title: csukd be a szemed. olvass. felolvasó előadás. könyvbemutató.
-summary: A Humanitas kiadó és láthatatlan barátunk, Ivcel Naiv meghívására május 20-án, szombaton bemutattuk új regényét: Eu te-am făcut, eu te omor (Én teremtettelek, én ölöllek meg).
+summary: A Humanitas kiadó és láthatatlan barátunk, Ivcel Naiv meghívására május 20-án, szombaton bemutattuk új regényét: „Én teremtettelek, én ölöllek meg”.
 ---
 ![](/media/2023/05/cover-fb-lansare-var.png)
 
-A [Humanitas](https://humanitas.ro/) kiadó és láthatatlan barátunk, [Ivcel Naiv](https://ivcelnaiv.ro/) meghívására május 20-án, szombaton bemutattuk új regényét: Eu te-am făcut, eu te omor (Én teremtettelek, én ölöllek meg). Afféle „ha nem láttad az előadást, olvasd el a könyvet” volt, de elképzelhető, hogy ha elolvasod a könyvet, nem fogod látni akarni az előadást. Mert csukott szemmel sokkal jobban látszik.
+A [Humanitas](https://humanitas.ro/) kiadó és láthatatlan barátunk, [Ivcel Naiv](https://ivcelnaiv.ro/) meghívására május 20-án, szombaton bemutattuk új regényét: „Én teremtettelek, én ölöllek meg”. Afféle „ha nem láttad az előadást, olvasd el a könyvet” volt, de elképzelhető, hogy ha elolvasod a könyvet, nem fogod látni akarni az előadást. Mert csukott szemmel sokkal jobban látszik.
 
 Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean és DJ Nirolf – Florin Piersic Jr.
 

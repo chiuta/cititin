@@ -1,5 +1,5 @@
 ---
-title: me Nichitën në Brașov
+title: me Nichitën në Brashov
 summary: në lounge-in e bukur të çajtores Open Heart i fryjmë poetikes në krahë. Nuk duket. Nyja 14 – Te ajo nuk duket sepse ajo është e turpshme, dhe mbulohet me vështrimin e vet, – dhe fshihet. – As te ti nuk duket,
 ---
 ![](/media/2015/08/img_3415.jpg)

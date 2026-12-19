@@ -1,10 +1,10 @@
 ---
 title: Sensacio en la Apoteko!
-summary: Cluj-Napoca! Legita En kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, enkondukan laborejon pri senspertea labirinta teatro.
+summary: Kluĵo-Napoko! Legita En kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, enkondukan laborejon pri senspertea labirinta teatro.
 ---
 ![Imagine](/media/2012/11/pharmacy-mic1.jpg)
 
-Cluj-Napoca! Legita En kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, **enkondukan laborejon pri senspertea labirinta teatro.**
+Kluĵo-Napoko! Legita En kaj la Rimedcentro por la Komunumo organizas dum la periodo 10-18 novembro en la Apoteka Muzeo, kun la subteno de la Nacia Muzeo de la Historio de Transilvanio, **enkondukan laborejon pri senspertea labirinta teatro.**
 
 partopreno-kotizo: 80 RON Aliĝo kaj detaloj ĉe Laura 0744.185.949 kaj retpoŝto: lauraalicu@yahoo.com
 

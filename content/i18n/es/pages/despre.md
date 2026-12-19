@@ -28,10 +28,10 @@ El Hombre Invisible es una serie de teatro inmersivo que perfila a personas y lu
 
 ## Estación Voyager I
 
-Strada Grigore Alexandrescu 14, Bucarest. Reservas: teatruimersiv@gmail.com o WhatsApp 0721 831 160.
+Calle Grigore Alexandrescu 14, Bucarest. Reservas: teatruimersiv@gmail.com o WhatsApp 0721 831 160.
 
 ## Socios y colaboraciones
 
-Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Museo del Campesino Rumano, Editorial Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
 
 Archivo de nuestros eventos: [cititin.wordpress.com](https://cititin.wordpress.com/).
