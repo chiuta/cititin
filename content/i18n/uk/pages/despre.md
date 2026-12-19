@@ -20,7 +20,7 @@ orb.ro — унікальний бренд на ринку культурних 
 
 > «Ернесто Сабато та Геллу Наум розглядають сліпоту як можливість проникнути в підсвідомість, однак у підсвідомість, теоретизовану інакше, ніж у Юнга. Для Геллу Наума сліпота стає одним з алхімічних шляхів, що «відмивають» людину від темряви.» — Дана Пирван-Женару ([читати більше](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> «Я вірю у світ, як у стокротку, бо бачу його. Але не думаю про нього, бо думати — значить не розуміти. Світ створений не для того, щоб ми про нього думали (думати — значить мати хворі очі), а для того, щоб дивитися на нього й бути з ним у злагоді. […] Любити — це вічна невинність, а єдина невинність — не думати.» — Fernando Pessoa
 
 ## Людина-невидимка
 

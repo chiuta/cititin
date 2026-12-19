@@ -2,7 +2,7 @@
 title: Toujours pour les sens
 summary: 
 ---
-![Imagine](/media/2012/10/gustari-senzoriale-3.jpg)
+![Image](/media/2012/10/gustari-senzoriale-3.jpg)
 
 ![Mereu pentru simț](/media/fb/292.jpg)
 
@@ -13,4 +13,4 @@ summary:
 
 > **adiciglenean** · 2012-10-17
 >
-> în fine, cât se va putea
+> enfin, autant que possible

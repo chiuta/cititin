@@ -1,9 +1,9 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think…
+title: Pessoa’nı inkişaf ettirüv (daa uzaqta)
+summary: Sevmek – ebediy masumiyettir, ve yeganesi masumiyet – oylamamaqtır…
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![Pessoa’nı inkişaf ettirüv (daa uzaqta)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence, And the only innocence is not to think…
+Sevmek – ebediy masumiyettir, ve yeganesi masumiyet – oylamamaqtır…
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)

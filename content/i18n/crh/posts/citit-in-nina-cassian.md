@@ -8,6 +8,6 @@ Nina Cassian A’dan Z’ge [scena9](https://www.scena9.ro/article/nina-cassian-
 
 Nina Cassian – toqunuv portreti – [toqunuv suretleri](https://tactileimages.org/ro/istorie/personalitati/nina-cassian/)
 
-Nina Cassian A46’da, evinde – [Venue for bubbles & more](http://Venue%20for%20bubbles%20&%20more)
+Nina Cassian A46’da, evinde – [Köpükler ve daa başqası içün mekân](http://Venue%20for%20bubbles%20&%20more)
 
 tedbirge bağlantı: [facebook](https://www.facebook.com/events/6117271495003412), [instagram](https://www.instagram.com/cititin23/) ve [twitter](https://twitter.com/citit_in)

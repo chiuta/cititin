@@ -20,7 +20,7 @@ orb.ro איז אַ איינציקע מאַרקע אין דעם מארקפּלא�
 
 > „Ernesto Sábato און Gellu Naum באַהאַנדלען די בלינדקייט ווי אַ מעגלעכקייט אַרײַנצודרינגען אין דעם אונטערבאַוווּסטזײַן, אָבער אין אַן אַנדער אונטערבאַוווּסטזײַן, ווי דעם וואָס Jung האָט טעאָרעטיזירט. די בלינדקייט ווערט פֿאַר Gellu Naum אײנע פֿון די אַלכעמישע וועגן וואָס «וואַשן» דעם מענטשן פֿון דער פֿינצטערניש.“ — Dana Pârvan-Jenaru ([לייענט מער](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „איך גלייב אין דער וועלט ווי אין אַ מרים־בלום, ווײַל איך זע זי. נאָר איך טראַכט נישט וועגן איר, ווײַל טראַכטן הייסט נישט פֿאַרשטיין. די וועלט איז נישט געמאַכט געוואָרן כּדי מיר זאָלן טראַכטן וועגן איר (טראַכטן הייסט האָבן קראַנקע אויגן), נאָר כּדי צו קוקן אויף איר און צו זײַן מסכים מיט איר. […] ליבן איז אייביקע אומשולד, און די איינציקע אומשולד איז נישט צו טראַכטן.“ — Fernando Pessoa
 
 ## דער אומזעעוודיקער מענטש
 

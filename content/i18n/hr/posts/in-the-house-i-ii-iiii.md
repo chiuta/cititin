@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: U KUĆI I, II, IIII
 summary: Izvedbena serija 9., 10. i 11. listopada, uživo, virtualna kuća u kojoj pravi pjesnici, glazbenici, skladatelji, glumci govore jedni preko drugih u kuhinji u Bukureštu, Berlinu i San Franciscu, ali nekako uspijevaju ne držati laktove na stolu u dnevnom boravku na Stanfordu.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

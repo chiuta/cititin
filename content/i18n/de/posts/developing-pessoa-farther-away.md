@@ -1,9 +1,9 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think…
+title: Pessoa entwickeln (weiter weg)
+summary: Lieben ist ewige Unschuld, und die einzige Unschuld ist, nicht zu denken …
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![Pessoa entwickeln (weiter weg)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence, And the only innocence is not to think…
+Lieben ist ewige Unschuld, und die einzige Unschuld ist, nicht zu denken …
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)

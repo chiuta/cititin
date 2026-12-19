@@ -20,7 +20,7 @@ orb.ro ist eine einzigartige Marke auf dem Markt für Kulturveranstaltungen, die
 
 > „Ernesto Sábato und Gellu Naum behandeln die Blindheit als Möglichkeit, ins Unterbewusste vorzudringen, doch in einem anderen Unterbewussten als dem von Jung theoretisierten. Die Blindheit wird für Gellu Naum zu einem der alchemistischen Wege, die den Menschen von der Dunkelheit «reinwaschen».“ — Dana Pârvan-Jenaru ([weiterlesen](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „Ich glaube an die Welt wie an ein Gänseblümchen, weil ich sie sehe. Aber ich denke nicht über sie nach, denn denken heißt nicht verstehen. Die Welt wurde nicht geschaffen, damit wir über sie nachdenken (denken heißt kranke Augen haben), sondern damit wir sie ansehen und einverstanden sind. […] Lieben ist ewige Unschuld, und die einzige Unschuld ist, nicht zu denken.“ — Fernando Pessoa
 
 ## Der Unsichtbare Mensch
 

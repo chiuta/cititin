@@ -20,7 +20,7 @@ orb.ro 是文化活动市场上独一无二的品牌，建立在跨学科艺术�
 
 > “Ernesto Sábato 与 Gellu Naum 都把失明视为深入潜意识的一种可能，不过那是一种与荣格所论述的不同的潜意识。对 Gellu Naum 而言，失明成为炼金术式的道路之一，用来把人从黑暗中‘洗净’。”——Dana Pârvan-Jenaru（[阅读更多](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/)）
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “我相信世界就像相信一朵雏菊,因为我看见它。但我不去思考它,因为思考就是不理解。世界并不是为了让我们思考它而造的(思考就是眼睛出了毛病),而是为了让我们看着它,并与它达成一致。[……]爱是永恒的天真,而唯一的天真就是不去思考。” ——Fernando Pessoa
 
 ## 隐形人
 

@@ -20,11 +20,11 @@ orb.ro є єдинечна марка на ринку културных под�
 
 > „Ernesto Sábato і Gellu Naum розуміють сліпоту як можность проникнути до підсвідомости, але іншой підсвідомости, як тота, котру теоретізовав Jung. Сліпота ся стає про Gellu Naum єдным з алхемічных путів, котры «умывають» чоловіка од темноты.” — Dana Pârvan-Jenaru ([чітайте вецей](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Вірю в світ як в стокротку, бо го вижу. Але о нім не думаю, бо думати значіт не розуміти. Світ не быв створеный про то, жебы сме о нім думали (думати значіт мати не здорові очі), але жебы сме на него позерали і были з ним в згоді. […] Любити є вічна невинность, а єдина невинность – не думати.” — Fernando Pessoa
 
-## Omul Invizibil
+## Невидимый чоловік
 
-Omul Invizibil є серіал імерзівного театру, котрый профілує емблематічных людей і місця з бухарештьскых околиць. Надхненый однойменныма романами H.G. Wells і Ralph Ellison, серіал вільно трактує аспекты невидимости, од суспільной діскрімінації по ріжны форміы самосаботажу. Епізода 1 – „Cotrocirea” была практічным представліньом з публіков ательє „Actorul Invizibil” (новембер 2024, Kultur 21, Cotroceni).
+Невидимый чоловік є серіал імерзівного театру, котрый профілує емблематічных людей і місця з бухарештьскых околиць. Надхненый однойменныма романами H.G. Wells і Ralph Ellison, серіал вільно трактує аспекты невидимости, од суспільной діскрімінації по ріжны форміы самосаботажу. Епізода 1 – „Cotrocirea” была практічным представліньом з публіков ательє „Невидимый актор” (новембер 2024, Kultur 21, Cotroceni).
 
 ## Станція Voyager I
 

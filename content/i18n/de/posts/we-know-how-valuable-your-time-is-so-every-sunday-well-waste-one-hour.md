@@ -16,6 +16,6 @@ Bitte sehr – KI-Poesie erledigt:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/113.jpg)
+![Wir wissen, wie wertvoll Ihre Zeit ist, deshalb vergeuden wir jeden Sonntag eine Stunde davon …](/media/fb/113.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/121.jpg)
+![Wir wissen, wie wertvoll Ihre Zeit ist, deshalb vergeuden wir jeden Sonntag eine Stunde davon …](/media/fb/121.jpg)

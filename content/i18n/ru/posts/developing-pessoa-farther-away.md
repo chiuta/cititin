@@ -1,9 +1,9 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think… https://www.facebook.com/events/1462344170645584
+title: Проявляя Пессоа (дальше)
+summary: Любить — вечная невинность, а единственная невинность — не думать… https://www.facebook.com/events/1462344170645584
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![Проявляя Пессоа (дальше)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence, And the only innocence is not to think…
+Любить — вечная невинность, а единственная невинность — не думать…
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)

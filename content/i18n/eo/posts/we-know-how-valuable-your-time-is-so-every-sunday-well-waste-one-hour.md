@@ -1,12 +1,12 @@
 ---
-title: We know how valuable your time is so every Sunday we’ll waste one hour of it…
-summary: … so that you don’t have to. Just a thanks and 50 lei will do. Here you go – AI poetry job done:
+title: Ni scias, kiom valora estas via tempo, tial ĉiun dimanĉon ni malŝparos unu horon de ĝi…
+summary: … por ke vi ne devu. Sufiĉas dankon kaj 50 lejoj. Jen – la laboro de AI-poezio farita:
 ---
-… so that you don’t have to.
+… por ke vi ne devu.
 
-Just a thanks and 50 lei will do.
+Sufiĉas dankon kaj 50 lejoj.
 
-Here you go – AI poetry job done:
+Jen – la laboro de AI-poezio farita:
 
 ![](/media/2023/04/ai_v1.jpg)
 

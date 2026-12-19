@@ -20,7 +20,7 @@ orb.ro는 문화 이벤트 시장에서 유일무이한 브랜드로, 학제 간
 
 > “Ernesto Sábato와 Gellu Naum은 실명을 무의식 속으로 들어갈 수 있는 가능성으로 다루지만, 그 무의식은 Jung이 이론화한 것과는 다른 무의식이다. Gellu Naum에게 실명은 인간을 어둠으로부터 ‘씻어 주는’ 연금술적 길 가운데 하나가 된다.” — Dana Pârvan-Jenaru ([더 읽기](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “나는 세상을 데이지 꽃처럼 믿는다, 내가 그것을 보기 때문이다. 그러나 나는 세상에 대해 생각하지 않는다, 생각한다는 것은 이해하지 못한다는 것이기 때문이다. 세상은 우리가 그것에 대해 생각하라고 만들어진 것이 아니다(생각한다는 것은 눈이 성치 않다는 것이다). 그것을 바라보고 그것과 뜻을 같이하라고 만들어졌다. […] 사랑하는 것은 영원한 순수이고, 유일한 순수는 생각하지 않는 것이다.” — Fernando Pessoa
 
 ## Omul Invizibil
 

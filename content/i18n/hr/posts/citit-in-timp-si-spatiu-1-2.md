@@ -1,50 +1,50 @@
 ---
 title: Citit În vrijeme i prostor (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: “Živi, kažeš, u sadašnjosti; živi samo u sadašnjosti. Ali ja ne želim sadašnjost, želim stvarnost; želim postojeće stvari, a ne vrijeme koje mjeri stvari. Što je sadašnjost? To je nešto 
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Živi, kažeš, u sadašnjosti;  
 
-live only in the present.
+živi samo u sadašnjosti.
 
-But I don´t want the present, I want reality;  
+Ali ja ne želim sadašnjost, želim stvarnost;  
 
-I want existent things, not the time which measures  
+želim postojeće stvari, a ne vrijeme koje mjeri  
 
-things.
+stvari.
 
-What is the present?  
+Što je sadašnjost?  
 
-It´s something relative to the past and the future.  
+To je nešto što se odnosi na prošlost i budućnost.  
 
-It´s something that exists by virtue of other things  
+To je nešto što postoji zahvaljujući tome što  
 
-existing.  
+postoje druge stvari.  
 
-I only want reality, things without time present.
+Želim samo stvarnost, stvari bez prisutnog vremena.
 
-I don´t want to include time in my scheme.  
+Ne želim uključiti vrijeme u svoju shemu.  
 
-I don´t want to think of things as time-bound; I want to  
+Ne želim misliti o stvarima kao o vremenski vezanima; želim  
 
-think of them as things.  
+misliti o njima kao o stvarima.  
 
-I don´t want to separate them from themselves, treating  
+Ne želim ih odvajati od njih samih, tretirajući  
 
-them as things present.
+ih kao sadašnje stvari.
 
-I shouldn´t even treat them as real things.  
+Ne bih ih smio tretirati ni kao stvarne stvari.  
 
-I shouldn´t treat them as anything.  
+Ne bih ih smio tretirati ni kao išta.  
 
-See them until I can´t think about them,  
+Gledati ih dok ne mogu misliti o njima,  
 
-See them, without time and space,  
+gledati ih, bez vremena i prostora,  
 
-See, and be able to put aside all but the seeable.  
+gledati i moći odložiti sve osim vidljivoga.  
 
-This is the science of perception, which is no science at all.”
+To je znanost o percepciji, koja uopće nije znanost.”
 
 Alberto Caeiro
 

@@ -20,7 +20,7 @@ orb.roは、学際的アートラボラトリーCitit Înによる、15年以上
 
 > 「エルネスト・サバトとゲッル・ナウムは、盲目を無意識に入り込む可能性として扱っていますが、それはユングが理論化した無意識とは異なるものです。ゲッル・ナウムにとって盲目は、人間を闇から『洗い清める』錬金術の道の一つとなります。」— Dana Pârvan-Jenaru([続きを読む](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> 「私はひなぎくを信じるように世界を信じる、それが見えるから。だが世界について考えはしない、考えることは理解しないことだから。世界は私たちが考えるために作られたのではない(考えるとは、目の具合がよくないということだ)。眺めて、それと一致するために作られたのだ。[…] 愛することは永遠の無垢であり、唯一の無垢は考えないことだ。」— Fernando Pessoa
 
 ## Omul Invizibil
 

@@ -8,6 +8,6 @@ summary: «Мы были фанатиками Малларме (…). Мы бы�
 
 Нина Кассиан – тактильный портрет – [тактильные изображения](https://tactileimages.org/ro/istorie/personalitati/nina-cassian/)
 
-Нина Кассиан дома у A46 – [Venue for bubbles & more](http://Venue%20for%20bubbles%20&%20more)
+Нина Кассиан дома у A46 – [Площадка для пузырей и не только](http://Venue%20for%20bubbles%20&%20more)
 
 ссылка на событие в [facebook](https://www.facebook.com/events/6117271495003412), [instagram](https://www.instagram.com/cititin23/) и [twitter](https://twitter.com/citit_in)

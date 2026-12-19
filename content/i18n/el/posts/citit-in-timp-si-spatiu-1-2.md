@@ -1,50 +1,48 @@
 ---
 title: Citit În χρόνο και χώρο (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: “Ζήσε, λες, στο παρόν· ζήσε μόνο στο παρόν. Μα εγώ δεν θέλω το παρόν, θέλω την πραγματικότητα· θέλω τα όντα πράγματα, όχι τον χρόνο που μετρά τα πράγματα. Τι είναι το παρόν; Είναι κάτι
 ---
 ![αφίσα-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Ζήσε, λες, στο παρόν·
 
-live only in the present.
+ζήσε μόνο στο παρόν.
 
-But I don´t want the present, I want reality;  
+Μα εγώ δεν θέλω το παρόν, θέλω την πραγματικότητα·
 
-I want existent things, not the time which measures  
+θέλω τα όντα πράγματα, όχι τον χρόνο που μετρά
 
-things.
+τα πράγματα.
 
-What is the present?  
+Τι είναι το παρόν;
 
-It´s something relative to the past and the future.  
+Είναι κάτι σχετικό με το παρελθόν και το μέλλον.
 
-It´s something that exists by virtue of other things  
+Είναι κάτι που υπάρχει χάρη στο ότι υπάρχουν άλλα πράγματα.
 
-existing.  
+Εγώ θέλω μόνο την πραγματικότητα, τα πράγματα χωρίς παρόντα χρόνο.
 
-I only want reality, things without time present.
+Δεν θέλω να βάλω τον χρόνο στο σχήμα μου.
 
-I don´t want to include time in my scheme.  
+Δεν θέλω να σκέφτομαι τα πράγματα ως δεμένα με τον χρόνο· θέλω να
 
-I don´t want to think of things as time-bound; I want to  
+τα σκέφτομαι ως πράγματα.
 
-think of them as things.  
+Δεν θέλω να τα χωρίζω από τον εαυτό τους, μεταχειριζόμενος
 
-I don´t want to separate them from themselves, treating  
+τα ως παρόντα.
 
-them as things present.
+Δεν θα έπρεπε καν να τα μεταχειρίζομαι ως πραγματικά πράγματα.
 
-I shouldn´t even treat them as real things.  
+Δεν θα έπρεπε να τα μεταχειρίζομαι ως οτιδήποτε.
 
-I shouldn´t treat them as anything.  
+Να τα κοιτάζω μέχρι να μην μπορώ να τα σκεφτώ,
 
-See them until I can´t think about them,  
+να τα κοιτάζω, χωρίς χρόνο και χώρο,
 
-See them, without time and space,  
+να κοιτάζω, και να μπορώ να παραμερίσω τα πάντα εκτός από το ορατό.
 
-See, and be able to put aside all but the seeable.  
-
-This is the science of perception, which is no science at all.”
+Αυτή είναι η επιστήμη της αντίληψης, που δεν είναι καθόλου επιστήμη.”
 
 Alberto Caeiro
 

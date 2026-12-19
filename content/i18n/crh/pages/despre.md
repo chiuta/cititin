@@ -20,7 +20,7 @@ orb.ro — medeniy tedbirler bazarında yegâne markadır; o, Citit În disiplin
 
 > «Ernesto Sábato ve Gellu Naum körlükke şuuraltına kirmek imkânı olaraq yaqlaşalar, lâkin Jung nazariyesindeki şuuraltından başqa bir şuuraltına. Körlük Gellu Naum içün insanını qaranlıqtan «yuvğan» alkimiyaviy yollardan biri ola.» — Dana Pârvan-Jenaru ([daa çoq oqu](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Men dünyağa papatya kibi inanam, çünki onı körem. Amma onı oylamayım, çünki oylamaq – añlamamaqtır. Dünya bizim onı oylamamız içün yaratılmadı (oylamaq – közleri sağlam olmamaqtır), belki ona baqmaq ve ona razı olmaq içün. […] Sevmek – ebediy masumiyettir, ve yeganesi masumiyet – oylamamaqtır.” — Fernando Pessoa
 
 ## Körünmez Adam
 

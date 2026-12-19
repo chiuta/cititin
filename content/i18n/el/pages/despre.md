@@ -20,7 +20,7 @@ summary: Σχετικά με το Citit În, το εργαστήριο ποίη�
 
 > «Ο Ernesto Sábato και ο Gellu Naum προσεγγίζουν την τύφλωση ως δυνατότητα εισόδου στο υποσυνείδητο, ένα υποσυνείδητο ωστόσο διαφορετικό από αυτό που θεωρητικοποίησε ο Jung. Η τύφλωση γίνεται για τον Gellu Naum μία από τις αλχημικές οδούς που «πλένουν» τον άνθρωπο από το σκοτάδι.» — Dana Pârvan-Jenaru ([διαβάστε περισσότερα](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> «Πιστεύω στον κόσμο όπως σε μια μαργαρίτα, επειδή τον βλέπω. Αλλά δεν τον σκέφτομαι, επειδή το να σκέφτεσαι είναι να μην καταλαβαίνεις. Ο κόσμος δεν φτιάχτηκε για να τον σκεφτόμαστε (το να σκέφτεσαι είναι να έχεις μάτια που δεν είναι καλά) αλλά για να τον κοιτάζουμε και να συμφωνούμε μαζί του. […] Το να αγαπάς είναι αιώνια αθωότητα, και η μόνη αθωότητα είναι το να μη σκέφτεσαι.» — Fernando Pessoa
 
 ## Ο Αόρατος Άνθρωπος
 

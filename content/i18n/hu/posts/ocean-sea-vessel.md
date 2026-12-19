@@ -1,20 +1,20 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: Óceán. Tenger. Edény.
+summary: Az edényben a víz csillog; a tengerben a víz sötét. A kis igazságnak világos szavai vannak; a nagy igazságnak nagy csendje. https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Óceán. Tenger. Edény.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+Az edényben a víz csillog; a tengerben a víz sötét.  
 
-The small truth has words which are clear; the great truth has great silence.
+A kis igazságnak világos szavai vannak; a nagy igazságnak nagy csendje.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Óceán. Tenger. Edény.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Óceán. Tenger. Edény.](/media/fb/233.jpg)
 
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Óceán. Tenger. Edény.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Óceán. Tenger. Edény.](/media/fb/234.jpg)

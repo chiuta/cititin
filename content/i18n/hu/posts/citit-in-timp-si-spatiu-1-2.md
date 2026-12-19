@@ -1,50 +1,50 @@
 ---
 title: Citit În idő és tér (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: “Éljetek a jelenben, mondjátok; éljetek csakis a jelenben. De én nem a jelent akarom, a valóságot akarom; létező dolgokat akarok, nem az időt, amely a dolgokat méri. Mi a jelen? Valami, ami a múlthoz és a jövőhöz viszonyul…
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Éljetek a jelenben, mondjátok;  
 
-live only in the present.
+éljetek csakis a jelenben.
 
-But I don´t want the present, I want reality;  
+De én nem a jelent akarom, a valóságot akarom;  
 
-I want existent things, not the time which measures  
+létező dolgokat akarok, nem az időt, amely a dolgokat  
 
-things.
+méri.
 
-What is the present?  
+Mi a jelen?  
 
-It´s something relative to the past and the future.  
+Valami, ami a múlthoz és a jövőhöz viszonyul.  
 
-It´s something that exists by virtue of other things  
+Valami, ami azért létezik, mert más dolgok  
 
-existing.  
+léteznek.  
 
-I only want reality, things without time present.
+Én csak a valóságot akarom, jelen idő nélküli dolgokat.
 
-I don´t want to include time in my scheme.  
+Nem akarom bevenni az időt a rendszerembe.  
 
-I don´t want to think of things as time-bound; I want to  
+Nem akarom a dolgokat időhöz kötötten gondolni; úgy akarom  
 
-think of them as things.  
+gondolni őket, mint dolgokat.  
 
-I don´t want to separate them from themselves, treating  
+Nem akarom elválasztani őket önmaguktól, jelen  
 
-them as things present.
+dolgokként kezelve őket.
 
-I shouldn´t even treat them as real things.  
+Még valódi dolgokként sem kellene kezelnem őket.  
 
-I shouldn´t treat them as anything.  
+Semmiként sem kellene kezelnem őket.  
 
-See them until I can´t think about them,  
+Nézni őket, míg gondolni nem tudok rájuk,  
 
-See them, without time and space,  
+Nézni őket, idő és tér nélkül,  
 
-See, and be able to put aside all but the seeable.  
+Nézni, és képesnek lenni félretenni mindent, ami nem látható.  
 
-This is the science of perception, which is no science at all.”
+Ez az érzékelés tudománya, amely egyáltalán nem tudomány.”
 
 Alberto Caeiro
 

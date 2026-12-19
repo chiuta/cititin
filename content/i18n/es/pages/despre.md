@@ -20,7 +20,7 @@ orb.ro es una marca única en el mercado de los eventos culturales, basada en la
 
 > «Ernesto Sábato y Gellu Naum abordan la ceguera como posibilidad de adentrarse en el subconsciente, pero un subconsciente teorizado de manera distinta a la de Jung. La ceguera se convierte para Gellu Naum en uno de los caminos alquímicos que «lavan» al hombre de la oscuridad.» — Dana Pârvan-Jenaru ([leer más](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Creo en el mundo como en una margarita, porque lo veo. Pero no pienso en él, porque pensar es no comprender. El mundo no se hizo para que pensáramos en él (pensar es tener los ojos enfermos) sino para mirarlo y estar de acuerdo. […] Amar es la inocencia eterna, y la única inocencia es no pensar.” — Fernando Pessoa
 
 ## El Hombre Invisible
 

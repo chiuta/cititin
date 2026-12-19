@@ -20,11 +20,11 @@ orb.ro është një markë e vetme në tregun e eventeve kulturore, e bazuar në
 
 > „Ernesto Sábato dhe Gellu Naum e trajtojnë verbërinë si mundësi për të depërtuar në nënndërgjegje, por një nënndërgjegje ndryshe nga ajo e teorizuar nga Jung. Verbëria bëhet për Gellu Naum një nga rrugët alkimike që e «pastrojnë» njeriun nga errësira.” — Dana Pârvan-Jenaru ([lexo më shumë](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Besoj në botën si në një margaritë, sepse e shoh. Por nuk mendoj për të, sepse të mendosh do të thotë të mos kuptosh. Bota nuk u bë që ne të mendojmë për të (të mendosh do të thotë të kesh sy që nuk janë të shëndoshë) por që ta shohim dhe të jemi në pajtim me të. […] Të duash është pafajësi e përjetshme, dhe e vetmja pafajësi është të mos mendosh.” — Fernando Pessoa
 
-## Omul Invizibil
+## Njeriu i Padukshëm
 
-Omul Invizibil është një serial teatri zhytës që portretizon njerëz dhe vende emblematike të lagjeve të Bukureshtit. I frymëzuar nga romanet me të njëjtin titull të H.G. Wells dhe Ralph Ellison, seriali trajton lirshëm faqet e padukshmërisë, nga diskriminimi shoqëror te format e ndryshme të vetësabotimit. Episodi 1 – „Cotrocirea” ishte një aplikim me publik i punishtes „Actorul Invizibil” (nëntor 2024, Kultur 21, Cotroceni).
+Njeriu i Padukshëm është një serial teatri zhytës që portretizon njerëz dhe vende emblematike të lagjeve të Bukureshtit. I frymëzuar nga romanet me të njëjtin titull të H.G. Wells dhe Ralph Ellison, seriali trajton lirshëm faqet e padukshmërisë, nga diskriminimi shoqëror te format e ndryshme të vetësabotimit. Episodi 1 – „Cotrocirea” ishte një aplikim me publik i punishtes „Aktori i Padukshëm” (nëntor 2024, Kultur 21, Cotroceni).
 
 ## Stacioni Voyager I
 

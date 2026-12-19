@@ -20,11 +20,11 @@ orb.ro, Citit În disiplinlerarası sanat laboratuvarının sürükleyici göste
 
 > „Ernesto Sábato ve Gellu Naum körlüğü bilinçaltına nüfuz etme imkânı olarak ele alır; ancak bu, Jung'unkinden farklı biçimde kuramlaştırılmış bir bilinçaltıdır. Körlük, Gellu Naum için insanı karanlıktan «arındıran» simya yollarından biri olur.” — Dana Pârvan-Jenaru ([devamını oku](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Dünyaya bir papatyaya inanır gibi inanıyorum, çünkü onu görüyorum. Ama onu düşünmüyorum, çünkü düşünmek anlamamaktır. Dünya, onu düşünelim diye yapılmadı (düşünmek, gözlerin iyi olmaması demektir); ona bakalım ve onunla uyum içinde olalım diye yapıldı. […] Sevmek sonsuz masumiyettir, tek masumiyet de düşünmemektir.” — Fernando Pessoa
 
 ## Omul Invizibil
 
-Omul Invizibil (Görünmez Adam), Bükreş'in mahallelerinden simge insanları ve mekânları anlatan sürükleyici bir tiyatro dizisidir. H.G. Wells ve Ralph Ellison'ın aynı adlı romanlarından esinlenen dizi, toplumsal ayrımcılıktan çeşitli kendi kendini baltalama biçimlerine kadar görünmezliğin yönlerini özgürce ele alır. 1. Bölüm – „Cotrocirea”, „Actorul Invizibil” atölyesinin izleyicili bir uygulamasıydı (Kasım 2024, Kultur 21, Cotroceni).
+Omul Invizibil (Görünmez Adam), Bükreş'in mahallelerinden simge insanları ve mekânları anlatan sürükleyici bir tiyatro dizisidir. H.G. Wells ve Ralph Ellison'ın aynı adlı romanlarından esinlenen dizi, toplumsal ayrımcılıktan çeşitli kendi kendini baltalama biçimlerine kadar görünmezliğin yönlerini özgürce ele alır. 1. Bölüm – „Cotrocirea”, „Görünmez Oyuncu” atölyesinin izleyicili bir uygulamasıydı (Kasım 2024, Kultur 21, Cotroceni).
 
 ## Voyager I İstasyonu
 

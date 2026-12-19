@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: ANDO KHER I, II, IIII
 summary: Jekh performativno serijalo 9, 10 thaj 11 oktombro, live, jekh virtualno kher kaj ćaće poeta, muzikantura, kompozitora, igrale vaćaren jekh pe aver ando kuxnja ando Bukureśti, Berlin thaj San Francisco ali varesar na ćhuven e angutha ko astal ando livingo ko Stanford.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

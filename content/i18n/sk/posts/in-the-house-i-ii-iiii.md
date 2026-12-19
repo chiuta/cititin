@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: V DOME I, II, IIII
 summary: Performatívny seriál 9., 10. a 11. októbra, naživo, virtuálny dom, v ktorom skutoční básnici, hudobníci, skladatelia a herci hovoria jeden cez druhého v kuchyni v Bukurešti, Berlíne a San Franciscu, ale akosi sa im darí nedržať lakte na stole v obývačke na Stanforde.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

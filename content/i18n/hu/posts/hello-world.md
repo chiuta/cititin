@@ -14,4 +14,4 @@ summary: „részben szín”? „szín:ek” „csak szín” „szín:hiányzi
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> stabilizátorok és rögzítők

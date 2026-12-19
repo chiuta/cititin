@@ -1,15 +1,15 @@
 ---
-title: “Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”
+title: „A tökéletes tisztaság lehetséges, ha az életedet egyetlen, vércsepp-fröccsel írt verssorrá változtatod.”
 summary: Költészet, és semmi más. https://www.facebook.com/events/222704841268203
 ---
-![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.” ](/media/2014/02/mishima-day-corect.jpg)
+![„A tökéletes tisztaság lehetséges, ha az életedet egyetlen, vércsepp-fröccsel írt verssorrá változtatod.” ](/media/2014/02/mishima-day-corect.jpg)
 
 Költészet, és semmi más.
 
 [https://www.facebook.com/events/222704841268203](https://www.facebook.com/events/222704841268203)
 
-![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”](/media/fb/053.jpg)
+![„A tökéletes tisztaság lehetséges, ha az életedet egyetlen, vércsepp-fröccsel írt verssorrá változtatod.”](/media/fb/053.jpg)
 
-![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”](/media/fb/228.jpg)
+![„A tökéletes tisztaság lehetséges, ha az életedet egyetlen, vércsepp-fröccsel írt verssorrá változtatod.”](/media/fb/228.jpg)
 
-![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”](/media/fb/235.jpg)
+![„A tökéletes tisztaság lehetséges, ha az életedet egyetlen, vércsepp-fröccsel írt verssorrá változtatod.”](/media/fb/235.jpg)

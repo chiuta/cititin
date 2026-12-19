@@ -14,4 +14,4 @@ summary: „делимично боја”? „коридор:е” „само 
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> стабилизатори&фиксатори

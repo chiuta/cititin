@@ -1,15 +1,15 @@
 ---
-title: “Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”
+title: „גאַנצע ריינקייט איז מעגלעך אויב דו פֿאַרוואַנדלסט דיין לעבן אין אַ פּאָעטישער שורה, געשריבן מיט אַ שפּריץ בלוט.“
 summary: פּאָעזיע און מער גאָרנישט. https://www.facebook.com/events/222704841268203
 ---
-![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.” ](/media/2014/02/mishima-day-corect.jpg)
+![„גאַנצע ריינקייט איז מעגלעך אויב דו פֿאַרוואַנדלסט דיין לעבן אין אַ פּאָעטישער שורה, געשריבן מיט אַ שפּריץ בלוט.“](/media/2014/02/mishima-day-corect.jpg)
 
 פּאָעזיע און מער גאָרנישט.
 
 [https://www.facebook.com/events/222704841268203](https://www.facebook.com/events/222704841268203)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/053.jpg)
+![„גאַנצע ריינקייט איז מעגלעך אויב דו פֿאַרוואַנדלסט דיין לעבן אין אַ פּאָעטישער שורה, געשריבן מיט אַ שפּריץ בלוט.“](/media/fb/053.jpg)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/228.jpg)
+![„גאַנצע ריינקייט איז מעגלעך אויב דו פֿאַרוואַנדלסט דיין לעבן אין אַ פּאָעטישער שורה, געשריבן מיט אַ שפּריץ בלוט.“](/media/fb/228.jpg)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/235.jpg)
+![„גאַנצע ריינקייט איז מעגלעך אויב דו פֿאַרוואַנדלסט דיין לעבן אין אַ פּאָעטישער שורה, געשריבן מיט אַ שפּריץ בלוט.“](/media/fb/235.jpg)

@@ -1,15 +1,15 @@
 ---
-title: “Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”
+title: „Doskonała czystość jest możliwa, jeśli swoje życie zamienisz w wers poezji napisany bryzgiem krwi.”
 summary: Tylko poezja. https://www.facebook.com/events/222704841268203
 ---
-![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.” ](/media/2014/02/mishima-day-corect.jpg)
+![„Doskonała czystość jest możliwa, jeśli swoje życie zamienisz w wers poezji napisany bryzgiem krwi.”](/media/2014/02/mishima-day-corect.jpg)
 
 Tylko poezja.
 
 [https://www.facebook.com/events/222704841268203](https://www.facebook.com/events/222704841268203)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/053.jpg)
+![Doskonała czystość jest możliwa, jeśli swoje życie zamienisz w wers poezji napisany bryzgiem krwi.](/media/fb/053.jpg)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/228.jpg)
+![Doskonała czystość jest możliwa, jeśli swoje życie zamienisz w wers poezji napisany bryzgiem krwi.](/media/fb/228.jpg)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/235.jpg)
+![Doskonała czystość jest możliwa, jeśli swoje życie zamienisz w wers poezji napisany bryzgiem krwi.](/media/fb/235.jpg)

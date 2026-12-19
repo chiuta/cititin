@@ -14,4 +14,4 @@ summary: „цвят:липсва“ „стомах:налице“
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> стабилизатори и фиксатори

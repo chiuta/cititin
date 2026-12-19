@@ -14,4 +14,4 @@ summary: “colour:missing” “stomach:present”
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> stabilizers & fixatives

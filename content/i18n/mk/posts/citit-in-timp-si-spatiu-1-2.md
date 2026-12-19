@@ -1,50 +1,34 @@
 ---
 title: Citit În време и простор (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: „Живеј, велиш, во сегашноста; живеј само во сегашноста. Но јас не ја сакам сегашноста, ја сакам реалноста; ги сакам постоечките нешта, не времето што ги мери нештата. Што е сегашноста? Нешто релативно спрема минатото и иднината…
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+„Живеј, велиш, во сегашноста;
+живеј само во сегашноста.
 
-live only in the present.
+Но јас не ја сакам сегашноста, ја сакам реалноста;
+ги сакам постоечките нешта, не времето што ги мери
+нештата.
 
-But I don´t want the present, I want reality;  
+Што е сегашноста?
+Нешто релативно спрема минатото и иднината.
+Нешто што постои благодарение на тоа што постојат
+други нешта.
+Јас сакам само реалност, нешта без сегашно време.
 
-I want existent things, not the time which measures  
+Не сакам да го вклучувам времето во својата замисла.
+Не сакам да ги мислам нештата како врзани за времето; сакам да
+ги мислам како нешта.
+Не сакам да ги одвојувам од самите себе, третирајќи ги
+како сегашни нешта.
 
-things.
-
-What is the present?  
-
-It´s something relative to the past and the future.  
-
-It´s something that exists by virtue of other things  
-
-existing.  
-
-I only want reality, things without time present.
-
-I don´t want to include time in my scheme.  
-
-I don´t want to think of things as time-bound; I want to  
-
-think of them as things.  
-
-I don´t want to separate them from themselves, treating  
-
-them as things present.
-
-I shouldn´t even treat them as real things.  
-
-I shouldn´t treat them as anything.  
-
-See them until I can´t think about them,  
-
-See them, without time and space,  
-
-See, and be able to put aside all but the seeable.  
-
-This is the science of perception, which is no science at all.”
+Не би требало ни да ги третирам како вистински нешта.
+Не би требало да ги третирам како ништо.
+Да ги гледам додека не можам повеќе да мислам за нив,
+Да ги гледам, без време и простор,
+Да гледам и да можам да го оставам настрана сѐ освен видливото.
+Тоа е науката на восприемањето, која воопшто не е наука.“
 
 Alberto Caeiro
 

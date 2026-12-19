@@ -127,7 +127,7 @@ for (const lang of LANGS) {
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
       ...(lazy ? { bodies: base + '/bodies.json' } : {}),
-      lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: 'eveniment'
+      lang, loc: ST.loc, ...(ST.names ? { names: ST.names } : {}), base, ogdir: ogDir(lang), langs: langLinks(), eventTag: 'eveniment'
     },
     T: I ? I.ui : {},
     posts: lazy ? posts.map(p => ({ ...p, h: '', x: '' })) : posts, pages: lazy ? pages.map(p => ({ ...p, h: '' })) : pages, IM: im, dims: lazy ? {} : dims, OG: posts.filter(ogOk).map(p => p.s)
@@ -182,7 +182,7 @@ ${extra}`;
     .replace(/href="\/articol\/([^"\/]+)\/"/g, `href="${URL_}${base}/articol/$1/"`)
     .replace(/href="\/eticheta\/([^"\/]+)\/"/g, `href="${URL_}${base}/#/eticheta/$1"`)
     .replace(/href="\/([a-z0-9-]+)\/"/g, (m, sl) => pageSlugs.has(sl) ? `href="${URL_}${base}/pagina/${sl}/"` : m);
-  const dateL = d => new Date(d).toLocaleDateString(ST.date || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const dateL = d => { const x = new Date(d); return ST.names ? `${x.getUTCDate()} ${ST.names.m[x.getUTCMonth()]} ${x.getUTCFullYear()}` : x.toLocaleDateString(ST.date || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
   const root = lang === 'ro' ? '../../' : '../../../'; // spre rădăcina site-ului
   function stub({ kind, slug, title, desc, image, date, tags, body }) {
     const path = `/${kind}/${slug}/`, url = URL_ + base + path;

@@ -1,12 +1,12 @@
 ---
-title: We know how valuable your time is so every Sunday we’ll waste one hour of it…
-summary: … so that you don’t have to. Just a thanks and 50 lei will do. Here you go – AI poetry job done:
+title: Sappiamo quanto è prezioso il tuo tempo, perciò ogni domenica ne sprecheremo un'ora…
+summary: … così non devi farlo tu. Bastano un grazie e 50 lei. Ecco fatto – lavoro di poesia AI compiuto:
 ---
-… so that you don’t have to.
+… così non devi farlo tu.
 
-Just a thanks and 50 lei will do.
+Bastano un grazie e 50 lei.
 
-Here you go – AI poetry job done:
+Ecco fatto – lavoro di poesia AI compiuto:
 
 ![](/media/2023/04/ai_v1.jpg)
 
@@ -16,7 +16,7 @@ Here you go – AI poetry job done:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/113.jpg)
+![Sappiamo quanto è prezioso il tuo tempo, perciò ogni domenica ne sprecheremo un'ora…](/media/fb/113.jpg)
 
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/121.jpg)
+![Sappiamo quanto è prezioso il tuo tempo, perciò ogni domenica ne sprecheremo un'ora…](/media/fb/121.jpg)

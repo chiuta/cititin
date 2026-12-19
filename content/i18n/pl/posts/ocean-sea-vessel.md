@@ -1,20 +1,20 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: Ocean. Morze. Naczynie.
+summary: Woda w naczyniu jest błyszcząca; woda w morzu jest ciemna. Mała prawda ma słowa jasne; wielka prawda ma wielką ciszę. https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Ocean. Morze. Naczynie.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+Woda w naczyniu jest błyszcząca; woda w morzu jest ciemna.  
 
-The small truth has words which are clear; the great truth has great silence.
+Mała prawda ma słowa jasne; wielka prawda ma wielką ciszę.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Ocean. Morze. Naczynie.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Ocean. Morze. Naczynie.](/media/fb/233.jpg)
 
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Ocean. Morze. Naczynie.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Ocean. Morze. Naczynie.](/media/fb/234.jpg)

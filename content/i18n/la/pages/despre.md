@@ -20,7 +20,7 @@ orb.ro est nomen singulare in foro eventuum culturalium, innixum experientia plu
 
 > „Ernesto Sábato et Gellu Naum caecitatem tractant ut facultatem in subconscientiam penetrandi, sed subconscientiam aliter quam Iungius theoreticam. Caecitas Gellu Naum una fit ex viis alchemicis quae hominem ab obscuritate «lavant».” — Dana Pârvan-Jenaru ([lege plura](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Mundum credo ut bellidem, quia eum video. Sed de eo non cogito, quia cogitare est non intellegere. Mundus non factus est ut de eo cogitemus (cogitare est oculos non sanos habere) sed ut eum aspiciamus et cum eo consentiamus. […] Amare est innocentia aeterna, et sola innocentia est non cogitare.” — Fernando Pessoa
 
 ## Homo Invisibilis
 

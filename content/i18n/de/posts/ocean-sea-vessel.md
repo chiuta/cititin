@@ -1,19 +1,19 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: Ozean. Meer. Gefäß.
+summary: Das Wasser im Gefäß glitzert; das Wasser im Meer ist dunkel. Die kleine Wahrheit hat klare Worte; die große Wahrheit hat großes Schweigen. https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Ozean. Meer. Gefäß.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+Das Wasser im Gefäß glitzert; das Wasser im Meer ist dunkel.  
 
-The small truth has words which are clear; the great truth has great silence.
+Die kleine Wahrheit hat klare Worte; die große Wahrheit hat großes Schweigen.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Ozean. Meer. Gefäß.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Ozean. Meer. Gefäß.](/media/fb/233.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Ozean. Meer. Gefäß.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Ozean. Meer. Gefäß.](/media/fb/234.jpg)

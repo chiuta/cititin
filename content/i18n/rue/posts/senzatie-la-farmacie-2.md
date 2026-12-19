@@ -30,7 +30,7 @@ summary: Клуж-Напока! Citit În і Центр ресурсів про 
 
 > **adiciglenean** · 2012-11-06
 >
-> О Context-Oriented Theatre:
+> О театрі, орієнтованім на контекст (Context-Oriented Theatre):
 > 
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 

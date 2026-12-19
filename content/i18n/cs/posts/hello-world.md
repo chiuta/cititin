@@ -14,4 +14,4 @@ summary: „částečně barva“? „barv:a“ „jen barva“ „barva:chybí�
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> stabilizátory a fixátory

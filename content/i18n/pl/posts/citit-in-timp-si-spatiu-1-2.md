@@ -1,50 +1,50 @@
 ---
 title: Citit În czas i przestrzeń (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something relative to the past and the future.
+summary: „Żyj, mówisz, w teraźniejszości; żyj tylko w teraźniejszości. Ale ja nie chcę teraźniejszości, chcę rzeczywistości; chcę rzeczy istniejących, nie czasu, który mierzy rzeczy. Czym jest teraźniejszość? Czymś względnym wobec przeszłości i przyszłości.
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+„Żyj, mówisz, w teraźniejszości;  
 
-live only in the present.
+żyj tylko w teraźniejszości.
 
-But I don´t want the present, I want reality;  
+Ale ja nie chcę teraźniejszości, chcę rzeczywistości;  
 
-I want existent things, not the time which measures  
+chcę rzeczy istniejących, nie czasu, który mierzy  
 
-things.
+rzeczy.
 
-What is the present?  
+Czym jest teraźniejszość?  
 
-It´s something relative to the past and the future.  
+Czymś względnym wobec przeszłości i przyszłości.  
 
-It´s something that exists by virtue of other things  
+Czymś, co istnieje dzięki temu, że istnieją  
 
-existing.  
+inne rzeczy.  
 
-I only want reality, things without time present.
+Chcę tylko rzeczywistości, rzeczy bez teraźniejszości czasu.
 
-I don´t want to include time in my scheme.  
+Nie chcę włączać czasu do mojego schematu.  
 
-I don´t want to think of things as time-bound; I want to  
+Nie chcę myśleć o rzeczach jako związanych z czasem; chcę  
 
-think of them as things.  
+myśleć o nich jako o rzeczach.  
 
-I don´t want to separate them from themselves, treating  
+Nie chcę oddzielać ich od nich samych, traktując  
 
-them as things present.
+je jako teraźniejsze.
 
-I shouldn´t even treat them as real things.  
+Nie powinienem nawet traktować ich jako rzeczy rzeczywistych.  
 
-I shouldn´t treat them as anything.  
+Nie powinienem traktować ich jako niczego.  
 
-See them until I can´t think about them,  
+Patrzeć na nie, aż nie będę mógł o nich myśleć,  
 
-See them, without time and space,  
+Patrzeć na nie, bez czasu i przestrzeni,  
 
-See, and be able to put aside all but the seeable.  
+Patrzeć i umieć odłożyć wszystko poza tym, co widzialne.  
 
-This is the science of perception, which is no science at all.”
+Oto nauka percepcji, która nie jest żadną nauką.”
 
 Alberto Caeiro
 

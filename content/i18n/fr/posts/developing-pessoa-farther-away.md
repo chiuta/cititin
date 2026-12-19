@@ -1,10 +1,10 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think…
+title: Développer Pessoa (plus loin)
+summary: Aimer, c’est l’innocence éternelle, et la seule innocence est de ne pas penser…
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![Développer Pessoa (plus loin)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence, And the only innocence is not to think…
+Aimer, c’est l’innocence éternelle, et la seule innocence est de ne pas penser…
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)
 

@@ -1,20 +1,20 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: 大洋。海。器。
+summary: 器の中の水は輝き、海の水は暗い。小さな真理には明晰な言葉があり、大きな真理には大いなる沈黙がある。 https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![大洋。海。器。](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+器の中の水は輝き、海の水は暗い。  
 
-The small truth has words which are clear; the great truth has great silence.
+小さな真理には明晰な言葉があり、大きな真理には大いなる沈黙がある。
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![大洋。海。器。](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![大洋。海。器。](/media/fb/233.jpg)
 
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![大洋。海。器。](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![大洋。海。器。](/media/fb/234.jpg)

@@ -2,7 +2,7 @@
 title: Sensation à la Pharmacie !
 summary: Cluj-Napoca ! Citit În et le Centre de ressources pour la communauté organisent du 10 au 18 novembre au Musée de la pharmacie, avec le soutien du Musée national d’histoire de la Transylvanie, un
 ---
-![Imagine](/media/2012/11/pharmacy-mic1.jpg)
+![Image](/media/2012/11/pharmacy-mic1.jpg)
 
 Cluj-Napoca ! Citit În et le Centre de ressources pour la communauté organisent du 10 au 18 novembre au Musée de la pharmacie, avec le soutien du Musée national d’histoire de la Transylvanie, un **atelier d’initiation au théâtre sensoriel-labyrinthe.**
 
@@ -22,24 +22,24 @@ voir plus bas, dans les commentaires, des détails sur le formateur et la métho
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre Teatrul Senzorial-Labirint:
+> À propos du Théâtre sensoriel-labyrinthe :
 > 
-> metodologie de teatru participativ cu o puternică tentă senzorială. Spre deosebire de discursul psihologic sau etic, dramaturgia teatrului senzorial-labirint se desfășoară mai mult la nivel de imagini arhetipale și poetică senzorială.
+> méthodologie de théâtre participatif à forte teinte sensorielle. Contrairement au discours psychologique ou éthique, la dramaturgie du théâtre sensoriel-labyrinthe se déploie davantage au niveau des images archétypales et de la poétique sensorielle.
 > 
-> Jocuri care re-activează emoțiile și creativitatea dezinhibată a copilului interior în tandem cu o teorie inovatoare privind rolul teatrului participativ în contextul societății actuale.
+> Des jeux qui réactivent les émotions et la créativité désinhibée de l’enfant intérieur, en tandem avec une théorie innovante sur le rôle du théâtre participatif dans le contexte de la société actuelle.
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre Context-Oriented Theatre:
+> À propos du Context-Oriented Theatre :
 > 
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre trainer:
+> À propos du formateur :
 > 
-> Adrian Ciglenean face parte din compania de teatru-senzorial labirint Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean fait partie de la compagnie de théâtre sensoriel-labyrinthe Citit În (https://cititin.wordpress.com/)
 > 
-> și este inițiatorul mișcării de teatru senzorial-labirint în România.
+> et il est l’initiateur du mouvement de théâtre sensoriel-labyrinthe en Roumanie.
 > 
 > http://www.fishingtonpost.ro/invitatul-saptamanii/14551-viata-intre-flash-mob-artist-si-teatru-pentru-sanatatea-comunitatilor-cu-adrian-ciglenean-teatrul-labirint/#.UJKRfo5Rq2w

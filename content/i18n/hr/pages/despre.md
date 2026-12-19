@@ -20,7 +20,7 @@ orb.ro je jedinstvena marka na tržištu kulturnih događaja, utemeljena na isku
 
 > „Ernesto Sábato i Gellu Naum slijepoću shvaćaju kao mogućnost prodora u podsvijest, no drukčije teoretiziranu od Jungove. Slijepoća za Gellua Nauma postaje jedan od alkemijskih putova koji čovjeka «ispiru» od tame.” — Dana Pârvan-Jenaru ([pročitaj više](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Vjerujem u svijet kao u tratinčicu, jer ga vidim. Ali ne mislim o njemu, jer misliti znači ne razumjeti. Svijet nije stvoren da bismo o njemu mislili (misliti znači imati oči koje nisu zdrave), nego da ga gledamo i da se s njim slažemo. […] Voljeti je vječna nevinost, a jedina nevinost je ne misliti.” — Fernando Pessoa
 
 ## Nevidljivi čovjek
 

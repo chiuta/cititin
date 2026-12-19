@@ -1,9 +1,9 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think… https://www.facebook.com/events/1462344170645584
+title: Pessoa-ի զարգացում (ավելի հեռու)
+summary: Սիրելը հավերժական անմեղություն է, և միակ անմեղությունը չմտածելն է… https://www.facebook.com/events/1462344170645584
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![Pessoa-ի զարգացում (ավելի հեռու)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence, And the only innocence is not to think…
+Սիրելը հավերժական անմեղություն է, և միակ անմեղությունը չմտածելն է…
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)

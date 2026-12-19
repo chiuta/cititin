@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: A HÁZBAN I, II, IIII
 summary: Előadás-sorozat október 9-én, 10-én és 11-én, élőben: egy virtuális ház, amelyben igazi költők, zenészek, zeneszerzők és színészek egymás szavába vágva beszélnek a konyhában Bukarestben, Berlinben és San Franciscóban.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

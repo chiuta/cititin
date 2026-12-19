@@ -16,7 +16,7 @@ summary: … για να μη χρειάζεται να το κάνετε εσε
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/113.jpg)
+![Ξέρουμε πόσο πολύτιμος είναι ο χρόνος σας, γι’ αυτό κάθε Κυριακή θα σπαταλάμε μία ώρα του…](/media/fb/113.jpg)
 
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/121.jpg)
+![Ξέρουμε πόσο πολύτιμος είναι ο χρόνος σας, γι’ αυτό κάθε Κυριακή θα σπαταλάμε μία ώρα του…](/media/fb/121.jpg)

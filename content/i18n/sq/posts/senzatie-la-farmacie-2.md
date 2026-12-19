@@ -30,7 +30,7 @@ shihni më poshtë, në komente, detaje për trajnerin dhe metodën.
 
 > **adiciglenean** · 2012-11-06
 >
-> Për Context-Oriented Theatre:
+> Për Teatrin e Orientuar nga Konteksti (Context-Oriented Theatre):
 > 
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 

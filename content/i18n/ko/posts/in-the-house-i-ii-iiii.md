@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: 집 안에서 I, II, IIII
 summary: 10월 9일, 10일, 11일 라이브로 펼쳐지는 퍼포먼스 시리즈. 진짜 시인, 음악가, 작곡가, 배우들이 부쿠레슈티, 베를린, 샌프란시스코의 부엌에서 서로 말을 겹치며 이야기하는 가상의 집, 그러면서도 어떻게든 Stanford 거실에서 식탁에 팔꿈치를 올리지 않는 데 성공합니다.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

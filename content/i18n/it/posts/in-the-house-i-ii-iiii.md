@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: IN CASA I, II, IIII
 summary: Una serie performativa il 9, 10 e 11 ottobre, dal vivo, una casa virtuale in cui veri poeti, musicisti, compositori, attori parlano l'uno sull'altro in cucina a Bucarest, Berlino e San Francisco
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

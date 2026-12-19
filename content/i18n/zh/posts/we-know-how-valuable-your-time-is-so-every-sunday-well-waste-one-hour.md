@@ -1,12 +1,12 @@
 ---
-title: We know how valuable your time is so every Sunday we’ll waste one hour of it…
-summary: … so that you don’t have to. Just a thanks and 50 lei will do. Here you go – AI poetry job done:
+title: 我们知道你的时间有多宝贵,所以每个星期日我们都会替你浪费其中一小时……
+summary: ……这样你就不必自己浪费了。 只需一句谢谢和50列伊就行。 给你——AI 诗歌任务完成:
 ---
-… so that you don’t have to.
+……这样你就不必自己浪费了。
 
-Just a thanks and 50 lei will do.
+只需一句谢谢和50列伊就行。
 
-Here you go – AI poetry job done:
+给你——AI 诗歌任务完成:
 
 ![](/media/2023/04/ai_v1.jpg)
 
@@ -16,6 +16,6 @@ Here you go – AI poetry job done:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/113.jpg)
+![我们知道你的时间有多宝贵,所以每个星期日我们都会替你浪费其中一小时……](/media/fb/113.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/121.jpg)
+![我们知道你的时间有多宝贵,所以每个星期日我们都会替你浪费其中一小时……](/media/fb/121.jpg)

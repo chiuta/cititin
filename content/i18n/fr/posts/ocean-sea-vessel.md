@@ -1,20 +1,20 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark.
+title: Océan. Mer. Récipient.
+summary: L’eau d’un récipient est scintillante ; l’eau de la mer est sombre.
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Océan. Mer. Récipient.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.
+L’eau d’un récipient est scintillante ; l’eau de la mer est sombre.
 
-The small truth has words which are clear; the great truth has great silence.
+La petite vérité a des mots clairs ; la grande vérité a un grand silence.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Océan. Mer. Récipient.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Océan. Mer. Récipient.](/media/fb/233.jpg)
 
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Océan. Mer. Récipient.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Océan. Mer. Récipient.](/media/fb/234.jpg)

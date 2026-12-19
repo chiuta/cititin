@@ -44,7 +44,32 @@
     "locale": "ro_RO",
     "loc": "ro-RO",
     "rss": "Neve articolura katar ORB — Citit În",
-    "date": "ro-RO"
+    "date": "ro-RO",
+    "names": {
+      "m": [
+        "Ianuar",
+        "Februar",
+        "Mart",
+        "April",
+        "Mai",
+        "Iunie",
+        "Iulie",
+        "August",
+        "Septembar",
+        "Octombar",
+        "Noembar",
+        "Decembar"
+      ],
+      "w": [
+        "Duminika",
+        "Luni",
+        "Marci",
+        "Mercuri",
+        "Joi",
+        "Vineri",
+        "Sămbata"
+      ]
+    }
   },
   "ui": {
     "Automată": "Automatikano",

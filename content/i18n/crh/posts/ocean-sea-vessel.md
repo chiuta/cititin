@@ -1,20 +1,20 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: Okean. Deñiz. Qap.
+summary: Qaptaki suv parlaq; deñizdeki suv qaranğı. Kiçik aqiqatnıñ añlaşıqlı sözleri bar; büyük aqiqatnıñ büyük sükûtı bar. https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Okean. Deñiz. Qap.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+Qaptaki suv parlaq; deñizdeki suv qaranğı.  
 
-The small truth has words which are clear; the great truth has great silence.
+Kiçik aqiqatnıñ añlaşıqlı sözleri bar; büyük aqiqatnıñ büyük sükûtı bar.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Okean. Deñiz. Qap.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Okean. Deñiz. Qap.](/media/fb/233.jpg)
 
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Okean. Deñiz. Qap.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Okean. Deñiz. Qap.](/media/fb/234.jpg)

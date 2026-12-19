@@ -14,4 +14,4 @@ summary: « couleur:absente » « estomac:présent »
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> stabilisateurs & fixateurs

@@ -22,24 +22,24 @@ see below, in the comments, details about the trainer and the method.
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre Teatrul Senzorial-Labirint:
-> 
-> metodologie de teatru participativ cu o puternică tentă senzorială. Spre deosebire de discursul psihologic sau etic, dramaturgia teatrului senzorial-labirint se desfășoară mai mult la nivel de imagini arhetipale și poetică senzorială.
-> 
-> Jocuri care re-activează emoțiile și creativitatea dezinhibată a copilului interior în tandem cu o teorie inovatoare privind rolul teatrului participativ în contextul societății actuale.
+> About Sensory-Labyrinth Theatre:
+>
+> a participatory theatre methodology with a strong sensory tint. Unlike psychological or ethical discourse, the dramaturgy of sensory-labyrinth theatre unfolds more at the level of archetypal images and sensory poetics.
+>
+> Games that reactivate the emotions and the uninhibited creativity of the inner child, in tandem with an innovative theory on the role of participatory theatre in the context of today’s society.
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre Context-Oriented Theatre:
-> 
+> About Context-Oriented Theatre:
+>
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre trainer:
-> 
-> Adrian Ciglenean face parte din compania de teatru-senzorial labirint Citit În (https://cititin.wordpress.com/)
-> 
-> și este inițiatorul mișcării de teatru senzorial-labirint în România.
-> 
+> About the trainer:
+>
+> Adrian Ciglenean is part of the sensory-labyrinth theatre company Citit În (https://cititin.wordpress.com/)
+>
+> and is the initiator of the sensory-labyrinth theatre movement in Romania.
+>
 > http://www.fishingtonpost.ro/invitatul-saptamanii/14551-viata-intre-flash-mob-artist-si-teatru-pentru-sanatatea-comunitatilor-cu-adrian-ciglenean-teatrul-labirint/#.UJKRfo5Rq2w

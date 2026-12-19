@@ -2,7 +2,7 @@
 title: Eczanede Sansasyon!
 summary: Cluj-Napoca! Citit În ve Topluluk Kaynak Merkezi, Ulusal Transilvanya Tarihi Müzesi'nin desteğiyle 10–18 Kasım tarihleri arasında Eczacılık Müzesi'nde bir giriş niteliğinde duyusal-labirent tiyatro atölyesi düzenliyor.
 ---
-![Imagine](/media/2012/11/pharmacy-mic1.jpg)
+![Görsel](/media/2012/11/pharmacy-mic1.jpg)
 
 Cluj-Napoca! Citit În ve Topluluk Kaynak Merkezi, Ulusal Transilvanya Tarihi Müzesi'nin desteğiyle 10–18 Kasım tarihleri arasında Eczacılık Müzesi'nde bir **giriş niteliğinde duyusal-labirent tiyatro atölyesi** düzenliyor.
 

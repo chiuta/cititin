@@ -20,7 +20,7 @@ orb.ro je jedinečná značka na trhu kulturních akcí, opřená o více než 1
 
 > „Ernesto Sábato a Gellu Naum pojímají slepotu jako možnost proniknout do podvědomí, avšak do podvědomí jinak teoretizovaného než u Junga. Slepota se pro Gellu Nauma stává jednou z alchymistických cest, které člověka „omývají“ od tmy.“ — Dana Pârvan-Jenaru ([číst dál](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „Věřím ve svět jako v sedmikrásku, protože ji vidím. Ale nemyslím na něj, protože myslet znamená nerozumět. Svět nebyl stvořen proto, abychom o něm přemýšleli (přemýšlet znamená mít nemocné oči), ale abychom se na něj dívali a byli s ním ve shodě. […] Milovat je věčná nevinnost, a jediná nevinnost je nemyslet.“ — Fernando Pessoa
 
 ## Neviditelný muž
 

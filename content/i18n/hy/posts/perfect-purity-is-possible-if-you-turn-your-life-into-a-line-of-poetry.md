@@ -1,15 +1,15 @@
 ---
-title: “Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”
+title: «Կատարյալ մաքրությունը հնարավոր է, եթե քո կյանքը դարձնես արյան շիթով գրված պոեզիայի մի տող»։
 summary: Պոեզիա և ուրիշ ոչինչ։ https://www.facebook.com/events/222704841268203
 ---
-![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.” ](/media/2014/02/mishima-day-corect.jpg)
+![«Կատարյալ մաքրությունը հնարավոր է, եթե քո կյանքը դարձնես արյան շիթով գրված պոեզիայի մի տող»։ ](/media/2014/02/mishima-day-corect.jpg)
 
 Պոեզիա և ուրիշ ոչինչ։
 
 [https://www.facebook.com/events/222704841268203](https://www.facebook.com/events/222704841268203)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/053.jpg)
+![«Կատարյալ մաքրությունը հնարավոր է, եթե քո կյանքը դարձնես արյան շիթով գրված պոեզիայի մի տող»։](/media/fb/053.jpg)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/228.jpg)
+![«Կատարյալ մաքրությունը հնարավոր է, եթե քո կյանքը դարձնես արյան շիթով գրված պոեզիայի մի տող»։](/media/fb/228.jpg)
 
-![Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.](/media/fb/235.jpg)
+![«Կատարյալ մաքրությունը հնարավոր է, եթե քո կյանքը դարձնես արյան շիթով գրված պոեզիայի մի տող»։](/media/fb/235.jpg)

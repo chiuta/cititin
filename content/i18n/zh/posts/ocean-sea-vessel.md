@@ -1,19 +1,19 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: 海洋。大海。容器。
+summary: 容器里的水澄澈闪亮;大海里的水幽暗深沉。 小真理有清晰的言语;大真理有伟大的沉默。 https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![海洋。大海。容器。](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+容器里的水澄澈闪亮;大海里的水幽暗深沉。  
 
-The small truth has words which are clear; the great truth has great silence.
+小真理有清晰的言语;大真理有伟大的沉默。
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![海洋。大海。容器。](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![海洋。大海。容器。](/media/fb/233.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![海洋。大海。容器。](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![海洋。大海。容器。](/media/fb/234.jpg)

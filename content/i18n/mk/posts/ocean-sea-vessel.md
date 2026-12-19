@@ -1,8 +1,8 @@
 ---
-title: Ocean. Sea. Vessel.
+title: Океан. Море. Сад.
 summary: Водата во садот е светкава; водата во морето е темна. Малата вистина има јасни зборови; големата вистина има голем молк. https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Океан. Море. Сад.](/media/2014/03/tagore-final.jpg)
 
 Водата во садот е светкава; водата во морето е темна.  
 
@@ -10,11 +10,11 @@ summary: Водата во садот е светкава; водата во м�
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Океан. Море. Сад.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Океан. Море. Сад.](/media/fb/233.jpg)
 
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Океан. Море. Сад.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Океан. Море. Сад.](/media/fb/234.jpg)

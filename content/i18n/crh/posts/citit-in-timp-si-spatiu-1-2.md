@@ -1,50 +1,33 @@
 ---
 title: Citit În zamanda ve mekânda (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things.
+summary: “Yaşa, deysiñ, şimdiki zamanda; yalıñız şimdiki zamanda yaşa. Amma men şimdiki zamanı istemem, aqiqatnı isteyim; zamanını ölçken şeylerni degil, bar olğan şeylerni isteyim.
 ---
 ![Citit În zamanda ve mekânda afişası](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Yaşa, deysiñ, şimdiki zamanda;  
+yalıñız şimdiki zamanda yaşa.  
+Amma men şimdiki zamanı istemem, aqiqatnı isteyim;  
+zamanını ölçken şeylerni degil,  
+bar olğan şeylerni isteyim.
 
-live only in the present.
+Şimdiki zaman nedir?  
+O keçmişke ve kelecekke nisbeten bir şeydir.  
+O, başqa şeylerniñ bar olması sebebinden  
+bar olğan bir şeydir.  
+Men yalıñız aqiqatnı isteyim, şimdiki zamansız şeylerni.
 
-But I don´t want the present, I want reality;  
+Men zamanını şemama kirsetmege istemem.  
+Şeylerni zamanğa bağlı olaraq oylamağa istemem; olarnı  
+şeyler olaraq oylamağa isteyim.  
+Olarnı özlerinden ayırmağa, olarnı  
+şimdiki şeyler kibi qabul etmege istemem.
 
-I want existent things, not the time which measures  
-
-things.
-
-What is the present?  
-
-It´s something relative to the past and the future.  
-
-It´s something that exists by virtue of other things  
-
-existing.  
-
-I only want reality, things without time present.
-
-I don´t want to include time in my scheme.  
-
-I don´t want to think of things as time-bound; I want to  
-
-think of them as things.  
-
-I don´t want to separate them from themselves, treating  
-
-them as things present.
-
-I shouldn´t even treat them as real things.  
-
-I shouldn´t treat them as anything.  
-
-See them until I can´t think about them,  
-
-See them, without time and space,  
-
-See, and be able to put aside all but the seeable.  
-
-This is the science of perception, which is no science at all.”
+Hatta olarnı aqiqiy şeyler olaraq qabul etmemelim.  
+Olarnı hiç bir şey olaraq qabul etmemelim.  
+Olarnı oylap olmağanımca körmeli,  
+Olarnı zamansız ve mekânsız körmeli,  
+Körmeli ve körüle bilgennen başqa er şeyni bir yanğa qoya bilmeli.  
+Bu, hiç bir ilim olmağan idrak ilmidir.”
 
 Alberto Caeiro
 

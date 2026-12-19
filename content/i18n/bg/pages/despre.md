@@ -20,7 +20,7 @@ orb.ro е уникална марка на пазара на културни с
 
 > „Ernesto Sábato и Gellu Naum разглеждат слепотата като възможност за проникване в подсъзнанието, но в подсъзнание, различно от теоретизираното от Юнг. За Gellu Naum слепотата се превръща в един от алхимичните пътища, които „измиват“ човека от мрака.“ — Dana Pârvan-Jenaru ([прочетете повече](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „Вярвам в света като в маргаритка, защото го виждам. Но не мисля за него, защото да мислиш означава да не разбираш. Светът не е създаден, за да мислим за него (да мислиш е да имаш болни очи), а за да го гледаме и да сме в съгласие с него. […] Да обичаш е вечна невинност, а единствената невинност е да не мислиш.“ — Fernando Pessoa
 
 ## Невидимият човек
 

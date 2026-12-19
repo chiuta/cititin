@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: NA CASA I, II, IIII
 summary: Uma série performativa a 9, 10 e 11 de outubro, ao vivo, uma casa virtual onde poetas verdadeiros, músicos, compositores e atores falam uns por cima dos outros na cozinha, em Bucareste, Berlim e São Francisco, mas de algum modo conseguem não pôr os cotovelos na mesa na sala de Stanford.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

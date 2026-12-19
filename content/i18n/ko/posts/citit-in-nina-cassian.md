@@ -8,6 +8,6 @@ summary: “우리는 Mallarmé의 광신도였다 (…). 우리는 주변의 �
 
 Nina Cassian – 촉각 초상 – [촉각 이미지](https://tactileimages.org/ro/istorie/personalitati/nina-cassian/)
 
-A46의 자택에서 만난 Nina Cassian – [Venue for bubbles & more](http://Venue%20for%20bubbles%20&%20more)
+A46의 자택에서 만난 Nina Cassian – [거품 등을 위한 장소](http://Venue%20for%20bubbles%20&%20more)
 
 행사 링크: [facebook](https://www.facebook.com/events/6117271495003412), [instagram](https://www.instagram.com/cititin23/), [twitter](https://twitter.com/citit_in)

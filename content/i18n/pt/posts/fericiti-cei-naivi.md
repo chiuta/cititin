@@ -2,7 +2,7 @@
 title: Bem-aventurados os ingénuos …
 summary: … porque deles é a poesia derradeira que os de olhos fechados querem ler primeiro. Detalhes do evento: https://www.facebook.com/events/149110281944753/ Obrigado, Vali Petridean, pelo direito de usar a ilustração de fundo
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Bem-aventurados os ingénuos ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … porque deles é a poesia derradeira que os de olhos fechados querem ler primeiro.
 

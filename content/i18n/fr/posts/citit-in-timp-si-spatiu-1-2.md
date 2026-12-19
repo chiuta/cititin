@@ -1,50 +1,50 @@
 ---
 title: Citit În temps et espace (1)
-summary: “Live, you say, in the present;
+summary: « Vis, dis-tu, dans le présent ;
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;
+« Vis, dis-tu, dans le présent ;
 
-live only in the present.
+vis seulement dans le présent.
 
-But I don´t want the present, I want reality;
+Mais je ne veux pas du présent, je veux la réalité ;
 
-I want existent things, not the time which measures
+je veux les choses qui existent, non le temps qui mesure
 
-things.
+les choses.
 
-What is the present?
+Qu’est-ce que le présent ?
 
-It´s something relative to the past and the future.
+C’est quelque chose de relatif au passé et au futur.
 
-It´s something that exists by virtue of other things
+C’est quelque chose qui existe en vertu d’autres choses
 
-existing.
+qui existent.
 
-I only want reality, things without time present.
+Je ne veux que la réalité, les choses sans temps présent.
 
-I don´t want to include time in my scheme.
+Je ne veux pas inclure le temps dans mon schéma.
 
-I don´t want to think of things as time-bound; I want to
+Je ne veux pas penser les choses comme liées au temps ; je veux
 
-think of them as things.
+les penser comme des choses.
 
-I don´t want to separate them from themselves, treating
+Je ne veux pas les séparer d’elles-mêmes, en les traitant
 
-them as things present.
+comme des choses présentes.
 
-I shouldn´t even treat them as real things.
+Je ne devrais même pas les traiter comme des choses réelles.
 
-I shouldn´t treat them as anything.
+Je ne devrais les traiter comme rien.
 
-See them until I can´t think about them,
+Les voir jusqu’à ne plus pouvoir penser à elles,
 
-See them, without time and space,
+les voir, sans temps ni espace,
 
-See, and be able to put aside all but the seeable.
+voir, et pouvoir mettre de côté tout sauf le visible.
 
-This is the science of perception, which is no science at all.”
+Telle est la science de la perception, qui n’est aucune science. »
 
 Alberto Caeiro
 

@@ -1,50 +1,50 @@
 ---
 title: Citit În zaman ve mekânda (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: “Şimdide yaşa, diyorsun; yalnızca şimdide yaşa. Ama ben şimdiyi istemiyorum, gerçekliği istiyorum; var olan şeyleri istiyorum, şeyleri ölçen zamanı değil. Şimdi nedir? Geçmişe ve geleceğe göre ...
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Şimdide yaşa, diyorsun;  
 
-live only in the present.
+yalnızca şimdide yaşa.
 
-But I don´t want the present, I want reality;  
+Ama ben şimdiyi istemiyorum, gerçekliği istiyorum;  
 
-I want existent things, not the time which measures  
+var olan şeyleri istiyorum, şeyleri ölçen  
 
-things.
+zamanı değil.
 
-What is the present?  
+Şimdi nedir?  
 
-It´s something relative to the past and the future.  
+Geçmişe ve geleceğe göre bir şey.  
 
-It´s something that exists by virtue of other things  
+Başka şeylerin var olması sayesinde  
 
-existing.  
+var olan bir şey.  
 
-I only want reality, things without time present.
+Ben yalnızca gerçekliği istiyorum, şimdiki zamanı olmayan şeyleri.
 
-I don´t want to include time in my scheme.  
+Zamanı şemama katmak istemiyorum.  
 
-I don´t want to think of things as time-bound; I want to  
+Şeyleri zamana bağlı olarak düşünmek istemiyorum; onları  
 
-think of them as things.  
+şey olarak düşünmek istiyorum.  
 
-I don´t want to separate them from themselves, treating  
+Onları kendilerinden ayırmak, şimdiki şeyler diye ele almak  
 
-them as things present.
+istemiyorum.
 
-I shouldn´t even treat them as real things.  
+Onlara gerçek şeyler diye bile davranmamalıyım.  
 
-I shouldn´t treat them as anything.  
+Onlara hiçbir şey diye davranmamalıyım.  
 
-See them until I can´t think about them,  
+Onları artık düşünemeyene dek görmek,  
 
-See them, without time and space,  
+Onları zamansız ve mekânsız görmek,  
 
-See, and be able to put aside all but the seeable.  
+Görmek ve görülebilir olandan başka her şeyi bir kenara koyabilmek.  
 
-This is the science of perception, which is no science at all.”
+Bu, algının bilimidir; hiç de bir bilim değildir.”
 
 Alberto Caeiro
 

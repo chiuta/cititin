@@ -1,9 +1,9 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think… https://www.facebook.com/events/1462344170645584
+title: Zhvillimi i Pessoa-s (më larg)
+summary: Të duash është pafajësi e përjetshme, dhe e vetmja pafajësi është të mos mendosh… https://www.facebook.com/events/1462344170645584
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![Zhvillimi i Pessoa-s (më larg)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence, And the only innocence is not to think…
+Të duash është pafajësi e përjetshme, dhe e vetmja pafajësi është të mos mendosh…
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)

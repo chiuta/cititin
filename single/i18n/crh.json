@@ -44,7 +44,32 @@
     "locale": "crh_UA",
     "loc": "crh",
     "rss": "ORB — Citit În saytınıñ soñki makaleleri",
-    "date": "crh"
+    "date": "crh",
+    "names": {
+      "m": [
+        "Yanvar",
+        "Fevral",
+        "Mart",
+        "Aprel",
+        "Mayıs",
+        "İyun",
+        "İyul",
+        "Avgust",
+        "Sentâbr",
+        "Oktâbr",
+        "Noyabr",
+        "Dekabr"
+      ],
+      "w": [
+        "Bazar",
+        "Bazar ertesi",
+        "Salı",
+        "Çarşembe",
+        "Cumaaqşamı",
+        "Cuma",
+        "Cumaertesi"
+      ]
+    }
   },
   "ui": {
     "Automată": "Avtomatik",

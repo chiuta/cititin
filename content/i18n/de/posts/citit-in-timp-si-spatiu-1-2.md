@@ -1,50 +1,50 @@
 ---
 title: Citit În Zeit und Raum (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: „Lebe, sagst du, in der Gegenwart; lebe nur in der Gegenwart. Aber ich will nicht die Gegenwart, ich will die Wirklichkeit; ich will existierende Dinge, nicht die Zeit, die die Dinge misst. Was ist die Gegenwart? Etwas 
 ---
 ![Plakat-citit-in-zeit-und-raum](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+„Lebe, sagst du, in der Gegenwart;  
 
-live only in the present.
+lebe nur in der Gegenwart.
 
-But I don´t want the present, I want reality;  
+Aber ich will nicht die Gegenwart, ich will die Wirklichkeit;  
 
-I want existent things, not the time which measures  
+ich will existierende Dinge, nicht die Zeit, die die  
 
-things.
+Dinge misst.
 
-What is the present?  
+Was ist die Gegenwart?  
 
-It´s something relative to the past and the future.  
+Etwas, das sich auf Vergangenheit und Zukunft bezieht.  
 
-It´s something that exists by virtue of other things  
+Etwas, das existiert, weil andere Dinge  
 
-existing.  
+existieren.  
 
-I only want reality, things without time present.
+Ich will nur die Wirklichkeit, Dinge ohne gegenwärtige Zeit.
 
-I don´t want to include time in my scheme.  
+Ich will die Zeit nicht in mein System aufnehmen.  
 
-I don´t want to think of things as time-bound; I want to  
+Ich will die Dinge nicht als zeitgebunden denken; ich will sie  
 
-think of them as things.  
+als Dinge denken.  
 
-I don´t want to separate them from themselves, treating  
+Ich will sie nicht von sich selbst trennen, indem ich sie  
 
-them as things present.
+als gegenwärtige Dinge behandle.
 
-I shouldn´t even treat them as real things.  
+Ich dürfte sie nicht einmal als wirkliche Dinge behandeln.  
 
-I shouldn´t treat them as anything.  
+Ich dürfte sie als gar nichts behandeln.  
 
-See them until I can´t think about them,  
+Sie ansehen, bis ich nicht mehr an sie denken kann,  
 
-See them, without time and space,  
+Sie ansehen, ohne Zeit und Raum,  
 
-See, and be able to put aside all but the seeable.  
+Ansehen und alles beiseitelegen können außer dem Sichtbaren.  
 
-This is the science of perception, which is no science at all.”
+Das ist die Wissenschaft der Wahrnehmung, die gar keine Wissenschaft ist.“
 
 Alberto Caeiro
 

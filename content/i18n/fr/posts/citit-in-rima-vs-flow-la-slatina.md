@@ -18,4 +18,4 @@ Détails de l’événement :
 
 > **adiciglenean** · 2013-06-13
 >
-> copyright photo: Cojocar Vitalie
+> copyright photo : Cojocar Vitalie

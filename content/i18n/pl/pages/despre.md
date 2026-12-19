@@ -20,7 +20,7 @@ orb.ro to unikatowa marka na rynku wydarzeń kulturalnych, oparta na doświadcze
 
 > „Ernesto Sábato i Gellu Naum traktują ślepotę jako możliwość przeniknięcia w podświadomość, jednak inną podświadomość niż ta, którą teoretyzował Jung. Ślepota staje się dla Gellu Nauma jedną z dróg alchemicznych, które «obmywają» człowieka z ciemności.” — Dana Pârvan-Jenaru ([czytaj więcej](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „Wierzę w świat jak w stokrotkę, bo go widzę. Ale nie myślę o nim, bo myśleć to nie rozumieć. Świat nie został stworzony po to, żebyśmy o nim myśleli (myśleć to mieć chore oczy), lecz po to, by na niego patrzeć i się z nim zgadzać. […] Kochać to wieczna niewinność, a jedyną niewinnością jest nie myśleć.” — Fernando Pessoa
 
 ## Niewidzialny Człowiek
 

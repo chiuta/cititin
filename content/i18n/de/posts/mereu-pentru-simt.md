@@ -12,4 +12,4 @@ summary:
 
 > **adiciglenean** · 2012-10-17
 >
-> în fine, cât se va putea
+> jedenfalls, solange es geht

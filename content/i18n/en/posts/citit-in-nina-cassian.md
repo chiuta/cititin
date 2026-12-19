@@ -1,8 +1,8 @@
 ---
 title: citit în nina cassian
-summary: “Eram fanaticii lui Mallarmé (…). Eram avangardiști în artă, asemenea atâtor altora din jurul nostru, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, alții de pe alte
+summary: “We were fanatics of Mallarmé (…). We were avant-gardists in art, like so many others around us, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, others from other
 ---
-“Eram fanaticii lui Mallarmé (…). Eram avangardiști în artă, asemenea atâtor altora din jurul nostru, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, alții de pe alte meleaguri, Tristan Tzara, Éluard, Breton, Jarry, ne încântau imaginile din *Minotaure*, Kandinsky, poemele lui Maiakovski și toate formele de inovații.”
+“We were fanatics of Mallarmé (…). We were avant-gardists in art, like so many others around us, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, others from other lands, Tristan Tzara, Éluard, Breton, Jarry, we were delighted by the images in *Minotaure*, Kandinsky, Mayakovsky’s poems and all forms of innovation.”
 
 Nina Cassian from A to Z on [scena9](https://www.scena9.ro/article/nina-cassian-de-la-a-la-z)
 

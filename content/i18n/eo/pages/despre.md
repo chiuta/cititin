@@ -20,7 +20,7 @@ orb.ro estas unika marko en la merkato de kulturaj eventoj, bazita sur la sperto
 
 > „Ernesto Sábato kaj Gellu Naum aliras la blindecon kiel eblecon penetri en la subkonscion, tamen alian subkonscion ol tiu teoriigita de Jung. La blindeco fariĝas por Gellu Naum unu el la alĥemiaj vojoj, kiuj «lavas» la homon de la mallumo.” — Dana Pârvan-Jenaru ([legu pli](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Mi kredas je la mondo kiel je lekanto, ĉar mi vidas ĝin. Sed mi ne pensas pri ĝi, ĉar pensi estas ne kompreni. La mondo ne estis farita, por ke ni pensu pri ĝi (pensi estas havi malsanajn okulojn), sed por ke ni rigardu ĝin kaj konsentu kun ĝi. […] Ami estas eterna senkulpeco, kaj la sola senkulpeco estas ne pensi.” — Fernando Pessoa
 
 ## La Nevidebla Homo
 

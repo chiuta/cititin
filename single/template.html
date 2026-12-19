@@ -49,7 +49,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const NEXT_EVENT = Date.parse('2026-12-27T17:00:00+02:00'); // duminică 27 decembrie 2026, ora 17:00 (București)
-const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmt = d => { const x = new Date(d); return cfg.names ? `${x.getUTCDate()} ${cfg.names.m[x.getUTCMonth()]} ${x.getUTCFullYear()}` : x.toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
 const pageSlugs = new Set(pages.map(p => p.s));
 const bySlug = new Map(posts.map(p => [p.s, p]));
 const tags = new Map();
@@ -778,7 +778,7 @@ function hero() {
 function cdBar() {
   if (Date.now() >= NEXT_EVENT) return; // închiderea ține doar până la reîncărcarea paginii (nu se salvează nimic)
   const bar = document.createElement('div'); bar.id = 'cdbar'; bar.className = 'cdbar noprint'; bar.setAttribute('role', 'timer'); bar.setAttribute('aria-label', _('Timp rămas până la următorul eveniment'));
-  const when = new Date(NEXT_EVENT).toLocaleString(cfg.loc || 'ro-RO', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Bucharest' });
+  let when; if (cfg.names) { const o = {}; new Intl.DateTimeFormat('en-US', { weekday: 'short', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Bucharest' }).formatToParts(new Date(NEXT_EVENT)).forEach(q => o[q.type] = q.value); const wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(o.weekday); when = `${cfg.names.w[wd]}, ${o.day} ${cfg.names.m[+o.month - 1]}, ${o.hour}:${o.minute}`; } else when = new Date(NEXT_EVENT).toLocaleString(cfg.loc || 'ro-RO', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Bucharest' });
   bar.innerHTML = `<p class="cdb-t">${_('Următorul eveniment')} · <a href="#/pagina/rezervari">${esc(when)}</a></p><p class="cdb-n"><span><b data-u="d">0</b> ${_('zile')}</span><span><b data-u="h">0</b> ${_('ore')}</span><span><b data-u="m">0</b> ${_('minute')}</span><span><b data-u="s">0</b> ${_('secunde')}</span></p><button type="button" class="cdb-x" aria-label="${esc(_('Închide cronometrul'))}">×</button>`;
   document.body.append(bar); document.body.classList.add('has-cd');
   let iv = 0; const off = () => { clearInterval(iv); bar.remove(); document.body.classList.remove('has-cd'); };

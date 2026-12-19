@@ -1,12 +1,12 @@
 ---
-title: We know how valuable your time is so every Sunday we’ll waste one hour of it…
-summary: … so that you don’t have to. Just a thanks and 50 lei will do. Here you go – AI poetry job done:
+title: Vaqtıñnıñ ne qadar qıymetli olğanını bilemiz, onıñ içün er bazar bir saatını israf etecegiz…
+summary: … sen etmeñ içün. Bir teşekkür ve 50 lei yeter. Mine – AI şiir işi tamam:
 ---
-… so that you don’t have to.
+… sen etmeñ içün.
 
-Just a thanks and 50 lei will do.
+Bir teşekkür ve 50 lei yeter.
 
-Here you go – AI poetry job done:
+Mine – AI şiir işi tamam:
 
 ![](/media/2023/04/ai_v1.jpg)
 
@@ -17,7 +17,7 @@ Here you go – AI poetry job done:
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/113.jpg)
+![Vaqtıñnıñ ne qadar qıymetli olğanını bilemiz, onıñ içün er bazar bir saatını israf etecegiz…](/media/fb/113.jpg)
 
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/121.jpg)
+![Vaqtıñnıñ ne qadar qıymetli olğanını bilemiz, onıñ içün er bazar bir saatını israf etecegiz…](/media/fb/121.jpg)

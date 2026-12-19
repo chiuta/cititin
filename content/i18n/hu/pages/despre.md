@@ -20,7 +20,7 @@ Az orb.ro egyedülálló márka a kulturális események piacán, amely a Citit 
 
 > „Ernesto Sábato és Gellu Naum a vakságot a tudatalattiba való behatolás lehetőségeként közelíti meg, ám ez a tudatalatti másként elméletiesített, mint Jungé. A vakság Gellu Naum számára az egyik alkímiai úttá válik, amely «megtisztítja» az embert a sötétségtől.” — Dana Pârvan-Jenaru ([olvass tovább](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „Hiszek a világban, mint a százszorszépben, mert látom. De nem gondolkodom rajta, mert gondolkodni annyi, mint nem érteni. A világ nem azért készült, hogy gondolkodjunk rajta (gondolkodni annyi, mint rossz szemmel nézni), hanem hogy nézzük, és egyetértésben legyünk vele. […] Szeretni örök ártatlanság, és az egyetlen ártatlanság nem gondolkodni.” — Fernando Pessoa
 
 ## Omul Invizibil
 

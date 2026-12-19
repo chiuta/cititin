@@ -27,7 +27,7 @@ if (part === 'ui') {
         const ph = s => (String(s).match(/\{\d+\}/g) || []).sort().join();
         if (ph(en[sec][k]) !== ph(v)) errs.push(`${sec}["${k.slice(0, 40)}"] substituenți diferiți: ${ph(en[sec][k])} vs ${ph(v)}`);
       }
-      for (const k of Object.keys(x[sec] || {})) if (!(k in en[sec])) errs.push(`${sec}: cheie în plus "${k.slice(0, 40)}"`);
+      for (const k of Object.keys(x[sec] || {})) if (!(k in en[sec]) && !(sec === "stub" && k === "names")) errs.push(`${sec}: cheie în plus "${k.slice(0, 40)}"`);
     }
   }
 } else {

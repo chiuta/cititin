@@ -20,7 +20,7 @@ orb.ro si jekh unikalo brando ando bazari le kulturalone evenimenturengo, kerdo 
 
 > „Ernesto Sábato thaj Gellu Naum len e koripe sar šajipe te džal andre ando bilačhipe e duxoskoro, ali jekh aver bilačhipe teoretizimo sar kodo le Jungoskoro. O koripe ovel le Gellu Naumeske jekh andar e alkimikane droma so „thovel” e manuš katar e tunjarimos.” — Dana Pârvan-Jenaru ([gin buteder](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Patyav ando than sar ande jekh margarita, ke dikhav les. Ali na gindinav pal leste, ke te gindines si te na haćares. O than na sas kerdo vaš amen te gindinas pal leste (te gindines si te si tut jakha so na si sasto) ali te dikhas les thaj te avas ekordo lesa. […] Te kames si e sagda nevinovatipe, thaj e jekh nevinovatipe si te na gindines.” — Fernando Pessoa
 
 ## O Nevidimo Manuš
 

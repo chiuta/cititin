@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: EVDE I, II, IIII
 summary: 9, 10 ve 11 oktyabrde canlı performativ bir serial: Bükreşte, Berlinde ve San Franciscoda asıl şairler, musiqişinaslar, bestekârlar, aktyorlar aşxanede biri-birine qarışıp laf ete, amma nasıldır Stanforddaki oturma odasında tirsek ile masada oturmamaqnı başara.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

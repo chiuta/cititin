@@ -1,50 +1,50 @@
 ---
 title: Citit În čas a priestor (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: „Žime, hovoríš, v prítomnosti; žime iba v prítomnosti. Ale ja nechcem prítomnosť, chcem skutočnosť; chcem jestvujúce veci, nie čas, ktorý veci meria. Čo je prítomnosť? Niečo, čo je
 ---
 ![plagát-citit-in-čas-a-priestor](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+„Žime, hovoríš, v prítomnosti;  
 
-live only in the present.
+žime iba v prítomnosti.
 
-But I don´t want the present, I want reality;  
+Ale ja nechcem prítomnosť, chcem skutočnosť;  
 
-I want existent things, not the time which measures  
+chcem jestvujúce veci, nie čas, ktorý veci  
 
-things.
+meria.
 
-What is the present?  
+Čo je prítomnosť?  
 
-It´s something relative to the past and the future.  
+Niečo, čo je relatívne voči minulosti a budúcnosti.  
 
-It´s something that exists by virtue of other things  
+Niečo, čo jestvuje vďaka tomu, že jestvujú iné  
 
-existing.  
+veci.  
 
-I only want reality, things without time present.
+Chcem len skutočnosť, veci bez prítomného času.
 
-I don´t want to include time in my scheme.  
+Nechcem do svojej schémy zahrnúť čas.  
 
-I don´t want to think of things as time-bound; I want to  
+Nechcem myslieť na veci ako na viazané časom; chcem na ne  
 
-think of them as things.  
+myslieť ako na veci.  
 
-I don´t want to separate them from themselves, treating  
+Nechcem ich oddeľovať od nich samých a nazerať na ne  
 
-them as things present.
+ako na prítomné.
 
-I shouldn´t even treat them as real things.  
+Nemal by som ich ani považovať za skutočné veci.  
 
-I shouldn´t treat them as anything.  
+Nemal by som ich považovať za nič.  
 
-See them until I can´t think about them,  
+Hľadieť na ne, kým na ne už nemôžem myslieť,  
 
-See them, without time and space,  
+hľadieť na ne bez času a priestoru,  
 
-See, and be able to put aside all but the seeable.  
+hľadieť a vedieť odložiť všetko okrem viditeľného.  
 
-This is the science of perception, which is no science at all.”
+Toto je veda vnímania, ktorá nie je žiadnou vedou.“
 
 Alberto Caeiro
 

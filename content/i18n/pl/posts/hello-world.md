@@ -1,6 +1,6 @@
 ---
 title: jak się nazywamy
-summary: „częściowo kolor”? „kolor:y” „tylko kolor” „kolor:brak” „żołądek:obecny”
+summary: „częściowo kolor”? „korytarz:e” „tylko kolor” „kolor:brak” „żołądek:obecny”
 ---
 „częściowo kolor”?
 

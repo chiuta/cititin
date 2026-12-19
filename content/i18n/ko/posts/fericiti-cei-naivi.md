@@ -2,7 +2,7 @@
 title: 순진한 이들은 복이 있나니 …
 summary: … 눈을 감은 이들이 가장 먼저 읽고 싶어 하는 마지막 시는 그들의 것이기에. 행사 상세 정보: https://www.facebook.com/events/149110281944753/
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![순진한 이들은 복이 있나니 ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … 눈을 감은 이들이 가장 먼저 읽고 싶어 하는 마지막 시는 그들의 것이기에.
 

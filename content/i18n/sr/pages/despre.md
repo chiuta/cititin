@@ -20,7 +20,7 @@ orb.ro је јединствен бренд на тржишту културни
 
 > „Ernesto Sábato и Gellu Naum слепило сагледавају као могућност продора у подсвест, али у другачије теоретизовану подсвест од Јунгове. Слепило за Gellu Naumа постаје један од алхемијских путева који човека »опере« од таме.” — Dana Pârvan-Jenaru ([прочитајте више](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „Верујем у свет као у тратинчицу, јер га видим. Али не мислим о њему, јер мислити значи не разумети. Свет није направљен да бисмо о њему мислили (мислити значи имати болесне очи), већ да бисмо га гледали и слагали се с њим. […] Волети је вечна невиност, а једина невиност је не мислити.“ — Fernando Pessoa
 
 ## Невидљиви човек
 
@@ -28,7 +28,7 @@ orb.ro је јединствен бренд на тржишту културни
 
 ## Станица Voyager I
 
-Strada Grigore Alexandrescu 14, Букурешт. Резервације: teatruimersiv@gmail.com или WhatsApp 0721 831 160.
+Улица Grigore Alexandrescu 14, Букурешт. Резервације: teatruimersiv@gmail.com или WhatsApp 0721 831 160.
 
 ## Партнери и сарадње
 

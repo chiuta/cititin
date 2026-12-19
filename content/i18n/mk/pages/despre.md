@@ -20,7 +20,7 @@ orb.ro е единствен бренд на пазарот на културн�
 
 > „Ернесто Сабато и Гелу Наум ја обработуваат слепилото како можност за навлегување во подсвеста, но во една подсвест различна од теоретизираната од Јунг. Слепилото за Гелу Наум станува еден од алхемиските патишта што го «перат» човекот од темнината.“ — Dana Pârvan-Jenaru ([прочитај повеќе](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> „Верувам во светот како во маргаретка, зашто го гледам. Но не размислувам за него, зашто да мислиш значи да не разбираш. Светот не е создаден за да мислиме за него (да мислиш значи да имаш болни очи), туку за да го гледаме и да се согласуваме со него. […] Да љубиш е вечна невиност, а единствената невиност е да не мислиш.“ — Fernando Pessoa
 
 ## Невидливиот човек
 

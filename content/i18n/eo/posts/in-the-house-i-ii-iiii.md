@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: EN LA DOMO I, II, IIII
 summary: Efektiva serio 9-an, 10-an kaj 11-an de oktobro, rekte, virtuala domo en kiu veraj poetoj, muzikistoj, komponistoj, aktoroj parolas unu super la alia en la kuirejo en Bukareŝto, Berlino kaj San-Francisko, sed iel sukcesas ne teni la kubutojn sur la tablo en la salono de Stanford.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

@@ -1,50 +1,42 @@
 ---
 title: Citit În 時間と空間で (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: 「現在を生きろ、と君は言う。ただ現在だけを生きろ、と。だが私は現在がほしいのではない、現実がほしいのだ。私がほしいのは存在する物であって、物を測る時間ではない。現在とは何か。
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+「現在を生きろ、と君は言う。
 
-live only in the present.
+ただ現在だけを生きろ、と。
 
-But I don´t want the present, I want reality;  
+だが私は現在がほしいのではない、現実がほしいのだ。
 
-I want existent things, not the time which measures  
+私がほしいのは存在する物であって、物を測る時間ではない。
 
-things.
+現在とは何か。
 
-What is the present?  
+過去と未来に対して相対的なものだ。
 
-It´s something relative to the past and the future.  
+ほかの物が存在していることによって存在するものだ。
 
-It´s something that exists by virtue of other things  
+私がほしいのは現実だけ、現在という時間を持たない物だけだ。
 
-existing.  
+私の図式に時間を入れたくない。
 
-I only want reality, things without time present.
+物を時間に縛られたものと考えたくない、物として考えたいのだ。
 
-I don´t want to include time in my scheme.  
+物を現在のものとして扱い、それ自身から切り離したくない。
 
-I don´t want to think of things as time-bound; I want to  
+物を本当の物として扱うことさえすべきでない。
 
-think of them as things.  
+物をなにものとしても扱うべきでない。
 
-I don´t want to separate them from themselves, treating  
+考えられなくなるまで見ること、
 
-them as things present.
+時間も空間もなく見ること、
 
-I shouldn´t even treat them as real things.  
+見て、見えるもの以外をすべて脇に置けること。
 
-I shouldn´t treat them as anything.  
-
-See them until I can´t think about them,  
-
-See them, without time and space,  
-
-See, and be able to put aside all but the seeable.  
-
-This is the science of perception, which is no science at all.”
+これが知覚の科学であり、それはおよそ科学ではない。」
 
 Alberto Caeiro
 

@@ -1,8 +1,8 @@
 ---
-title: Developing Pessoa (farther away)
+title: Проявяване на Pessoa (по-надалеч)
 summary: Да обичаш е вечна невинност, а единствената невинност е да не мислиш…
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![Проявяване на Pessoa (по-надалеч)](/media/2014/02/pessoa-cover-2.jpg)
 
 Да обичаш е вечна невинност, а единствената невинност е да не мислиш…
 

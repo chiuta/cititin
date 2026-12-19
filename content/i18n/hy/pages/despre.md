@@ -20,7 +20,7 @@ orb.ro-ն եզակի բրենդ է մշակութային միջոցառումն
 
 > «Ernesto Sábato-ն և Gellu Naum-ը կուրությունը դիտարկում են որպես ենթագիտակցության մեջ թափանցելու հնարավորություն, թեև դա Յունգի ենթագիտակցությունից տարբեր ենթագիտակցություն է: Gellu Naum-ի համար կուրությունը դառնում է այն ալքիմիական ուղիներից մեկը, որոնք մարդուն «լվանում» են խավարից»: — Dana Pârvan-Jenaru ([կարդալ ավելին](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> «Ես հավատում եմ աշխարհին, ինչպես մարգարիտին, որովհետև տեսնում եմ այն։ Բայց չեմ մտածում դրա մասին, որովհետև մտածելը չհասկանալ է։ Աշխարհը ստեղծված չէ, որ մենք մտածենք դրա մասին (մտածելը նշանակում է ունենալ վատ աչքեր), այլ որ նայենք դրան և համաձայնության մեջ լինենք։ […] Սիրելը հավերժական անմեղություն է, և միակ անմեղությունը չմտածելն է։» — Fernando Pessoa
 
 ## Անտեսանելի մարդը
 

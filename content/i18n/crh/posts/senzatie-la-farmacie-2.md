@@ -29,7 +29,7 @@ trener ve metod aqqında tafsilâtnı aşağıda, añlatmalarda körüñiz.
 > İçki balanıñ duyğularını ve bağlanmağan yaratıcılığını qayta faalleştirgen oyunlar, bugünki cemiyet bağlamında iştirakçi tiyatronıñ rolü aqqında yenilikçi bir nazariye ile beraber.
 > **adiciglenean** · 2012-11-06
 >
-> Context-Oriented Theatre aqqında:
+> Bağlamğa yönelik tiyatro aqqında:
 > 
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 > **adiciglenean** · 2012-11-06

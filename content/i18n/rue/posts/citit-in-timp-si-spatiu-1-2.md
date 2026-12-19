@@ -1,50 +1,50 @@
 ---
 title: Citit În в часї і просторі (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: “Жий, кажеш, в теперішнім; жий лем в теперішнім. Але я не хочу теперішного, хочу реалность; хочу істнуючы речі, не час, котрый мірить речі. Што є теперішне? Є то дашто относне до минулого і будучого. Є то дашто, што істнує завдякы тому, же істнуют 
 ---
 ![афіша-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Жий, кажеш, в теперішнім;  
 
-live only in the present.
+жий лем в теперішнім.
 
-But I don´t want the present, I want reality;  
+Але я не хочу теперішного, хочу реалность;  
 
-I want existent things, not the time which measures  
+хочу істнуючы речі, не час, котрый мірить  
 
-things.
+речі.
 
-What is the present?  
+Што є теперішне?  
 
-It´s something relative to the past and the future.  
+Є то дашто относне до минулого і будучого.  
 
-It´s something that exists by virtue of other things  
+Є то дашто, што істнує завдякы тому, же істнуют  
 
-existing.  
+іншы речі.  
 
-I only want reality, things without time present.
+Хочу лем реалность, речі без теперішнёго часу.
 
-I don´t want to include time in my scheme.  
+Не хочу включати час до своёй схемы.  
 
-I don´t want to think of things as time-bound; I want to  
+Не хочу думати о речах як о звязаных з часом; хочу  
 
-think of them as things.  
+думати о них як о речах.  
 
-I don´t want to separate them from themselves, treating  
+Не хочу їх одділяти од самых себе, трактуючи  
 
-them as things present.
+їх як теперішні речі.
 
-I shouldn´t even treat them as real things.  
+Не мав бы їх навет трактовати як реалны речі.  
 
-I shouldn´t treat them as anything.  
+Не мав бы їх трактовати як ніч.  
 
-See them until I can´t think about them,  
+Видіти їх, док не годен єм о них думати,  
 
-See them, without time and space,  
+видіти їх, без часу і простору,  
 
-See, and be able to put aside all but the seeable.  
+видіти і мочі одложыти вшытко, окрем видимого.  
 
-This is the science of perception, which is no science at all.”
+Тото є наука о сприйманю, котра не є жадна наука.”
 
 Alberto Caeiro
 

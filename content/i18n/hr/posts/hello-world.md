@@ -14,4 +14,4 @@ summary: “djelomično boja”? “bo:ja” “samo boja” “boja:nedostaje�
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> stabilizatori&fiksatori

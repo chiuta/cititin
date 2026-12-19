@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: IN DOMO I, II, IIII
 summary: Series performativa die IX, X et XI Octobris, in vivo, domus virtualis in qua veri poetae, musici, compositores, histriones in culina Bucharestiae, Berolini et San Francisci inter se simul loquuntur
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

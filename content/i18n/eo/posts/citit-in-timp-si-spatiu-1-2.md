@@ -1,50 +1,33 @@
 ---
 title: Citit En tempo kaj spaco (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something 
+summary: “Vivu, vi diras, en la nuno; vivu nur en la nuno. Sed mi ne volas la nunon, mi volas la realon; mi volas ekzistantajn aferojn, ne la tempon, kiu mezuras la aferojn. Kio estas la nuno? Ĝi estas io relativa al la pasinteco kaj la estonteco…
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Vivu, vi diras, en la nuno;
+vivu nur en la nuno.
+Sed mi ne volas la nunon, mi volas la realon;
+mi volas ekzistantajn aferojn, ne la tempon, kiu mezuras
+la aferojn.
 
-live only in the present.
+Kio estas la nuno?
+Ĝi estas io relativa al la pasinteco kaj la estonteco.
+Ĝi estas io, kio ekzistas pro tio, ke aliaj aferoj
+ekzistas.
+Mi volas nur la realon, aferojn sen nuna tempo.
 
-But I don´t want the present, I want reality;  
+Mi ne volas inkluzivi la tempon en mia skemo.
+Mi ne volas pensi pri aferoj kiel tempo-ligitaj; mi volas
+pensi pri ili kiel aferoj.
+Mi ne volas disigi ilin de ili mem, traktante
+ilin kiel nunajn aferojn.
 
-I want existent things, not the time which measures  
-
-things.
-
-What is the present?  
-
-It´s something relative to the past and the future.  
-
-It´s something that exists by virtue of other things  
-
-existing.  
-
-I only want reality, things without time present.
-
-I don´t want to include time in my scheme.  
-
-I don´t want to think of things as time-bound; I want to  
-
-think of them as things.  
-
-I don´t want to separate them from themselves, treating  
-
-them as things present.
-
-I shouldn´t even treat them as real things.  
-
-I shouldn´t treat them as anything.  
-
-See them until I can´t think about them,  
-
-See them, without time and space,  
-
-See, and be able to put aside all but the seeable.  
-
-This is the science of perception, which is no science at all.”
+Mi eĉ ne devus trakti ilin kiel realajn aferojn.
+Mi ne devus trakti ilin kiel ion ajn.
+Vidi ilin ĝis mi ne plu povas pensi pri ili,
+vidi ilin, sen tempo kaj spaco,
+vidi, kaj povi flankenmeti ĉion krom la videblo.
+Jen la scienco de la percepto, kiu tute ne estas scienco.”
 
 Alberto Caeiro
 

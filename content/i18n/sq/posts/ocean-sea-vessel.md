@@ -1,20 +1,20 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: Oqean. Det. Enë.
+summary: Uji në një enë shkëlqen; uji në det është i errët. E vërteta e vogël ka fjalë të qarta; e vërteta e madhe ka heshtje të madhe. https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Oqean. Det. Enë.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+Uji në një enë shkëlqen; uji në det është i errët.  
 
-The small truth has words which are clear; the great truth has great silence.
+E vërteta e vogël ka fjalë të qarta; e vërteta e madhe ka heshtje të madhe.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Oqean. Det. Enë.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Oqean. Det. Enë.](/media/fb/233.jpg)
 
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Oqean. Det. Enë.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Oqean. Det. Enë.](/media/fb/234.jpg)

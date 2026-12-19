@@ -14,4 +14,4 @@ summary: „čiastočne farba“? „farb:a“ „iba farba“ „farba:chýba�
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> stabilizátory a fixátory

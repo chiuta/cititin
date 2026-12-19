@@ -1,5 +1,5 @@
 ---
-title: IN THE HOUSE I, II, IIII
+title: NË SHTËPI I, II, IIII
 summary: Një serial performativ më 9, 10 dhe 11 tetor, live, një shtëpi virtuale ku poetë të vërtetë, muzikantë, kompozitorë, aktorë flasin mbi njëri-tjetrin në kuzhinë në Bukuresht, Berlin dhe San Francisko, por disi arrijnë të mos mbajnë bërrylat mbi tavolinë në dhomën e ndenjes në Stanford.
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)

@@ -1,12 +1,12 @@
 ---
-title: We know how valuable your time is so every Sunday we’ll waste one hour of it…
-summary: … so that you don’t have to. Just a thanks and 50 lei will do. Here you go – AI poetry job done:
+title: E dimë sa e çmuar është koha jote, prandaj çdo të diel do ta humbim një orë prej saj…
+summary: … që të mos e humbasësh ti. Mjafton një faleminderit dhe 50 lei. Ja ku e ke – puna e poezisë me AI e kryer:
 ---
-… so that you don’t have to.
+… që të mos e humbasësh ti.
 
-Just a thanks and 50 lei will do.
+Mjafton një faleminderit dhe 50 lei.
 
-Here you go – AI poetry job done:
+Ja ku e ke – puna e poezisë me AI e kryer:
 
 ![](/media/2023/04/ai_v1.jpg)
 
@@ -16,7 +16,7 @@ Here you go – AI poetry job done:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/113.jpg)
+![E dimë sa e çmuar është koha jote, prandaj çdo të diel do ta humbim një orë prej saj…](/media/fb/113.jpg)
 
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/121.jpg)
+![E dimë sa e çmuar është koha jote, prandaj çdo të diel do ta humbim një orë prej saj…](/media/fb/121.jpg)

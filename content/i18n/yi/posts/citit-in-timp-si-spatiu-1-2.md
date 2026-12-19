@@ -1,50 +1,48 @@
 ---
 title: Citit În צײַט און שפּאַציע (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something
+summary: “לעבט, זאָגסטו, אין דער איצטיקייט; לעבט נאָר אין דער איצטיקייט. נאָר איך וויל נישט די איצטיקייט, איך וויל וווירקלעכקייט; איך וויל זאַכן וואָס עקזיסטירן, נישט די צייט וואָס מעסט זאַכן. וואָס איז די איצטיקייט? עס איז עפּעס וואָס שטייט אין באַציִונג צו דער פֿאַרגאַנגענהייט און צו דער צוקונפֿט…
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“לעבט, זאָגסטו, אין דער איצטיקייט; לעבט נאָר אין דער איצטיקייט.
 
-live only in the present.
+נאָר איך וויל נישט די איצטיקייט, איך וויל וווירקלעכקייט;  
 
-But I don´t want the present, I want reality;  
+איך וויל זאַכן וואָס עקזיסטירן, נישט די צייט וואָס מעסט  
 
-I want existent things, not the time which measures  
+זאַכן.
 
-things.
+וואָס איז די איצטיקייט?  
 
-What is the present?  
+עס איז עפּעס וואָס שטייט אין באַציִונג צו דער פֿאַרגאַנגענהייט און צו דער צוקונפֿט.  
 
-It´s something relative to the past and the future.  
+עס איז עפּעס וואָס עקזיסטירט דורך דעם וואָס אַנדערע זאַכן  
 
-It´s something that exists by virtue of other things  
+עקזיסטירן.  
 
-existing.  
+איך וויל נאָר וווירקלעכקייט, זאַכן אָן איצטיקער צייט.
 
-I only want reality, things without time present.
+איך וויל נישט אַרייַננעמען די צייט אין מייַן סיסטעם.  
 
-I don´t want to include time in my scheme.  
+איך וויל נישט טראַכטן וועגן זאַכן ווי געבונדן צו דער צייט; איך וויל  
 
-I don´t want to think of things as time-bound; I want to  
+טראַכטן וועגן זיי ווי זאַכן.  
 
-think of them as things.  
+איך וויל זיי נישט אָפּשיידן פֿון זיך אַליין, זיי באַהאַנדלענדיק  
 
-I don´t want to separate them from themselves, treating  
+ווי איצטיקע זאַכן.
 
-them as things present.
+איך זאָל זיי אַפֿילו נישט באַהאַנדלען ווי ווירקלעכע זאַכן.  
 
-I shouldn´t even treat them as real things.  
+איך זאָל זיי נישט באַהאַנדלען ווי גאָרנישט.  
 
-I shouldn´t treat them as anything.  
+זען זיי ביז איך קען נישט מער טראַכטן וועגן זיי,  
 
-See them until I can´t think about them,  
+זען זיי, אָן צייט און אָן ראַום,  
 
-See them, without time and space,  
+זען, און קענען אָפּלייגן אַלץ חוץ דעם וואָס מען קען זען.  
 
-See, and be able to put aside all but the seeable.  
-
-This is the science of perception, which is no science at all.”
+דאָס איז די וויסנשאַפֿט פֿון דער דערקענונג, וואָס איז גאָרנישט קיין וויסנשאַפֿט.”
 
 Alberto Caeiro
 

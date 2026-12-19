@@ -44,7 +44,32 @@
     "locale": "sq_AL",
     "loc": "sq-AL",
     "rss": "Artikujt më të fundit nga ORB — Citit În",
-    "date": "sq-AL"
+    "date": "sq-AL",
+    "names": {
+      "m": [
+        "janar",
+        "shkurt",
+        "mars",
+        "prill",
+        "maj",
+        "qershor",
+        "korrik",
+        "gusht",
+        "shtator",
+        "tetor",
+        "nëntor",
+        "dhjetor"
+      ],
+      "w": [
+        "e diel",
+        "e hënë",
+        "e martë",
+        "e mërkurë",
+        "e enjte",
+        "e premte",
+        "e shtunë"
+      ]
+    }
   },
   "ui": {
     "Automată": "Automatike",

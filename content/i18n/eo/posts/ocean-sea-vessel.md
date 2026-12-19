@@ -1,12 +1,12 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: Oceano. Maro. Vazo.
+summary: La akvo en vazo estas briletanta; la akvo en la maro estas malluma. La malgranda vero havas vortojn klarajn; la granda vero havas grandan silenton. https://www.facebook.com/events/726154127415285/
 ---
 ![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+La akvo en vazo estas briletanta; la akvo en la maro estas malluma.  
 
-The small truth has words which are clear; the great truth has great silence.
+La malgranda vero havas vortojn klarajn; la granda vero havas grandan silenton.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 

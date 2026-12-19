@@ -18,4 +18,4 @@ Pojedinosti o događaju:
 
 > **adiciglenean** · 2013-06-13
 >
-> copyright photo: Cojocar Vitalie
+> autorska prava za fotografiju: Cojocar Vitalie

@@ -1,9 +1,9 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think… https://www.facebook.com/events/1462344170645584
+title: Disvolvante Pessoa (pli malproksimen)
+summary: Ami estas eterna senkulpeco, kaj la sola senkulpeco estas ne pensi… https://www.facebook.com/events/1462344170645584
 ---
 ![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence,
+Ami estas eterna senkulpeco,
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)

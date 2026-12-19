@@ -22,24 +22,24 @@ Cluj-Napoca։ Citit În-ը և Համայնքի ռեսուրսների կենտր
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre Teatrul Senzorial-Labirint:
+> Զգայական-լաբիրինթոս թատրոնի մասին.
 > 
-> metodologie de teatru participativ cu o puternică tentă senzorială. Spre deosebire de discursul psihologic sau etic, dramaturgia teatrului senzorial-labirint se desfășoară mai mult la nivel de imagini arhetipale și poetică senzorială.
+> մասնակցային թատրոնի մեթոդաբանություն՝ ուժեղ զգայական երանգավորմամբ։ Ի տարբերություն հոգեբանական կամ էթիկական խոսույթի՝ զգայական-լաբիրինթոս թատրոնի դրամատուրգիան ծավալվում է ավելի շատ արքետիպային պատկերների և զգայական պոետիկայի մակարդակում։
 > 
-> Jocuri care re-activează emoțiile și creativitatea dezinhibată a copilului interior în tandem cu o teorie inovatoare privind rolul teatrului participativ în contextul societății actuale.
+> Խաղեր, որոնք վերաակտիվացնում են ներքին երեխայի հույզերն ու ազատ ստեղծագործականությունը՝ զուգորդված մասնակցային թատրոնի դերի մասին նորարարական տեսությամբ ներկայիս հասարակության համատեքստում։
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre Context-Oriented Theatre:
+> Համատեքստ-կողմնորոշված թատրոնի մասին.
 > 
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >
-> Despre trainer:
+> Մարզչի մասին.
 > 
-> Adrian Ciglenean face parte din compania de teatru-senzorial labirint Citit În (https://cititin.wordpress.com/)
+> Adrian Ciglenean-ը զգայական-լաբիրինթոս թատրոնի Citit În խմբի անդամ է (https://cititin.wordpress.com/)
 > 
-> și este inițiatorul mișcării de teatru senzorial-labirint în România.
+> և Ռումինիայում զգայական-լաբիրինթոս թատրոնի շարժման նախաձեռնողն է։
 > 
 > http://www.fishingtonpost.ro/invitatul-saptamanii/14551-viata-intre-flash-mob-artist-si-teatru-pentru-sanatatea-comunitatilor-cu-adrian-ciglenean-teatrul-labirint/#.UJKRfo5Rq2w

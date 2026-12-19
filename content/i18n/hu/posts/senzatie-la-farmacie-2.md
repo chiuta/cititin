@@ -30,7 +30,7 @@ az oktatóról és a módszerről lásd lent, a hozzászólásokban.
 
 > **adiciglenean** · 2012-11-06
 >
-> A Context-Oriented Theatre-ről:
+> A Kontextusorientált Színházról:
 > 
 > http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 

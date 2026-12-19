@@ -1,50 +1,48 @@
 ---
 title: Citit În vremja thaj than (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something
+summary: “Dživ, phenes, ando akanutno; dživ numa ando akanutno. Ali me na kamav o akanutno, kamav e realiteta; kamav e ćaće buča, na e vrama so merinel e buča. So si o akanutno? Si vareso relativno le sarbeste thaj le avutnijake.”
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Dživ, phenes, ando akanutno;  
 
-live only in the present.
+dživ numa ando akanutno.
 
-But I don´t want the present, I want reality;  
+Ali me na kamav o akanutno, kamav e realiteta;  
 
-I want existent things, not the time which measures  
+kamav e ćaće buča, na e vrama so merinel  
 
-things.
+e buča.
 
-What is the present?  
+So si o akanutno?  
 
-It´s something relative to the past and the future.  
+Si vareso relativno le sarbeste thaj le avutnijake.  
 
-It´s something that exists by virtue of other things  
+Si vareso so si ando kolesqe so aver buča si.
 
-existing.  
+Me kamav numa e realiteta, e buča bi akanutni vrama.
 
-I only want reality, things without time present.
+Na kamav te ćhuvav e vrama ando miro plano.  
 
-I don´t want to include time in my scheme.  
+Na kamav te gindinav e buča sar phandle e vramasa; kamav te  
 
-I don´t want to think of things as time-bound; I want to  
+gindinav len sar buča.  
 
-think of them as things.  
+Na kamav te xuljarav len pale pende, te ćerav len  
 
-I don´t want to separate them from themselves, treating  
+sar buča akanutne.
 
-them as things present.
+Na trubul te ćerav len ni sar ćaće buča.  
 
-I shouldn´t even treat them as real things.  
+Na trubul te ćerav len khanči.  
 
-I shouldn´t treat them as anything.  
+Te dikhav len dži kaj na šaj te gindinav pal lende,  
 
-See them until I can´t think about them,  
+Te dikhav len, bi vrama thaj bi than,  
 
-See them, without time and space,  
+Te dikhav, thaj te šaj te mukhav tele sa pe nesar o dikhimasqo.  
 
-See, and be able to put aside all but the seeable.  
-
-This is the science of perception, which is no science at all.”
+Akava si e nauka e dikhimasqi, savi si khanči nauka.”
 
 Alberto Caeiro
 

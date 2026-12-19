@@ -1,19 +1,19 @@
 ---
-title: Ocean. Sea. Vessel.
-summary: The water in a vessel is sparkling; the water in the sea is dark. The small truth has words which are clear; the great truth has great silence. https://www.facebook.com/events/726154127415285/
+title: Ωκεανός. Θάλασσα. Σκεύος.
+summary: Το νερό στο σκεύος λαμπυρίζει· το νερό στη θάλασσα είναι σκοτεινό. Η μικρή αλήθεια έχει λόγια καθαρά· η μεγάλη αλήθεια έχει μεγάλη σιωπή. https://www.facebook.com/events/726154127415285/
 ---
-![Ocean. Sea. Vessel.](/media/2014/03/tagore-final.jpg)
+![Ωκεανός. Θάλασσα. Σκεύος.](/media/2014/03/tagore-final.jpg)
 
-The water in a vessel is sparkling; the water in the sea is dark.  
+Το νερό στο σκεύος λαμπυρίζει· το νερό στη θάλασσα είναι σκοτεινό.  
 
-The small truth has words which are clear; the great truth has great silence.
+Η μικρή αλήθεια έχει λόγια καθαρά· η μεγάλη αλήθεια έχει μεγάλη σιωπή.
 
 [https://www.facebook.com/events/726154127415285/](https://www.facebook.com/events/726154127415285/)
 
-![Ocean. Sea. Vessel.](/media/fb/145.jpg)
+![Ωκεανός. Θάλασσα. Σκεύος.](/media/fb/145.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/233.jpg)
+![Ωκεανός. Θάλασσα. Σκεύος.](/media/fb/233.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/147.jpg)
+![Ωκεανός. Θάλασσα. Σκεύος.](/media/fb/147.jpg)
 
-![Ocean. Sea. Vessel.](/media/fb/234.jpg)
+![Ωκεανός. Θάλασσα. Σκεύος.](/media/fb/234.jpg)

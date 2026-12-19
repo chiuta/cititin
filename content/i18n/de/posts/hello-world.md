@@ -14,4 +14,4 @@ summary: „Farbe:fehlt“ „Magen:vorhanden“
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> Stabilisatoren & Fixierer

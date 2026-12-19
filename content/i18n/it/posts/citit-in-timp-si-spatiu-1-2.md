@@ -1,50 +1,50 @@
 ---
 title: Citit În tempo e spazio (1)
-summary: “Live, you say, in the present; live only in the present. But I don´t want the present, I want reality; I want existent things, not the time which measures things. What is the present? It´s something…
+summary: “Vivi, dici, nel presente; vivi solo nel presente. Ma io non voglio il presente, voglio la realtà; voglio le cose che esistono, non il tempo che misura le cose. Che cos'è il presente? È qualcosa…
 ---
 ![locandina-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)
 
-“Live, you say, in the present;  
+“Vivi, dici, nel presente;  
 
-live only in the present.
+vivi solo nel presente.
 
-But I don´t want the present, I want reality;  
+Ma io non voglio il presente, voglio la realtà;  
 
-I want existent things, not the time which measures  
+voglio le cose che esistono, non il tempo che misura  
 
-things.
+le cose.
 
-What is the present?  
+Che cos'è il presente?  
 
-It´s something relative to the past and the future.  
+È qualcosa di relativo al passato e al futuro.  
 
-It´s something that exists by virtue of other things  
+È qualcosa che esiste in virtù del fatto che altre cose  
 
-existing.  
+esistono.  
 
-I only want reality, things without time present.
+Voglio solo la realtà, le cose senza tempo presente.
 
-I don´t want to include time in my scheme.  
+Non voglio includere il tempo nel mio schema.  
 
-I don´t want to think of things as time-bound; I want to  
+Non voglio pensare le cose come legate al tempo; voglio  
 
-think of them as things.  
+pensarle come cose.  
 
-I don´t want to separate them from themselves, treating  
+Non voglio separarle da se stesse, trattandole  
 
-them as things present.
+come cose presenti.
 
-I shouldn´t even treat them as real things.  
+Non dovrei nemmeno trattarle come cose reali.  
 
-I shouldn´t treat them as anything.  
+Non dovrei trattarle come nulla.  
 
-See them until I can´t think about them,  
+Vederle finché non posso più pensarle,  
 
-See them, without time and space,  
+vederle, senza tempo e senza spazio,  
 
-See, and be able to put aside all but the seeable.  
+vedere, ed essere capace di mettere da parte tutto tranne il visibile.  
 
-This is the science of perception, which is no science at all.”
+Questa è la scienza della percezione, che non è affatto una scienza.”
 
 Alberto Caeiro
 

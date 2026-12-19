@@ -1,12 +1,12 @@
 ---
-title: We know how valuable your time is so every Sunday we’ll waste one hour of it…
-summary: … so that you don’t have to. Just a thanks and 50 lei will do. Here you go – AI poetry job done:
+title: Tudjuk, milyen értékes az időd, ezért minden vasárnap elpazarolunk belőle egy órát…
+summary: … hogy neked ne kelljen. Elég egy köszönöm és 50 lej. Tessék – az MI-költészet kész:
 ---
-… so that you don’t have to.
+… hogy neked ne kelljen.
 
-Just a thanks and 50 lei will do.
+Elég egy köszönöm és 50 lej.
 
-Here you go – AI poetry job done:
+Tessék – az MI-költészet kész:
 
 ![](/media/2023/04/ai_v1.jpg)
 
@@ -16,7 +16,7 @@ Here you go – AI poetry job done:
 
 ![](/media/2023/04/photo-2023-03-19-22-17-18.jpg)
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/113.jpg)
+![Tudjuk, milyen értékes az időd, ezért minden vasárnap elpazarolunk belőle egy órát…](/media/fb/113.jpg)
 
 
-![We know how valuable your time is so every Sunday we’ll waste one hour of it…](/media/fb/121.jpg)
+![Tudjuk, milyen értékes az időd, ezért minden vasárnap elpazarolunk belőle egy órát…](/media/fb/121.jpg)

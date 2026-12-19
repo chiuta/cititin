@@ -14,4 +14,4 @@ summary: «parcialmente color»? «colo:r» «solo color» «color:ausente» «e
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> estabilizadores y fijadores

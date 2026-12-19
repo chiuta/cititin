@@ -44,7 +44,32 @@
     "locale": "eo",
     "loc": "eo",
     "rss": "Plej novaj artikoloj de ORB — Citit În",
-    "date": "eo"
+    "date": "eo",
+    "names": {
+      "m": [
+        "januaro",
+        "februaro",
+        "marto",
+        "aprilo",
+        "majo",
+        "junio",
+        "julio",
+        "aŭgusto",
+        "septembro",
+        "oktobro",
+        "novembro",
+        "decembro"
+      ],
+      "w": [
+        "dimanĉo",
+        "lundo",
+        "mardo",
+        "merkredo",
+        "ĵaŭdo",
+        "vendredo",
+        "sabato"
+      ]
+    }
   },
   "ui": {
     "Automată": "Aŭtomata",

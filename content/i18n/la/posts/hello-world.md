@@ -2,16 +2,16 @@
 title: quomodo vocamur
 summary: “partim color”? “colo:r” “nisi color” “color:deest” “stomachus:adest”
 ---
-“parțial culoare”?
+“partim color”?
 
-“culoar:e”
+“colo:r”
 
-“decât culoare”
+“nisi color”
 
-“culoare:lipsă” “stomac:prezent”
+“color:deest” “stomachus:adest”
 
 ## Commentarii
 
 > **adiciglenean** · 2012-07-30
 >
-> stabilizatori&fixatori
+> stabilitores&fixatores

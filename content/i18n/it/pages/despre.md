@@ -20,7 +20,7 @@ orb.ro è un marchio unico nel mercato degli eventi culturali, basato sull'esper
 
 > «Ernesto Sábato e Gellu Naum affrontano la cecità come possibilità di penetrare nel subconscio, ma in un subconscio diverso, teorizzato in modo differente da quello di Jung. La cecità diventa per Gellu Naum una delle vie alchemiche che «lavano» l'uomo dall'oscurità.» — Dana Pârvan-Jenaru ([leggi di più](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
-> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+> “Credo nel mondo come in una margherita, perché lo vedo. Ma non penso a lui, perché pensare è non capire. Il mondo non è stato fatto perché pensassimo a lui (pensare è avere gli occhi malati) ma perché lo guardassimo e fossimo d'accordo. […] Amare è eterna innocenza, e l'unica innocenza è non pensare.” — Fernando Pessoa
 
 ## L'Uomo Invisibile
 

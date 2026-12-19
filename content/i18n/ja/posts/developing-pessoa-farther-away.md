@@ -1,9 +1,9 @@
 ---
-title: Developing Pessoa (farther away)
-summary: To love is eternal innocence, And the only innocence is not to think… https://www.facebook.com/events/1462344170645584
+title: ペソアを現像する(もっと遠くへ)
+summary: 愛することは永遠の無垢であり、唯一の無垢は考えないことだ… https://www.facebook.com/events/1462344170645584
 ---
-![Developing Pessoa (farther away)](/media/2014/02/pessoa-cover-2.jpg)
+![ペソアを現像する(もっと遠くへ)](/media/2014/02/pessoa-cover-2.jpg)
 
-To love is eternal innocence, And the only innocence is not to think…
+愛することは永遠の無垢であり、唯一の無垢は考えないことだ…
 
 [https://www.facebook.com/events/1462344170645584](https://www.facebook.com/events/1462344170645584)
