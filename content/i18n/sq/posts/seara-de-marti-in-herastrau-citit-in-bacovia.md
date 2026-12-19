@@ -1,0 +1,17 @@
+---
+title: si ta shndërrosh një mbrëmje shiu të martë në një mbrëmje të bukur shiu të martë. Citit În Bacovia
+summary: 9 prill, ora 19:30 detajet e eventit dhe programimet këtu: https://www.facebook.com/events/175223285964034/
+---
+![seara de marți în Herăstrău. Citit În Bacovia](/media/2013/04/afis-bacovia-21.jpg)
+
+9 prill, ora 19:30  
+
+detajet e eventit dhe programimet këtu:  
+
+[https://www.facebook.com/events/175223285964034/](https://www.facebook.com/events/175223285964034/)
+
+![si ta shndërrosh një mbrëmje shiu të martë në një mbrëmje të bukur shiu të martë. Citit În Bacovia](/media/fb/266.jpg)
+
+![si ta shndërrosh një mbrëmje shiu të martë në një mbrëmje të bukur shiu të martë. Citit În Bacovia](/media/fb/289.jpg)
+
+![si ta shndërrosh një mbrëmje shiu të martë në një mbrëmje të bukur shiu të martë. Citit În Bacovia](/media/fb/291.jpg)

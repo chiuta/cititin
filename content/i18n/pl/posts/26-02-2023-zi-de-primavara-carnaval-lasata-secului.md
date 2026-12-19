@@ -1,0 +1,22 @@
+---
+title: 26.02.2023 – dzień wiosny, karnawał, zapusty
+summary: jeden dzień, jedna godzina, jedno miejsce. poezja. czytamy lepiej. link do wydarzenia, rezerwacje i szczegóły pod adresem cititin23@gmail.com
+---
+![](/media/2023/02/0.-citit-in-primavara-1.jpg)
+
+jeden dzień, jedna godzina, jedno miejsce. poezja. czytamy lepiej.
+
+[link do wydarzenia](https://fb.me/e/5uaTArqwi), rezerwacje i szczegóły pod adresem cititin23@gmail.com
+
+![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/140.jpg)
+
+![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/137.jpg)
+
+
+![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/134.jpg)
+
+![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/136.jpg)
+
+![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/135.jpg)
+
+![26.02.2023 – dzień wiosny, karnawał, zapusty](/media/fb/138.jpg)

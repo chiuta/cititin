@@ -1,0 +1,7 @@
+---
+title: Citit În Kolozsvár
+summary: A Citit În úgy érkezett Kolozsvárra, mint egy jó könyvbe. Azonnal, éjjel-nappal, egy szuszra. Érzéki labirintusszínházi előadás az Erdélyi Néprajzi Múzeumban és érzéki költészeti est a Samsarában. Laura Alicu, szeretünk! Téged és a Közösségi Erőforrás Központodat. Panko, a Drumul Ceaiului nedűje 4ever!
+---
+![Citit În Kolozsvár](/media/2013/01/corect-poezia-timpului-prezent.jpg)
+
+A Citit În úgy érkezett Kolozsvárra, mint egy jó könyvbe. Azonnal, éjjel-nappal, egy szuszra. Érzéki labirintusszínházi előadás az Erdélyi Néprajzi Múzeumban és érzéki költészeti est a Samsarában. Laura Alicu, szeretünk! Téged és a Közösségi Erőforrás Központodat. Panko, a Drumul Ceaiului nedűje 4ever!

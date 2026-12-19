@@ -1,0 +1,24 @@
+---
+title: como foi com o teatro labirinto
+summary: (re)contado passados 10 anos por um eterno adolescente. Fiquem no fio, segue-se o museu do camponês e depois o minotauro! De Focșani. https://goo.gl/S1vkUf
+---
+(re)contado passados 10 anos por um eterno adolescente. Fiquem no fio, segue-se o museu do camponês e depois o minotauro! De Focșani.
+
+[https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
+
+![](/media/2018/11/labirint-portugalia.jpg)
+
+![como foi com o teatro labirinto](/media/fb/215.jpg)
+
+
+![como foi com o teatro labirinto](/media/fb/208.jpg)
+
+![como foi com o teatro labirinto](/media/fb/211.jpg)
+
+![como foi com o teatro labirinto](/media/fb/212.jpg)
+
+![como foi com o teatro labirinto](/media/fb/213.jpg)
+
+![como foi com o teatro labirinto](/media/fb/214.jpg)
+
+![como foi com o teatro labirinto](/media/fb/210.jpg)

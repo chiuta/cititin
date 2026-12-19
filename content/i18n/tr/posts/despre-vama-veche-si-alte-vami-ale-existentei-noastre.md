@@ -1,0 +1,19 @@
+---
+title: Vama Veche ve varoluşumuzun diğer gümrükleri üzerine
+summary: 29 Temmuz – 4 Ağustos arasında Vama Veche'de duyusal-labirent tiyatro oyunu. Denizin kutsadığı her gün. Destekleri için Papa la Şoni, Incubator 107, Drumul Ceaiului ve La Pescărie'ye teşekkürler.
+---
+![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+
+29 Temmuz – 4 Ağustos arasında Vama Veche'de duyusal-labirent tiyatro oyunu. Denizin kutsadığı her gün.
+
+Destekleri için Papa la Şoni, Incubator 107, Drumul Ceaiului ve La Pescărie'ye teşekkürler.
+
+Etkinlik ayrıntıları:  
+
+[https://www.facebook.com/events/509305425807615](https://www.facebook.com/events/509305425807615)
+
+![Vama Veche ve varoluşumuzun diğer gümrükleri üzerine](/media/fb/256.jpg)
+
+![Vama Veche ve varoluşumuzun diğer gümrükleri üzerine](/media/fb/258.jpg)
+
+![Vama Veche ve varoluşumuzun diğer gümrükleri üzerine](/media/fb/259.jpg)

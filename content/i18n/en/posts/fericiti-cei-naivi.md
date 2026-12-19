@@ -12,7 +12,7 @@ Event details:
 
 Thank you, Vali Petridean, for the right to use the background illustration
 
-[http://www.valipetridean.com/](http://www.valipetridean.com/)
+[http://valipetridean.com/](https://web.archive.org/web/20191016145426/http://valipetridean.com/)
 
 ## Comments
 

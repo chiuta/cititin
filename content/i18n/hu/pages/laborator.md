@@ -1,0 +1,29 @@
+---
+title: Laboratórium
+summary: A Citit În egy transzdiszciplináris művészeti laboratórium, amelyet 2011-ben alapított Adrian Ciglenean és Răzvan Ropotan. A laboratórium tevékenysége, mind műhely, mind bemutató formájában, az érzékszervi költészet tanulmányozásának szentelődik.
+---
+A **Citit În** egy transzdiszciplináris művészeti laboratórium, amelyet 2011-ben alapított [Adrian Ciglenean](https://cititin.wordpress.com/wp-content/uploads/2012/07/adrian-ciglenean-resume-2016.pdf) (színész / artistic coach) és Răzvan Ropotan (színész, tanító). A laboratórium tevékenysége, mind *műhely*, mind *bemutató* formájában, az érzékszervi költészet tanulmányozásának szentelődik. A **Citit În** előadás- és eseményfogalmai immerzív jellegűek, olyan személyes élményeket céloznak, amelyekben a kép és a tartalom szerencsésen újra egésszé áll össze.
+
+Jelenleg a laboratórium Bukarestben működik, Adrian Ciglenean és [Olga Berar](https://www.youtube.com/watch?v=SDiRhAu6PC4) koordinálásával. A 2012-ben Kolozsváron (Citit În Cluj) és a 2013-ban Portóban ([Quadro Negro](https://www.facebook.com/Quadro-negro-548877868519704/)) alapított másolatok átmeneti szünetet tartanak.
+
+**Érzékszervi költészeten** az érzelmek és gondolatok előadói aktusban felerősített kifejezését értjük, meghatározott stílusban és ritmusban alkalmazott érzékszervi impulzusok révén.
+
+**belső színház – ***vegyes előadásfogalom (moduláris szerkezet + radikális improvizáció), amelyet Olga Berar és Adrian Ciglenean fejlesztett ki. (pl.: „[Reading Lee Todd Lacks”](https://www.youtube.com/watch?v=d-KyPdmI5g4&t=156s) – 2017, CCRMA The Knot, Stanford University, USA; „Bei Gellu Naum Gelessen” – 2017, Literaturhaus, Berlin; „[Pessoa/Person](https://web.archive.org/web/20230921090245/https://www.feeder.ro/2015/09/18/pessoaperson/)” – 2016, Casa Tranzit Cluj, „Calea Șearpelui” tba)*
+
+**[se8tembr10](https://web.archive.org/web/20231210202632/https://arcub.ro/se8tembr10-microfestival-interdisciplinar-la-arcub/)** – interdiszciplináris mikrofesztivál, amelyet Olga Berar, [Constantin Basica](http://www.constantinbasica.com) és Adrian Ciglenean alapított a *látott zene / láthatatlan színház* jelmondat alatt, az ARCUB București házigazdaságában.*(**2016** – [Alex Chechile](https://web.archive.org/web/20240422014046/http://www.alexchechile.com/), [Neil O’Loghlen](https://fracturedair.com/tag/neil-ologhlen/)/ Jonahan Orland, Constantin Basica, [Valentina Chiriță](https://web.archive.org/web/20210928130807/https://dilemaveche.ro/autor/val-chimic), Bianca Oana, [Vasile Mihalache](http://posthum.ro); **2017** – [Fu Xiao](http://www.fuxiao.de), [Nava Spațială](https://navaspatiala.bandcamp.com), [Abstraum](https://micleusanu.bandcamp.com/album/abstraum-2), Cristina Stancu, Robert G. Elekes, [Florin Iaru](http://adevarul.ro/blogs/florin.iaru), [Chris Chafe](http://chrischafe.net))*
+
+**érzékszervi labirintusszínház***– immerzív előadásfogalom, amelyet a Citit În alapítói és az Epsilon III Egyesület javasoltak és igazítottak a román társadalmi-kulturális kontextushoz. (pl.: „[The Lost Child](https://www.youtube.com/watch?v=r9_Y0T4YLUs&t=1s)” – 2008, Román Parasztmúzeum, Bukarest; „[Cui i-e frică de Minotaur](http://minotaurdefocsani.blogspot.ro/search?updated-max=2009-03-07T15:49:00%2B02:00&max-results=12&start=96&by-date=false)” – 2009, Focșani Városi Színház; „Voluntar” – 2011, Szakszervezetek Művelődési Háza, Bârlad; **„Pictează Marea cu Apă de Mare” – 2012, Herăstrău park, Bukarest;** „Portal” – 2011, Hoia-erdő, Kolozsvár; „[Poezia Timpului Prezent](https://crc-cluj.org/index.php/poezia-timpului-prezent-•-spectacol-de-teatru-senzorial-labirint/)” – 2013, Kolozsvári Falumúzeum; Ghidul Autostopistului Inner-Galactic – 2013, Felsziget; „Labirint, Mare” – 2013, Vama Veche, „Tinerețe Fără Tinerețe” – 2013, E. Ionescu Kulturális Központ, Slatina)*
+
+**érzékszervi költészet***– a Citit În érzékszervi performansz-fogalma. Radikális improvizáció adott témára 35 bekötött szemű néző számára. A laboratórium emblematikus fogalma, amelyet Olga Berarral, Mihai Băcărannal és Răzvan Ropotannal együttműködve alapítottak, és Cesar Estrellával együttműködve kristályosodott ki. (pl.: Citit În Gellu Naum, Nichita, Pessoa, Rabindranath Tagore, Sapho, Sorescu, Idő és Tér, Spinoza, Ce ai, stb.)*
+
+**emberszínház** – *a Citit În immerzív-dokumentarista eseményfogalma. Az eseményt művészekből és szakemberekből álló vegyes csapat hozza létre egy adott témára, azzal a céllal, hogy közvetlenül szakmai információt nyújtson egy vándorló élmény keretében. (pl. „[Trecătorul din Piatră](https://crc-cluj.org/index.php/990/)”, 2013 – Falumúzeum, Kolozsvár; „Mâna” – 2015, BAFI Rădăuți)*
+
+**immerzív előadások gyerekeknek** – „*Citit În Ora de …” (román, fizika, földrajz stb.), „Citit În Cartea cu Apolodor” – 2015, Focșani Városi Színház; „Citit În George Topârceanu” – 2015, ArtYourself Gallery, Bukarest; „*
+
+a Citit În állandó munkatársai és támogatói:
+
+[Olga Berar](https://vimeo.com/matrioski),[Răzvan Ropotan](https://www.scoalalibera.ro/prezentare-razvan-ropotan-invatator-clasa-pregatitoare-din-2014/), [Ruxandra Coman](http://www.hoinaru.ro/2012/01/26/acasa-un-show-de-ruxandra-coman/), [Nicolae (Gin) Burcă](http://www.ginphoto.ro/), Alexandra Mocanu, Constantin Basica.
+
+Az *érzékszervi labirintusszínház* a mostani formájában nem létezett volna Romániában Lucian Branea kezdeményezése és logisztikai támogatása, valamint a Cynefin Theatre Wales igazgatója, Iwan Brioc barátsága / inspirációja nélkül. A fogalom népszerűsítéséhez és kikristályosodásához döntő mértékben járult hozzá Bogdan Nechifor, Ștefana Popa, Lavinia Cârcu, Mihai Băcăran, Alexandra Mocanu, Carla Fotea, Emma Cârnu, Valentina Bucur, Roxana Mancaș, Anca Tudorache, Ștefan Huluba, Vlad Mihu, Loredana Dobrin, Laura Alicu, Ștefan Florian.
+
+Köszönet Nica (Tic) Constantinnak, Nicoleta Radunak és a [Fabriknak](http://www.fabrik.ro/) a folyamatos és feltétel nélküli támogatásért

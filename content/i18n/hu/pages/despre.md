@@ -1,0 +1,37 @@
+---
+title: Az ORB-ról
+summary: A Citit Înről, az akcióköltészet laboratóriumáról és erről az oldalról.
+---
+Az **ORB** egy helyen gyűjti össze a **Citit În** blog cikkeit — egy transzdiszciplináris akcióköltészeti laboratóriumét, immerzív költői eseményekkel, amelyeken a közönség csukott szemmel olvas és hallgat.
+
+## Az archívum
+
+A régi, a cititin.wordpress.com oldalon megjelent archívum cikkeit teljes egészében, képeikkel együtt átvettük. Minden cikk megőrzi a forrásfájlban az eredeti címét.
+
+## Hogyan készült ez az oldal
+
+Statikus oldal, sütik és követés nélkül, a GitHub Pages szolgáltatáson tárolva. Az új cikkeket egy helyi adminisztrációs felületen írjuk, és egyetlen gombbal tesszük közzé.
+
+Kapcsolat: [alexio@trom.tf](mailto:alexio@trom.tf).
+
+## Az orb.ro-ról
+
+Az orb.ro egyedülálló márka a kulturális események piacán, amely a Citit În interdiszciplináris művészeti laboratórium több mint 15 éves immerzív előadás-kutatási és -gyártási tapasztalatára épül. Legyen szó színházi előadásokról, könyvbemutatókról vagy kereskedelmi márkák immerzív névjegykártyáiról, az orb.ro folyamatosan a költőiség színházi megtapasztalását és az akcióban megvalósuló költészetet keresi. Eseményeink védjegye a valóság érzékszervi észleléseinek összehangolása a valóság álarcain túl.
+
+> „Ernesto Sábato és Gellu Naum a vakságot a tudatalattiba való behatolás lehetőségeként közelíti meg, ám ez a tudatalatti másként elméletiesített, mint Jungé. A vakság Gellu Naum számára az egyik alkímiai úttá válik, amely «megtisztítja» az embert a sötétségtől.” — Dana Pârvan-Jenaru ([olvass tovább](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
+
+> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+
+## Omul Invizibil
+
+Az Omul Invizibil (A Láthatatlan Ember) egy immerzív színházi sorozat, amely bukaresti városrészek jellegzetes embereit és helyeit mutatja be. H. G. Wells és Ralph Ellison azonos című regényei ihlették, és szabadon közelíti meg a láthatatlanság arcait, a társadalmi megkülönböztetéstől az önszabotálás különféle formáiig. Az 1. rész – „Cotrocirea” – az „Actorul Invizibil” (A Láthatatlan Színész) műhely közönség előtti alkalmazása volt (2024 novembere, Kultur 21, Cotroceni).
+
+## Voyager I állomás
+
+Strada Grigore Alexandrescu 14, București. Foglalás: teatruimersiv@gmail.com vagy WhatsApp 0721 831 160.
+
+## Partnerek és együttműködések
+
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Román Parasztmúzeum, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+
+Eseményeink archívuma: [cititin.wordpress.com](https://cititin.wordpress.com/).

@@ -10,7 +10,7 @@ participation fee: 80 RON Registration and details from Laura 0744.185.949 and e
 
 The workshop takes place daily between 6:00 and 9:00 pm, and on Saturdays and Sundays the schedule will be extended by agreement with the participants.
 
-The workshop includes theoretical and practical elements, exercises and methodology. In particular, it will explore the possibility of reinterpreting a given context (in this case the Pharmacy Museum exhibition – [http://muzeulfarmaciei.ro/](http://muzeulfarmaciei.ro/)) in a personal, non-formal, interactive and at the same time spectacular manner.
+The workshop includes theoretical and practical elements, exercises and methodology. In particular, it will explore the possibility of reinterpreting a given context (in this case the Pharmacy Museum exhibition – [http://www.muzeulfarmaciei.ro/](https://web.archive.org/web/20240120201722/http://www.muzeulfarmaciei.ro/)) in a personal, non-formal, interactive and at the same time spectacular manner.
 
 **Details and registration:**
 

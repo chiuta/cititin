@@ -10,7 +10,7 @@ frais de participation : 80 RON Inscription et détails auprès de Laura 0744.18
 
 L’atelier se déroule chaque jour de 18 h à 21 h et, le samedi et le dimanche, le programme sera étendu d’un commun accord avec les participants.
 
-L’atelier comprend des éléments théoriques et pratiques, des exercices et une méthodologie. On y explorera en particulier la possibilité de réinterpréter un contexte donné (ici l’exposition du Musée de la pharmacie – [http://muzeulfarmaciei.ro/](http://muzeulfarmaciei.ro/)) de manière personnelle, non formelle, interactive et en même temps spectaculaire.
+L’atelier comprend des éléments théoriques et pratiques, des exercices et une méthodologie. On y explorera en particulier la possibilité de réinterpréter un contexte donné (ici l’exposition du Musée de la pharmacie – [http://www.muzeulfarmaciei.ro/](https://web.archive.org/web/20240120201722/http://www.muzeulfarmaciei.ro/)) de manière personnelle, non formelle, interactive et en même temps spectaculaire.
 
 **Détails et inscriptions :**
 

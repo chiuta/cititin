@@ -1,0 +1,37 @@
+---
+title: Rreth ORB
+summary: Rreth Citit În, laboratorit të poezisë së veprimit, dhe rreth kësaj faqeje.
+---
+**ORB** bashkon në një vend artikujt e blogut **Citit În** — një laborator ndërdisiplinor i poezisë së veprimit, me evente poetike zhytëse, ku publiku lexon dhe dëgjon me sy mbyllur.
+
+## Arkivi
+
+Artikujt e arkivit të vjetër, botuar në cititin.wordpress.com, janë marrë të plotë, me imazhet e tyre. Çdo artikull e ruan adresën origjinale në skedarin burimor.
+
+## Si është bërë kjo faqe
+
+Një faqe statike, pa cookie dhe pa gjurmim, e strehuar në GitHub Pages. Artikujt e rinj shkruhen në një panel administrimi lokal dhe botohen me një buton të vetëm.
+
+Kontakt: [alexio@trom.tf](mailto:alexio@trom.tf).
+
+## Rreth orb.ro
+
+orb.ro është një markë e vetme në tregun e eventeve kulturore, e bazuar në përvojën e mbi 15 viteve kërkim dhe prodhim shfaqjesh zhytëse të laboratorit artistik ndërdisiplinor Citit În. Qoftë shfaqje teatrore, prezantime librash apo karta vizite zhytëse për marka tregtare, orb.ro kërkon vazhdimisht përvojën e poetikes në teatër dhe poezinë në veprim. Vula e eventeve tona është pajtimi i perceptimeve shqisore të reales përtej maskave të realitetit.
+
+> „Ernesto Sábato dhe Gellu Naum e trajtojnë verbërinë si mundësi për të depërtuar në nënndërgjegje, por një nënndërgjegje ndryshe nga ajo e teorizuar nga Jung. Verbëria bëhet për Gellu Naum një nga rrugët alkimike që e «pastrojnë» njeriun nga errësira.” — Dana Pârvan-Jenaru ([lexo më shumë](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
+
+> “I believe in the world as in a daisy, because I see it. But I don’t think about it, because to think is to not understand. The world wasn’t made for us to think about it (to think is to have eyes that aren’t well) but to look at it and to be in agreement. […] To love is eternal innocence, and the only innocence is not to think.” — Fernando Pessoa
+
+## Omul Invizibil
+
+Omul Invizibil është një serial teatri zhytës që portretizon njerëz dhe vende emblematike të lagjeve të Bukureshtit. I frymëzuar nga romanet me të njëjtin titull të H.G. Wells dhe Ralph Ellison, seriali trajton lirshëm faqet e padukshmërisë, nga diskriminimi shoqëror te format e ndryshme të vetësabotimit. Episodi 1 – „Cotrocirea” ishte një aplikim me publik i punishtes „Actorul Invizibil” (nëntor 2024, Kultur 21, Cotroceni).
+
+## Stacioni Voyager I
+
+Strada Grigore Alexandrescu 14, Bukuresht. Rezervime: teatruimersiv@gmail.com ose WhatsApp 0721 831 160.
+
+## Partnerë dhe bashkëpunime
+
+Literaturhaus Berlin, CCRMA (Stanford University), International Museum Theatre Alliance, The University of Manchester, Muzeul Țăranului Român, Editura Humanitas, IKEA, L’Oréal, FEPSA, Untold Music Festival.
+
+Arkivi i eventeve tona: [cititin.wordpress.com](https://cititin.wordpress.com/).

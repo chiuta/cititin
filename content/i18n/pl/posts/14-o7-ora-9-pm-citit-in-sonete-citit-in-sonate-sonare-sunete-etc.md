@@ -1,0 +1,9 @@
+---
+title: 14.07, godz. 21:00. Citit În sonety, citit în sonaty. brzmienia. dźwięki. itd.
+summary: teatr wewnętrzny – najstarszy i najnowszy teatr https://www.facebook.com/events/265211493854351/
+---
+![14.07 afis](/media/2016/07/14-07-afis.jpg)
+
+teatr wewnętrzny – najstarszy i najnowszy teatr
+
+[https://www.facebook.com/events/265211493854351/](https://www.facebook.com/events/265211493854351/)

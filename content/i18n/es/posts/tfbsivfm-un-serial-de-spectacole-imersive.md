@@ -1,0 +1,6 @@
+---
+title: TFBsiVFM, serie de espectáculos inmersivos
+summary: «JUVENTUD SIN VEJEZ Y VIDA SIN MUERTE» es una serie de espectáculos inmersivos sobre lugares y personas emblemáticos de lo urbano. El primer episodio inmersivo, «VICTORIEI/PIPERA» – producido por Citit În para el Teatrul Apropo
+---
+«JUVENTUD SIN VEJEZ Y VIDA SIN MUERTE» es una serie de espectáculos inmersivos sobre lugares y personas emblemáticos de lo urbano. El primer episodio inmersivo, «VICTORIEI/PIPERA» – producido por Citit În para el Teatrul Apropo, está financiado por la Administración del Fondo Cultural Nacional. Los socios y patrocinadores del episodio son Autonom Drive, el Museo del Campesino Rumano, Entertix, Danube Escapes, La Mama, Feper S.A., Pipera Business Tower y el Ayuntamiento del Sector 2. Los temas predilectos del proyecto son la vida y la muerte, la nostalgia de casa/ciudad, el anhelo de vida y juventud en nuestro mundo pandémico.  
+Hacemos constar que, en este contexto y como efecto del actual estado de alerta, la información relativa al proyecto puede actualizarse hasta la víspera de la función. Las actualizaciones se comunicarán individualmente, con la debida antelación, a todos los que hayan reservado plaza y hayan recibido la confirmación de la reserva.

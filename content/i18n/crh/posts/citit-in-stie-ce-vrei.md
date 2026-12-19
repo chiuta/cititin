@@ -1,0 +1,20 @@
+---
+title: Citit În ne istegeniñni bile
+summary: Qarañlıqta Morrison. Teatrul de Sufragerie’niñ oturma odasında. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts tedbir tafsilâtı mında: http://www.facebook.com/events/300248336770531/
+---
+![Citit În ne istegeniñni bile](/media/2013/03/morrison.jpg)
+
+Qarañlıqta Morrison. Teatrul de Sufragerie’niñ oturma odasında.  
+
+[http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts](http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts)
+
+tedbir tafsilâtı mında:
+
+[http://www.facebook.com/events/300248336770531/](http://www.facebook.com/events/300248336770531/)
+
+![Citit În ne istegeniñni bile](/media/fb/194.jpg)
+
+![Citit În ne istegeniñni bile](/media/fb/219.jpg)
+
+
+![Citit În ne istegeniñni bile](/media/fb/217.jpg)

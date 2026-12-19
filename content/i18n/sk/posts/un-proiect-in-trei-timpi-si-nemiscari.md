@@ -1,0 +1,9 @@
+---
+title: projekt v troch dobách a nehybnostiach
+summary: Spolu s našimi partnermi uvedenými na plagáte ďakujeme aj birdshapedtheatre za priateľstvo a podporu. Podľa toho, aká bola jar, sa ohlasuje jeseň ako z rozprávky 🙂 http://www.birdshapedtheatre.com
+---
+![AFIS AMINTIRI](/media/2015/06/afis-amintiri.jpg)
+
+Spolu s našimi partnermi uvedenými na plagáte ďakujeme aj birdshapedtheatre za priateľstvo a podporu. Podľa toho, aká bola jar, sa ohlasuje jeseň ako z rozprávky 🙂
+
+[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)

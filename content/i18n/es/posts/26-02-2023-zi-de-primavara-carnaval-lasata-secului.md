@@ -1,0 +1,22 @@
+---
+title: 26.02.2023 – día de primavera, carnaval, lăsata secului
+summary: un día, una hora, un lugar. poesía. leemos mejor. enlace al evento, reservas y detalles en cititin23@gmail.com
+---
+![](/media/2023/02/0.-citit-in-primavara-1.jpg)
+
+un día, una hora, un lugar. poesía. leemos mejor.
+
+[enlace al evento](https://fb.me/e/5uaTArqwi), reservas y detalles en cititin23@gmail.com
+
+![26.02.2023 – día de primavera, carnaval, lăsata secului](/media/fb/140.jpg)
+
+![26.02.2023 – día de primavera, carnaval, lăsata secului](/media/fb/137.jpg)
+
+
+![26.02.2023 – día de primavera, carnaval, lăsata secului](/media/fb/134.jpg)
+
+![26.02.2023 – día de primavera, carnaval, lăsata secului](/media/fb/136.jpg)
+
+![26.02.2023 – día de primavera, carnaval, lăsata secului](/media/fb/135.jpg)
+
+![26.02.2023 – día de primavera, carnaval, lăsata secului](/media/fb/138.jpg)

@@ -335,9 +335,32 @@ const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')}
 
 /* ---------- navigare ---------- */
 const NAV = [['#/', _('Acasă')], ['#/eticheta/' + (cfg.eventTag || 'eveniment'), _('Evenimente')], ['#/pagina/testimoniale', _('Testimoniale')], ['#/articole', _('Articole')], ['#/etichete', _('Etichete')], ['#/pagina/laborator', _('Laborator')], ['#/pagina/media', _('Media')], ['#/afise', _('Afișe')], ['#/pagina/rezervari', _('Rezervări')], ['#/qr', _('Cod QR')], ['#/pagina/contact', _('Contact')]];
+const GLOBE = '<svg class="lg-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 12h19M12 2.5c2.8 2.6 4.2 5.8 4.2 9.5s-1.4 6.900-4.200 9.500c-2.800-2.600-4.200-5.800-4.200-9.500s1.400-6.900 4.200-9.500z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+const RTL_L = new Set(['yi', 'ar', 'he', 'fa']);
+const curLang = () => (cfg.langs || []).find(l => l.c === cfg.lang) || { c: cfg.lang, n: cfg.lang };
+function langBtn() {
+  const c = curLang();
+  return `<button type="button" class="langbtn" id="langbtn" aria-haspopup="dialog" aria-label="${esc(_('Limba') + ': ' + c.n)}">${GLOBE}<span class="lg-code">${esc(c.c.toUpperCase())}</span><span class="lg-name">${esc(c.n)}</span></button>`;
+}
+function langSheet() {
+  let d = $('#lang-dlg');
+  if (!d) { d = document.createElement('dialog'); d.id = 'lang-dlg'; d.className = 'lang-dlg'; d.setAttribute('aria-labelledby', 'lang-t'); document.body.appendChild(d); }
+  d.innerHTML = `<div class="lg-head"><h2 id="lang-t">${GLOBE} ${esc(_('Limba'))}</h2><button type="button" class="lg-x" aria-label="${esc(_('Închide'))}">×</button></div>
+  <input type="search" class="lg-q" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(_('Caută limba…'))}" aria-label="${esc(_('Caută limba…'))}">
+  <ul class="lg-list">${cfg.langs.map(l => `<li><a href="${esc(l.u)}${esc(location.hash)}" lang="${l.c}" hreflang="${l.c}" data-lg="${l.c}"${RTL_L.has(l.c) ? ' dir="rtl"' : ''}${l.c === cfg.lang ? ' aria-current="true"' : ''} data-q="${esc((l.n + ' ' + l.c).toLowerCase())}"><b>${esc(l.n)}</b><span>${l.c.toUpperCase()}</span></a></li>`).join('')}</ul>
+  <p class="lg-none" hidden>${esc(_('Nicio limbă găsită'))}</p>`;
+  const q = d.querySelector('.lg-q'), items = [...d.querySelectorAll('.lg-list li')], none = d.querySelector('.lg-none');
+  q.oninput = () => { const v = q.value.trim().toLowerCase(); let n = 0; items.forEach(li => { const ok = !v || li.firstChild.dataset.q.includes(v); li.hidden = !ok; if (ok) n++; }); none.hidden = n > 0; };
+  d.querySelector('.lg-x').onclick = () => d.close ? d.close() : d.removeAttribute('open');
+  d.onclick = e => { if (e.target === d) d.close(); };
+  d.querySelectorAll('.lg-list a').forEach(a => a.addEventListener('click', () => { try { localStorage.setItem('orb-lang', a.dataset.lg); } catch (e) { } }));
+  if (d.showModal) { if (!d.open) d.showModal(); } else d.setAttribute('open', '');
+  (d.querySelector('a[aria-current]') || q).focus({ preventScroll: false });
+  d.querySelector('a[aria-current]')?.scrollIntoView({ block: 'center' });
+}
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
-    (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
+    (cfg.langs && cfg.langs.length > 1 ? langBtn() : '');
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
 }
 $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
@@ -569,6 +592,20 @@ function qrPage() {
   u.oninput = run; run();
 }
 
+/* ---------- limba preferată: se reține alegerea; la prima vizită se oferă limba browserului ---------- */
+(() => {
+  let st = null; try { st = localStorage.getItem('orb-lang'); } catch (e) { }
+  const L = cfg.langs || []; if (L.length < 2) return;
+  if (st && st !== cfg.lang && cfg.lang === 'ro' && !location.search && L.some(l => l.c === st)) { location.replace(L.find(l => l.c === st).u + location.hash); return; }
+  if (st || cfg.lang !== 'ro') return;
+  const pref = (navigator.languages || [navigator.language || '']).map(x => String(x).toLowerCase().split('-')[0]).find(x => x !== 'ro' && L.some(l => l.c === x));
+  if (!pref || (navigator.languages || [navigator.language]).some((x, i) => i === 0 && /^ro/i.test(x))) return;
+  const l = L.find(x => x.c === pref), b = document.createElement('div'); b.className = 'lg-offer';
+  b.innerHTML = `<a href="${esc(l.u)}${esc(location.hash)}" lang="${l.c}" hreflang="${l.c}"${RTL_L.has(l.c) ? ' dir="rtl"' : ''}>${GLOBE}<span>${esc(l.n)}</span></a><button type="button" aria-label="${esc(_('Închide'))}">×</button>`;
+  b.querySelector('a').onclick = () => { try { localStorage.setItem('orb-lang', l.c); } catch (e) { } };
+  b.querySelector('button').onclick = () => { try { localStorage.setItem('orb-lang', 'ro'); } catch (e) { } b.remove(); };
+  setTimeout(() => document.body.appendChild(b), 1200);
+})();
 /* ---------- evenimente globale ---------- */
 document.addEventListener('change', e => { if (e.target.matches && e.target.matches('select.snd')) { sndSet(e.target.value, e.target.closest('#lb') ? 'lb' : 'ss'); return; } const s = e.target; if (!s.matches || !s.matches('select.fx')) return; document.documentElement.dataset.fx = s.value; LS('orb-fx', s.value || null); $$('select.fx').forEach(x => x.value = s.value); });
 document.addEventListener('click', async e => {
@@ -595,6 +632,7 @@ document.addEventListener('click', async e => {
   if (t.dataset.map) { $('#map').innerHTML = `<iframe title="${esc(_('Harta stației Voyager I'))}" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=26.0859%2C44.4485%2C26.0939%2C44.4532&layer=mapnik&marker=44.450867%2C26.0899579"></iframe>`; }
   const yt = e.target.closest('.video[data-yt] a');
   if (yt) { e.preventDefault(); const v = yt.parentElement; v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" title="${_('Videoclip')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
+  if (e.target.closest('#langbtn')) { $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); langSheet(); return; }
   if (t.classList.contains('burger')) { document.documentElement.style.setProperty('--hh', Math.round($('.top').getBoundingClientRect().bottom) + 'px'); const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
 });
 let lbFrom = null;

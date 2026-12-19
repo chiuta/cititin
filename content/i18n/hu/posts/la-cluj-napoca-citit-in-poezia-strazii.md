@@ -1,0 +1,9 @@
+---
+title: Kolozsváron, Citit În az utca költészetében.
+summary: az esemény részletei itt: http://www.facebook.com/events/540497285982934/
+---
+![afis 4](/media/2013/02/afis-4.jpg)
+
+az esemény részletei itt:  
+
+[http://www.facebook.com/events/540497285982934/](http://www.facebook.com/events/540497285982934/)

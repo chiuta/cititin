@@ -48,11 +48,14 @@ async function load_unused(dir) {
   return out;
 }
 
-const LANGS = ['ro', 'en', 'fr'];
-const LNAME = { ro: 'Română', en: 'English', fr: 'Français' };
+const ALL_LANGS = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'de', 'hu', 'uk', 'ru', 'bg', 'sr', 'mk', 'pl', 'cs', 'sk', 'hr', 'sq', 'el', 'hy', 'tr', 'crh', 'rmy', 'rue', 'yi', 'eo', 'la'];
+// o limbă apare pe site doar când dicționarul ei de interfață există (single/i18n/<cod>.json)
+const LANGS = ALL_LANGS.filter(l => l === 'ro' || (existsSync(join(ROOT, `single/i18n/${l}.json`)) && (process.argv.includes('--site') || ['en', 'fr'].includes(l))));
+const RTL = new Set(['yi']);
+const LNAME = { ro: 'Română', en: 'English', fr: 'Français', it: 'Italiano', es: 'Español', pt: 'Português', de: 'Deutsch', hu: 'Magyar', uk: 'Українська', ru: 'Русский', bg: 'Български', sr: 'Српски', mk: 'Македонски', pl: 'Polski', cs: 'Čeština', sk: 'Slovenčina', hr: 'Hrvatski', sq: 'Shqip', el: 'Ελληνικά', hy: 'Հայերեն', tr: 'Türkçe', crh: 'Qırımtatarca', rmy: 'Romani čhib', rue: 'Русиньскый', yi: 'ייִדיש', eo: 'Esperanto', la: 'Latina' };
 const I18N = { ro: null };
 for (const l of LANGS.slice(1)) I18N[l] = JSON.parse(await readFile(join(ROOT, `single/i18n/${l}.json`), 'utf8'));
-const BASE = { ro: '', en: '/en', fr: '/fr' };
+const BASE = Object.fromEntries(ALL_LANGS.map(l => [l, l === 'ro' ? '' : '/' + l]));
 const slugifyL = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const now = new Date();
 
@@ -163,7 +166,7 @@ ${extra}`;
   const noscript = `<noscript><div class="noscript-box"><h1>${e(SITE_NAME)}</h1><p>${e(ST.noscript)}</p>
 <ul>${posts.map(p => `<li><a href="articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
 <p>${e(ST.pages)}: ${pages.map(p => `<a href="pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
-  const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"`)
+  const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"${RTL.has(lang) ? ' dir="rtl"' : ''}`)
     .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
@@ -189,7 +192,7 @@ ${extra}`;
         author: { '@type': 'Person', name: site.author }, publisher: { '@type': 'Organization', name: 'Citit În' }, mainEntityOfPage: url }
         : { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, url, inLanguage: lang });
     return `<!doctype html>
-<html lang="${lang}"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="${lang}"${RTL.has(lang) ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · ORB</title>
 <link rel="icon" href="${root}icon-48.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png"><link rel="manifest" href="${root}manifest.webmanifest">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path })}

@@ -1,0 +1,9 @@
+---
+title: Simturenqe xamaipe II
+summary: Sombata thaj kurke Tete-a-Tete garadas ando Parko Herăstrău o dujto simturenqo piknik le Citit În. So šaj si maj šukar sar jekh sasto thaj na bisterdo xamaipe? )
+---
+Sombata thaj kurke (28, 29 julio) Tete-a-Tete garadas ando Parko Herăstrău o dujto simturenqo piknik le Citit În.
+
+So šaj si maj šukar sar jekh sasto thaj na bisterdo xamaipe? (Jekh baro xamaipe e amalenca ando maškar e avgustosqo :))
+
+![gustari 6](/media/2012/07/gustari-6.jpg)

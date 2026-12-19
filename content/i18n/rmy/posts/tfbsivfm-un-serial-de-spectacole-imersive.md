@@ -1,0 +1,6 @@
+---
+title: TFBthajVFM, serija e imersive predstavenqi
+summary: “TINEREȚE FĂRĂ BĂTRÂNEȚE ȘI VIAȚĂ FĂRĂ DE MOARTE” si jekh serija e imersive predstavenqi vaš e thana thaj e manuša so si simbolurja e urbanosqe. O jekhto imersivo epizoda, “VICTORIEI/PIPERA” – ćerdi katar Citit În vaš o Teatrul Apropo si finansirime
+---
+“TINEREȚE FĂRĂ BĂTRÂNEȚE ȘI VIAȚĂ FĂRĂ DE MOARTE” si jekh serija e imersive predstavenqi vaš e thana thaj e manuša so si simbolurja e urbanosqe. O jekhto imersivo epizoda, “VICTORIEI/PIPERA” – ćerdi katar Citit În vaš o Teatrul Apropo si finansirime katar e Administrația Fondului Cultural Național. E partnera thaj e zorale e epizodakere si Autonom Drive, Muzeul Țăranului Român, Entertix, Danube Escapes, La Mama, Feper S.A., Pipera Business Tower, Primăria Sectorului 2. E importantne temi e projektosqe si o dživdipe thaj o meripe, o dor vaš o kher/foro, o dor vaš o dživdipe thaj o ternipe ande amari pandemikani lumja.  
+Phenas ke, ande kontekstos thaj sar efekto e akanutne stanje e alarmosqi, e informacije vaš o projekto šaj te nevinen pes dži ki dives angle e sikavipe. E nevipa ka ovel dine jekh po jekh, ando vaxt, sa kolenqe so rezervinde than thaj lije e konfirmacija e rezervacijakiri.
