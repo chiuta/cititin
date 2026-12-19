@@ -8,6 +8,6 @@ summary: «Η εσωτερική ταινία» την Τετάρτη από τ�
 
 **Πού:** A46 Venue, Βουκουρέστι
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Citit În Βασίλε Λεάκ](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Citit În Βασίλε Λεάκ](/media/fb/086.jpg)

@@ -8,4 +8,4 @@ Poetsko kazalište. Slijepo kazalište. Submerzivno kazalište.
 
 **Gdje:** Strada Louis Blanc br. 10, Bukurešt
 
-![Citit în sentimente mai bune](/media/fb/255.jpg)
+![Citit în bolje osjećaje](/media/fb/255.jpg)

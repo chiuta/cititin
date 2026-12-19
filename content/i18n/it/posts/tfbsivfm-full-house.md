@@ -10,9 +10,9 @@ TFBșiVFM è una serie di spettacoli immersivi su luoghi e persone emblematici d
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFBșiVFM tutto esaurito](/media/fb/176.jpg)
 
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFBșiVFM tutto esaurito](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFBșiVFM tutto esaurito](/media/fb/175.jpg)

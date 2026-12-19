@@ -2,7 +2,7 @@
 title: Ni serĉas sentantajn kunlaborantojn en Cluj-Napoca
 summary: Se vi volas veni kun ni kaj krei kune senta labirinta teatran spektaklon, jen bona okazo: 20-26 MAJO, en la kadro de la Tagoj de Cluj: kunmetado kaj prezentado de senta itinero
 ---
-![Căutăm colaboratori simțitori la Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Ni serĉas sentemajn kunlaborantojn en Cluj-Napoca](/media/2013/05/flyer-13.jpg)
 
 Se vi volas veni kun ni kaj krei kune senta labirinta teatran spektaklon, jen bona okazo:  
 

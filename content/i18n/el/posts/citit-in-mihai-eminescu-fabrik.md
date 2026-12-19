@@ -8,11 +8,11 @@ summary: «Το πιο ρομαντικό μέρος για ραντεβού μ�
 
 **Πού:** Fabrik, Strada Ceremușului 3, Βουκουρέστι
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Citit În Μιχάι Εμινέσκου @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Citit În Μιχάι Εμινέσκου @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Citit În Μιχάι Εμινέσκου @ Fabrik](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Citit În Μιχάι Εμινέσκου @ Fabrik](/media/fb/073.jpg)

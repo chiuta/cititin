@@ -2,7 +2,7 @@
 title: Citit În ovo vrijeme i prostor (2)
 summary: Pjesnik bez premca = Mircea Cărtărescu na kvadrat – ipak, lekcija o kocki više poetskih razlomaka ovdje: https://www.facebook.com/events/1646234722269547/ Snaga Eminescu!
 ---
-![citit in acest timp si spatiu afis 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![citit in ovo vrijeme i prostor plakat 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 Pjesnik bez premca = Mircea Cărtărescu na kvadrat – ipak, lekcija o kocki
 

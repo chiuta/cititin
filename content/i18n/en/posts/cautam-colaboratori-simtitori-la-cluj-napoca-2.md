@@ -2,7 +2,7 @@
 title: Looking for sensing collaborators in Cluj-Napoca
 summary: If you want to join us and create together a sensory-labyrinth theatre performance, here is a good opportunity:
 ---
-![Căutăm colaboratori simțitori la Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![We are looking for sensitive collaborators in Cluj-Napoca](/media/2013/05/flyer-13.jpg)
 
 If you want to join us and create together a sensory-labyrinth theatre performance, here is a good opportunity:
 

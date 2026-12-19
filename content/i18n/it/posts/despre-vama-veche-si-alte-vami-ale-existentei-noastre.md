@@ -2,7 +2,7 @@
 title: Su Vama Veche e altre dogane della nostra esistenza
 summary: Spettacolo di teatro sensoriale-labirinto a Vama Veche dal 29 luglio al 4 agosto. Ogni giorno benedetto dal mare. Grazie a Papa la Şoni, Incubator 107, Drumul Ceaiului e La Pescărie per il sostegno.
 ---
-![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![locandina Grande Labirinto finale](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Spettacolo di teatro sensoriale-labirinto a Vama Veche dal 29 luglio al 4 agosto. Ogni giorno benedetto dal mare.
 

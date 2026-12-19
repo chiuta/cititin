@@ -2,7 +2,7 @@
 title: 30. listopada u Seneca Anticafeu – filozofski švedski stol (na temelju Spinoze)
 summary: “Etika” Spinoze temelj je ovog koncepta osjetilne predstave koja želi donijeti filozofske tekstove ondje gdje se mogu osjetiti: u ozračju Seneca Anticafea, s nogama na zemlji i uhom na vibraciji.
 ---
-![afis spinoza](/media/2015/10/afis-spinoza1.jpg)
+![plakat spinoza](/media/2015/10/afis-spinoza1.jpg)
 
 “Etika” Spinoze temelj je ovog koncepta osjetilne predstave koja želi donijeti filozofske tekstove ondje gdje se mogu osjetiti: u ozračju Seneca Anticafea, s nogama na zemlji i uhom na vibraciji.
 

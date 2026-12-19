@@ -2,7 +2,7 @@
 title: Citit În Minulescu
 summary: Մայիսի 11, Slatina։ Գետերին սողունների շնորհք եմ տալիս, ծովերին՝ ֆոսֆորային հայացքներ, հեռվի լեռներին՝ գորիլաների տեսք, իսկ լանջերի եղևնիներին՝ անպարկեշտ կեցվածքներ։ Մանրամասներ՝
 ---
-![Citit În Minulescu](/media/2013/05/minulescu-slatina.jpg)
+![Citit În Մինուլեսկու](/media/2013/05/minulescu-slatina.jpg)
 
 Մայիսի 11, Slatina։  
 
@@ -18,4 +18,4 @@ summary: Մայիսի 11, Slatina։ Գետերին սողունների շնոր
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În Minulescu](/media/fb/282.jpg)
+![Citit În Մինուլեսկու](/media/fb/282.jpg)

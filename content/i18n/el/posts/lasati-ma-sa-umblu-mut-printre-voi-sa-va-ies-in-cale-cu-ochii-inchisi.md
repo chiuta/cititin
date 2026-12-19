@@ -2,7 +2,7 @@
 title: «Αφήστε με να περπατώ βουβός ανάμεσά σας, να σας βγαίνω στον δρόμο με κλειστά μάτια.»
 summary: παράσταση αισθητηριακής ποίησης Citit În Lucian Blaga. Στο Colivie! https://www.facebook.com/events/1546049528757067/ Εδώ είναι το σπίτι μου. Πέρα ο ήλιος και κήπος με κυψέλες.
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![αφίσα Μπλάγκα](/media/2015/04/afis-blaga.jpg)
 
 παράσταση αισθητηριακής ποίησης Citit În Lucian Blaga. Στο Colivie!
 
@@ -26,6 +26,6 @@ summary: παράσταση αισθητηριακής ποίησης Citit În 
 να περπατώ βουβός ανάμεσά σας,  
 να σας βγαίνω στον δρόμο με κλειστά μάτια.
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/060.jpg)
+![Αφήστε με να περπατώ βουβός ανάμεσά σας, να σας συναντώ με κλειστά μάτια.](/media/fb/060.jpg)
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/075.jpg)
+![Αφήστε με να περπατώ βουβός ανάμεσά σας, να σας συναντώ με κλειστά μάτια.](/media/fb/075.jpg)

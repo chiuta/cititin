@@ -12,11 +12,11 @@ So, Calea Șearpelui I (work in progress) from 8:30 to 9:30 here:
 
 here [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/182.jpg)
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, Thursday 11.08](/media/fb/182.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/186.jpg)
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, Thursday 11.08](/media/fb/186.jpg)
 
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/184.jpg)
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, Thursday 11.08](/media/fb/184.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/185.jpg)
+![podcast Calea Șearpelui I (work in progress) – 8:30 pm, Thursday 11.08](/media/fb/185.jpg)

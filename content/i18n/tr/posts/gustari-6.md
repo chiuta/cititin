@@ -6,4 +6,4 @@ Cumartesi ve pazar günü (28, 29 Temmuz) Tete-a-Tete, Herăstrău Parkı'nda Ci
 
 Basit ve unutulmaz bir atıştırmalıktan daha güzel ne olabilir? (Ağustos ortasında arkadaşlarla bol bir öğle yemeği :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![atıştırmalık 6](/media/2012/07/gustari-6.jpg)

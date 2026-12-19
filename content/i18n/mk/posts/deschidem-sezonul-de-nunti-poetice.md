@@ -8,4 +8,4 @@ summary: Ако во вашето летно портфолио ви недос�
 
  [врска до настанот](https://fb.me/e/XVvhAiCG)
 
-![deschidem sezonul de nunți poetice](/media/fb/101.jpg)
+![ја отвораме сезоната на поетски свадби](/media/fb/101.jpg)

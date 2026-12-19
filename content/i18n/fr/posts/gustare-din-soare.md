@@ -2,7 +2,7 @@
 title: Une bouchée de soleil
 summary: Chaque matin, au lever du soleil à Vama Veche, nous nous nourrissons de la première tranche de soleil et de poésie sensorielle chez Șoni.
 ---
-![Gustare din soare](/media/2013/07/afis-gustare-din-soare.jpg)
+![Un en-cas de soleil](/media/2013/07/afis-gustare-din-soare.jpg)
 
 Chaque matin, au lever du soleil à Vama Veche, nous nous nourrissons de la première tranche de soleil et de poésie sensorielle chez Șoni.
 

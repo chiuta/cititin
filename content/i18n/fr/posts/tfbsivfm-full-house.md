@@ -10,9 +10,9 @@ TFBetVFM est une série de spectacles immersifs sur des lieux et des personnes e
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFBșiVFM salle comble](/media/fb/176.jpg)
 
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFBșiVFM salle comble](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFBșiVFM salle comble](/media/fb/175.jpg)

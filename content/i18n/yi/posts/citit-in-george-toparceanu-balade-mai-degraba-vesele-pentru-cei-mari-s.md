@@ -2,7 +2,7 @@
 title: Citit În George Topârceanu (פֿרייִלעכע באַלאַדעס פֿאַר גרויסע און קליינע)
 summary: https://www.facebook.com/events/1423440081293319/ דער מאַנטרע פֿון פֿרילינג: „נאָר אַ קליין מייזל־פֿייגעלע, אויף אַ שפּיץ פֿון אַ קליין בוקן־בוימעלע זיצט מיט צעשטרויטע פֿעדערן און, זיך שטעלנדיק בייז: – וואָס זאָל זײַן? גאָרנישט. דער עקס
 ---
-![afis toparceanu final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
+![אַפֿישע טאָפּירטשאַנו פֿינאַל 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 
 [https://www.facebook.com/events/1423440081293319/](https://www.facebook.com/events/1423440081293319/)
 

@@ -10,4 +10,4 @@ Salut, manuš, hello, bienvenue! Čoraras tut poetikanes jekh ora kurke ko staci
 
 Rezervacije thaj detalji (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Program de Întâmpinare al Stației Voyager I](/media/fb/033.jpg)
+![Bine. V-am găsit – Programo e Primimaske le Statijaqo Voyager I](/media/fb/033.jpg)

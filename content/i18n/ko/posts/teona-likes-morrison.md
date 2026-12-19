@@ -6,4 +6,4 @@ summary: Teona likes Morrison. Teona는 우리를 사랑해 주고 🙂 리뷰�
 
 Teona는 우리를 사랑해 주고 🙂 리뷰도 써 줍니다.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![테오나는 모리슨을 좋아해요.](/media/fb/297.jpg)

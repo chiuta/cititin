@@ -10,4 +10,4 @@ summary: אַ ניט־וויזועלע פּאָעטישע פֿאָרשטעלונ
 
 רעזערוואַציעס און פּרטים (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit נינאַ קאַסיאַן](/media/fb/151.jpg)

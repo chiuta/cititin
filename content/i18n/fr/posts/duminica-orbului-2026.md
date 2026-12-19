@@ -8,23 +8,23 @@ Pour accueillir le dimanche de l’Aveugle, nous nous préparons le samedi soir 
 
 **Où:** Curtea Space Gallery, Bucarest
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/043.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/043.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/049.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/049.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/133.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/143.jpg)
 
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/044.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/044.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/045.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/045.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/046.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/046.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/047.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/047.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/048.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/048.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/050.jpg)
+![Le Dimanche de l'Aveugle – théâtre po(h)étique](/media/fb/050.jpg)

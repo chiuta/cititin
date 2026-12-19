@@ -2,7 +2,7 @@
 title: Sobre Vama Veche e outras alfândegas da nossa existência
 summary: Espetáculo de teatro sensorial-labirinto em Vama Veche, de 29 de julho a 4 de agosto. Todos os dias, abençoados pelo mar. Obrigado a Papa la Şoni, Incubator 107, Drumul Ceaiului e La Pescărie pelo apoio.
 ---
-![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![cartaz Grande final do Labirinto](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Espetáculo de teatro sensorial-labirinto em Vama Veche, de 29 de julho a 4 de agosto. Todos os dias, abençoados pelo mar.
 

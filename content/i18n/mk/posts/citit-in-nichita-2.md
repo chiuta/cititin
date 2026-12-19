@@ -2,7 +2,7 @@
 title: Citit În Nichita
 summary: Претставата едногласно ценета од групата што ги затвора очите и чита се враќа шепотејќи во Carol 53. И те допира. Citit În Nichita, 2 април од 9 навечер.
 ---
-![Citit În Nichita](/media/2013/03/nichita-stanescu-cu.jpg)
+![Citit În Нихита](/media/2013/03/nichita-stanescu-cu.jpg)
 
 Претставата едногласно ценета од групата што ги затвора очите и чита се враќа шепотејќи во Carol 53. И те допира.  
 

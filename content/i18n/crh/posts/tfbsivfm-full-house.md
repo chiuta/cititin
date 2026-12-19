@@ -11,9 +11,9 @@ TFBșiVFM – şeer içindeki nişanlı yerler ve insanlar aqqında immersiv oyu
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFBveVFM full house](/media/fb/176.jpg)
 
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFBveVFM full house](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFBveVFM full house](/media/fb/175.jpg)

@@ -8,17 +8,17 @@ summary: (re)rakontita post 10 jaroj de eterna adoleskulo. Restu ĉe la fadeno, 
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/215.jpg)
+![kiel iris la labirinta teatro](/media/fb/215.jpg)
 
 
-![cum a fost cu teatrul labirint](/media/fb/208.jpg)
+![kiel iris la labirinta teatro](/media/fb/208.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/211.jpg)
+![kiel iris la labirinta teatro](/media/fb/211.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/212.jpg)
+![kiel iris la labirinta teatro](/media/fb/212.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/213.jpg)
+![kiel iris la labirinta teatro](/media/fb/213.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/214.jpg)
+![kiel iris la labirinta teatro](/media/fb/214.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/210.jpg)
+![kiel iris la labirinta teatro](/media/fb/210.jpg)

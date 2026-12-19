@@ -6,4 +6,4 @@ summary: Teona likes Morrison. Teona սիրում է մեզ 🙂 և գրախոս
 
 Teona սիրում է մեզ 🙂 և գրախոսում է մեզ։
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Թեոնան սիրում է Մորրիսոնին։](/media/fb/297.jpg)

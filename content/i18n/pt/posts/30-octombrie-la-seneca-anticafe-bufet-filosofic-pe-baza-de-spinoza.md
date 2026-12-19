@@ -2,7 +2,7 @@
 title: 30 de outubro no Seneca Anticafe – bufê filosófico (à base de Espinosa)
 summary: A «Ética» de Espinosa está na base deste conceito de espetáculo sensorial que se propõe levar textos filosóficos para onde podem ser sentidos: na atmosfera do Seneca Anticafe, com os pés na terra e o ouvido na vibração.
 ---
-![afis spinoza](/media/2015/10/afis-spinoza1.jpg)
+![cartaz spinoza](/media/2015/10/afis-spinoza1.jpg)
 
 A «Ética» de Espinosa está na base deste conceito de espetáculo sensorial que se propõe levar textos filosóficos para onde podem ser sentidos: na atmosfera do Seneca Anticafe, com os pés na terra e o ouvido na vibração.
 

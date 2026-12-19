@@ -2,7 +2,7 @@
 title: 目を閉じて読むスピノザ、クルージュで。
 summary: Piața Muzeului にキスを。 https://www.facebook.com/events/1498938723761951/
 ---
-![afis spinoza](/media/2015/10/afis-spinoza.jpg)
+![ポスター スピノザ](/media/2015/10/afis-spinoza.jpg)
 
 Piața Muzeului にキスを。
 

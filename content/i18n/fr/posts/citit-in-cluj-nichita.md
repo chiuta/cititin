@@ -2,7 +2,7 @@
 title: Citit În Cluj : Nichita.
 summary: dimanche à Cluj Napoca, au Piano Cazola.
 ---
-![Citit În Cluj: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
+![Citit În Cluj : Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
 
 dimanche à Cluj Napoca, au Piano Cazola.
 

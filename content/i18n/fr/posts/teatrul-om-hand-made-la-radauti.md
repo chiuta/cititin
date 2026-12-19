@@ -10,17 +10,17 @@ L’esprit humain est une scène où tous les autres deviennent acteurs, a dit l
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/200.jpg)
+![Teatrul OM. Fait main à Rădăuți.](/media/fb/200.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/240.jpg)
+![Teatrul OM. Fait main à Rădăuți.](/media/fb/240.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/278.jpg)
+![Teatrul OM. Fait main à Rădăuți.](/media/fb/278.jpg)
 
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/199.jpg)
+![Teatrul OM. Fait main à Rădăuți.](/media/fb/199.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/239.jpg)
+![Teatrul OM. Fait main à Rădăuți.](/media/fb/239.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/241.jpg)
+![Teatrul OM. Fait main à Rădăuți.](/media/fb/241.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/276.jpg)
+![Teatrul OM. Fait main à Rădăuți.](/media/fb/276.jpg)

@@ -8,12 +8,12 @@ summary: Συγκρητιστική εμβυθιστική συναυλία στ
 
 **Πού:** MINA – Μουσείο Νέας Εμβυθιστικής Τέχνης, Βουκουρέστι
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/001.png)
+![Η τελευταία κομματιά – συγκρητική ηχητική συναυλία εμβύθισης](/media/fb/001.png)
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/006.jpg)
+![Η τελευταία κομματιά – συγκρητική ηχητική συναυλία εμβύθισης](/media/fb/006.jpg)
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/055.jpg)
+![Η τελευταία κομματιά – συγκρητική ηχητική συναυλία εμβύθισης](/media/fb/055.jpg)
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/007.jpg)
+![Η τελευταία κομματιά – συγκρητική ηχητική συναυλία εμβύθισης](/media/fb/007.jpg)
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/017.jpg)
+![Η τελευταία κομματιά – συγκρητική ηχητική συναυλία εμβύθισης](/media/fb/017.jpg)

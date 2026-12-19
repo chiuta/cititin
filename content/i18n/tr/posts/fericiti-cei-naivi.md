@@ -2,7 +2,7 @@
 title: Ne mutlu saflara …
 summary: … çünkü gözleri kapalı olanların önce okumak istediği en son şiir onlarındır.
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Ne mutlu saf olanlara ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … çünkü gözleri kapalı olanların önce okumak istediği en son şiir onlarındır.
 

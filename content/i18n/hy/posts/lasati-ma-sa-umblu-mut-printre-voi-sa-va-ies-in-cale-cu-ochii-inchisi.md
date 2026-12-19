@@ -2,7 +2,7 @@
 title: «Թույլ տվեք համր քայլել ձեր մեջ, աչքերս փակ դիմավորել ձեզ»։
 summary: Citit În զգայական պոեզիայի ներկայացում՝ Lucian Blaga։ La Colivie։ https://www.facebook.com/events/1546049528757067/
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![Բլագայի ազդագիր](/media/2015/04/afis-blaga.jpg)
 
 Citit În զգայական պոեզիայի ներկայացում՝ Lucian Blaga։ La Colivie։
 

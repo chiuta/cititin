@@ -6,4 +6,4 @@ Sombata thaj kurke (28, 29 julio) Tete-a-Tete garadas ando Parko Herăstrău o d
 
 So šaj si maj šukar sar jekh sasto thaj na bisterdo xamaipe? (Jekh baro xamaipe e amalenca ando maškar e avgustosqo :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![xabe 6](/media/2012/07/gustari-6.jpg)

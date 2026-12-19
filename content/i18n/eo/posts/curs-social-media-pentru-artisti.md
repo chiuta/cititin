@@ -8,7 +8,7 @@ Kurso de komenca nivelo por tiuj, kiuj laboras en teatro aŭ en la arta kampo: k
 
 **Kie:** Strada Plantelor 4, Bukareŝto
 
-![Curs Social Media pentru Artiști](/media/fb/067.jpg)
+![Kurso pri Socia Amaskomunikado por Artistoj](/media/fb/067.jpg)
 
 
-![Curs Social Media pentru Artiști](/media/fb/072.jpg)
+![Kurso pri Socia Amaskomunikado por Artistoj](/media/fb/072.jpg)

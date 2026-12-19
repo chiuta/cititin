@@ -18,7 +18,7 @@ Dominum Gellu in unteatru celebravimus ut potuimus: cum feli Lia, levi hemicrani
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/088.jpg)
+![theatrum poheticum • actiones poheticae • anniversaria pohetica](/media/fb/088.jpg)
 
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/087.jpg)
+![theatrum poheticum • actiones poheticae • anniversaria pohetica](/media/fb/087.jpg)

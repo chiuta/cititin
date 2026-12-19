@@ -6,6 +6,6 @@ summary: „Vtedy prišiel čmeliak. A ako letel odetý do svojich nádherných 
 
 „Ty, čmeliak,“ povedal som mu, „nevidíš, že pred tebou je okno a že kvôli nemu je cesta, ktorú pokladáš za voľnú, len ilúziou? Pretože vidíš cez neho, nemôžeš vidieť. Jednoduchosť omylu ťa zastaví a zrazí k zemi. Takto sa dopletieme aj my: potkýname sa, oslepení priehľadnosťami. Skús aj ty viac doprava alebo viac doľava, kde sa ti zdá, že by nemalo byť nič…“
 
-![citit in naum copy](/media/2016/07/citit-in-naum-copy.jpg)
+![citit in naum kópia](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

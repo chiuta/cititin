@@ -8,7 +8,7 @@ A poetic performance at Curtea Space Gallery on the eve of Pentecost.
 
 **Where:** Curtea Space Gallery, Bucharest
 
-![un ison poetic (pentru Rusalii)](/media/fb/042.jpg)
+![a poetic ison (for Pentecost)](/media/fb/042.jpg)
 
 
-![un ison poetic (pentru Rusalii)](/media/fb/041.jpg)
+![a poetic ison (for Pentecost)](/media/fb/041.jpg)

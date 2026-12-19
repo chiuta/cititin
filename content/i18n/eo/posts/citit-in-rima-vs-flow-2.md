@@ -2,7 +2,7 @@
 title: Citit În Rimo vs. Flow 2
 summary: en la fabriko. La iama fabriko Flacăra en Cluj – hiphopa lirikaĵo unplugged 🙂 Detaloj de la evento ĉi tie: http://www.facebook.com/events/158849910936944/ Foto Cristina Ropotan Photography: http://www.facebook.c
 ---
-![Citit În Rimă vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
+![Citit În Rimo vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 
 en la fabriko. La iama fabriko Flacăra en Cluj – hiphopa lirikaĵo unplugged 🙂  
 

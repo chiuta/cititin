@@ -12,4 +12,4 @@ summary: αισθητηριακό performance Citit În @Zilele Superscrieri #2 
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![hiper-realitatea superscrieri 2.0](/media/fb/162.jpg)
+![υπερ-πραγματικότητα υπερ-γραφές 2.0](/media/fb/162.jpg)

@@ -6,4 +6,4 @@ orf**eu και eu**ridice, ένα αισθητηριακό performance για τ
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu și eu ridice](/media/fb/172.jpg)
+![orf εγώ και εγώ ανασηκώνω](/media/fb/172.jpg)

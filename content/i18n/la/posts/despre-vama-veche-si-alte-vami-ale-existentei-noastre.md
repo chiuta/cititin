@@ -2,7 +2,7 @@
 title: De Vama Veche et aliis portoriis exsistentiae nostrae
 summary: Spectaculum theatri sensorialis-labyrinthi in Vama Veche a die XXIX Iulii ad diem IV Augusti. Cotidie mari benedictum. Gratias agimus Papa la Şoni, Incubator 107, Drumul Ceaiului et La Pescărie pro auxilio.
 ---
-![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![tabula Labyrinthus magnus finis](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Spectaculum theatri sensorialis-labyrinthi in Vama Veche a die XXIX Iulii ad diem IV Augusti. Cotidie mari benedictum.
 

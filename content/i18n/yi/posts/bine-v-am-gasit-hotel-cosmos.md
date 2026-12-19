@@ -10,9 +10,9 @@ summary: אַ ניט־וויזועלע טעאַטער־פֿאָרשטעלונג,
 
 רעזערוואַציעס און פּרטים (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Bine. V-am găsit האָטעל קאָסמאָס](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Bine. V-am găsit האָטעל קאָסמאָס](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Bine. V-am găsit האָטעל קאָסמאָס](/media/fb/310.jpg)

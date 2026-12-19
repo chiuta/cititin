@@ -6,4 +6,4 @@ summary: Η Teona αγαπά τον Morrison. Η Teona μας αγαπά 🙂 κ
 
 Η Teona μας αγαπά 🙂 και μας κάνει κριτική.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Η Τεόνα αγαπά τον Μόρισον.](/media/fb/297.jpg)

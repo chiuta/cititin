@@ -10,4 +10,4 @@ Telefonin ko 0721.831.160 te ćhiven-tumen ko avantura 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![cât de aventuros poate fi un melc?](/media/fb/188.jpg)
+![sar pelo pharipnaskoro šaj te avel jekh balamo?](/media/fb/188.jpg)

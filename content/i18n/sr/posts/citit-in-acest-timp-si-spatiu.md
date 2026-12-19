@@ -2,7 +2,7 @@
 title: Citit În у овом времену и простору (2)
 summary: Песник без премца = Mircea Cărtărescu на квадрат – ипак, лекција о куби више поетских разломака овде: https://www.facebook.com/events/1646234722269547/ Снага Eminescua!
 ---
-![citit in acest timp si spatiu afis 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![citit in ово време и простор плакат 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 Песник без премца = Mircea Cărtărescu на квадрат – ипак, лекција о куби
 

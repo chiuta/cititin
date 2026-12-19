@@ -8,6 +8,6 @@ summary: „Вътрешният филм“ в сряда от 20:00 ч. в A46
 
 **Къде:** A46 Venue, București
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Citit În Василе Лякь](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Citit În Василе Лякь](/media/fb/086.jpg)

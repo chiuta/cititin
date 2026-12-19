@@ -2,7 +2,7 @@
 title: How to become rich and influential? (3)
 summary: ”Simply like this, sitting down… with legs crossed… and blowing smoke in all directions.”
 ---
-![afis scenario 3 alternativ](/media/2015/03/afis-scenario-3-alternativ.jpg)
+![poster scenario 3 alternative](/media/2015/03/afis-scenario-3-alternativ.jpg)
 
 ”Simply like this, sitting down… with legs crossed… and blowing smoke in all directions.”
 

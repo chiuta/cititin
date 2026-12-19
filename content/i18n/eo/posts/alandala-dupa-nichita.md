@@ -2,7 +2,7 @@
 title: alandala laŭ Nichita
 summary: sabate je la 7-a ”perdiĝis el mia menso! revenu al mia koro!” https://www.facebook.com/events/774673355982902/
 ---
-![afis alandala](/media/2015/05/afis-alandala.jpg)
+![afiŝo ŝajnatenta](/media/2015/05/afis-alandala.jpg)
 
 sabate je la 7-a  
 

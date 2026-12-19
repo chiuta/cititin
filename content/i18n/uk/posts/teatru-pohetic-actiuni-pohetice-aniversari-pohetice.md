@@ -18,7 +18,7 @@ summary: Ми відсвяткували пана Геллу в unteatru, як �
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/088.jpg)
+![по(е)тичний театр • по(е)тичні дії • по(е)тичні ювілеї](/media/fb/088.jpg)
 
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/087.jpg)
+![по(е)тичний театр • по(е)тичні дії • по(е)тичні ювілеї](/media/fb/087.jpg)

@@ -6,7 +6,7 @@ summary: “Por mi la spaco estas ia reality check. Ju pli bone vi ĝin konas, d
 
 la resto de la intervjuo [ĉi tie](https://web.archive.org/web/20240812143647/https://www.feeder.ro/2016/10/06/citit/)
 
-![citit în feeder interviu](/media/fb/178.jpg)
+![citit în feeder intervjuo](/media/fb/178.jpg)
 
 
-![citit în feeder interviu](/media/fb/177.jpg)
+![citit în feeder intervjuo](/media/fb/177.jpg)

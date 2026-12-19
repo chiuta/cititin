@@ -8,8 +8,8 @@ Continuatio seriei «camera obscura: novae partes caecitatis» in Facultate Phil
 
 **Ubi:** Facultas Philosophiae, Universitas Bucharestiensis
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![novae partes caecitatis: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![novae partes caecitatis: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![novae partes caecitatis: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)

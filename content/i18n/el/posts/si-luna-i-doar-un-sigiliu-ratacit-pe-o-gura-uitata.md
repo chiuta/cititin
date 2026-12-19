@@ -8,4 +8,4 @@ summary: Σύνδεσμος εκδήλωσης
 
 [Σύνδεσμος εκδήλωσης](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)
+![και το φεγγάρι είναι μόνο μια σφραγίδα που χάθηκε / σε ένα ξεχασμένο στόμα](/media/fb/126.jpg)

@@ -6,4 +6,4 @@ orf**eu și eu**ridice, a sensory performance about the chase after the image an
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu și eu ridice](/media/fb/172.jpg)
+![orph me and I rise](/media/fb/172.jpg)

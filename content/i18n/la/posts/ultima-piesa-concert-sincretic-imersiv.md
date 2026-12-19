@@ -8,13 +8,13 @@ Concentus syncreticus immersivus in MINA – Museo Artis Novae Immersivae, Bucha
 
 **Ubi:** MINA – Museum Artis Novae Immersivae, Bucharestiae
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/001.png)
+![Ultimum carmen – concentus syncreticus immersivus](/media/fb/001.png)
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/006.jpg)
+![Ultimum carmen – concentus syncreticus immersivus](/media/fb/006.jpg)
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/055.jpg)
+![Ultimum carmen – concentus syncreticus immersivus](/media/fb/055.jpg)
 
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/007.jpg)
+![Ultimum carmen – concentus syncreticus immersivus](/media/fb/007.jpg)
 
-![Ultima piesă – concert sincretic imersiv](/media/fb/017.jpg)
+![Ultimum carmen – concentus syncreticus immersivus](/media/fb/017.jpg)

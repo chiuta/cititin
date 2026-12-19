@@ -2,7 +2,7 @@
 title: we read you where we stand
 summary: we read 16 people on the edge of the city on Thursday from 8 and then let them loose on the IMGB–Pipera main road straight from Dimitrie Leonida metro station.
 ---
-![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in where we stay a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 we read 16 people on the edge of the city on Thursday from 8 and then let them loose on the IMGB–Pipera main road straight from Dimitrie Leonida metro station.
 

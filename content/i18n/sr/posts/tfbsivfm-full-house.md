@@ -10,9 +10,9 @@ TFBșiVFM је серија имерзивних представа о ембл�
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFB и VFM аншлаг](/media/fb/176.jpg)
 
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFB и VFM аншлаг](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFB и VFM аншлаг](/media/fb/175.jpg)

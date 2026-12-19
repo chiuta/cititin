@@ -2,7 +2,7 @@
 title: Citit În այս ժամանակում և տարածքում (2)
 summary: Անզուգական բանաստեղծը = Mircea Cărtărescu քառակուսիով – սակայն դասը խորանարդի մասին։ ավելի շատ պոետիկ կոտորակներ այստեղ՝ https://www.facebook.com/events/1646234722269547/ Eminescu-ի ուժը։
 ---
-![citit in acest timp si spatiu afis 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![citit in այս ժամանակում և տարածությունում ազդագիր 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 Անզուգական բանաստեղծը = Mircea Cărtărescu քառակուսիով – սակայն դասը խորանարդի մասին
 

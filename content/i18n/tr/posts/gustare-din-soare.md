@@ -2,7 +2,7 @@
 title: Güneşten atıştırmalık
 summary: Her sabah gün doğarken Vama Veche'de, Șoni'de güneşin ilk dilimi ve duyusal şiirle besleniyoruz. Tiyatro ve duyusal şiir oyunu. etkinlik ayrıntıları: https://www.facebook.com/even
 ---
-![Gustare din soare](/media/2013/07/afis-gustare-din-soare.jpg)
+![Güneşten atıştırmalık](/media/2013/07/afis-gustare-din-soare.jpg)
 
 Her sabah gün doğarken Vama Veche'de, Șoni'de güneşin ilk dilimi ve duyusal şiirle besleniyoruz.  
 

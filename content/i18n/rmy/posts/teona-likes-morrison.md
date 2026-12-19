@@ -6,4 +6,4 @@ summary: Teona likes Morrison. E Teona kamel amen 🙂 thaj ćerel amenqe recenz
 
 E Teona kamel amen 🙂 thaj ćerel amenqe recenzija.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![E Teona kamel e Morrison.](/media/fb/297.jpg)

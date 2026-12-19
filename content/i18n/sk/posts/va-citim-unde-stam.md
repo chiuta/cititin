@@ -2,7 +2,7 @@
 title: čítame vás tam, kde stojíme
 summary: čítame 16 ľudí na okraji mesta vo štvrtok o ôsmej a potom ich púšťame na magistrálu IMGB-Pipera rovno z metra Dimitrie Leonida. Should be fun for everyone
 ---
-![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in unde stam a4 finál](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 čítame 16 ľudí na okraji mesta vo štvrtok o ôsmej a potom ich púšťame na magistrálu IMGB-Pipera rovno z metra Dimitrie Leonida.  
 

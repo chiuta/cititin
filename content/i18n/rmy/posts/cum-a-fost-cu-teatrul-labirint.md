@@ -8,17 +8,17 @@ summary: (pale)phendo pala 10 berš katar jekh bi-agorako terno. Ačhen pe e tel
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/215.jpg)
+![sar sas le teatrosa labirinto](/media/fb/215.jpg)
 
 
-![cum a fost cu teatrul labirint](/media/fb/208.jpg)
+![sar sas le teatrosa labirinto](/media/fb/208.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/211.jpg)
+![sar sas le teatrosa labirinto](/media/fb/211.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/212.jpg)
+![sar sas le teatrosa labirinto](/media/fb/212.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/213.jpg)
+![sar sas le teatrosa labirinto](/media/fb/213.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/214.jpg)
+![sar sas le teatrosa labirinto](/media/fb/214.jpg)
 
-![cum a fost cu teatrul labirint](/media/fb/210.jpg)
+![sar sas le teatrosa labirinto](/media/fb/210.jpg)

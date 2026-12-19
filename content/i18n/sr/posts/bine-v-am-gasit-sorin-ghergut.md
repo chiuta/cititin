@@ -10,7 +10,7 @@ summary: Представа поетског невизуелног позори
 
 Резервације и детаљи (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Bine. V-am găsit Сорин Гержут](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Bine. V-am găsit Сорин Гержут](/media/fb/002.jpg)

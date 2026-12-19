@@ -8,4 +8,4 @@ Poetikano teatro. Koro teatro. Subersivo teatro.
 
 **Kaj:** Ulica Louis Blanc nr. 10, Bukurešti
 
-![Citit în sentimente mai bune](/media/fb/255.jpg)
+![Citit în maj mište simtimata](/media/fb/255.jpg)

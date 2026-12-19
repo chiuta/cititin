@@ -6,4 +6,4 @@ summary: 12 years of the laboratory, and we are at the start again with series 9
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![cărți de vizită pentru seria 9](/media/fb/084.jpg)
+![business cards for series 9](/media/fb/084.jpg)

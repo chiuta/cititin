@@ -8,4 +8,4 @@ Poetic theatre. Blind theatre. Submersive theatre.
 
 **Where:** 10 Louis Blanc Street, Bucharest
 
-![Citit în sentimente mai bune](/media/fb/255.jpg)
+![Citit în better feelings](/media/fb/255.jpg)

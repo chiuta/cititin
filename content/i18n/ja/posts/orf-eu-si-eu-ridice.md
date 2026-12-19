@@ -6,4 +6,4 @@ orf**eu și eu**ridice、イメージを追う逃走と、内容への渇望に�
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu și eu ridice](/media/fb/172.jpg)
+![オルフェウスと私と私が持ち上げる](/media/fb/172.jpg)

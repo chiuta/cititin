@@ -10,4 +10,4 @@ A Dadaist matinée for big and small children.
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![MAREA CARTE CU APOLODA!DA!](/media/fb/015.jpg)
+![THE GREAT BOOK OF APOLODA!DA!](/media/fb/015.jpg)

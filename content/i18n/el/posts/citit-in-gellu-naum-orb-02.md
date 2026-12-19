@@ -8,4 +8,4 @@ summary: Πιάνουμε την Olga Berar από το βιολί και επι
 
 **Πού:** Show-room Louis Blanc αρ. 10, πίσω από την Κυβέρνηση
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în Γκέλου Ναούμ](/media/fb/183.jpg)

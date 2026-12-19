@@ -8,11 +8,11 @@ summary: “M. Eminescu와 데이트하기 가장 낭만적인 장소”, 종이
 
 **장소:** Fabrik, Strada Ceremușului 3, București
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Citit În 미하이 에미네스쿠 @ 파브릭](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Citit În 미하이 에미네스쿠 @ 파브릭](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Citit În 미하이 에미네스쿠 @ 파브릭](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Citit În 미하이 에미네스쿠 @ 파브릭](/media/fb/073.jpg)

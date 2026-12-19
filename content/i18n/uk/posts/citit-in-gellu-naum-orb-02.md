@@ -8,4 +8,4 @@ summary: Ловимо Olga Berar за скрипку і відвідуємо у�
 
 **Де:** шоу-рум Louis Blanc, 10, за Урядом
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în геллу наум](/media/fb/183.jpg)

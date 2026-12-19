@@ -2,7 +2,7 @@
 title: S’il y a du Soleil, c’est Sorescu. Et il y a du soleil tout le temps.
 summary: “Mai bine m-aş face pescar de nori. Azi unul, mâine altul. Aş aduce repede potopul. Că la nori am noroc.”
 ---
-![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/2013/06/citit-c3aen-sorescu.jpg)
+![S'il y a du Soleil, il y a Sorescu. Et il y a du soleil tout le temps.](/media/2013/06/citit-c3aen-sorescu.jpg)
 
 “Mai bine m-aş face pescar de nori. Azi unul, mâine altul. Aş aduce repede potopul. Că la nori am noroc.”
 
@@ -14,9 +14,9 @@ Réservations : 0722.648.969
 
 Merci à [http://cutarica.com/](http://cutarica.com/) et à Vlad Mihai pour le fond graphique et le soutien
 
-![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/061.jpg)
+![S'il y a du Soleil, il y a Sorescu. Et il y a du soleil tout le temps.](/media/fb/061.jpg)
 
-![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/271.jpg)
+![S'il y a du Soleil, il y a Sorescu. Et il y a du soleil tout le temps.](/media/fb/271.jpg)
 
 
-![Dacă e Soare e Sorescu. Și e soare tot timpul.](/media/fb/270.jpg)
+![S'il y a du Soleil, il y a Sorescu. Et il y a du soleil tout le temps.](/media/fb/270.jpg)

@@ -28,13 +28,13 @@ P.S. Go to other performances by the theatre laboratory ´Citit În´ too. Find 
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/196.jpg)
+![How to become rich and influential. Scenario by Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/223.jpg)
+![How to become rich and influential. Scenario by Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/229.jpg)
+![How to become rich and influential. Scenario by Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/225.jpg)
+![How to become rich and influential. Scenario by Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Cum să devii bogat şi influent. Scenario de Alexandru Macedonski.](/media/fb/226.jpg)
+![How to become rich and influential. Scenario by Alexandru Macedonski.](/media/fb/226.jpg)

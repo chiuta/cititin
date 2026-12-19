@@ -2,7 +2,7 @@
 title: alandala՝ Nichita-ից հետո
 summary: շաբաթ օրը ժամը 7-ին «կորիր իմ մտքից։ վերադարձիր իմ սիրտը։» https://www.facebook.com/events/774673355982902/
 ---
-![afis alandala](/media/2015/05/afis-alandala.jpg)
+![alandala ազդագիր](/media/2015/05/afis-alandala.jpg)
 
 շաբաթ օրը ժամը 7-ին  
 

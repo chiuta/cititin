@@ -10,4 +10,4 @@ A non-visual theatre performance with Adina Iftime, Olga Berar and Adrian Ciglen
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Reglaj Poetic de Sărbători](/media/fb/010.jpg)
+![Bine. V-am găsit Holiday Poetic Tuning](/media/fb/010.jpg)

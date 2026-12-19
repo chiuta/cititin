@@ -8,8 +8,8 @@ The continuation of the series “camera obscura: new parts of blindness” at t
 
 **Where:** Faculty of Philosophy, University of Bucharest
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![new parts of blindness: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![new parts of blindness: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![new parts of blindness: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)

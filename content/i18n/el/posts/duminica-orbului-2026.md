@@ -8,23 +8,23 @@ summary: Για να υποδεχτούμε την Κυριακή του Τυφ�
 
 **Πού:** Curtea Space Gallery, Βουκουρέστι
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/043.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/043.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/049.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/049.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/133.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/143.jpg)
 
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/044.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/044.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/045.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/045.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/046.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/046.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/047.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/047.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/048.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/048.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/050.jpg)
+![Η Κυριακή του Τυφλού – ποιητικό θέατρο](/media/fb/050.jpg)

@@ -10,7 +10,7 @@ summary: 非视觉诗歌戏剧演出。
 
 预订和详情(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/021.jpg)
+![Bine. V-am găsit 索林·盖尔古](/media/fb/021.jpg)
 
 
-![Bine. V-am găsit Sorin Gherguț](/media/fb/002.jpg)
+![Bine. V-am găsit 索林·盖尔古](/media/fb/002.jpg)

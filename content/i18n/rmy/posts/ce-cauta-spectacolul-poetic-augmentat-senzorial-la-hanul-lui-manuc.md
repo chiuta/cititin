@@ -29,17 +29,17 @@ Mukhlam amen o kruci ko Nichita thaj adžahas andre. Na ando hani korkoro, na pe
 
 [linko o eveniment](https://www.facebook.com/events/6009887935803396)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/100.jpg)
+![so rodelas o poetikano spektakolo, simturenca bareder, ko Hanul lui Manuc?](/media/fb/100.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/125.jpg)
+![so rodelas o poetikano spektakolo, simturenca bareder, ko Hanul lui Manuc?](/media/fb/125.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/146.jpg)
+![so rodelas o poetikano spektakolo, simturenca bareder, ko Hanul lui Manuc?](/media/fb/146.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/163.jpg)
+![so rodelas o poetikano spektakolo, simturenca bareder, ko Hanul lui Manuc?](/media/fb/163.jpg)
 
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/102.jpg)
+![so rodelas o poetikano spektakolo, simturenca bareder, ko Hanul lui Manuc?](/media/fb/102.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/124.jpg)
+![so rodelas o poetikano spektakolo, simturenca bareder, ko Hanul lui Manuc?](/media/fb/124.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/144.jpg)
+![so rodelas o poetikano spektakolo, simturenca bareder, ko Hanul lui Manuc?](/media/fb/144.jpg)

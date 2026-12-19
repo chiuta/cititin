@@ -6,6 +6,6 @@ summary: „Wtedy przyleciał trzmiel. I lecąc odziany w swe cudowne żółto-b
 
 „Ty, trzmielu”, powiedziałem mu, „czyżbyś nie widział, że przed tobą jest szyba i że przez nią droga, którą uważasz za wolną, jest tylko iluzją? Ponieważ widzisz przez nią, nie możesz widzieć. Prostota błędu przeszkadza ci i powala cię na ziemię. Tak i z nami bywa: potykamy się, zaślepieni przezroczystościami. Spróbuj i ty trochę bardziej w prawo albo w lewo, tam, gdzie wydaje ci się, że niczego nie ma…”
 
-![citit in naum copy](/media/2016/07/citit-in-naum-copy.jpg)
+![citit in naum kopia](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

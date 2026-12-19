@@ -2,7 +2,7 @@
 title: Citit În knows what you want
 summary: Morrison in the dark. In the living room of the Living-Room Theatre.
 ---
-![Citit În știe ce vrei](/media/2013/03/morrison.jpg)
+![Citit În knows what you want](/media/2013/03/morrison.jpg)
 
 Morrison in the dark. In the living room of the Living-Room Theatre.
 
@@ -12,9 +12,9 @@ event details here:
 
 [http://www.facebook.com/events/300248336770531/](http://www.facebook.com/events/300248336770531/)
 
-![Citit În știe ce vrei](/media/fb/194.jpg)
+![Citit În knows what you want](/media/fb/194.jpg)
 
-![Citit În știe ce vrei](/media/fb/219.jpg)
+![Citit În knows what you want](/media/fb/219.jpg)
 
 
-![Citit În știe ce vrei](/media/fb/217.jpg)
+![Citit În knows what you want](/media/fb/217.jpg)

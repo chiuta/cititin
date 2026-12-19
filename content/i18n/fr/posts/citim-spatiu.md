@@ -2,7 +2,7 @@
 title: nous lisons l’espace
 summary: L’espace personnel, l’espace imaginaire, l’espace architectural, l’espace vide, l’espace poétique du Capitol.
 ---
-![afis capitol](/media/2016/09/afis-capitol.png)
+![affiche Capitol](/media/2016/09/afis-capitol.png)
 
 L’espace personnel, l’espace imaginaire, l’espace architectural, l’espace vide, l’espace poétique du Capitol.
 

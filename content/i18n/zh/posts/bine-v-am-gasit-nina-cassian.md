@@ -10,4 +10,4 @@ summary: 实验室 Citit În 的非视觉诗歌演出。
 
 预订和详情(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit 尼娜·卡西安](/media/fb/151.jpg)

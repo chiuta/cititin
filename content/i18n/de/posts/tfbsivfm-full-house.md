@@ -10,8 +10,8 @@ TFBșiVFM ist eine Serie immersiver Aufführungen über emblematische Orte und M
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFB und VFM, volles Haus](/media/fb/176.jpg)
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFB und VFM, volles Haus](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFB und VFM, volles Haus](/media/fb/175.jpg)

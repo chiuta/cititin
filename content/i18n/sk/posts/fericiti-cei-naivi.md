@@ -2,7 +2,7 @@
 title: Blahoslavení naivní …
 summary: … lebo ich je posledná poézia, ktorú tí so zavretými očami chcú čítať ako prvú.
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Blahoslavení naivní ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … lebo ich je posledná poézia, ktorú tí so zavretými očami chcú čítať ako prvú.
 

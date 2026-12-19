@@ -2,7 +2,7 @@
 title: Citit În цей час і простір (2)
 summary: Неповторний поет = Mircea Cărtărescu в квадраті — однак урок про куб більше поетичних дробів тут: https://www.facebook.com/events/1646234722269547/ Сила Eminescu!
 ---
-![citit in acest timp si spatiu afis 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
+![citit in цей час і простір афіша 2](/media/2014/10/citit-in-acest-timp-si-spatiu-afis-2.jpg)
 
 Неповторний поет = Mircea Cărtărescu в квадраті — однак урок про куб
 

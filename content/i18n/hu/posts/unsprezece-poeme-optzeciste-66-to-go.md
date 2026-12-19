@@ -2,7 +2,7 @@
 title: tizenegy nyolcvanas évekbeli vers (66 to go…)
 summary: „A lehullott gyümölcs vagyok A gyümölcsöt hozó hullás Nádak és égitestek Égitestek és nádak.” M.Cărtărescu itt van:
 ---
-![afis cristina cu data maimare](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
+![Cristina plakát, nagyobb dátummal](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
 
 „A lehullott gyümölcs vagyok  
 

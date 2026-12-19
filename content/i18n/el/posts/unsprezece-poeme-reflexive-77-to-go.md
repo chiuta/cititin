@@ -2,7 +2,7 @@
 title: έντεκα στοχαστικά ποιήματα (77 to go…)
 summary: παράσταση αισθητηριακής ποίησης στο πλαίσιο του προγράμματος No.88 στην ArtYourself Gallery https://www.facebook.com/events/1784308445128329/
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![αφίσα citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 παράσταση αισθητηριακής ποίησης στο πλαίσιο του προγράμματος [No.88](http://bit.ly/1HYyZBE) στην ArtYourself Gallery
 

@@ -6,7 +6,7 @@ summary: “Atunci a venit bondarul. Și cum zbura înveșmântat în minunatele
 
 “Tu, bondarule”, i-am spus, “nu vezi că în fața ta e un geam și că din cauza lui drumul pe care îl crezi liber e numai o iluzie? Pentru că vezi prin el, nu poți să vezi. Simplitatea erorii te împiedică și te doboară la pământ. Așa pățim și noi: ne poticnim, orbiți de transparențe. Încearcă șu tu mai la dreapta sau mai la stânga, pe unde ți se pare că n-ar fi nimic…”
 
-![citit in naum copy](/media/2016/07/citit-in-naum-copy.jpg)
+![citit in naum copie](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)
 

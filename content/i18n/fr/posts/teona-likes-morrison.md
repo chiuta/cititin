@@ -6,4 +6,4 @@ summary: Teona nous aime 🙂 et nous critique.
 
 Teona nous aime 🙂 et nous critique.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Teona aime Morrison.](/media/fb/297.jpg)

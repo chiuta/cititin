@@ -8,4 +8,4 @@ Ha a nyári portfóliójából hiányzott egy meghívás hírességek esküvőj�
 
  [esemény linkje](https://fb.me/e/XVvhAiCG)
 
-![deschidem sezonul de nunți poetice](/media/fb/101.jpg)
+![megnyitjuk a költői esküvők szezonját](/media/fb/101.jpg)

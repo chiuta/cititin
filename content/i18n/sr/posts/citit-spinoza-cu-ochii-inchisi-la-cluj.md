@@ -2,7 +2,7 @@
 title: Citit Spinoza затворених очију у Cluju.
 summary: Пољубац Piaţa Muzeului. https://www.facebook.com/events/1498938723761951/
 ---
-![afis spinoza](/media/2015/10/afis-spinoza.jpg)
+![плакат Спиноза](/media/2015/10/afis-spinoza.jpg)
 
 Пољубац Piaţa Muzeului.
 

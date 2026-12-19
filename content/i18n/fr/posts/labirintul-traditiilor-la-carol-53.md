@@ -2,7 +2,7 @@
 title: Le Labyrinthe des traditions à Carol 53
 summary: La Compagnie de théâtre Labirint et l’Association A-Maze me! vous invitent demain (jeudi 25 juillet) à partir de 18 h à Carol 53 à une présentation de théâtre sensoriel-labyrinthe sur le thème des
 ---
-![Labirintul tradițiilor la Carol 53](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
+![Le labyrinthe des traditions à Carol 53](/media/2013/07/despre-noi-din-gurc483-c3aen-gurc483.jpg)
 
 La Compagnie de théâtre Labirint et l’Association A-Maze me! vous invitent demain (jeudi 25 juillet) à partir de 18 h à Carol 53 à une présentation de théâtre sensoriel-labyrinthe sur le thème des traditions et de la manière dont elles nous définissent.
 

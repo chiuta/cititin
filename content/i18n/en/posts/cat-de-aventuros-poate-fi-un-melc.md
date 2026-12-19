@@ -10,4 +10,4 @@ Call 0721.831.160 to book your adventure 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![cât de aventuros poate fi un melc?](/media/fb/188.jpg)
+![how adventurous can a snail be?](/media/fb/188.jpg)

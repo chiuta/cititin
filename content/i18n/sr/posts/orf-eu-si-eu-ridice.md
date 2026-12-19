@@ -6,4 +6,4 @@ orf**eu și eu**ridice, сензорни перформанс о потери з
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu și eu ridice](/media/fb/172.jpg)
+![орф ја и ја подигни](/media/fb/172.jpg)

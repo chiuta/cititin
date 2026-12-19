@@ -2,7 +2,7 @@
 title: Feliĉaj la naivuloj …
 summary: … ĉar ilia estas la plej lasta poezio, kiun tiuj kun fermitaj okuloj volas legi la unuan. Detaloj pri la evento: https://www.facebook.com/events/149110281944753/ Ni dankas, Vali Petridean, pro la rajto uzi la fonan ilustraĵon
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Feliĉaj estas la naivuloj ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … ĉar ilia estas la plej lasta poezio, kiun tiuj kun fermitaj okuloj volas legi la unuan.
 

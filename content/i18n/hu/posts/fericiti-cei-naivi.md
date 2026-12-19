@@ -2,7 +2,7 @@
 title: Boldogok a naivak …
 summary: … mert övék az utolsó költészet, amelyet a csukott szeműek akarnak először olvasni.
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Boldogok a naivak ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … mert övék az utolsó költészet, amelyet a csukott szeműek akarnak először olvasni.
 

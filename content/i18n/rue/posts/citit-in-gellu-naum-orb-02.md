@@ -8,4 +8,4 @@ summary: Хопиме Olga Berar за гуслі і одвідаме у сні �
 
 **Де:** Show-room Louis Blanc nr. 10, за будовов Уряду
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în джеллу наум](/media/fb/183.jpg)

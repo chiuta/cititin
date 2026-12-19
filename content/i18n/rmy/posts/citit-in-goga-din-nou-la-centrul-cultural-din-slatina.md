@@ -2,7 +2,7 @@
 title: Citit În Goga. Pale ko Kulturakero Centro andar o Slatina
 summary: Pala jekh glasuiba le ćhavengere-aktorengere andar o Slatina o Octavian Goga marda dur le Nichita Stănescu, le Minulescu thaj le Eminescu. Ko ka pakjalas? E garavdi kamiba vaš o Goga phurdel ando recitaripen, ando ladipen, ando simtipen 🙂
 ---
-![Citit În Goga. Din nou la Centrul Cultural din Slatina](/media/2013/03/citit-in-goga.jpg)
+![Citit În Goga. Pale ko Centro Kulturako ando Slatina](/media/2013/03/citit-in-goga.jpg)
 
 Pala jekh glasuiba le ćhavengere-aktorengere andar o Slatina o Octavian Goga marda dur le Nichita Stănescu, le Minulescu thaj le Eminescu. Ko ka pakjalas? E garavdi kamiba vaš o Goga phurdel ando recitaripen, ando ladipen, ando simtipen 🙂
 

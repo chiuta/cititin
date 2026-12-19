@@ -2,7 +2,7 @@
 title: Citit In Pessoa. Chez Pessoa
 summary: Ferme les yeux. Lis ! Désormais aussi en portugais 🙂
 ---
-![Citit In Pessoa. La Pessoa acasa](/media/2013/08/pessoa-final-1.jpg)
+![Citit În Pessoa. Chez Pessoa](/media/2013/08/pessoa-final-1.jpg)
 
 Ferme les yeux. Lis ! Désormais aussi en portugais 🙂
 

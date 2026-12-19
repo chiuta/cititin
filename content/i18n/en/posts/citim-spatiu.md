@@ -2,7 +2,7 @@
 title: we read space
 summary: Personal space, imaginary space, architectural space, empty space, the poetic space of Capitol.
 ---
-![afis capitol](/media/2016/09/afis-capitol.png)
+![poster chapter](/media/2016/09/afis-capitol.png)
 
 Personal space, imaginary space, architectural space, empty space, the poetic space of Capitol.
 

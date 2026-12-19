@@ -29,17 +29,17 @@ Ni signis nin pro Nichita kaj eniris. Ne en la gastejon mem, nek sur la terason 
 
 [ligilo al la evento](https://www.facebook.com/events/6009887935803396)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/100.jpg)
+![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/100.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/125.jpg)
+![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/125.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/146.jpg)
+![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/146.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/163.jpg)
+![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/163.jpg)
 
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/102.jpg)
+![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/102.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/124.jpg)
+![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/124.jpg)
 
-![ce căuta spectacolul poetic, augmentat senzorial, la Hanul lui Manuc?](/media/fb/144.jpg)
+![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/144.jpg)

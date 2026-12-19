@@ -2,7 +2,7 @@
 title: dek unu reflektaj poemoj (77 to go…)
 summary: spektaklo de senspertea poezio en la kadro de la projekto No.88 ĉe ArtYourself Gallery https://www.facebook.com/events/1784308445128329/ ”mi malfermas la fenestron kaj mi estas parto de la mondo apenaŭ eliris el la duŝo
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![afiŝo citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 spektaklo de senspertea poezio en la kadro de la projekto [No.88](http://bit.ly/1HYyZBE) ĉe ArtYourself Gallery
 

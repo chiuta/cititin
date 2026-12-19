@@ -8,4 +8,4 @@ Olga Berar-ին բռնում ենք ջութակից և երազում այցե�
 
 **Որտեղ.** Louis Blanc հասցեի թիվ 10 ցուցասրահ, Կառավարության հետևում
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în գելու նաում](/media/fb/183.jpg)

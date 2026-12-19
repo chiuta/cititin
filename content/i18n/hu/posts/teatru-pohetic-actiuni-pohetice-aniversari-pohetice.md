@@ -18,7 +18,7 @@ Gellu urat a unteatruban ünnepeltük, ahogy tudtuk: Lia macskával, egy kis mig
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/088.jpg)
+![po(h)étikus színház • po(h)étikus akciók • po(h)étikus évfordulók](/media/fb/088.jpg)
 
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/087.jpg)
+![po(h)étikus színház • po(h)étikus akciók • po(h)étikus évfordulók](/media/fb/087.jpg)

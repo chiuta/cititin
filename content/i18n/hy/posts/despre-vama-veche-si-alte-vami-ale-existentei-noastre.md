@@ -2,7 +2,7 @@
 title: Vama Veche-ի և մեր գոյության այլ մաքսակետերի մասին
 summary: Զգայական-լաբիրինթոս թատերական ներկայացում Vama Veche-ում՝ հուլիսի 29-ից օգոստոսի 4-ը։ Ամեն օր՝ ծովի օրհնությամբ։ Շնորհակալություն Papa la Şoni-ին, Incubator 107-ին, Drumul Ceaiului-ին և La Pescărie-ին աջակցության համար
 ---
-![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![մեծ լաբիրինթոսի եզրափակիչի ազդագիր](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Զգայական-լաբիրինթոս թատերական ներկայացում Vama Veche-ում՝ հուլիսի 29-ից օգոստոսի 4-ը։ Ամեն օր՝ ծովի օրհնությամբ։
 

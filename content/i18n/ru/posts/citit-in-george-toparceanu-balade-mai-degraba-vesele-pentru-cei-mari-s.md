@@ -2,7 +2,7 @@
 title: Citit În Георге Топырчану (скорее весёлые баллады для больших и малых)
 summary: https://www.facebook.com/events/1423440081293319/ мантра весны: «Лишь птенчик синицы, на верхушке карликового бука, сидел, взъерошив перья, и, изображая обиду: — Что такое? Ничего. Прошёл скорый поезд…»
 ---
-![afis toparceanu final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
+![афиша Топырчану финал 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 
 [https://www.facebook.com/events/1423440081293319/](https://www.facebook.com/events/1423440081293319/)
 

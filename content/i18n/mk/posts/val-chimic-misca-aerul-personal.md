@@ -10,4 +10,4 @@ val chimic е редок поетски универзум. пустош на д
 
 [линк до настанот](https://fb.me/e/4muvJeCJc)
 
-![val chimic mișcă aerul personal](/media/fb/085.jpg)
+![хемиски бран го движи личниот воздух](/media/fb/085.jpg)

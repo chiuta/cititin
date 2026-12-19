@@ -8,7 +8,7 @@ A beginner-level course for people working in theatre or the arts: how Instagram
 
 **Where:** 4 Plantelor Street, Bucharest
 
-![Curs Social Media pentru Artiști](/media/fb/067.jpg)
+![Social Media Course for Artists](/media/fb/067.jpg)
 
 
-![Curs Social Media pentru Artiști](/media/fb/072.jpg)
+![Social Media Course for Artists](/media/fb/072.jpg)

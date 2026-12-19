@@ -2,7 +2,7 @@
 title: A bite of sun
 summary: Every morning at sunrise in Vama Veche we feed on the first slice of sun and sensory poetry at Șoni.
 ---
-![Gustare din soare](/media/2013/07/afis-gustare-din-soare.jpg)
+![A bite of sun](/media/2013/07/afis-gustare-din-soare.jpg)
 
 Every morning at sunrise in Vama Veche we feed on the first slice of sun and sensory poetry at Șoni.
 

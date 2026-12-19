@@ -10,11 +10,11 @@ les yeux fermés, bien sûr, on voit beaucoup mieux.
 
 [Événement FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7 mai, duminica orbirii voluntare](/media/fb/108.jpg)
+![7 mai, dimanche de la cécité volontaire](/media/fb/108.jpg)
 
-![7 mai, duminica orbirii voluntare](/media/fb/111.jpg)
+![7 mai, dimanche de la cécité volontaire](/media/fb/111.jpg)
 
 
-![7 mai, duminica orbirii voluntare](/media/fb/112.jpg)
+![7 mai, dimanche de la cécité volontaire](/media/fb/112.jpg)
 
-![7 mai, duminica orbirii voluntare](/media/fb/114.jpg)
+![7 mai, dimanche de la cécité volontaire](/media/fb/114.jpg)

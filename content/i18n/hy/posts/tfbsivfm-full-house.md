@@ -10,8 +10,8 @@ TFBșiVFM-ը քաղաքային խորհրդանշական վայրերի և մ�
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFB և VFM՝ լեփ-լեցուն դահլիճ](/media/fb/176.jpg)
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFB և VFM՝ լեփ-լեցուն դահլիճ](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFB և VFM՝ լեփ-լեցուն դահլիճ](/media/fb/175.jpg)

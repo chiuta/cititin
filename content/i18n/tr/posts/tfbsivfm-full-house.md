@@ -10,9 +10,9 @@ TFBșiVFM, kentin simge yerleri ve insanları hakkında sürükleyici oyunlardan
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFBșiVFM tam salon](/media/fb/176.jpg)
 
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFBșiVFM tam salon](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFBșiVFM tam salon](/media/fb/175.jpg)

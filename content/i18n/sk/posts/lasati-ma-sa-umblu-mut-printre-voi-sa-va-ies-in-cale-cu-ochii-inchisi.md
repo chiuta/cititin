@@ -2,7 +2,7 @@
 title: „Nechajte ma ísť medzi vami nemého, nech vám vyjdem v ústrety so zavretými očami.“
 summary: spektákl senzorickej poézie Citit În Lucian Blaga. V Kleci (La Colivie)! https://www.facebook.com/events/1546049528757067/ Tu je môj dom. Za ním slnko a záhrada s úľmi.
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![plagát Blaga](/media/2015/04/afis-blaga.jpg)
 
 spektákl senzorickej poézie Citit În Lucian Blaga. V Kleci (La Colivie)!
 

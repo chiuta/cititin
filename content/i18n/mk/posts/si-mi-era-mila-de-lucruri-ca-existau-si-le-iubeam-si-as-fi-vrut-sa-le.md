@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, перформативен портрет, сенз
 
 [линк до настанот](https://fb.me/e/xPwRvKJ9)
 
-![și mi-era milă de lucruri că existau, și le iubeam, și aș fi vrut să le apăr](/media/fb/127.jpg)
+![и ми беше жал за нештата што постоеле, и ги сакав, и би сакал да ги бранам](/media/fb/127.jpg)

@@ -2,7 +2,7 @@
 title: Citit Spinoza me sy mbyllur në Cluj.
 summary: U puth Piaţa Muzeului. https://www.facebook.com/events/1498938723761951/
 ---
-![afis spinoza](/media/2015/10/afis-spinoza.jpg)
+![afishe spinoza](/media/2015/10/afis-spinoza.jpg)
 
 U puth Piaţa Muzeului.
 

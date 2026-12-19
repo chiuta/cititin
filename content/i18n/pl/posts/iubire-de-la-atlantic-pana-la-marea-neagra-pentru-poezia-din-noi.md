@@ -2,7 +2,7 @@
 title: Miłość od Atlantyku aż po Morze Czarne. Dla poezji w nas
 summary: https://www.facebook.com/events/625050824211348
 ---
-![Iubire de la Atlantic pana la Marea Neagra. Pentru poezia din noi ](/media/2014/02/cover-2.jpg)
+![Miłość od Atlantyku do Morza Czarnego. Dla poezji w nas ](/media/2014/02/cover-2.jpg)
 
 [https://www.facebook.com/events/625050824211348](https://www.facebook.com/events/625050824211348)
 

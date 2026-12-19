@@ -2,7 +2,7 @@
 title: n’importe comment, d’après Nichita
 summary: https://www.facebook.com/events/774673355982902/
 ---
-![afis alandala](/media/2015/05/afis-alandala.jpg)
+![affiche n'importe quoi](/media/2015/05/afis-alandala.jpg)
 
 samedi à 19 h
 

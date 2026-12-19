@@ -2,7 +2,7 @@
 title: Citit În Nichita
 summary: Проява, єдногласно оцінена ґрупов тых, што заперать очі і чітають, вертать ся шепотом до Carol 53. І дотыкат тя. Citit În Nichita 2 апріля од 9 вечур.
 ---
-![Citit În Nichita](/media/2013/03/nichita-stanescu-cu.jpg)
+![Citit În Нікіта](/media/2013/03/nichita-stanescu-cu.jpg)
 
 Проява, єдногласно оцінена ґрупов тых, што заперать очі і чітають, вертать ся шепотом до Carol 53. І дотыкат тя.  
 

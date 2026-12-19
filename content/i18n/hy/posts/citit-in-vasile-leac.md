@@ -8,6 +8,6 @@ summary: «Ներքին ֆիլմը»՝ չորեքշաբթի երեկոյան ժ�
 
 **Որտեղ.** A46 Venue, București
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Citit În Վասիլե Լեակ](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Citit În Վասիլե Լեակ](/media/fb/086.jpg)

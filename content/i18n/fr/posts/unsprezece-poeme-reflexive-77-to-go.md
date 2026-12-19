@@ -2,7 +2,7 @@
 title: onze poèmes réflexifs (77 to go…)
 summary: spectacle de poésie sensorielle dans le cadre du projet No.88 à ArtYourself Gallery
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![affiche Citit în Reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 spectacle de poésie sensorielle dans le cadre du projet [No.88](http://bit.ly/1HYyZBE) à ArtYourself Gallery
 

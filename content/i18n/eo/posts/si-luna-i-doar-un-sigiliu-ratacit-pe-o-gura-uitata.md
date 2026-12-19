@@ -8,4 +8,4 @@ summary: Ligilo al la evento
 
 [Ligilo al la evento](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)
+![kaj la luno estas nur erara sigelo / sur forgesita buŝo](/media/fb/126.jpg)

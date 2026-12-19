@@ -2,7 +2,7 @@
 title: Citit În Ճապոնական պոեզիա։ Ճապոնական այգու կողքին (obvious-lee:)
 summary: Բներ շինված՝ թփերում երգող փոքրիկ թռչուններ։ Citit În Ճապոնական պոեզիա։ Մայիսի 9։ Ժամը 7:30։ Herăstrău զբոսայգի։ միջոցառման մանրամասներ https://www.facebook.com/events/187410098078491/
 ---
-![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/2013/05/poezie-japonezc483.jpg)
+![Citit În Ճապոնական պոեզիա։ Ճապոնական այգու կողքին (ակնհայտորեն :)](/media/2013/05/poezie-japonezc483.jpg)
 
 Բներ շինված  
 

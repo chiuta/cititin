@@ -10,9 +10,9 @@ summary: 以罗马尼亚科幻诗歌选集《Hotel Cosmos》为起点的非视�
 
 预订和详情(WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Bine. V-am găsit 宇宙酒店](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Bine. V-am găsit 宇宙酒店](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Bine. V-am găsit 宇宙酒店](/media/fb/310.jpg)

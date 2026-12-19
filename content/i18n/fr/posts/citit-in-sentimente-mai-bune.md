@@ -8,4 +8,4 @@ Théâtre poétique. Théâtre aveugle. Théâtre submersif.
 
 **Où:** 10 rue Louis Blanc, Bucarest
 
-![Citit în sentimente mai bune](/media/fb/255.jpg)
+![Citit în de meilleurs sentiments](/media/fb/255.jpg)

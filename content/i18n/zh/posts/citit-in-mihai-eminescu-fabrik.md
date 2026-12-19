@@ -8,11 +8,11 @@ summary: “与 M. Eminescu 约会最浪漫的地方”,满怀对纸张、物件
 
 **地点:** Fabrik,布加勒斯特 Ceremușului 街3号
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Citit În 米哈伊·埃米内斯库 @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Citit În 米哈伊·埃米内斯库 @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Citit În 米哈伊·埃米内斯库 @ Fabrik](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Citit În 米哈伊·埃米内斯库 @ Fabrik](/media/fb/073.jpg)

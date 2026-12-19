@@ -14,9 +14,9 @@ Kompreneble ni akceptas donacojn !
 
 🙂
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/019.jpg)
+![citit în kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/019.jpg)
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/324.jpg)
+![citit în kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/324.jpg)
 
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/325.jpg)
+![citit în kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/325.jpg)

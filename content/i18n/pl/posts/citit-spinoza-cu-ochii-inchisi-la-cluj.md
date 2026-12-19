@@ -2,7 +2,7 @@
 title: Czytany Spinoza z zamkniętymi oczami w Cluj.
 summary: Całus Piața Muzeului. https://www.facebook.com/events/1498938723761951/
 ---
-![afis spinoza](/media/2015/10/afis-spinoza.jpg)
+![plakat Spinoza](/media/2015/10/afis-spinoza.jpg)
 
 Całus Piața Muzeului.
 

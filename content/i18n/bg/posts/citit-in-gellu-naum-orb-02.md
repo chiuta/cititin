@@ -8,4 +8,4 @@ summary: Хващаме Olga Berar за цигулката и правим ви�
 
 **Къде:** Show-room Louis Blanc nr. 10, зад Правителството
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în Гелу Наум](/media/fb/183.jpg)

@@ -2,7 +2,7 @@
 title: Citit In Pessoa. Ĉe Pessoa hejme
 summary: Fermu la okulojn. Legu! Nun ankaŭ en la portugala 🙂 Detaloj de la evento: https://www.facebook.com/events/621944827839686/
 ---
-![Citit In Pessoa. La Pessoa acasa](/media/2013/08/pessoa-final-1.jpg)
+![Citit În Pessoa. Ĉe Pessoa hejme](/media/2013/08/pessoa-final-1.jpg)
 
 Fermu la okulojn. Legu! Nun ankaŭ en la portugala 🙂
 

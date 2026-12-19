@@ -8,7 +8,7 @@ Cours de niveau débutant pour celles et ceux qui travaillent dans le théâtre 
 
 **Où:** 4 rue Plantelor, Bucarest
 
-![Curs Social Media pentru Artiști](/media/fb/067.jpg)
+![Cours de réseaux sociaux pour artistes](/media/fb/067.jpg)
 
 
-![Curs Social Media pentru Artiști](/media/fb/072.jpg)
+![Cours de réseaux sociaux pour artistes](/media/fb/072.jpg)

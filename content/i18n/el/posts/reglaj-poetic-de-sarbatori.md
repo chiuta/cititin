@@ -10,4 +10,4 @@ summary: Παράσταση μη οπτικού θεάτρου με τους Adi
 
 Κρατήσεις και λεπτομέρειες (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Reglaj Poetic de Sărbători](/media/fb/010.jpg)
+![Bine. V-am găsit Ποιητικός συντονισμός των Γιορτών](/media/fb/010.jpg)

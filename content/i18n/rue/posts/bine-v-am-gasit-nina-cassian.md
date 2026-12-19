@@ -10,4 +10,4 @@ summary: Невізуальна поетічна проява лаборатор
 
 Резервації і детайлы (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit Ніна Кассіан](/media/fb/151.jpg)

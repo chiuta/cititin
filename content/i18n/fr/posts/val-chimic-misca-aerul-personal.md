@@ -10,4 +10,4 @@ val chimic est un univers poétique rare. un désert de bien pour vous
 
 [lien de l’événement](https://fb.me/e/4muvJeCJc)
 
-![val chimic mișcă aerul personal](/media/fb/085.jpg)
+![une vague chimique remue l'air personnel](/media/fb/085.jpg)

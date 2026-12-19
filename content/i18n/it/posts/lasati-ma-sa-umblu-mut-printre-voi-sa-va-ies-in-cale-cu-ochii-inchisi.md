@@ -2,7 +2,7 @@
 title: «Lasciatemi andare muto in mezzo a voi, venirvi incontro con gli occhi chiusi.»
 summary: spettacolo di poesia sensoriale Citit În Lucian Blaga. Alla Colivie! https://www.facebook.com/events/1546049528757067/ Qui è la mia casa. Oltre, il sole e un giardino con gli alveari. Voi passate per la strada, guardate tra le sbarre del cancello
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![locandina Blaga](/media/2015/04/afis-blaga.jpg)
 
 spettacolo di poesia sensoriale Citit În Lucian Blaga. Alla Colivie!
 

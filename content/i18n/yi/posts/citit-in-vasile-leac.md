@@ -8,6 +8,6 @@ summary: „דער אינערלעכער פֿילם“ מיטוואָך פֿון 
 
 **וווּ:** A46 Venue, București
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Citit În װאַסילע לעאַק](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Citit În װאַסילע לעאַק](/media/fb/086.jpg)

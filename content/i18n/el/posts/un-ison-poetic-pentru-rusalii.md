@@ -8,7 +8,7 @@ summary: Ποιητική παράσταση στην Curtea Space Gallery, πα
 
 **Πού:** Curtea Space Gallery, Βουκουρέστι
 
-![un ison poetic (pentru Rusalii)](/media/fb/042.jpg)
+![ένα ποιητικό ison (για την Πεντηκοστή)](/media/fb/042.jpg)
 
 
-![un ison poetic (pentru Rusalii)](/media/fb/041.jpg)
+![ένα ποιητικό ison (για την Πεντηκοστή)](/media/fb/041.jpg)

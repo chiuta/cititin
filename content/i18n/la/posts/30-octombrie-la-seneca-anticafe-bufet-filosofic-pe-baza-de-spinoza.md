@@ -2,7 +2,7 @@
 title: XXX Octobris apud Seneca Anticafe – convivium philosophicum (ex Spinoza)
 summary: “Ethica” Spinozae fundamentum est huius notionis spectaculi sensualis, quod textus philosophicos eo adducere vult, ubi sentiri possunt: in ambitu Seneca Anticafe, pedibus in terra et aure ad vibrationem intenta.
 ---
-![afis spinoza](/media/2015/10/afis-spinoza1.jpg)
+![tabula spinoza](/media/2015/10/afis-spinoza1.jpg)
 
 “Ethica” Spinozae fundamentum est huius notionis spectaculi sensualis, quod textus philosophicos eo adducere vult, ubi sentiri possunt: in ambitu Seneca Anticafe, pedibus in terra et aure ad vibrationem intenta.
 

@@ -2,7 +2,7 @@
 title: Citit În Minulescu
 summary: 11 мај, Slatina. Им давам на реките грација на рептили, им давам на морињата фосфоресцентни погледи, а на планините во далечината, изглед на горили, и на боровите по ридовите, непристојни положби. Детали: https://www.facebook.
 ---
-![Citit În Minulescu](/media/2013/05/minulescu-slatina.jpg)
+![Citit În Минулеску](/media/2013/05/minulescu-slatina.jpg)
 
 11 мај, Slatina.  
 
@@ -18,4 +18,4 @@ summary: 11 мај, Slatina. Им давам на реките грација н
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În Minulescu](/media/fb/282.jpg)
+![Citit În Минулеску](/media/fb/282.jpg)

@@ -2,7 +2,7 @@
 title: Blessed are the naive …
 summary: … for theirs is the latest poetry that those with closed eyes want to read first.
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Blessed are the naive ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … for theirs is the latest poetry that those with closed eyes want to read first.
 

@@ -2,7 +2,7 @@
 title: Spinoza געלייענט מיט פֿאַרמאַכטע אויגן אין Cluj.
 summary: געקושט Piața Muzeului. https://www.facebook.com/events/1498938723761951/
 ---
-![afis spinoza](/media/2015/10/afis-spinoza.jpg)
+![אַפֿישע ספּינאָזאַ](/media/2015/10/afis-spinoza.jpg)
 
 געקושט Piața Muzeului.
 

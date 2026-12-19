@@ -2,6 +2,6 @@
 title: Citit În Cluj
 summary: Citit În је стигао у Cluj као у добру књигу. Одмах, дан и ноћ, у једном даху. Представа чулног позоришта-лавиринта у Етнографском музеју Трансилваније и вече чулне поезије у Samsari. Laura Alicu, волимо те! Тебе и твој Центар ресурса за заједницу. Panko, напитку из Drumul Ceaiului, заувек!
 ---
-![Citit În Cluj](/media/2013/01/corect-poezia-timpului-prezent.jpg)
+![Citit În Клуж](/media/2013/01/corect-poezia-timpului-prezent.jpg)
 
 Citit În је стигао у Cluj као у добру књигу. Одмах, дан и ноћ, у једном даху. Представа чулног позоришта-лавиринта у Етнографском музеју Трансилваније и вече чулне поезије у Samsari. Laura Alicu, волимо те! Тебе и твој Центар ресурса за заједницу. Panko, напитку из Drumul Ceaiului, заувек!

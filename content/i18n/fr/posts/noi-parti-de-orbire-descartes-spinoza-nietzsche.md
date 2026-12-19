@@ -8,8 +8,8 @@ Suite de la série « camera obscura : nouvelles parts de cécité » à la Facu
 
 **Où:** Faculté de philosophie, Université de Bucarest
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![nouvelles parts de cécité : Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![nouvelles parts de cécité : Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![nouvelles parts de cécité : Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)

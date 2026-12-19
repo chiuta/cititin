@@ -2,15 +2,15 @@
 title: Αγάπη από τον Ατλαντικό έως τη Μαύρη Θάλασσα. Για την ποίηση μέσα μας
 summary: https://www.facebook.com/events/625050824211348
 ---
-![Iubire de la Atlantic pana la Marea Neagra. Pentru poezia din noi ](/media/2014/02/cover-2.jpg)
+![Αγάπη από τον Ατλαντικό ως τη Μαύρη Θάλασσα. Για την ποίηση μέσα μας ](/media/2014/02/cover-2.jpg)
 
 [https://www.facebook.com/events/625050824211348](https://www.facebook.com/events/625050824211348)
 
-![Iubire de la Atlantic pana la Marea Neagra. Pentru poezia din noi](/media/fb/104.jpg)
+![Αγάπη από τον Ατλαντικό ως τη Μαύρη Θάλασσα. Για την ποίηση μέσα μας](/media/fb/104.jpg)
 
-![Iubire de la Atlantic pana la Marea Neagra. Pentru poezia din noi](/media/fb/236.jpg)
+![Αγάπη από τον Ατλαντικό ως τη Μαύρη Θάλασσα. Για την ποίηση μέσα μας](/media/fb/236.jpg)
 
 
-![Iubire de la Atlantic pana la Marea Neagra. Pentru poezia din noi](/media/fb/237.jpg)
+![Αγάπη από τον Ατλαντικό ως τη Μαύρη Θάλασσα. Για την ποίηση μέσα μας](/media/fb/237.jpg)
 
-![Iubire de la Atlantic pana la Marea Neagra. Pentru poezia din noi](/media/fb/238.jpg)
+![Αγάπη από τον Ατλαντικό ως τη Μαύρη Θάλασσα. Για την ποίηση μέσα μας](/media/fb/238.jpg)

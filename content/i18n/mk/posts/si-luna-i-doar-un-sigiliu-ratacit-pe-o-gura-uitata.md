@@ -8,4 +8,4 @@ summary: Линк до настанот
 
 [Линк до настанот](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)
+![и месечината е само залутан печат / на една заборавена уста](/media/fb/126.jpg)

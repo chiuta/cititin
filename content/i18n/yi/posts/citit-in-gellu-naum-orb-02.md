@@ -8,4 +8,4 @@ summary: מיר כאַפּן Olga Berar בײַם פֿידל און מאַכן א
 
 **וווּ:** Show-room Louis Blanc נומ׳ 10, הינטער דער רעגירונג
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în געלו נאַום](/media/fb/183.jpg)

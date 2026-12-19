@@ -8,4 +8,4 @@ Au cas où il manquerait à votre portefeuille d’été une invitation au maria
 
  [lien de l’événement](https://fb.me/e/XVvhAiCG)
 
-![deschidem sezonul de nunți poetice](/media/fb/101.jpg)
+![nous ouvrons la saison des mariages poétiques](/media/fb/101.jpg)

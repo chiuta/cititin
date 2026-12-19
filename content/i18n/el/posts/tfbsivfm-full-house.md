@@ -10,8 +10,8 @@ summary: Η αυριανή παράσταση, 2 Ιουλίου, της εμβυ
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 
-![TFBșiVFM full house](/media/fb/176.jpg)
+![TFB και VFM sold out](/media/fb/176.jpg)
 
-![TFBșiVFM full house](/media/fb/174.jpg)
+![TFB και VFM sold out](/media/fb/174.jpg)
 
-![TFBșiVFM full house](/media/fb/175.jpg)
+![TFB και VFM sold out](/media/fb/175.jpg)

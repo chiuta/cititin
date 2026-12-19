@@ -2,7 +2,7 @@
 title: Citit În Rhyme vs. Flow in Slatina
 summary: Sunday 16 June at 6 – a performance of theatre and sensory poetry.
 ---
-![Citit În Rimă vs. Flow la Slatina](/media/2013/06/rima-vs-flow-slatina.jpg)
+![Citit În Rhyme vs. Flow in Slatina](/media/2013/06/rima-vs-flow-slatina.jpg)
 
 Sunday 16 June at 6 – a performance of theatre and sensory poetry.
 

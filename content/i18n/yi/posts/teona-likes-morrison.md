@@ -6,4 +6,4 @@ summary: Teona likes Morrison. טעאָנאַ האָט אונדז ליב 🙂 א
 
 טעאָנאַ האָט אונדז ליב 🙂 און רעצענזירט אונדז.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![טעאָנאַ האָט ליב מאָריסאָן.](/media/fb/297.jpg)

@@ -10,13 +10,13 @@ Spectaculum theatri po(h)etici immersivi de quo narrabitis nec credemini. Termin
 
 Reservationes et singula (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/032.jpg)
+![Nox Alba Galeriarum – Bine. V-am găsit. Termini et condiciones.](/media/fb/032.jpg)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/034.jpg)
+![Nox Alba Galeriarum – Bine. V-am găsit. Termini et condiciones.](/media/fb/034.jpg)
 
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/008.jpg)
+![Nox Alba Galeriarum – Bine. V-am găsit. Termini et condiciones.](/media/fb/008.jpg)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/009.png)
+![Nox Alba Galeriarum – Bine. V-am găsit. Termini et condiciones.](/media/fb/009.png)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/031.jpg)
+![Nox Alba Galeriarum – Bine. V-am găsit. Termini et condiciones.](/media/fb/031.jpg)

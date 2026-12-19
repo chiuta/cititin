@@ -10,4 +10,4 @@ Appelez le 0721.831.160 pour réserver votre aventure 🙂
 
 [https://www.facebook.com/events/857084144437016/](https://www.facebook.com/events/857084144437016/)
 
-![cât de aventuros poate fi un melc?](/media/fb/188.jpg)
+![à quel point un escargot peut-il être aventureux ?](/media/fb/188.jpg)

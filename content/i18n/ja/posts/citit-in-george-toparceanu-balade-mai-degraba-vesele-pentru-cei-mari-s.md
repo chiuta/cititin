@@ -2,7 +2,7 @@
 title: Citit În ジョルジュ・トパルチャヌ（大人にも子どもにも、どちらかといえば陽気なバラード）
 summary: https://www.facebook.com/events/1423440081293319/ 春のマントラ：「小さなシジュウカラのひなが、小さなブナのてっぺんで、羽を逆立てて座り、すねたふりをして：――どうしたんだ？何でもないさ。急行列車が通っただけ…」
 ---
-![afis toparceanu final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
+![ポスター トパルチャヌ 最終 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 
 [https://www.facebook.com/events/1423440081293319/](https://www.facebook.com/events/1423440081293319/)
 

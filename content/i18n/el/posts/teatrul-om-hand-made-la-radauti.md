@@ -10,16 +10,16 @@ summary: Το μυαλό του ανθρώπου είναι μια σκηνή ό
 
 [https://www.facebook.com/events/951996521533470/](https://www.facebook.com/events/951996521533470/?ref=22&action_history=null&source=22)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/200.jpg)
+![Το Θέατρο ΟΜ. Χειροποίητο στο Ραντάουτσι.](/media/fb/200.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/240.jpg)
+![Το Θέατρο ΟΜ. Χειροποίητο στο Ραντάουτσι.](/media/fb/240.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/278.jpg)
+![Το Θέατρο ΟΜ. Χειροποίητο στο Ραντάουτσι.](/media/fb/278.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/199.jpg)
+![Το Θέατρο ΟΜ. Χειροποίητο στο Ραντάουτσι.](/media/fb/199.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/239.jpg)
+![Το Θέατρο ΟΜ. Χειροποίητο στο Ραντάουτσι.](/media/fb/239.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/241.jpg)
+![Το Θέατρο ΟΜ. Χειροποίητο στο Ραντάουτσι.](/media/fb/241.jpg)
 
-![Teatrul OM. Făcut de mână la Rădăuţi.](/media/fb/276.jpg)
+![Το Θέατρο ΟΜ. Χειροποίητο στο Ραντάουτσι.](/media/fb/276.jpg)

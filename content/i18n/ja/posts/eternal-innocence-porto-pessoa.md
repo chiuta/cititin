@@ -2,7 +2,7 @@
 title: Eternal Innocence (Porto, Pessoa)
 summary: To love is eternal innocence, And the only innocence is not to think… https://www.facebook.com/events/233245980132695/
 ---
-![Eternal Innocence (Porto, Pessoa)](/media/2014/02/pessoa-cover-socool.jpg)
+![永遠の無垢(ポルト、ペソア)](/media/2014/02/pessoa-cover-socool.jpg)
 
 To love is eternal innocence,  
 

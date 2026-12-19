@@ -12,8 +12,8 @@ zum 1. Juni haben wir so viel Kindheit gelebt, wie es ging, denn wir öffneten d
 
 [Link zur Veranstaltung Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/025.jpg)
+![Topîrceanu zweimal, für kleine und große Kinder](/media/fb/025.jpg)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/028.jpg)
+![Topîrceanu zweimal, für kleine und große Kinder](/media/fb/028.jpg)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/105.jpg)
+![Topîrceanu zweimal, für kleine und große Kinder](/media/fb/105.jpg)

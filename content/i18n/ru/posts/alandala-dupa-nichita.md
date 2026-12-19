@@ -2,7 +2,7 @@
 title: как попало, по Нихите
 summary: в субботу в 7 «сгинь из моего ума! вернись в моё сердце!»
 ---
-![afis alandala](/media/2015/05/afis-alandala.jpg)
+![афиша как попало](/media/2015/05/afis-alandala.jpg)
 
 в субботу в 7  
 

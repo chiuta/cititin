@@ -8,4 +8,4 @@ summary: 我们抓住 Olga Berar 的小提琴,在梦中拜访 Gellu 先生。
 
 **地点:** Show-room Louis Blanc 10号,政府大楼后面
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în 盖卢·瑙姆](/media/fb/183.jpg)

@@ -8,4 +8,4 @@ In case your summer portfolio lacked an invitation to the wedding of some celebr
 
  [event link](https://fb.me/e/XVvhAiCG)
 
-![deschidem sezonul de nunți poetice](/media/fb/101.jpg)
+![we are opening the poetic wedding season](/media/fb/101.jpg)

@@ -2,7 +2,7 @@
 title: Sobre Vama Veche y otras aduanas de nuestra existencia
 summary: Espectáculo de teatro sensorial-laberinto en Vama Veche del 29 de julio al 4 de agosto. Cada día bendecido por el mar.
 ---
-![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![cartel Laberinto grande final](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Espectáculo de teatro sensorial-laberinto en Vama Veche del 29 de julio al 4 de agosto. Cada día bendecido por el mar.
 

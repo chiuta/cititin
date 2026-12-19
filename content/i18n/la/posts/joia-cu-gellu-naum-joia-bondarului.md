@@ -6,6 +6,6 @@ summary: “Tum bombus venit. Et cum volaret vestitus miris suis striis flavo-fu
 
 “Tu, bombe”, ei dixi, “nonne vides ante te fenestram esse et propter eam viam, quam liberam putas, nihil nisi illusionem esse? Quia per eam vides, videre non potes. Simplicitas erroris te impedit et ad terram deicit. Sic et nos patimur: offendimus, transparentiis caecati. Tenta et tu magis ad dextram vel ad sinistram, ubi nihil fore tibi videtur…”
 
-![citit in naum copy](/media/2016/07/citit-in-naum-copy.jpg)
+![citit in naum exemplar](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

@@ -2,7 +2,7 @@
 title: Blago naivnima …
 summary: … jer njihova je posljednja poezija koju oni zatvorenih očiju žele prvi pročitati. Pojedinosti o događaju: https://www.facebook.com/events/149110281944753/ Zahvaljujemo, Vali Petridean, na pravu korištenja
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Blago naivnima ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … jer njihova je posljednja poezija koju oni zatvorenih očiju žele prvi pročitati.
 

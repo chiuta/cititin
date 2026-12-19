@@ -2,7 +2,7 @@
 title: biz şiir yazmıyoruz, eylem şiirleri okuyoruz (✨mircea cărtărescu)
 summary: Evrenin her anında, bir yerlerde biri şiir yazmıyor. Bu durum Focșani Halk Ateneosu'nda cuma günü 18:00–19:15 arasında artık böyle devam edemez. https://www.facebook.com/events/1670342719
 ---
-![afis citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
+![afiş citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 
 Evrenin her anında, bir yerlerde biri şiir yazmıyor. Bu durum Focșani Halk Ateneosu'nda cuma günü 18:00–19:15 arasında artık böyle devam edemez.  
 

@@ -2,7 +2,7 @@
 title: Lum naivët …
 summary: … se e tyre është poezia e fundit që ata me sy të mbyllur duan ta lexojnë të parët. Detajet e eventit: https://www.facebook.com/events/149110281944753/ Faleminderit, Vali Petridean, për të drejtën e përdorimit
 ---
-![Fericiți cei naivi ...](/media/2013/06/citit-in-iv-2.jpg)
+![Lumturë naivët ...](/media/2013/06/citit-in-iv-2.jpg)
 
 … se e tyre është poezia e fundit që ata me sy të mbyllur duan ta lexojnë të parët.
 

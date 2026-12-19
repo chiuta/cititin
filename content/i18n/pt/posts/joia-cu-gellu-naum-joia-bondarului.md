@@ -6,6 +6,6 @@ summary: “Foi então que veio o zangão. E, enquanto voava, vestido com as sua
 
 “Tu, zangão”, disse-lhe eu, “não vês que à tua frente há um vidro e que, por causa dele, o caminho que julgas livre é apenas uma ilusão? Porque vês através dele, não consegues ver. A simplicidade do erro impede-te e deita-te por terra. É o que nos acontece também a nós: tropeçamos, cegos de transparências. Tenta tu também mais para a direita ou mais para a esquerda, por onde te parece que não haveria nada…”
 
-![citit in naum copy](/media/2016/07/citit-in-naum-copy.jpg)
+![citit in naum cópia](/media/2016/07/citit-in-naum-copy.jpg)
 
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

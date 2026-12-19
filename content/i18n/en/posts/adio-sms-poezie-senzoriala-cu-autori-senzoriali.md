@@ -2,7 +2,7 @@
 title: Goodbye, text message! Sensory poetry with sensory authors
 summary: On Tuesday, 25 June, Iv the Naive reads himself. Wrapped in a sack, packed inside a bird, Iv will speak and touch. Here I stop with the metaphors. Iv is coming!
 ---
-![Adio sms! Poezie senzorială cu autori senzoriali](/media/2013/06/citit-in-iv-vlaicu.jpg)
+![Farewell, SMS! Sensory poetry with sensory authors](/media/2013/06/citit-in-iv-vlaicu.jpg)
 
 On Tuesday, 25 June, Iv the Naive reads himself. Wrapped in a sack, packed inside a bird, Iv will speak and touch. Here I stop with the metaphors. Iv is coming!
 

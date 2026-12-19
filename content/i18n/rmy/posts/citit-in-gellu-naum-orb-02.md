@@ -8,4 +8,4 @@ Astaras e Olga Berar katar e violina thaj kerasa lake jekh vizita ando suno le G
 
 **Kaj:** Show-room Louis Blanc nr. 10, palal o Guvernu
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în Gellu Naum](/media/fb/183.jpg)

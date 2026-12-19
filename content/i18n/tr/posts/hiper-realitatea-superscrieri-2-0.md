@@ -12,4 +12,4 @@ Ayrıntılar ve rezervasyon bağlantıda:
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![hiper-realitatea superscrieri 2.0](/media/fb/162.jpg)
+![süper yazıların hiper-gerçekliği 2.0](/media/fb/162.jpg)

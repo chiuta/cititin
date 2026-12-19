@@ -2,7 +2,7 @@
 title: Citit În Rhyme vs Flow. A bit / a little more fluent in Focșani
 summary: Some people like the Wine Festival.
 ---
-![Citit În Rimă vs. Flow. Oleacă/ un pic mai fluent la Focșani](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
+![Citit În Rhyme vs. Flow. A little more fluent in Focșani](/media/2013/10/afis-rima-vs-flow-focsani.jpg)
 
 Some people like the Wine Festival.
 

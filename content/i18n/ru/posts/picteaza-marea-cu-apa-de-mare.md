@@ -8,12 +8,12 @@ summary: так называется наш следующий спектакл�
 
 Для бронирования вы можете связаться с нами по адресу cititin@gmail.com или по телефону 0722.648.969
 
-![Pictează marea cu apă de mare](/media/fb/123.jpg)
+![Рисуй море морской водой](/media/fb/123.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/331.jpg)
+![Рисуй море морской водой](/media/fb/331.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/332.jpg)
+![Рисуй море морской водой](/media/fb/332.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/120.jpg)
+![Рисуй море морской водой](/media/fb/120.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/122.jpg)
+![Рисуй море морской водой](/media/fb/122.jpg)

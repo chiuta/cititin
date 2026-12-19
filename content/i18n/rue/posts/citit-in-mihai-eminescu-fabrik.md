@@ -8,11 +8,11 @@ summary: „Найромантічнійше місце про рандку з M
 
 **Де:** Fabrik, Улиця Ceremușului 3, București
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Citit În Міхай Емінеску @ Фабрік](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Citit În Міхай Емінеску @ Фабрік](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Citit În Міхай Емінеску @ Фабрік](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Citit În Міхай Емінеску @ Фабрік](/media/fb/073.jpg)

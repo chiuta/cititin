@@ -2,6 +2,6 @@
 title: Citit În Cluj
 summary: Citit În дошов до Cluj як до доброй книжкы. Зараз, днём і ночёв, на єдный дых. Проява чуттьово-лабіринтового театра в Етнографічнім музею Трансільванії і вечур чуттьовой поезії в Samsara. Laura Alicu, любиме тя! Тебе і твій Ресурсный центр про громаду. Panko, напій з Drumul Ceaiului 4ever!
 ---
-![Citit În Cluj](/media/2013/01/corect-poezia-timpului-prezent.jpg)
+![Citit În Клуж](/media/2013/01/corect-poezia-timpului-prezent.jpg)
 
 Citit În дошов до Cluj як до доброй книжкы. Зараз, днём і ночёв, на єдный дых. Проява чуттьово-лабіринтового театра в Етнографічнім музею Трансільванії і вечур чуттьовой поезії в Samsara. Laura Alicu, любиме тя! Тебе і твій Ресурсный центр про громаду. Panko, напій з Drumul Ceaiului 4ever!

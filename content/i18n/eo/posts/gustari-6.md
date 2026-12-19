@@ -6,4 +6,4 @@ Sabate kaj dimanĉe (la 28-an, 29-an de julio) Tete-a-Tete gastigis en la Herăs
 
 Kio povas esti pli bela ol simpla kaj memorinda manĝeto? (Abunda tagmanĝo kun amikoj meze de aŭgusto :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![manĝetoj 6](/media/2012/07/gustari-6.jpg)

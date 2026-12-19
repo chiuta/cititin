@@ -8,4 +8,4 @@ summary: Σε περίπτωση που στο καλοκαιρινό σας π�
 
  [σύνδεσμος εκδήλωσης](https://fb.me/e/XVvhAiCG)
 
-![deschidem sezonul de nunți poetice](/media/fb/101.jpg)
+![ανοίγουμε τη σεζόν των ποιητικών γάμων](/media/fb/101.jpg)

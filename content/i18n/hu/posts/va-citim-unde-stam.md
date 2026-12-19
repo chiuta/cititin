@@ -2,7 +2,7 @@
 title: ott olvasunk fel nektek, ahol vagyunk
 summary: 16 embert olvasunk fel a város szélén csütörtökön 8-tól, aztán elengedjük őket az IMGB-Pipera főútvonalon, egyenesen a Dimitrie Leonida metróállomástól. Should be fun for everyone
 ---
-![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![Citit în unde stam A4 végleges](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 16 embert olvasunk fel a város szélén csütörtökön 8-tól, aztán elengedjük őket az IMGB-Pipera főútvonalon, egyenesen a Dimitrie Leonida metróállomástól.  
 

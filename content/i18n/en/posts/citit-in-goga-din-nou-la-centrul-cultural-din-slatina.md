@@ -2,7 +2,7 @@
 title: Citit În Goga. Again at the Cultural Centre in Slatina
 summary: In a vote by the pupil-actors of Slatina, Octavian Goga beat Nichita Stănescu, Minulescu and Eminescu from a distance. Who would have thought? A hidden passion for Goga breathes in recitation, touch,
 ---
-![Citit În Goga. Din nou la Centrul Cultural din Slatina](/media/2013/03/citit-in-goga.jpg)
+![Citit În Goga. Again at the Cultural Centre in Slatina](/media/2013/03/citit-in-goga.jpg)
 
 In a vote by the pupil-actors of Slatina, Octavian Goga beat Nichita Stănescu, Minulescu and Eminescu from a distance. Who would have thought? A hidden passion for Goga breathes in recitation, touch, feeling 🙂
 

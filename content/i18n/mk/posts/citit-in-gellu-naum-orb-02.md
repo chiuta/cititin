@@ -8,4 +8,4 @@ summary: Ја фаќаме Olga Berar за виолината и му прави
 
 **Каде:** Show-room Louis Blanc бр. 10, зад Владата
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în гелу наум](/media/fb/183.jpg)

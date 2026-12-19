@@ -2,7 +2,7 @@
 title: “Sinite me mutum inter vos ambulare, ut vobis oculis clausis obviam eam.”
 summary: spectaculum poesis sensorialis Citit În Lucian Blaga. In Colivie! https://www.facebook.com/events/1546049528757067/ Hic est domus mea. Ultra sol et hortus cum alvearibus. Vos per viam transitis, per cancellos portae spectatis
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![tabula blaga](/media/2015/04/afis-blaga.jpg)
 
 spectaculum poesis sensorialis Citit În Lucian Blaga. In Colivie!
 

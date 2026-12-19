@@ -2,7 +2,7 @@
 title: мы прочтём вас там, где живём
 summary: читаем 16 человек на окраине города в четверг в 20:00, а затем отпускаем их по магистрали IMGB-Pipera прямо от метро Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276
 ---
-![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in где мы стоим a4 финал](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 читаем 16 человек на окраине города в четверг в 20:00, а затем отпускаем их по магистрали IMGB-Pipera прямо от метро Dimitrie Leonida.  
 

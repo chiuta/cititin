@@ -2,7 +2,7 @@
 title: «Позвольте мне ходить немым среди вас, выходить вам навстречу с закрытыми глазами.»
 summary: спектакль сенсорной поэзии Citit În Lucian Blaga. В La Colivie! https://www.facebook.com/events/1546049528757067/ Здесь мой дом. Там дальше солнце и сад с ульями. Вы идёте по дороге, смотрите сквозь прутья ворот
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![афиша Блага](/media/2015/04/afis-blaga.jpg)
 
 спектакль сенсорной поэзии Citit În Lucian Blaga. В La Colivie!
 
@@ -42,6 +42,6 @@ summary: спектакль сенсорной поэзии Citit În Lucian Bla
 
 выходить вам навстречу с закрытыми глазами.
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/060.jpg)
+![Позвольте мне бродить среди вас немым, выходить вам навстречу с закрытыми глазами.](/media/fb/060.jpg)
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/075.jpg)
+![Позвольте мне бродить среди вас немым, выходить вам навстречу с закрытыми глазами.](/media/fb/075.jpg)

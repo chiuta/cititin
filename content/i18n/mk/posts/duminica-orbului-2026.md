@@ -8,23 +8,23 @@ summary: Во пресрет на Неделата на слепиот се по
 
 **Каде:** Curtea Space Gallery, București
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/043.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/043.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/049.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/049.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/133.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/143.jpg)
 
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/044.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/044.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/045.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/045.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/046.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/046.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/047.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/047.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/048.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/048.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/050.jpg)
+![Недела на слепиот – по(х)етски театар](/media/fb/050.jpg)

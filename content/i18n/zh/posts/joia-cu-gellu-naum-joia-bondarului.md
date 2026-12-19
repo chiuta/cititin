@@ -6,5 +6,5 @@ summary: “这时大黄蜂来了。它身披美妙的黄褐色条纹飞着，�
 
 “大黄蜂啊，”我对它说，“你没看见面前有一块玻璃吗？正因为它，你以为畅通的路只是幻觉。因为你透过它看见，所以你看不见。错误的简单把你绊住，把你摔到地上。我们也是这样：被透明晃花了眼，磕磕绊绊。你也试试再往右一点或往左一点，在你觉得什么都没有的地方……”
 
-![citit in naum copy](/media/2016/07/citit-in-naum-copy.jpg)
+![Citit in 瑙姆 副本](/media/2016/07/citit-in-naum-copy.jpg)
 [https://www.facebook.com/events/307872219603160](https://www.facebook.com/events/307872219603160)

@@ -8,4 +8,4 @@ summary: Хватамо Olgu Berar за виолину и посећујемо �
 
 **Где:** Show-room Louis Blanc бр. 10, иза Владе
 
-![Citit în gellu naum](/media/fb/183.jpg)
+![Citit în гелу наум](/media/fb/183.jpg)

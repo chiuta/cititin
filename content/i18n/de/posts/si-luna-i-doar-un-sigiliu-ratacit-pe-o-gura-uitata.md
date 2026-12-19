@@ -8,4 +8,4 @@ summary: Link zur Veranstaltung
 
 [Link zur Veranstaltung](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)
+![und der Mond ist nur ein verirrtes Siegel / auf einem vergessenen Mund](/media/fb/126.jpg)

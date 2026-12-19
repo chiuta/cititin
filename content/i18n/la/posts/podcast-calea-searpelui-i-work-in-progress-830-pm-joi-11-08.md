@@ -12,11 +12,11 @@ Itaque Calea Șearpelui I (work in progress) ab hora VIII:30 ad IX:30 hic:
 
 hic [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/182.jpg)
+![podcast Calea Șearpelui I (opus in progressu) – hora 20:30, Iovis 11.08](/media/fb/182.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/186.jpg)
+![podcast Calea Șearpelui I (opus in progressu) – hora 20:30, Iovis 11.08](/media/fb/186.jpg)
 
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/184.jpg)
+![podcast Calea Șearpelui I (opus in progressu) – hora 20:30, Iovis 11.08](/media/fb/184.jpg)
 
-![podcast Calea Șearpelui I (work in progress) – 8:30 pm, joi 11.08](/media/fb/185.jpg)
+![podcast Calea Șearpelui I (opus in progressu) – hora 20:30, Iovis 11.08](/media/fb/185.jpg)

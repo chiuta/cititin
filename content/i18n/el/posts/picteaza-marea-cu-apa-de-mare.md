@@ -8,12 +8,12 @@ summary: είναι ο τίτλος της επόμενης παράστασής
 
 Για κρατήσεις μπορείτε να επικοινωνήσετε μαζί μας στη διεύθυνση cititin@gmail.com ή στο τηλέφωνο 0722.648.969
 
-![Pictează marea cu apă de mare](/media/fb/123.jpg)
+![Ζωγράφισε τη θάλασσα με θαλασσινό νερό](/media/fb/123.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/331.jpg)
+![Ζωγράφισε τη θάλασσα με θαλασσινό νερό](/media/fb/331.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/332.jpg)
+![Ζωγράφισε τη θάλασσα με θαλασσινό νερό](/media/fb/332.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/120.jpg)
+![Ζωγράφισε τη θάλασσα με θαλασσινό νερό](/media/fb/120.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/122.jpg)
+![Ζωγράφισε τη θάλασσα με θαλασσινό νερό](/media/fb/122.jpg)

@@ -2,7 +2,7 @@
 title: Citit În Nichita
 summary: Представа коју је једногласно ценила група оних који затварају очи и читају враћа се шапатом у Carol 53. И дотиче те. Citit În Nichita 2. априла од 21 час.
 ---
-![Citit În Nichita](/media/2013/03/nichita-stanescu-cu.jpg)
+![Citit În Нићита](/media/2013/03/nichita-stanescu-cu.jpg)
 
 Представа коју је једногласно ценила група оних који затварају очи и читају враћа се шапатом у Carol 53. И дотиче те.  
 

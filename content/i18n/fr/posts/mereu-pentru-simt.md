@@ -4,10 +4,10 @@ summary:
 ---
 ![Image](/media/2012/10/gustari-senzoriale-3.jpg)
 
-![Mereu pentru simț](/media/fb/292.jpg)
+![Toujours pour le sens](/media/fb/292.jpg)
 
 
-![Mereu pentru simț](/media/fb/296.jpg)
+![Toujours pour le sens](/media/fb/296.jpg)
 
 ## Commentaires
 

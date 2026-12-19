@@ -6,4 +6,4 @@ V sobotu a v nedeľu (28., 29. júla) hostila Tete-a-Tete v parku Herăstrău dr
 
 Čo môže byť krajšie ako jednoduchá a nezabudnuteľná desiata? (Bohatý obed s priateľmi v polovici augusta :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![desiate 6](/media/2012/07/gustari-6.jpg)

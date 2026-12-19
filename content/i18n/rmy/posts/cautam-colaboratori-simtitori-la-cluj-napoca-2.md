@@ -2,7 +2,7 @@
 title: Rodas simtitora kolaboratora ko Cluj-Napoca
 summary: Te kames te aves amenca thaj te kerasa khetane jekh spektakolo sensoriko labirinto teatroskoro, kathe si jekh mišto šansa: 20-26 MAJO, ando Zilele Clujului: asemblisaripen thaj interpretaripen jekhe sensorikane drumoski sar “o drom le sitnonoske katar o Kam-Kher dži ko kubiko bar thaj dži ko bordura” e publikane reprezentacijenca pe 25 thaj 26 MAJO.
 ---
-![Căutăm colaboratori simțitori la Cluj-Napoca](/media/2013/05/flyer-13.jpg)
+![Rodas simturenqe kolaboratora ando Cluj-Napoca](/media/2013/05/flyer-13.jpg)
 
 Te kames te aves amenca thaj te kerasa khetane jekh spektakolo sensoriko labirinto teatroskoro, kathe si jekh mišto šansa:  
 

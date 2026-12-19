@@ -10,4 +10,4 @@ summary: το val chimic είναι ένα σπάνιο ποιητικό σύμ�
 
 [σύνδεσμος εκδήλωσης](https://fb.me/e/4muvJeCJc)
 
-![val chimic mișcă aerul personal](/media/fb/085.jpg)
+![χημικό κύμα κινεί τον προσωπικό αέρα](/media/fb/085.jpg)

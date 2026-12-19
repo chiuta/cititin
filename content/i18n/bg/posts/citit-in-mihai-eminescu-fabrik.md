@@ -8,11 +8,11 @@ summary: „Най-романтичното място за среща с M. Emi
 
 **Къде:** Fabrik, Strada Ceremușului 3, București
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Citit În Михай Еминеску @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Citit În Михай Еминеску @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Citit În Михай Еминеску @ Fabrik](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Citit În Михай Еминеску @ Fabrik](/media/fb/073.jpg)

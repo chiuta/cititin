@@ -2,7 +2,7 @@
 title: ве читаме каде стоиме
 summary: читаме 16 луѓе на работ на градот во четврток во 20 часот, а потоа ги пуштаме по магистралата IMGB-Pipera директно од метрото Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276
 ---
-![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in unde stam a4 конечно](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 читаме 16 луѓе на работ на градот во четврток од 20 часот, а потоа ги пуштаме по магистралата IMGB-Pipera директно од метрото Dimitrie Leonida.  
 

@@ -2,7 +2,7 @@
 title: O Vami Veche i drugim carinama našeg postojanja
 summary: Predstava senzornog kazališta-labirinta u Vami Veche od 29. srpnja do 4. kolovoza. Svaki dan blagoslovljen morem. Zahvaljujemo Papa la Şoni, Incubator 107, Drumul Ceaiului i La Pescărie na potpori.
 ---
-![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![plakat Veliki završni labirint](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Predstava senzornog kazališta-labirinta u Vami Veche od 29. srpnja do 4. kolovoza. Svaki dan blagoslovljen morem.
 

@@ -6,4 +6,4 @@ summary: Teona likes Morrison. Teona nos amat 🙂 et nos recensit.
 
 Teona nos amat 🙂 et nos recensit.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Teona Morrisonem amat.](/media/fb/297.jpg)

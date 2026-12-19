@@ -2,7 +2,7 @@
 title: Citit În Poésie japonaise. Près du Jardin japonais (obvious-lee:)
 summary: des fauvettes qui chantent
 ---
-![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/2013/05/poezie-japonezc483.jpg)
+![Citit În Poésie japonaise. Près du Jardin japonais (évidemment :)](/media/2013/05/poezie-japonezc483.jpg)
 
 Des nids construits
 
@@ -16,9 +16,9 @@ détails de l’événement
 
 [https://www.facebook.com/events/187410098078491/](https://www.facebook.com/events/187410098078491/)
 
-![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/024.jpg)
+![Citit În Poésie japonaise. Près du Jardin japonais (évidemment :)](/media/fb/024.jpg)
 
-![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/281.jpg)
+![Citit În Poésie japonaise. Près du Jardin japonais (évidemment :)](/media/fb/281.jpg)
 
 
-![Citit În Poezie Japoneză. Lângă Grădina Japoneză (obvious-lee:)](/media/fb/004.jpg)
+![Citit În Poésie japonaise. Près du Jardin japonais (évidemment :)](/media/fb/004.jpg)

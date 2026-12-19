@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, performative πορτρέτο, αισθητηρια
 
 [σύνδεσμος εκδήλωσης](https://fb.me/e/xPwRvKJ9)
 
-![și mi-era milă de lucruri că existau, și le iubeam, și aș fi vrut să le apăr](/media/fb/127.jpg)
+![και λυπόμουν τα πράγματα που υπήρχαν, και τα αγαπούσα, και θα ήθελα να τα προστατέψω](/media/fb/127.jpg)

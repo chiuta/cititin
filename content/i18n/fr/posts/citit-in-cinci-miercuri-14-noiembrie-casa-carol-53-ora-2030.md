@@ -14,9 +14,9 @@ Bien sûr, nous acceptons les dons !
 
 🙂
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/019.jpg)
+![Citit în cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/019.jpg)
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/324.jpg)
+![Citit în cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/324.jpg)
 
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/325.jpg)
+![Citit în cinci – lundi 19 novembre, Casa Carol 53, 21 h 00](/media/fb/325.jpg)

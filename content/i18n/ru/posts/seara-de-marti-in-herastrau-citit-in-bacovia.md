@@ -2,7 +2,7 @@
 title: как превратить дождливый вечер вторника в прекрасный дождливый вечер вторника. Citit În Bacovia
 summary: 9 апреля, 19:30 подробности события и бронирование здесь: https://www.facebook.com/events/175223285964034/
 ---
-![seara de marți în Herăstrău. Citit În Bacovia](/media/2013/04/afis-bacovia-21.jpg)
+![вечер вторника в Хэрэстрэу. Citit În Бакович](/media/2013/04/afis-bacovia-21.jpg)
 
 9 апреля, 19:30  
 

@@ -2,7 +2,7 @@
 title: nous vous lisons là où nous sommes
 summary: nous lisons 16 personnes en bordure de la ville jeudi à 20 h puis nous les lâchons sur l’artère IMGB–Pipera directement depuis la station de métro Dimitrie Leonida.
 ---
-![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in unde stam A4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 nous lisons 16 personnes en bordure de la ville jeudi à 20 h puis nous les lâchons sur l’artère IMGB–Pipera directement depuis la station de métro Dimitrie Leonida.  
 

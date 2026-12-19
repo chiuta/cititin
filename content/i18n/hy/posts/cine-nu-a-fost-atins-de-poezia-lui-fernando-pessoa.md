@@ -2,7 +2,7 @@
 title: ով չի դիպչվել Fernando Pessoa-ի պոեզիայից …
 summary: … թող գա, որ մենք դիպչենք նրան 🙂 https://www.facebook.com/events/682562581794320/
 ---
-![cine nu a fost atins de poezia lui Fernando Pessoa ...](/media/2014/02/pessoa-cover-nou.jpg)
+![ո՞վ չի շոշափվել Ֆերնանդո Պեսոայի պոեզիայից...](/media/2014/02/pessoa-cover-nou.jpg)
 
 … թող գա, որ մենք դիպչենք նրան 🙂  
 

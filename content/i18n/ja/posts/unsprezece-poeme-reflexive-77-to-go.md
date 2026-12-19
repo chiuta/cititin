@@ -2,7 +2,7 @@
 title: 内省的な詩11篇(あと77篇…)
 summary: プロジェクトNo.88の一環としてArtYourself Galleryで行う、感覚的な詩の公演 https://www.facebook.com/events/1784308445128329/
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![ポスター Citit În 再帰 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 プロジェクト[No.88](http://bit.ly/1HYyZBE)の一環としてArtYourself Galleryで行う、感覚的な詩の公演
 

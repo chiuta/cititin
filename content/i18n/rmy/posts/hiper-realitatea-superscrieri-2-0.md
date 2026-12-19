@@ -12,4 +12,4 @@ Detalji thaj rezervacije ando linko:
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![hiper-realitatea superscrieri 2.0](/media/fb/162.jpg)
+![hiper-realiteta superscrieri 2.0](/media/fb/162.jpg)

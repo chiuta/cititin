@@ -8,10 +8,10 @@ summary: «M. Eminescu-ի հետ ժամադրության ամենառոմանտ
 
 **Որտեղ.** Fabrik, Strada Ceremușului 3, București
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Citit În Միհայ Էմինեսկու @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Citit În Միհայ Էմինեսկու @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Citit În Միհայ Էմինեսկու @ Fabrik](/media/fb/074.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Citit În Միհայ Էմինեսկու @ Fabrik](/media/fb/073.jpg)

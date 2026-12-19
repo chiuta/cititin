@@ -14,9 +14,9 @@ Sar te na, line e donaciji !
 
 🙂
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/019.jpg)
+![citit în cinci – ponedelnikos, 19 noembro, Casa Carol 53, ora 21:00](/media/fb/019.jpg)
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/324.jpg)
+![citit în cinci – ponedelnikos, 19 noembro, Casa Carol 53, ora 21:00](/media/fb/324.jpg)
 
 
-![citit în cinci – luni, 19 noiembrie, Casa Carol 53, ora 21:00](/media/fb/325.jpg)
+![citit în cinci – ponedelnikos, 19 noembro, Casa Carol 53, ora 21:00](/media/fb/325.jpg)

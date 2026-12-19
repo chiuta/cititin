@@ -2,7 +2,7 @@
 title: 空間を読む
 summary: 個人的な空間、想像上の空間、建築的な空間、空っぽの空間、詩的な空間 Capitol。機会をくださった Save or Cancel に感謝します。詳細と予約（席数限定）はこちら：https://www.fac
 ---
-![afis capitol](/media/2016/09/afis-capitol.png)
+![ポスター 章](/media/2016/09/afis-capitol.png)
 
   
 

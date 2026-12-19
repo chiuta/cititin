@@ -8,4 +8,4 @@ Poezia teatro. Blinda teatro. Subdronanta teatro.
 
 **Kie:** Strada Louis Blanc n-ro 10, Bukareŝto
 
-![Citit în sentimente mai bune](/media/fb/255.jpg)
+![Citit în pli bonaj sentoj](/media/fb/255.jpg)

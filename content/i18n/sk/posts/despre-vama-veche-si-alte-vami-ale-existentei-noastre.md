@@ -2,7 +2,7 @@
 title: O Vama Veche a iných colniciach našej existencie
 summary: Predstavenie senzorického labyrintového divadla vo Vama Veche od 29. júla do 4. augusta. Každý deň požehnaný morom. Ďakujeme Papa la Şoni, Incubator 107, Drumul Ceaiului a La Pescărie za podporu.
 ---
-![afis Labirint mare final](/media/2013/07/afis-labirint-mare-final.jpg)
+![plagát Veľký finálny labyrint](/media/2013/07/afis-labirint-mare-final.jpg)
 
 Predstavenie senzorického labyrintového divadla vo Vama Veche od 29. júla do 4. augusta. Každý deň požehnaný morom.
 

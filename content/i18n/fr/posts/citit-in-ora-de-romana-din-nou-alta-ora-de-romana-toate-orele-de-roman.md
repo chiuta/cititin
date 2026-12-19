@@ -2,7 +2,7 @@
 title: Citit În Cours de roumain. Encore. Un autre cours de roumain. Tous les cours de roumain :)
 summary: À l’invitation du professeur et bon ami Victor Iacobescu du Collège national Radu Greceanu de Slatina, nous mettons en jeu une idée plus ancienne dans un nouveau format.
 ---
-![Citit În Ora de Română. Din nou. Altă oră de română. Toate orele de română :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Citit În L'heure de roumain. Encore. Une autre heure de roumain. Toutes les heures de roumain :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 À l’invitation du professeur et bon ami Victor Iacobescu du Collège national Radu Greceanu de Slatina, nous mettons en jeu une idée plus ancienne dans un nouveau format.
 

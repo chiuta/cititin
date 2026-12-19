@@ -2,7 +2,7 @@
 title: “Muk man te phirav lolo maškar tumende, te avav ande tumaro drom e phandle jakhenca.”
 summary: predstava e simturenqi poezijakiri Citit În Lucian Blaga. Ki Colivie! https://www.facebook.com/events/1546049528757067/ Kathe si mungo kher. Pe aver rig o kham thaj e gradina e bišenca. Tumen nakhen pe drom, dikhen prekal e rešetke e vudarosqe
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![afisi blaga](/media/2015/04/afis-blaga.jpg)
 
 predstava e simturenqi poezijakiri Citit În Lucian Blaga. Ki Colivie!
 

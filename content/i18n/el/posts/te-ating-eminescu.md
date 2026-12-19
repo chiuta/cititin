@@ -6,6 +6,6 @@ summary: Ο Eminescu είναι ένα παράδοξο, γιατί η ποιη�
 
 [https://www.facebook.com/events/643174866422691](https://www.facebook.com/events/643174866422691)
 
-![te ating eminescu](/media/fb/161.jpg)
+![σε αγγίζω Εμινέσκου](/media/fb/161.jpg)
 
-![te ating eminescu](/media/fb/160.jpg)
+![σε αγγίζω Εμινέσκου](/media/fb/160.jpg)

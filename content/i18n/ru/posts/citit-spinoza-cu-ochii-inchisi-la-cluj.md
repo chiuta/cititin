@@ -2,7 +2,7 @@
 title: Читаем Спинозу с закрытыми глазами в Клуже.
 summary: Целуем Площадь Музея. https://www.facebook.com/events/1498938723761951/
 ---
-![afis spinoza](/media/2015/10/afis-spinoza.jpg)
+![афиша Спиноза](/media/2015/10/afis-spinoza.jpg)
 
 Целуем Площадь Музея.
 

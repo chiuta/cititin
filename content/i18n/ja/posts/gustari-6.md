@@ -6,4 +6,4 @@ summary: 土曜と日曜、Tete-a-Teteがヘラストラウ公園で、Citit În
 
 シンプルで忘れがたい軽食に勝る美しいものがあるでしょうか?(8月半ばに友人たちとたっぷりいただくランチです :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![おやつ 6](/media/2012/07/gustari-6.jpg)

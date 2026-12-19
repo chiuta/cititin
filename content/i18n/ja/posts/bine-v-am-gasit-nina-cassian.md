@@ -10,4 +10,4 @@ Citit În ラボによる非視覚的な詩の公演。
 
 予約と詳細（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit ニーナ・カシアン](/media/fb/151.jpg)

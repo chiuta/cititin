@@ -2,7 +2,7 @@
 title: Spinoza lectus oculis clausis Napocae.
 summary: Osculum Foro Musei. https://www.facebook.com/events/1498938723761951/
 ---
-![afis spinoza](/media/2015/10/afis-spinoza.jpg)
+![tabula spinoza](/media/2015/10/afis-spinoza.jpg)
 
 Osculum Foro Musei.
 

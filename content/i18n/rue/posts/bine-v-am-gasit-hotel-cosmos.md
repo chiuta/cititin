@@ -10,9 +10,9 @@ summary: Невізуальна проява театра подля антол�
 
 Резервації і детайлы (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Bine. V-am găsit ГОТЕЛЬ КОСМОС](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Bine. V-am găsit ГОТЕЛЬ КОСМОС](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Bine. V-am găsit ГОТЕЛЬ КОСМОС](/media/fb/310.jpg)

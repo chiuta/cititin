@@ -8,13 +8,13 @@ summary: 「Citit În」の名で上演する、私たちの次の感覚的迷�
 
 ご予約は、cititin@gmail.com または電話 0722.648.969 までご連絡ください。
 
-![Pictează marea cu apă de mare](/media/fb/123.jpg)
+![海の水で海を描く](/media/fb/123.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/331.jpg)
+![海の水で海を描く](/media/fb/331.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/332.jpg)
+![海の水で海を描く](/media/fb/332.jpg)
 
 
-![Pictează marea cu apă de mare](/media/fb/120.jpg)
+![海の水で海を描く](/media/fb/120.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/122.jpg)
+![海の水で海を描く](/media/fb/122.jpg)

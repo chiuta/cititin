@@ -6,4 +6,4 @@ summary: Teona likes Morrison. Teona amas nin 🙂 kaj recenzas nin.
 
 Teona amas nin 🙂 kaj recenzas nin.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Teona ŝatas Morrison.](/media/fb/297.jpg)

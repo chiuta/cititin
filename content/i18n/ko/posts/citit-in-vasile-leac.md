@@ -8,6 +8,6 @@ summary: “내면의 영화” 수요일 20:00 A46 Venue에서. 관객의 요�
 
 **장소:** A46 Venue, București
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Citit În 바실레 레아크](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Citit În 바실레 레아크](/media/fb/086.jpg)

@@ -10,43 +10,43 @@ Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean 
 
 nexus eventus [hic](https://www.facebook.com/events/1626619507848985).
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/109.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/109.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/148.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/148.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/153.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/153.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/164.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/164.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/292.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/292.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/323.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/323.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/330.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/330.jpg)
 
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/150.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/150.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/149.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/149.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/152.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/152.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/154.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/154.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/155.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/155.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/319.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/319.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/320.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/320.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/321.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/321.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/322.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/322.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/326.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/326.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/327.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/327.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/328.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/328.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/329.jpg)
+![claude oculos. lege. spectaculum-lectio. editio libri.](/media/fb/329.jpg)

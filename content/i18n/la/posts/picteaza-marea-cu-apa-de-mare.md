@@ -8,13 +8,13 @@ Itaque “Pinge mare aqua maris” in Horto Herăstrău diebus X, XI et XII Augu
 
 Ad reservationes, nos contingere potestis ad inscriptionem cititin@gmail.com vel ad numerum telephonicum 0722.648.969
 
-![Pictează marea cu apă de mare](/media/fb/123.jpg)
+![Pinge mare aqua maris](/media/fb/123.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/331.jpg)
+![Pinge mare aqua maris](/media/fb/331.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/332.jpg)
+![Pinge mare aqua maris](/media/fb/332.jpg)
 
 
-![Pictează marea cu apă de mare](/media/fb/120.jpg)
+![Pinge mare aqua maris](/media/fb/120.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/122.jpg)
+![Pinge mare aqua maris](/media/fb/122.jpg)

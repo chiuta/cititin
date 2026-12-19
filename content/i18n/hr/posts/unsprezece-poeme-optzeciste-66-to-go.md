@@ -2,7 +2,7 @@
 title: jedanaest pjesama osamdesetih (još 66…)
 summary: “Ja sam plod što je pao Ja sam pad koji je urodio plodom Trstike i nebeska tijela Nebeska tijela i trstike.” M.Cărtărescu je ovdje: https://www.facebook.com/events/384651575051114/ plakat: https://cristinaropota
 ---
-![afis cristina cu data maimare](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
+![plakat cristina s najvećim datumom](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
 
 “Ja sam plod što je pao  
 

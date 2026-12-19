@@ -2,7 +2,7 @@
 title: Citit În George Topârceanu (ավելի շուտ զվարթ բալլադներ մեծերի և փոքրերի համար)
 summary: https://www.facebook.com/events/1423440081293319/ գարնան մանտրան՝ «Մի փոքրիկ կապույտ երաշխիկ, թզուկ հաճարենու գագաթին, փետուրները փշրած նստած, և նեղացածի դեր խաղալով՝ -Ի՞նչ լինի։ Ոչինչ։ Արագընթացը անցավ…»
 ---
-![afis toparceanu final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
+![Տոպըրչանուի ազդագիր, վերջնական 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 
 [https://www.facebook.com/events/1423440081293319/](https://www.facebook.com/events/1423440081293319/)
 

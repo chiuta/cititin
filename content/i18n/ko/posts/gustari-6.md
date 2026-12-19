@@ -6,4 +6,4 @@ summary: 토요일과 일요일(7월 28일, 29일) Tete-a-Tete가 Herăstrău �
 
 소박하면서도 기억에 남는 간식보다 더 멋진 것이 있을까요? (8월 중순, 친구들과 함께하는 푸짐한 점심 :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![간식 6](/media/2012/07/gustari-6.jpg)

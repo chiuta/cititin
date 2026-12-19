@@ -18,7 +18,7 @@ summary: Γιορτάσαμε τον κύριο Gellu στο unteatru όπως �
 
 ![](/media/2023/08/dsc_0754_original.jpg)
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/088.jpg)
+![θέατρο πο(χ)ητικό • πο(χ)ητικές δράσεις • πο(χ)ητικές επέτειοι](/media/fb/088.jpg)
 
 
-![teatru pohetic • acțiuni pohetice • aniversări pohetice](/media/fb/087.jpg)
+![θέατρο πο(χ)ητικό • πο(χ)ητικές δράσεις • πο(χ)ητικές επέτειοι](/media/fb/087.jpg)

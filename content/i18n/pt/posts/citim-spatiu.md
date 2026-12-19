@@ -2,7 +2,7 @@
 title: lemos espaço
 summary: O espaço pessoal, o espaço imaginário, o espaço arquitetónico, o espaço vazio, o espaço poético Capitol. Obrigado ao Save or Cancel pela oportunidade, detalhes e reservas (lugares limitados) aqui: https://www.fac
 ---
-![afis capitol](/media/2016/09/afis-capitol.png)
+![cartaz capítulo](/media/2016/09/afis-capitol.png)
 
   
 

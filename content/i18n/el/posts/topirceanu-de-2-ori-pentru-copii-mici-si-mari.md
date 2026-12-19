@@ -12,8 +12,8 @@ summary: την 1η Ιουνίου παιδιαρίσαμε όσο μπορού�
 
 [σύνδεσμος εκδήλωσης Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/025.jpg)
+![Ο Τοπίρτσεανου δύο φορές, για μικρούς και μεγάλους](/media/fb/025.jpg)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/028.jpg)
+![Ο Τοπίρτσεανου δύο φορές, για μικρούς και μεγάλους](/media/fb/028.jpg)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/105.jpg)
+![Ο Τοπίρτσεανου δύο φορές, για μικρούς και μεγάλους](/media/fb/105.jpg)

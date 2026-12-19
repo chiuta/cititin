@@ -10,4 +10,4 @@ Szia, ember, hello, bienvenue! Egy órára költőien elrabolunk vasárnap a Voy
 
 Foglalás és részletek (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Program de Întâmpinare al Stației Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – A Voyager I állomás üdvözlőprogramja](/media/fb/033.jpg)

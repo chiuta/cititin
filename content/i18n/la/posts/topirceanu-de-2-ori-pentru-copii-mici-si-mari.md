@@ -12,8 +12,8 @@ die I Iunii pueritiam egimus quantum fieri potuit, quia ianuam apud Arthub die X
 
 [nexus eventus Topîrceanu 2](https://www.facebook.com/events/520864873442754)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/025.jpg)
+![Topîrceanu bis, pro parvis et magnis](/media/fb/025.jpg)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/028.jpg)
+![Topîrceanu bis, pro parvis et magnis](/media/fb/028.jpg)
 
-![Topîrceanu de 2 ori, pentru copii mici și mari](/media/fb/105.jpg)
+![Topîrceanu bis, pro parvis et magnis](/media/fb/105.jpg)

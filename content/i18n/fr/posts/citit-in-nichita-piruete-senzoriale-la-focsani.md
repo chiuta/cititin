@@ -2,7 +2,7 @@
 title: Citit În Nichita – pirouettes sensorielles à Focșani
 summary: après 6 ans, le labyrinthe rentre à la maison, à Focșani, main dans la main avec Nichita.
 ---
-![Citit În Nichita - piruete senzoriale la Focșani](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
+![Citit În Nichita – pirouettes sensorielles à Focșani](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
 
 après 6 ans, le labyrinthe rentre à la maison, à Focșani, main dans la main avec Nichita.
 

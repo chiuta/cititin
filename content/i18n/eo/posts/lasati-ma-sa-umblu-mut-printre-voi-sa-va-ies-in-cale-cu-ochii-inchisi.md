@@ -2,7 +2,7 @@
 title: “Lasu min iri muta inter vi, renkonti vin kun fermitaj okuloj.”
 summary: spektaklo de senspertea poezio Citit În Lucian Blaga. En la Kaĝo (La Colivie)! https://www.facebook.com/events/1546049528757067/ Jen mia domo. Trans ĝi suno kaj ĝardeno kun abeloj. Vi pasas laŭ la vojo, rigardas tra la kradoj de l' pordego
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![afiŝo blaga](/media/2015/04/afis-blaga.jpg)
 
 spektaklo de senspertea poezio Citit În Lucian Blaga. En la Kaĝo (La Colivie)!
 
@@ -42,6 +42,6 @@ iri muta inter vi,
 
 renkonti vin kun fermitaj okuloj.
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/060.jpg)
+![Lasu min iri muta inter vi, renkonti vin kun fermitaj okuloj.](/media/fb/060.jpg)
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/075.jpg)
+![Lasu min iri muta inter vi, renkonti vin kun fermitaj okuloj.](/media/fb/075.jpg)

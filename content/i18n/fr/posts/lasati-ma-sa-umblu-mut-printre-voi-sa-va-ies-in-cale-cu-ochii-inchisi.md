@@ -2,7 +2,7 @@
 title: « Laissez-moi marcher muet parmi vous, laissez-moi venir à votre rencontre les yeux fermés. »
 summary: spectacle de poésie sensorielle Citit În Lucian Blaga. À La Colivie !
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![affiche Blaga](/media/2015/04/afis-blaga.jpg)
 
 spectacle de poésie sensorielle Citit În Lucian Blaga. À La Colivie !
 
@@ -42,6 +42,6 @@ să umblu mut printre voi,
 
 să vă ies în cale cu ochii închişi.
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/060.jpg)
+![Laissez-moi marcher muet parmi vous, venir à votre rencontre les yeux fermés.](/media/fb/060.jpg)
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/075.jpg)
+![Laissez-moi marcher muet parmi vous, venir à votre rencontre les yeux fermés.](/media/fb/075.jpg)

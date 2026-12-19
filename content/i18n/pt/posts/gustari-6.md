@@ -6,4 +6,4 @@ No sábado e no domingo (28, 29 de julho), a Tete-a-Tete acolheu no Parque Heră
 
 Que pode haver de mais belo do que um lanche simples e memorável? (Um almoço farto com amigos a meio de agosto :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![lanches 6](/media/2012/07/gustari-6.jpg)

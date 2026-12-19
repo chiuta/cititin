@@ -2,7 +2,7 @@
 title: Citit În Romanian Class. Again. Another Romanian class. All the Romanian classes :)
 summary: At the invitation of teacher and good friend Victor Iacobescu of the Radu Greceanu National College in Slatina, we put an older idea to work in a new format.
 ---
-![Citit În Ora de Română. Din nou. Altă oră de română. Toate orele de română :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
+![Citit În Romanian Class. Again. Another Romanian class. All the Romanian classes :)](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
 At the invitation of teacher and good friend Victor Iacobescu of the Radu Greceanu National College in Slatina, we put an older idea to work in a new format.
 

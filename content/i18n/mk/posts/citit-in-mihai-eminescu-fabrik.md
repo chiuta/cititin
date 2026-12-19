@@ -8,11 +8,11 @@ summary: „Најромантичното место за состанок со
 
 **Каде:** Fabrik, улица Ceremușului 3, Букурешт
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
+![Citit În Михај Еминеску @ Fabrik](/media/fb/070.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/071.jpg)
+![Citit În Михај Еминеску @ Fabrik](/media/fb/071.jpg)
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/074.jpg)
+![Citit În Михај Еминеску @ Fabrik](/media/fb/074.jpg)
 
 
-![Citit În Mihai Eminescu @ Fabrik](/media/fb/073.jpg)
+![Citit În Михај Еминеску @ Fabrik](/media/fb/073.jpg)

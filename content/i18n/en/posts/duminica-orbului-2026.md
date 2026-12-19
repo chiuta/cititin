@@ -8,23 +8,23 @@ Ahead of the Sunday of the Blind Man we prepare on Saturday evening and celebrat
 
 **Where:** Curtea Space Gallery, Bucharest
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/043.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/043.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/049.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/049.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/133.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/143.jpg)
 
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/044.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/044.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/045.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/045.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/046.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/046.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/047.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/047.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/048.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/048.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/050.jpg)
+![Blind Man's Sunday – po(h)etic theatre](/media/fb/050.jpg)

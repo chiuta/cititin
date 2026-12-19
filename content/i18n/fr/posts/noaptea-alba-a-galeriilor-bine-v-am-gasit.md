@@ -10,13 +10,13 @@ Une performance de théâtre po(h)étique immersif dont vous parlerez sans qu’
 
 Réservations et détails (WhatsApp) : 0721 831 160 · teatruimersiv@gmail.com
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/032.jpg)
+![Nuit blanche des galeries – Bine. V-am găsit. Termes et conditions.](/media/fb/032.jpg)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/034.jpg)
+![Nuit blanche des galeries – Bine. V-am găsit. Termes et conditions.](/media/fb/034.jpg)
 
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/008.jpg)
+![Nuit blanche des galeries – Bine. V-am găsit. Termes et conditions.](/media/fb/008.jpg)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/009.png)
+![Nuit blanche des galeries – Bine. V-am găsit. Termes et conditions.](/media/fb/009.png)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/031.jpg)
+![Nuit blanche des galeries – Bine. V-am găsit. Termes et conditions.](/media/fb/031.jpg)

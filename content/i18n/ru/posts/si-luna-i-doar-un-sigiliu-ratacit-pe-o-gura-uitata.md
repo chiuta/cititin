@@ -8,4 +8,4 @@ summary: Ссылка на событие
 
 [Ссылка на событие](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)
+![и луна – лишь заблудившаяся печать / на забытых устах](/media/fb/126.jpg)

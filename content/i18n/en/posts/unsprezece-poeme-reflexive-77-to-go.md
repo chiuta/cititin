@@ -2,7 +2,7 @@
 title: eleven reflexive poems (77 to go…)
 summary: a sensory poetry performance within the project No.88 at ArtYourself Gallery
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![poster citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 a sensory poetry performance within the project [No.88](http://bit.ly/1HYyZBE) at ArtYourself Gallery
 

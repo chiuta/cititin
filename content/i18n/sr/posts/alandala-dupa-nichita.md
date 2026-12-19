@@ -2,7 +2,7 @@
 title: аландала по Nichiti
 summary: у суботу у 7 „нестаде из мог ума! врати ми се у срце!“ https://www.facebook.com/events/774673355982902/
 ---
-![afis alandala](/media/2015/05/afis-alandala.jpg)
+![плакат аландала](/media/2015/05/afis-alandala.jpg)
 
 у суботу у 7  
 

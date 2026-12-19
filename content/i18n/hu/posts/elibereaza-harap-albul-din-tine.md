@@ -8,7 +8,7 @@ ahogy manapság a mesékben mondják 🙂
 
 ![12656226_1103495189681313_1795830022_o](/media/2016/02/12656226_1103495189681313_1795830022_o.jpg)
 
-![Eliberează Harap-Albul din tine!](/media/fb/192.jpg)
+![Szabadítsd ki magadból Harap-Albot!](/media/fb/192.jpg)
 
 
-![Eliberează Harap-Albul din tine!](/media/fb/189.jpg)
+![Szabadítsd ki magadból Harap-Albot!](/media/fb/189.jpg)

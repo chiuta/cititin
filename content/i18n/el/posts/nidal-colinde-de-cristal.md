@@ -10,6 +10,6 @@ summary: Συναυλία με τον Nidal Ștefan Hamad Al-Essa στον στ�
 
 Κρατήσεις και λεπτομέρειες (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![NIDAL „Colinde de Cristal” la Voyager I](/media/fb/013.jpg)
+![NIDAL «Χριστουγεννιάτικα κάλαντα από κρύσταλλο» στο Voyager I](/media/fb/013.jpg)
 
-![NIDAL „Colinde de Cristal” la Voyager I](/media/fb/014.jpg)
+![NIDAL «Χριστουγεννιάτικα κάλαντα από κρύσταλλο» στο Voyager I](/media/fb/014.jpg)

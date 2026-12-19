@@ -8,4 +8,4 @@ summary: イベントリンク
 
 [イベントリンク](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)
+![月はただ、忘れられた口に迷い込んだ封印にすぎない](/media/fb/126.jpg)

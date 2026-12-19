@@ -10,4 +10,4 @@ summary: Привет, человек, hello, bienvenue! Мы поэтическ
 
 Бронирование и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Program de Întâmpinare al Stației Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Приветственная программа станции «Вояджер-1»](/media/fb/033.jpg)

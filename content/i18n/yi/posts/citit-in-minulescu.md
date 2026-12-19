@@ -2,7 +2,7 @@
 title: Citit În Minulescu
 summary: 11טן מײַ, Slatina. איך גיב טײַכן די חנען פֿון רעפּטילן, איך גיב ימען פֿאָספֿאָרישע בליקן, און בערג אין דער ווײַטקייט, אויסזען פֿון גאָרילעס, און טענעס אויף די באַרגן, אומשיקלעכע פּאָזיציעס. פּרטים: https://www.facebook.
 ---
-![Citit În Minulescu](/media/2013/05/minulescu-slatina.jpg)
+![Citit În מינולעסקו](/media/2013/05/minulescu-slatina.jpg)
 
 11טן מײַ, Slatina.    
 
@@ -18,4 +18,4 @@ summary: 11טן מײַ, Slatina. איך גיב טײַכן די חנען פֿון
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În Minulescu](/media/fb/282.jpg)
+![Citit În מינולעסקו](/media/fb/282.jpg)

@@ -10,9 +10,9 @@ Fractaliaから刊行されVasile Leacが編纂したルーマニアSF詩アン�
 
 予約と詳細（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/018.jpg)
+![Bine. V-am găsit ホテル・コスモス](/media/fb/018.jpg)
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/312.jpg)
+![Bine. V-am găsit ホテル・コスモス](/media/fb/312.jpg)
 
 
-![Bine. V-am găsit HOTEL COSMOS](/media/fb/310.jpg)
+![Bine. V-am găsit ホテル・コスモス](/media/fb/310.jpg)

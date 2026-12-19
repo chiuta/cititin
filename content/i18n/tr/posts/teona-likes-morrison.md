@@ -6,4 +6,4 @@ summary: Teona likes Morrison. Teona bizi seviyor 🙂 ve hakkımızda yazıyor.
 
 Teona bizi seviyor 🙂 ve hakkımızda yazıyor.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Teona Morrison'ı sever.](/media/fb/297.jpg)

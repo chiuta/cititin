@@ -16,9 +16,9 @@ Parika[ras tumenge, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![De regulă, înainte de spectacol nu împărţim flyere…](/media/fb/198.jpg)
+![Sar uzo, angle o spektakolo na ɖas flyera…](/media/fb/198.jpg)
 
-![De regulă, înainte de spectacol nu împărţim flyere…](/media/fb/207.jpg)
+![Sar uzo, angle o spektakolo na ɖas flyera…](/media/fb/207.jpg)
 
 
-![De regulă, înainte de spectacol nu împărţim flyere…](/media/fb/209.jpg)
+![Sar uzo, angle o spektakolo na ɖas flyera…](/media/fb/209.jpg)

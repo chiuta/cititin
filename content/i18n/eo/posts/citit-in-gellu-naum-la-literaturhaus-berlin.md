@@ -6,4 +6,4 @@ Laŭ invito de ICR Berlin, niaj ekzercoj de libervola blindiĝo, nun ankaŭ en l
 
 [https://www.facebook.com/events/155841395017499/](https://www.facebook.com/events/155841395017499/)
 
-![Citit În Gellu Naum la Literaturhaus, Berlin](/media/fb/171.jpg)
+![Citit În Gellu Naum ĉe Literaturhaus, Berlino](/media/fb/171.jpg)

@@ -8,6 +8,6 @@ summary: „Внатрешниот филм“ во среда од 20:00 во A
 
 **Каде:** A46 Venue, Букурешт
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Citit În Васил Леак](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Citit În Васил Леак](/media/fb/086.jpg)

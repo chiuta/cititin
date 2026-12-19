@@ -8,4 +8,4 @@ Citit În Nichita Stănescu, portrait performatif, augmenté sensoriellement –
 
 [lien de l’événement](https://fb.me/e/xPwRvKJ9)
 
-![și mi-era milă de lucruri că existau, și le iubeam, și aș fi vrut să le apăr](/media/fb/127.jpg)
+![et j'avais pitié des choses parce qu'elles existaient, et je les aimais, et j'aurais voulu les protéger](/media/fb/127.jpg)

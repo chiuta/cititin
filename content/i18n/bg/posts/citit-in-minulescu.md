@@ -2,7 +2,7 @@
 title: Citit În Minulescu
 summary: 11 май, Slatina. Давам на реките грацията на влечуги, давам на моретата фосфоресциращи погледи, а на планините в далечината – вид на горили, и на елите по склоновете – неприлични пози. Подробности: https://www.facebook.
 ---
-![Citit În Minulescu](/media/2013/05/minulescu-slatina.jpg)
+![Citit În Минулеску](/media/2013/05/minulescu-slatina.jpg)
 
 11 май, Slatina.  
 
@@ -18,4 +18,4 @@ summary: 11 май, Slatina. Давам на реките грацията на 
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În Minulescu](/media/fb/282.jpg)
+![Citit În Минулеску](/media/fb/282.jpg)

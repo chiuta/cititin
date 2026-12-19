@@ -10,13 +10,13 @@ summary: Μια performance εμβυθιστικού ποι(η)τικού θεά
 
 Κρατήσεις και λεπτομέρειες (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/032.jpg)
+![Λευκή Νύχτα των Γκαλερί – Bine. V-am găsit. Όροι και προϋποθέσεις.](/media/fb/032.jpg)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/034.jpg)
+![Λευκή Νύχτα των Γκαλερί – Bine. V-am găsit. Όροι και προϋποθέσεις.](/media/fb/034.jpg)
 
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/008.jpg)
+![Λευκή Νύχτα των Γκαλερί – Bine. V-am găsit. Όροι και προϋποθέσεις.](/media/fb/008.jpg)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/009.png)
+![Λευκή Νύχτα των Γκαλερί – Bine. V-am găsit. Όροι και προϋποθέσεις.](/media/fb/009.png)
 
-![Noaptea Albă a Galeriilor – Bine. V-am găsit. Termeni și condiții.](/media/fb/031.jpg)
+![Λευκή Νύχτα των Γκαλερί – Bine. V-am găsit. Όροι και προϋποθέσεις.](/media/fb/031.jpg)

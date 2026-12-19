@@ -10,4 +10,4 @@ Saluton, homo, hello, bienvenue! Ni rabas vin poezie por unu horo dimanĉe sur l
 
 Rezervoj kaj detaloj (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Program de Întâmpinare al Stației Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – Bonvena Programo de la Stacio Voyager I](/media/fb/033.jpg)

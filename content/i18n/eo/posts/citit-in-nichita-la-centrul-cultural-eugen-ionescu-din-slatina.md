@@ -2,7 +2,7 @@
 title: Citit în Nichita. Ĉe la Kultura Centro Eugen Ionescu en Slatina
 summary: Dimanĉe, la 17-an de marto je la 17:30 ĉe la Kultura Centro “Eugen Ionescu” en Slatina. rezervoj ĉe 0722.648.969. detaloj de la evento: http://www.facebook.com/events/139643936210273/
 ---
-![Citit în Nichita. La Centrul Cultural Eugen Ionescu din Slatina](/media/2013/03/1-nichita-slatina.jpg)
+![Citit în Nichita. Ĉe la Kultura Centro Eugen Ionescu en Slatina](/media/2013/03/1-nichita-slatina.jpg)
 
 Dimanĉe, la 17-an de marto je la 17:30 ĉe la Kultura Centro “Eugen Ionescu” en Slatina.
 
@@ -12,4 +12,4 @@ detaloj de la evento:
 
 [http://www.facebook.com/events/139643936210273/](http://www.facebook.com/events/139643936210273/)
 
-![Citit în Nichita. La Centrul Cultural Eugen Ionescu din Slatina](/media/fb/284.jpg)
+![Citit în Nichita. Ĉe la Kultura Centro Eugen Ionescu en Slatina](/media/fb/284.jpg)

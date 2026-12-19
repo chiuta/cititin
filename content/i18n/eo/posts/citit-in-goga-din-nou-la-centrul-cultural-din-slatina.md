@@ -2,7 +2,7 @@
 title: Citit În Goga. Denove ĉe la Kultura Centro de Slatina
 summary: Post voĉdono de la lernantoj-aktoroj de Slatina, Octavian Goga malproksime venkis Nichita Stănescu, Minulescu kaj Eminescu. Kiu kredus? La kaŝita pasio por Goga spiras en la recitado, tuŝo, sentado 🙂
 ---
-![Citit În Goga. Din nou la Centrul Cultural din Slatina](/media/2013/03/citit-in-goga.jpg)
+![Citit În Goga. Denove ĉe la Kultura Centro en Slatina](/media/2013/03/citit-in-goga.jpg)
 
 Post voĉdono de la lernantoj-aktoroj de Slatina, Octavian Goga malproksime venkis Nichita Stănescu, Minulescu kaj Eminescu. Kiu kredus? La kaŝita pasio por Goga spiras en la recitado, tuŝo, sentado 🙂
 

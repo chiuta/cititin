@@ -16,9 +16,9 @@ Mu[lţumim, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 
  ![7](/media/2015/08/7.jpg)
 
-![De regulă, înainte de spectacol nu împărţim flyere…](/media/fb/198.jpg)
+![As a rule, we don't hand out flyers before the show…](/media/fb/198.jpg)
 
-![De regulă, înainte de spectacol nu împărţim flyere…](/media/fb/207.jpg)
+![As a rule, we don't hand out flyers before the show…](/media/fb/207.jpg)
 
 
-![De regulă, înainte de spectacol nu împărţim flyere…](/media/fb/209.jpg)
+![As a rule, we don't hand out flyers before the show…](/media/fb/209.jpg)

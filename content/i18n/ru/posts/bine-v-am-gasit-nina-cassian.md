@@ -10,4 +10,4 @@ summary: Невизуальный поэтический спектакль ла
 
 Бронирование и подробности (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine. V-am găsit Nina Cassian](/media/fb/151.jpg)
+![Bine. V-am găsit Нина Кассиан](/media/fb/151.jpg)

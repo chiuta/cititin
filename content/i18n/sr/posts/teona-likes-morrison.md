@@ -6,4 +6,4 @@ summary: Teona likes Morrison. Teona нас воли 🙂 и пише рецен
 
 Teona нас воли 🙂 и пише рецензију о нама.
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Теона воли Морисона.](/media/fb/297.jpg)

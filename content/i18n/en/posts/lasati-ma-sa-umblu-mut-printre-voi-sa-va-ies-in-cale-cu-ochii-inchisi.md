@@ -2,7 +2,7 @@
 title: “Let me walk mute among you, let me meet you with my eyes closed.”
 summary: a sensory poetry performance Citit În Lucian Blaga. At La Colivie!
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![poster Blaga](/media/2015/04/afis-blaga.jpg)
 
 a sensory poetry performance Citit În Lucian Blaga. At La Colivie!
 
@@ -42,6 +42,6 @@ să umblu mut printre voi,
 
 să vă ies în cale cu ochii închişi.
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/060.jpg)
+![Let me walk mute among you, let me meet you with my eyes closed.](/media/fb/060.jpg)
 
-![Lăsaţi-mă să umblu mut printre voi, să vă ies în cale cu ochii închişi.](/media/fb/075.jpg)
+![Let me walk mute among you, let me meet you with my eyes closed.](/media/fb/075.jpg)

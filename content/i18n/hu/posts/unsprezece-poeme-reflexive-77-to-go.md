@@ -2,7 +2,7 @@
 title: tizenegy reflexív vers (77 to go…)
 summary: érzékszervi költészeti előadás a No.88 projekt keretében az ArtYourself Galleryben
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![Citit în reflexive 3 plakát](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 érzékszervi költészeti előadás a [No.88](http://bit.ly/1HYyZBE) projekt keretében az ArtYourself Galleryben
 

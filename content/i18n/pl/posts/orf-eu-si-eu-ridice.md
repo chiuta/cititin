@@ -6,4 +6,4 @@ orf**eu și eu**ridice, performans sensoryczny o pogoni za obrazem i tęsknocie 
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu și eu ridice](/media/fb/172.jpg)
+![orf ja i ja podnieść](/media/fb/172.jpg)

@@ -2,7 +2,7 @@
 title: eleven poems of the eighties (66 to go…)
 summary: Trestii și corpuri cerești
 ---
-![afis cristina cu data maimare](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
+![poster Cristina with bigger date](/media/2015/03/afis-cristina-cu-data-maimare.jpg)
 
 “Sunt fructul căzut  
 

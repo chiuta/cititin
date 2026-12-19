@@ -6,4 +6,4 @@ Cumartesi ve pazar (28, 29 iyül) Tete-a-Tete Herăstrău Parkında Citit În'ni
 
 Sade ve unutılmaz bir atıştırmadan daa güzel ne ola bilir? (Avgustnıñ ortasında dostlar ile mol bir ögle yemegi :))
 
-![gustari 6](/media/2012/07/gustari-6.jpg)
+![atıştırmalar 6](/media/2012/07/gustari-6.jpg)

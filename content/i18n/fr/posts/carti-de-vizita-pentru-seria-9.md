@@ -6,4 +6,4 @@ summary: 12 ans de laboratoire et nous voilà de nouveau au départ avec la sér
 
 ![](/media/2024/10/citit-in-two-by-two-espresso-bar-2.jpg)
 
-![cărți de vizită pentru seria 9](/media/fb/084.jpg)
+![cartes de visite pour la série 9](/media/fb/084.jpg)

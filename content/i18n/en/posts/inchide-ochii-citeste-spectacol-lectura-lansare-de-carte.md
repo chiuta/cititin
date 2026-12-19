@@ -10,43 +10,43 @@ Alica Preda, Valentina Chiriță, Mihai Dulea, Mara Țibuleac, Adrian Ciglenean 
 
 event link [here](https://www.facebook.com/events/1626619507848985).
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/109.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/109.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/148.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/148.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/153.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/153.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/164.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/164.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/292.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/292.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/323.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/323.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/330.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/330.jpg)
 
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/150.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/150.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/149.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/149.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/152.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/152.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/154.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/154.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/155.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/155.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/319.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/319.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/320.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/320.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/321.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/321.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/322.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/322.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/326.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/326.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/327.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/327.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/328.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/328.jpg)
 
-![închide ochii. citește. spectacol-lectură. lansare de carte.](/media/fb/329.jpg)
+![close your eyes. read. reading performance. book launch.](/media/fb/329.jpg)

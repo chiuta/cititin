@@ -2,7 +2,7 @@
 title: 私たちは詩を書かない、行為の詩を読む(✨ミルチェア・カルタレスク)
 summary: 宇宙のどこかで、どの瞬間にも、誰かが詩を書いていません。この状況はもう続けられません。フォクシャニの民衆アテネウムにて、金曜午後6時から7時15分。
 ---
-![afis citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
+![ポスター Citit În カルタレスク 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 
 宇宙のどこかで、どの瞬間にも、誰かが詩を書いていません。この状況はもう続けられません。フォクシャニの民衆アテネウム(Ateneul Popular)にて、金曜午後6時から7時15分。  
 

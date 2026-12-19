@@ -2,7 +2,7 @@
 title: genas tumen kaj beśas
 summary: genas 16 manušen ko agor e forosqo paraštuj katar e 8 thaj pale mukhas len pe o drom IMGB-Pipera direkt katar o metro Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276
 ---
-![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
+![citit in kaj bešas a4 agor](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 
 genas 16 manušen ko agor e forosqo paraštuj katar e 8 thaj pale mukhas len pe o drom IMGB-Pipera direkt katar o metro Dimitrie Leonida.  
 

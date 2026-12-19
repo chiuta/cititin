@@ -8,6 +8,6 @@ summary: «Внутрішнє кіно» в середу з 20:00 у A46 Venue. 
 
 **Де:** A46 Venue, Бухарест
 
-![Citit În Vasile Leac](/media/fb/085.jpg)
+![Citit În Васіле Леак](/media/fb/085.jpg)
 
-![Citit În Vasile Leac](/media/fb/086.jpg)
+![Citit În Васіле Леак](/media/fb/086.jpg)

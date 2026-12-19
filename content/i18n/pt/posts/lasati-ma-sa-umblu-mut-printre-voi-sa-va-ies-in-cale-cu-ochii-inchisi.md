@@ -2,7 +2,7 @@
 title: “Deixai-me andar mudo entre vós, ir ao vosso encontro de olhos fechados.”
 summary: espetáculo de poesia sensorial Citit În Lucian Blaga. Na Colivie! https://www.facebook.com/events/1546049528757067/ Aqui é a minha casa. Além, o sol e um jardim com colmeias. Vós passais pelo caminho, espreitais por entre as grades do portão
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![cartaz blaga](/media/2015/04/afis-blaga.jpg)
 
 espetáculo de poesia sensorial Citit În Lucian Blaga. Na Colivie!
 

@@ -10,11 +10,11 @@ kun fermitaj okuloj, kompreneble, oni vidas multe pli bone.
 
 [Evento en FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 
-![7 mai, duminica orbirii voluntare](/media/fb/108.jpg)
+![7 majo, dimanĉo de libervola blindeco](/media/fb/108.jpg)
 
-![7 mai, duminica orbirii voluntare](/media/fb/111.jpg)
+![7 majo, dimanĉo de libervola blindeco](/media/fb/111.jpg)
 
 
-![7 mai, duminica orbirii voluntare](/media/fb/112.jpg)
+![7 majo, dimanĉo de libervola blindeco](/media/fb/112.jpg)
 
-![7 mai, duminica orbirii voluntare](/media/fb/114.jpg)
+![7 majo, dimanĉo de libervola blindeco](/media/fb/114.jpg)

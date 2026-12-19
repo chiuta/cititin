@@ -8,13 +8,13 @@ So, “Paint the sea with seawater” in Herăstrău Park on 10, 11 and 12 Augus
 
 For reservations, you can contact us at cititin@gmail.com or at 0722.648.969
 
-![Pictează marea cu apă de mare](/media/fb/123.jpg)
+![Paint the sea with sea water](/media/fb/123.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/331.jpg)
+![Paint the sea with sea water](/media/fb/331.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/332.jpg)
+![Paint the sea with sea water](/media/fb/332.jpg)
 
 
-![Pictează marea cu apă de mare](/media/fb/120.jpg)
+![Paint the sea with sea water](/media/fb/120.jpg)
 
-![Pictează marea cu apă de mare](/media/fb/122.jpg)
+![Paint the sea with sea water](/media/fb/122.jpg)

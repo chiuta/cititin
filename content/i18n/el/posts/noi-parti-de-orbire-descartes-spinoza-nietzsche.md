@@ -8,8 +8,8 @@ summary: Συνέχεια της σειράς «camera obscura: νέα μέρη 
 
 **Πού:** Φιλοσοφική Σχολή, Πανεπιστήμιο του Βουκουρεστίου
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/051.jpg)
+![νέα μέρη τύφλωσης: Descartes, Σπινόζα, Νίτσε](/media/fb/051.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/052.jpg)
+![νέα μέρη τύφλωσης: Descartes, Σπινόζα, Νίτσε](/media/fb/052.jpg)
 
-![noi părți de orbire: Descartes, Spinoza, Nietzsche](/media/fb/054.jpg)
+![νέα μέρη τύφλωσης: Descartes, Σπινόζα, Νίτσε](/media/fb/054.jpg)

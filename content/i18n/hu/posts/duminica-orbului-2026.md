@@ -8,23 +8,23 @@ A Vak vasárnapja elé szombat este készülődünk, vasárnap délután pedig �
 
 **Hol:** Curtea Space Gallery, Bukarest
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/043.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/043.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/049.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/049.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/133.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/133.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/143.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/143.jpg)
 
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/044.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/044.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/045.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/045.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/046.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/046.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/047.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/047.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/048.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/048.jpg)
 
-![Duminica Orbului – teatru po(h)etic](/media/fb/050.jpg)
+![A vakok vasárnapja – po(h)étikus színház](/media/fb/050.jpg)

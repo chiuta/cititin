@@ -2,7 +2,7 @@
 title: once poemas reflexivos (77 to go…)
 summary: espectáculo de poesía sensorial en el marco del proyecto No.88 en ArtYourself Gallery https://www.facebook.com/events/1784308445128329/ «abro la ventana y formo parte del mundo acabo de salir de la ducha
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![cartel citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 espectáculo de poesía sensorial en el marco del proyecto [No.88](http://bit.ly/1HYyZBE) en ArtYourself Gallery
 

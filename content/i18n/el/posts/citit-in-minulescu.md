@@ -2,7 +2,7 @@
 title: Citit În Minulescu
 summary: 11 Μαΐου, Slatina. Δίνω στους ποταμούς χάρες ερπετών, δίνω στις θάλασσες φωσφορίζοντα βλέμματα, και στα βουνά του ορίζοντα όψεις γοριλών, και στα έλατα, στις πλαγιές, άσεμνες στάσεις. Λεπτομέρειες: https://www.facebook.
 ---
-![Citit În Minulescu](/media/2013/05/minulescu-slatina.jpg)
+![Citit În Μινουλέσκου](/media/2013/05/minulescu-slatina.jpg)
 
 11 Μαΐου, Slatina.  
 
@@ -18,4 +18,4 @@ summary: 11 Μαΐου, Slatina. Δίνω στους ποταμούς χάρες
 
 [https://www.facebook.com/events/611713308858753/](https://www.facebook.com/events/611713308858753/)
 
-![Citit În Minulescu](/media/fb/282.jpg)
+![Citit În Μινουλέσκου](/media/fb/282.jpg)

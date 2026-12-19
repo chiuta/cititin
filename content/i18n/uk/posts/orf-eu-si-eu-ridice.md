@@ -6,4 +6,4 @@ summary: орфей і евридіка, сенсорний перформанс
 
 [https://m.facebook.com/events/903203933400531](https://m.facebook.com/events/903203933400531)
 
-![orf eu și eu ridice](/media/fb/172.jpg)
+![орф я і я піднімаю](/media/fb/172.jpg)

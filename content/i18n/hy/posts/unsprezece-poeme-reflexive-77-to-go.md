@@ -2,7 +2,7 @@
 title: տասնմեկ ռեֆլեքսիվ բանաստեղծություն (77 to go…)
 summary: զգայական պոեզիայի ներկայացում ArtYourself Gallery-ում՝ No.88 նախագծի շրջանակում https://www.facebook.com/events/1784308445128329/
 ---
-![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![citit in reflexive 3 ազդագիր](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
 զգայական պոեզիայի ներկայացում ArtYourself Gallery-ում՝ [No.88](http://bit.ly/1HYyZBE) նախագծի շրջանակում
 

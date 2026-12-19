@@ -2,7 +2,7 @@
 title: “Bırakın aranızda dilsiz dolaşayım, gözlerim kapalı karşınıza çıkayım.”
 summary: Citit În Lucian Blaga duyusal şiir gösterisi. Colivie'de! https://www.facebook.com/events/1546049528757067/ Burası benim evim. Ötede güneş ve arılıklı bahçe. Siz yoldan geçiyor, kapı parmaklıklarından bakıyor
 ---
-![afis blaga](/media/2015/04/afis-blaga.jpg)
+![afiş blaga](/media/2015/04/afis-blaga.jpg)
 
 Citit În Lucian Blaga duyusal şiir gösterisi. Colivie'de!
 

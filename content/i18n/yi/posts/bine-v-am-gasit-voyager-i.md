@@ -10,4 +10,4 @@ summary: גריס דיך, מענטש, hello, bienvenue! מיר אַנטפֿיר�
 
 רעזערוואַציעס און פּרטים (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bine v-am găsit – Program de Întâmpinare al Stației Voyager I](/media/fb/033.jpg)
+![Bine v-am găsit – פּראָגראַם פֿון באַגריסונג פֿון סטאַנציע וויאָדזשער I](/media/fb/033.jpg)

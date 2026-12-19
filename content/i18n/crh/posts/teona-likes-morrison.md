@@ -7,4 +7,4 @@ summary: Teona likes Morrison. Teona bizni sever 🙂 ve tenqid yaza.
 Teona bizni sever 🙂 ve tenqid yaza.
 
 
-![Teona likes Morrison.](/media/fb/297.jpg)
+![Teona Morrison'nı sever.](/media/fb/297.jpg)

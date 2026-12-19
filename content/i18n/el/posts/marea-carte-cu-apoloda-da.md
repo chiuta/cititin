@@ -10,4 +10,4 @@ summary: Ντανταϊστικό ματινέ για μικρούς και με
 
 Κρατήσεις και λεπτομέρειες (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![MAREA CARTE CU APOLODA!DA!](/media/fb/015.jpg)
+![ΤΟ ΜΕΓΑΛΟ ΒΙΒΛΙΟ ΤΟΥ ΑΠΟΛΟΝΤΑ!ΝΤΑ!](/media/fb/015.jpg)

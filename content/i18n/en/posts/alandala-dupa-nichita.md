@@ -2,7 +2,7 @@
 title: helter-skelter after Nichita
 summary: https://www.facebook.com/events/774673355982902/
 ---
-![afis alandala](/media/2015/05/afis-alandala.jpg)
+![poster helter-skelter](/media/2015/05/afis-alandala.jpg)
 
 saturday at 7
 

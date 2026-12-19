@@ -8,7 +8,7 @@ Kursos le začetnikoske nivelosko vaš kodola so keren buti ando teatro vaj ando
 
 **Kaj:** Ulica Plantelor 4, Bukurešti
 
-![Curs Social Media pentru Artiști](/media/fb/067.jpg)
+![Kurso Social Media vaš le Artistura](/media/fb/067.jpg)
 
 
-![Curs Social Media pentru Artiști](/media/fb/072.jpg)
+![Kurso Social Media vaš le Artistura](/media/fb/072.jpg)

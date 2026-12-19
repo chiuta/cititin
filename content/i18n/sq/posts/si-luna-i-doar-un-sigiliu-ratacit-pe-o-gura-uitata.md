@@ -8,4 +8,4 @@ summary: Lidhja e eventit
 
 [Lidhja e eventit](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![și luna-i doar un sigiliu rătăcit / pe o gură uitată](/media/fb/126.jpg)
+![dhe hëna është vetëm një vulë e humbur / mbi një gojë të harruar](/media/fb/126.jpg)
