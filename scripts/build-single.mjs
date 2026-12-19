@@ -64,7 +64,7 @@ async function loadAll(dir, lang) {
   for (const f of (await readdir(join(ROOT, dir))).filter(f => f.endsWith('.md'))) {
     let { meta, body } = parseFront(await readFile(join(ROOT, dir, f), 'utf8'));
     const slug = meta.slug || f.replace(/\.md$/, '');
-    let rl = false;
+    let rl = false; const tk = (meta.tags || []).map(slugifyL);
     if (lang !== 'ro') {
       const tf = join(ROOT, 'content/i18n', lang, dir.split('/').pop(), slug + '.md');
       if (existsSync(tf)) {
@@ -73,7 +73,7 @@ async function loadAll(dir, lang) {
         meta.tags = (meta.tags || []).map(g => I18N[lang].tags[g] || g);
       } else rl = true;
     }
-    out.push({ meta, body, slug, rl });
+    out.push({ meta, body, slug, rl, tk });
   }
   return out;
 }
@@ -104,8 +104,8 @@ const allUrls = []; // pentru sitemap: {lang, path, lastmod}
 for (const lang of LANGS) {
   const I = I18N[lang], ST = I ? I.stub : STR_RO, base = BASE[lang];
   const posts = (await loadAll('content/posts', lang)).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
-    .map(({ meta, body, slug, rl }) => ({
-      s: slug, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
+    .map(({ meta, body, slug, rl, tk }) => ({
+      s: slug, k: tk, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
       u: meta.summary || '', c: meta.cover || '', h: up2https(md(body, lang)), m: Math.max(1, Math.round(body.split(/\s+/).length / 200)),
       x: norm([meta.title, meta.summary, (meta.tags || []).join(' '), body.replace(/[#*>`\[\]()!_]/g, ' ')].join(' ')).replace(/\s+/g, ' ').slice(0, 9000),
       src: meta.source || '', ...(rl ? { rl: 1 } : {})
@@ -127,7 +127,7 @@ for (const lang of LANGS) {
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
       ...(lazy ? { bodies: base + '/bodies.json' } : {}),
-      lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag)
+      lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: 'eveniment'
     },
     T: I ? I.ui : {},
     posts: lazy ? posts.map(p => ({ ...p, h: '', x: '' })) : posts, pages: lazy ? pages.map(p => ({ ...p, h: '' })) : pages, IM: im, dims: lazy ? {} : dims, OG: posts.filter(ogOk).map(p => p.s)

@@ -32,4 +32,4 @@ foto: Nicolae Burcă
 
 ![](/media/2018/11/img_4094.jpg)
 
-![se8tembr10 2018 (III)]](/media/fb/165.jpg)
+![se8tembr10 2018 (III)](/media/fb/165.jpg)

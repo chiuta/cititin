@@ -53,7 +53,7 @@ const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'nume
 const pageSlugs = new Set(pages.map(p => p.s));
 const bySlug = new Map(posts.map(p => [p.s, p]));
 const tags = new Map();
-for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.has(k)) tags.set(k, { n: t, p: [] }); tags.get(k).p.push(p); }
+for (const p of posts) p.g.forEach((t, i) => { const k = (p.k && p.k[i]) || slugify(t); if (!tags.has(k)) tags.set(k, { n: t, p: [] }); tags.get(k).p.push(p); });
 
 /* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
 const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu), apoi copia din repo
@@ -233,11 +233,11 @@ const qrCard = (title, url) => `<div class="qr-card" data-url="${esc(url)}">
 function download(name, blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
 
 /* ---------- componente ---------- */
-const chips = g => g.length ? `<ul class="chips">${g.map(t => `<li><a href="#/eticheta/${slugify(t)}">#${esc(t)}</a></li>`).join('')}</ul>` : '';
+const chips = (g, k) => g.length ? `<ul class="chips">${g.map((t, i) => `<li><a href="#/eticheta/${(k && k[i]) || slugify(t)}">#${esc(t)}</a></li>`).join('')}</ul>` : '';
 const card = p => `<article class="card">
   ${p.c ? `<a class="cover" href="#/articol/${p.s}" tabindex="-1" aria-hidden="true">${img(p.c)}</a>` : ''}
   <div class="card-body"><p class="meta"><time>${fmt(p.d)}</time> · ${_('{0} min', p.m)}</p>
-  <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g)}</div></article>`;
+  <h2 class="ct"><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>${chips(p.g, p.k)}</div></article>`;
 const TESTI = [['n5Rn8MejCTc', 'Testimoniale Omul Invizibil'], ['g93ZPRqWT2Q', 'Testimoniale Omul Invizibil 2']];
 const band = (name, inner) => `<section class="band bgi-${name}"><div class="wrap">${inner}</div></section>`;
 const postUrl = p => `${cfg.url}${cfg.base || ''}/articol/${p.s}/`;
@@ -283,6 +283,7 @@ const views = {
     return wrap(`<h1>${_('Etichete')}</h1><ul class="chips big">${[...tags].sort((a, b) => a[1].n.localeCompare(b[1].n, cfg.lang || 'ro')).map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`);
   },
   eticheta(s) {
+    if (s === 'eveniment' && cfg.eventTag && cfg.eventTag !== s) { history.replaceState(null, '', '#/eticheta/' + cfg.eventTag); s = cfg.eventTag; }
     const t = tags.get(s); if (!t) return notFound();
     return wrap(`<p class="meta"><a href="#/etichete">${_('← Etichete')}</a></p><h1>${s === (cfg.eventTag || 'eveniment') ? _('Evenimente') : '#' + esc(t.n)}</h1><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
@@ -291,12 +292,12 @@ const views = {
     const i = posts.indexOf(p), prev = posts[i + 1], next = posts[i - 1];
     const toc = [...p.h.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)];
     document.title = `${p.t} · ORB`;
-    return `<article class="wrap post"${p.rl ? ' lang="ro"' : ''}><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · <time>${fmt(p.d)}</time> · ${_('{0} min de citit', p.m)}</p>
+    return `<article class="wrap post"${p.rl ? ' lang="ro"' : ''}><p class="meta">${(p.k || []).includes('eveniment') ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · <time>${fmt(p.d)}</time> · ${_('{0} min de citit', p.m)}</p>
       <h1>${esc(p.t)}</h1>
-      ${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) && new Date(p.d).getTime() >= Date.parse(new Date().toISOString().slice(0, 10)) ? `<p><a class="btn" href="#/pagina/rezervari">${_('Rezervă un loc')}</a></p>` : ''}
+      ${(p.k || []).includes('eveniment') && new Date(p.d).getTime() >= Date.parse(new Date().toISOString().slice(0, 10)) ? `<p><a class="btn" href="#/pagina/rezervari">${_('Rezervă un loc')}</a></p>` : ''}
       ${p.c && !p.h.includes(p.c) ? `<div class="pc">${img(p.c, 'post-cover')}</div>` : ''}
       ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
-      <div class="prose">${fix(p.h)}</div>${chips(p.g)}
+      <div class="prose">${fix(p.h)}</div>${chips(p.g, p.k)}
       ${share(p.t, postUrl(p))}
       <div class="qr-row one">${qrCard(_('Cod QR al articolului'), postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">${_('Afiș cu cod QR (tipărire)')}</a></p>${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">${_('Adresa originală')}</a></p>` : ''}</div></div>
       <nav class="pn" aria-label="${esc(_('Articole vecine'))}">${prev ? `<a href="#/articol/${prev.s}"><small>${_('Mai vechi')}</small>${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class="r" href="#/articol/${next.s}"><small>${_('Mai nou')}</small>${esc(next.t)}</a>` : '<span></span>'}</nav></article>`;

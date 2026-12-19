@@ -15,4 +15,4 @@ source: http://orb.ro/
 
 Newsletter, donations and other contact details: [Contact](#/pagina/contact).
 
-The full programme is under [Events](#/eticheta/event).
+The full programme is under [Events](#/eticheta/eveniment).
