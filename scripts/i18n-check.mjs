@@ -36,7 +36,7 @@ if (part === 'ui') {
   if (kind === 'pages') files = (await (await import('node:fs/promises')).readdir(join(ROOT, 'content/pages'))).filter(f => f.endsWith('.md'));
   else if (existsSync(join(ROOT, `tmp-i18n/${part}.txt`))) files = (await readFile(join(ROOT, `tmp-i18n/${part}.txt`), 'utf8')).split('\n').filter(Boolean);
   else { // tmp-i18n/ nu e în depozit: împarte articolele în două jumătăți, sortate
-    const all = (await (await import('node:fs/promises')).readdir(join(ROOT, 'content/posts'))).filter(f => f.endsWith('.md')).sort();
+    const all = (await (await import('node:fs/promises')).readdir(join(ROOT, 'content/posts'))).filter(f => f.endsWith('.md') && f !== 'model-articol.md').sort();
     const h = Math.ceil(all.length / 2); files = part === 'posts-1' ? all.slice(0, h) : all.slice(h);
   }
   for (const f of files) {
