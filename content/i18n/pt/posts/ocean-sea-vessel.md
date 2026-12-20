@@ -1,6 +1,6 @@
 ---
 title: Oceano. Mar. Vaso.
-summary: A água num vaso é cintilante; a água no mar é escura. A pequena verdade tem palavras claras; a grande verdade tem um grande silêncio. https://www.facebook.com/events/726154127415285/
+summary: A água num vaso é cintilante; a água no mar é escura. A pequena verdade tem palavras claras; a grande verdade tem um grande silêncio.
 ---
 ![Oceano. Mar. Vaso.](/media/2014/03/tagore-final.jpg)
 

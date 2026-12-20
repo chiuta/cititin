@@ -1,6 +1,6 @@
 ---
 title: Citit Spinoza kun fermitaj okuloj en Cluj.
-summary: Kisita Placo de la Muzeo. https://www.facebook.com/events/1498938723761951/
+summary: Kisita Placo de la Muzeo.
 ---
 ![afiŝo spinoza](/media/2015/10/afis-spinoza.jpg)
 

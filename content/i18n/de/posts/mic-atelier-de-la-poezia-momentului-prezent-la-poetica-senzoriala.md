@@ -1,6 +1,6 @@
 ---
 title: Kleiner Workshop. Von der Poesie des gegenwärtigen Augenblicks zur sensorischen Poetik.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![Workshop](/media/2015/05/atelier.jpg)
 

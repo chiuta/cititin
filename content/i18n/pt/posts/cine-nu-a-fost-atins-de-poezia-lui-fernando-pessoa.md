@@ -1,6 +1,6 @@
 ---
 title: quem nunca foi tocado pela poesia de Fernando Pessoa …
-summary: … que venha, para que o toquemos nós 🙂 https://www.facebook.com/events/682562581794320/
+summary: … que venha, para que o toquemos nós 🙂
 ---
 ![quem não foi tocado pela poesia de Fernando Pessoa ...](/media/2014/02/pessoa-cover-nou.jpg)
 

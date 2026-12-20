@@ -1,6 +1,6 @@
 ---
 title: געלייענט אין ווייסט וואָס דו ווילסט
-summary: מאָריסאָן אין דער פֿינצטער. אין דער שטוב־שטוב פֿון דער סאַלאָן־טעאַטער. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts פּרטים וועגן דעם געשעעניש דאָ: http://www.facebook.com/events/300248336770531/
+summary: מאָריסאָן אין דער פֿינצטער. אין דער שטוב־שטוב פֿון דער סאַלאָן־טעאַטער. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts פּרטים וועגן דעם געשעעניש דאָ:
 ---
 ![געלייענט אין װײס װאָס דו װילסט](/media/2013/03/morrison.jpg)
 

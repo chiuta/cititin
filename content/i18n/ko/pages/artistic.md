@@ -4,7 +4,7 @@ summary: - 몰입형 연극의 미로에서 쓴 일지, 감각으로 확장되�
 ---
 - 몰입형 연극의 미로에서 쓴 일지, 감각으로 확장되다
 
-“2007년 저는 [안토넬라 치리글리아노](http://www.lislab.eu/chi-siamo/membri/antonella-cirigliano/)가 ARCUB을 위해 연출한 공연([세두체레 부쿠레슈티](http://www.9am.ro/stiri-revista-presei/Social/72243/Se-Ducere-cu-intarziere.html))에 배우로 참여했습니다. 미로 연극과 몰입형 공연을 처음 경험한 때였지요. 관객이 공연을 움직이며 체험한다는 점, 투영 연습이 아니라 즉각적인 현실로 경험한다는 점이 좋았습니다. 안토넬라 치리글리아노는 1996년부터 2000년까지 엔리케 바르가스의 조수였으며, 그가 연출한 작품 “[오라콜리](https://www.youtube.com/watch?v=dpilv5NqqcY)“에서 배우로 출연했습니다. 콜롬비아의 인류학자이자 연출가인 엔리케 바르가스는 감각 연극의 창시자이며 [감각의 극장](https://web.archive.org/web/20231123123657/https://www.teatrodelossentidos.com/)의 감독입니다.
+“2007년 저는 [안토넬라 치리글리아노](https://web.archive.org/web/2/http://www.lislab.eu/chi-siamo/membri/antonella-cirigliano/)가 ARCUB을 위해 연출한 공연([세두체레 부쿠레슈티](http://www.9am.ro/stiri-revista-presei/Social/72243/Se-Ducere-cu-intarziere.html))에 배우로 참여했습니다. 미로 연극과 몰입형 공연을 처음 경험한 때였지요. 관객이 공연을 움직이며 체험한다는 점, 투영 연습이 아니라 즉각적인 현실로 경험한다는 점이 좋았습니다. 안토넬라 치리글리아노는 1996년부터 2000년까지 엔리케 바르가스의 조수였으며, 그가 연출한 작품 “[오라콜리](https://www.youtube.com/watch?v=dpilv5NqqcY)“에서 배우로 출연했습니다. 콜롬비아의 인류학자이자 연출가인 엔리케 바르가스는 감각 연극의 창시자이며 [감각의 극장](https://web.archive.org/web/20231123123657/https://www.teatrodelossentidos.com/)의 감독입니다.
 
 몇 달 뒤 저는 [루치안 브라네아](http://brinzoaicecugem.blogspot.com/p/cine.html) 및 그의 협회와 함께, [이완 브리오크](http://www.iwanbrioc.com)가 이끄는 카디프의 키네빈 극장과 공동 프로젝트의 일환으로 파트너십을 맺었습니다. 이완 브리오크는 스스로를 *applied theatre consultant*(응용 연극 컨설턴트)라 소개하며, 아우구스토 보알의 *억눌린 자들의 연극* 기법을 훈련받은 뒤 바르가스를 만났습니다. 그의 관점에서 감각 미로 연극은 공동체 안에서 소통하는 데 유용한 도구입니다.
 

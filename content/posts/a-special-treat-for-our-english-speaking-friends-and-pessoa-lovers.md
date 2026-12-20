@@ -2,7 +2,7 @@
 title: A special treat for our English speaking friends and Pessoa lovers
 date: 2015-09-14
 tags: Administrative
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 cover: /media/2015/09/pessoa-person.jpg
 source: https://cititin.wordpress.com/2015/09/14/a-special-treat-for-our-english-speaking-friends-and-pessoa-lovers/
 draft: false

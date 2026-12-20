@@ -1,6 +1,6 @@
 ---
 title: jekh aver presa e ćirdesqi. vaš Nichita.
-summary: ”Merel numa kon džanel pes pe peste, ulavel pes numa kon si pe peste dikhno.” https://www.facebook.com/events/1615937561996420/
+summary: ”Merel numa kon džanel pes pe peste, ulavel pes numa kon si pe peste dikhno.”
 ---
 ”Merel numa kon džanel pes pe peste,  
 

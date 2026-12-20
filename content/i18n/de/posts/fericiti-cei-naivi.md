@@ -1,6 +1,6 @@
 ---
 title: Selig die Naiven …
-summary: … denn ihnen gehört die Poesie von zuletzt, die die mit geschlossenen Augen als Erste lesen wollen. Details zur Veranstaltung: https://www.facebook.com/events/149110281944753/
+summary: … denn ihnen gehört die Poesie von zuletzt, die die mit geschlossenen Augen als Erste lesen wollen. Details zur Veranstaltung:
 ---
 ![Selig sind die Naiven ...](/media/2013/06/citit-in-iv-2.jpg)
 

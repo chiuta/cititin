@@ -1,6 +1,6 @@
 ---
 title: Letto In Il libro di Apolodor. da Gellu Naum a Focşani
-summary: Il più grande lettore è sempre Apolodor. https://www.facebook.com/events/637498596352641/
+summary: Il più grande lettore è sempre Apolodor.
 ---
 ![locandina-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

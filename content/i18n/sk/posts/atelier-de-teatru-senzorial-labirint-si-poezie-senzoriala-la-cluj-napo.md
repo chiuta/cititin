@@ -1,6 +1,6 @@
 ---
 title: Workshop zmyslového divadla-labyrintu a zmyslovej poézie v Cluji-Napoca
-summary: jedna z príležitostí preskúmať zmyslové divadlo-labyrint a zmyslovú poetiku. Jedna zo šancí stať sa súčasťou Čítané v 🙂 podrobnosti o udalosti https://www.facebook.com/events/15294235
+summary: jedna z príležitostí preskúmať zmyslové divadlo-labyrint a zmyslovú poetiku. Jedna zo šancí stať sa súčasťou Čítané v 🙂 podrobnosti o udalosti
 ---
 ![Workshop zmyslovo-labyrintového divadla a zmyslovej poézie v Kluž-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 

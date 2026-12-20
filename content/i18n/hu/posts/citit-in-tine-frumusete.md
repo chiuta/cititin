@@ -1,6 +1,6 @@
 ---
 title: Olvas Be te, szépség!
-summary: Versek és finom érzések Neked március 7-én a Carol 53-ban. Foglalás a 0722.648.969-es számon, 35 szabad hely erejéig (csak nőknek). Az esemény részletei: http://www.facebook.com/events/487245
+summary: Versek és finom érzések Neked március 7-én a Carol 53-ban. Foglalás a 0722.648.969-es számon, 35 szabad hely erejéig (csak nőknek). Az esemény részletei:
 ---
 ![Olvas Be te, szépség!](/media/2013/03/citit-in-tine.jpg)
 

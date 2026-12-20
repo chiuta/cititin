@@ -1,6 +1,6 @@
 ---
 title: noch eine Frühlingspresse. für nichita.
-summary: „Nur wer sich selbst kennt, stirbt, nur wer sich selbst Zeuge ist, wird geboren.“ https://www.facebook.com/events/1615937561996420/
+summary: „Nur wer sich selbst kennt, stirbt, nur wer sich selbst Zeuge ist, wird geboren.“
 ---
 „Nur wer sich selbst kennt, stirbt,  
 

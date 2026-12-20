@@ -1,6 +1,6 @@
 ---
 title: Pessoam evolvens (longius)
-summary: Amare est innocentia aeterna, Et sola innocentia est non cogitare… https://www.facebook.com/events/1462344170645584
+summary: Amare est innocentia aeterna, Et sola innocentia est non cogitare…
 ---
 ![Developing Pessoa (longius)](/media/2014/02/pessoa-cover-2.jpg)
 

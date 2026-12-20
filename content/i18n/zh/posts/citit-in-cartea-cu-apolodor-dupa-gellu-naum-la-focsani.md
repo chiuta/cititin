@@ -1,6 +1,6 @@
 ---
 title: 沉浸阅读《阿波洛多尔之书》，取自盖卢·瑙姆，于福克沙尼
-summary: 最伟大的读者仍是阿波洛多尔。 https://www.facebook.com/events/637498596352641/
+summary: 最伟大的读者仍是阿波洛多尔。
 ---
 ![沉浸阅读·阿波洛多尔海报](/media/2015/10/afis-citit-in-apolodor.jpg)
 

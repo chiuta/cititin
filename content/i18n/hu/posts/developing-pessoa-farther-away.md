@@ -1,6 +1,6 @@
 ---
 title: Pessoa előhívása (messzebbről)
-summary: Szeretni örök ártatlanság, és az egyetlen ártatlanság nem gondolkodni… https://www.facebook.com/events/1462344170645584
+summary: Szeretni örök ártatlanság, és az egyetlen ártatlanság nem gondolkodni…
 ---
 ![Pessoa előhívása (messzebbről)](/media/2014/02/pessoa-cover-2.jpg)
 

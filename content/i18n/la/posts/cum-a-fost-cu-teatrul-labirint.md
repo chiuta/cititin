@@ -1,6 +1,6 @@
 ---
 title: quomodo fuit cum theatro labyrintho
-summary: (re)narratum post X annos ab aeterno adulescente. Manete in filo, sequitur museum rusticorum et deinde minotaurus! A Focsaniensi. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: (re)narratum post X annos ab aeterno adulescente. Manete in filo, sequitur museum rusticorum et deinde minotaurus! A Focsaniensi.
 ---
 (re)narratum post X annos ab aeterno adulescente. Manete in filo, sequitur museum rusticorum et deinde minotaurus! A Focsaniensi.
 

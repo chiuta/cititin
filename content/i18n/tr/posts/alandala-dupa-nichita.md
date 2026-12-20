@@ -1,6 +1,6 @@
 ---
 title: Nichita'dan sonra alandala
-summary: cumartesi saat 7'de ”aklımdan çık! kalbime dön!” https://www.facebook.com/events/774673355982902/
+summary: cumartesi saat 7'de ”aklımdan çık! kalbime dön!”
 ---
 ![afiş alandala](/media/2015/05/afis-alandala.jpg)
 

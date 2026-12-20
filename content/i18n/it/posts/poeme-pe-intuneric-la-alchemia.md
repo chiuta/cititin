@@ -1,6 +1,6 @@
 ---
 title: Poesie al buio a Alchemia
-summary: Dettagli dell'evento: http://www.facebook.com/events/156236027863394/
+summary: Dettagli dell'evento:
 ---
 ![Poesie al buio all'Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

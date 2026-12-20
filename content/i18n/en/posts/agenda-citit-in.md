@@ -1,6 +1,6 @@
 ---
 title: Read In agenda
-summary: 28 March – Read In Iv the Naive http://www.facebook.com/events/235673879911484/
+summary: 28 March – Read In Iv the Naive
 ---
 Read In agenda:
 

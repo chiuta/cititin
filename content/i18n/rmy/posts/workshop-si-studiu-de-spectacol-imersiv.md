@@ -1,6 +1,6 @@
 ---
 title: Workshop thaj studija e imersive predstavakiri
-summary: Si imersivo kana lel tut 7 ora katar o binge thaj o telefon ando vikend ali ačhaves fresh sa e kurke so avel. Si imersivo ke čhuvel tut ande aver paramisa. https://fb.me/e/699ge3uYJ
+summary: Si imersivo kana lel tut 7 ora katar o binge thaj o telefon ando vikend ali ačhaves fresh sa e kurke so avel. Si imersivo ke čhuvel tut ande aver paramisa.
 ---
 Si imersivo kana lel tut 7 ora katar o binge thaj o telefon ando vikend ali ačhaves fresh sa e kurke so avel. Si imersivo ke čhuvel tut ande aver paramisa.
 

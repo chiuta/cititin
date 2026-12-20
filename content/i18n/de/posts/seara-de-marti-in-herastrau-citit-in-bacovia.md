@@ -1,6 +1,6 @@
 ---
 title: wie du einen regnerischen Dienstagabend in einen schönen regnerischen Dienstagabend verwandelst. Gelesen In Bacovia
-summary: 9. April, 19:30 Uhr Details zur Veranstaltung und Anmeldung hier: https://www.facebook.com/events/175223285964034/
+summary: 9. April, 19:30 Uhr Details zur Veranstaltung und Anmeldung hier:
 ---
 ![Dienstagabend im Herăstrău. Gelesen In Bacovia](/media/2013/04/afis-bacovia-21.jpg)
 

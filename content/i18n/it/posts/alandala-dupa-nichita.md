@@ -1,6 +1,6 @@
 ---
 title: alandala secondo Nichita
-summary: sabato alle 7 ”sparisci dalla mia mente! torna nel mio cuore!” https://www.facebook.com/events/774673355982902/
+summary: sabato alle 7 ”sparisci dalla mia mente! torna nel mio cuore!”
 ---
 ![locandina alandala](/media/2015/05/afis-alandala.jpg)
 

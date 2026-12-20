@@ -1,6 +1,6 @@
 ---
 title: Поеми во темница кај Алхемија
-summary: Деталите за настанот: http://www.facebook.com/events/156236027863394/
+summary: Деталите за настанот:
 ---
 ![Поеми во темница во Алхемија](/media/2013/02/poeme-pe-intuneric.jpg)
 

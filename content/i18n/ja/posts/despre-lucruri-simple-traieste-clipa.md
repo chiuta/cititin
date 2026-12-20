@@ -1,6 +1,6 @@
 ---
 title: シンプルなことについて(今を生きよう)
-summary: https://www.facebook.com/events/1588475821428053/
+summary:
 ---
 ![ポスター 特に何もないブログ](/media/2015/04/afis-nimic-special-blog2.jpg)
 

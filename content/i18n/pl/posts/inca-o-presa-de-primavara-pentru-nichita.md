@@ -1,6 +1,6 @@
 ---
 title: jeszcze jedna wiosenna prasa. dla nichity.
-summary: „Umiera tylko ten, kto zna samego siebie, rodzi się tylko ten, kto jest sam dla siebie świadkiem.” https://www.facebook.com/events/1615937561996420/
+summary: „Umiera tylko ten, kto zna samego siebie, rodzi się tylko ten, kto jest sam dla siebie świadkiem.”
 ---
 „Umiera tylko ten, kto zna samego siebie,  
 

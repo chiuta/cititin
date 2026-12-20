@@ -1,6 +1,6 @@
 ---
 title: Lexuar Në Cluj: Nichita.
-summary: e diel në Kluzh-Napoka, te Piano Cazola. detajet e ngjarjes këtu: http://www.facebook.com/events/514805235238184/
+summary: e diel në Kluzh-Napoka, te Piano Cazola. detajet e ngjarjes këtu:
 ---
 ![Lexuar Në Cluj: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
 

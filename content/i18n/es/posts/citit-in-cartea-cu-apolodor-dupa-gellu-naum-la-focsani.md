@@ -1,6 +1,6 @@
 ---
 title: Leído en El libro de Apolodor, según Gellu Naum, en Focşani
-summary: El mayor lector es también Apolodor. https://www.facebook.com/events/637498596352641/
+summary: El mayor lector es también Apolodor.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

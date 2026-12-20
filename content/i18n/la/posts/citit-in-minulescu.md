@@ -1,6 +1,6 @@
 ---
 title: Lectum In Minulescu
-summary: XI Maii, Slatina. Fluviis gratias reptilium do, Maribus aspectus phosphorescentes, Montibus in horizonte, formas gorillarum, Abietibusque, in costis, positiones indecentes. Singula: https://www.facebook.
+summary: XI Maii, Slatina. Fluviis gratias reptilium do, Maribus aspectus phosphorescentes, Montibus in horizonte, formas gorillarum, Abietibusque, in costis, positiones indecentes. Singula:
 ---
 ![Lectum In Minulescu](/media/2013/05/minulescu-slatina.jpg)
 

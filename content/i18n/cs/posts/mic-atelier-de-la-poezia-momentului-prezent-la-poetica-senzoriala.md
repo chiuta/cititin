@@ -1,6 +1,6 @@
 ---
 title: Malá dílna. Od poezie přítomného okamžiku k smyslové poetice.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![dílna](/media/2015/05/atelier.jpg)
 

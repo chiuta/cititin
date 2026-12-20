@@ -1,6 +1,6 @@
 ---
 title: Leído en Morrison en el Fringe Festival, Iasi
-summary: velada de poesía sensorial Leído en & Teatro de la Sala de Estar. El domingo, en Iasi. Dos veces, para que llegue a todo el mundo 🙂 detalles del evento: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: velada de poesía sensorial Leído en & Teatro de la Sala de Estar. El domingo, en Iasi. Dos veces, para que llegue a todo el mundo 🙂 detalles del evento:
 ---
 ![Leído en Morrison en el Fringe Festival, Iasi](/media/2013/06/morrison.jpg)
 

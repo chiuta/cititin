@@ -1,6 +1,6 @@
 ---
 title: Legita En Morrison ĉe Fringe Festival, Jaŝo
-summary: vespero de senta poezio Legita En & Salona Teatro. Dimanĉe, en Jaŝo. Dufoje, por ke ĝi atingu ĉiujn 🙂 detaloj de la evento: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: vespero de senta poezio Legita En & Salona Teatro. Dimanĉe, en Jaŝo. Dufoje, por ke ĝi atingu ĉiujn 🙂 detaloj de la evento:
 ---
 ![Legita En Morrison ĉe Fringe Festival, Jaŝo](/media/2013/06/morrison.jpg)
 

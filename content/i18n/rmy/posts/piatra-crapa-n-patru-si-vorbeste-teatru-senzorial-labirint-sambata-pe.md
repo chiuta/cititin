@@ -1,6 +1,6 @@
 ---
 title: O bar phagel ande štar thaj vaćarel. Teatro simturenqo-labirinto sombata, ko 16
-summary: ando Cluj-Napoca, ando 77 H’art Filling. Detalji thaj rezervacije kathe: http://www.facebook.com/events/408145999279990/
+summary: ando Cluj-Napoca, ando 77 H’art Filling. Detalji thaj rezervacije kathe:
 ---
 ![O bar phagel ando štar thaj vorbil. Teatro simturenqo-labirinto sombata, pe 16](/media/2013/02/afis-piatra.jpg)
 

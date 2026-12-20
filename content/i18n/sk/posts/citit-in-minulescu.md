@@ -1,6 +1,6 @@
 ---
 title: Čítané v Minulescu
-summary: 11. mája, Slatina. Dávam riekam pôvab plazov, dávam moriam fosforeskujúce pohľady, horám na obzore vzhľad goríl a jedliam na svahoch nehanebné postoje. Podrobnosti: https://www.facebook.
+summary: 11. mája, Slatina. Dávam riekam pôvab plazov, dávam moriam fosforeskujúce pohľady, horám na obzore vzhľad goríl a jedliam na svahoch nehanebné postoje. Podrobnosti:
 ---
 ![Čítané v Minulescu](/media/2013/05/minulescu-slatina.jpg)
 

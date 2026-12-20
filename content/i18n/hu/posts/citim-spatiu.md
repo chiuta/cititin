@@ -1,6 +1,6 @@
 ---
 title: teret olvasunk
-summary: A személyes tér, a képzeletbeli tér, az építészeti tér, az üres tér, a Capitol költői tere. Köszönjük a Save or Cancelnek a lehetőséget, részletek és foglalás (korlátozott számú hely) itt: https://www.fac
+summary: A személyes tér, a képzeletbeli tér, az építészeti tér, az üres tér, a Capitol költői tere. Köszönjük a Save or Cancelnek a lehetőséget, részletek és foglalás (korlátozott számú hely) itt:
 ---
 ![fejezet plakát](/media/2016/09/afis-capitol.png)
 

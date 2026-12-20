@@ -1,6 +1,6 @@
 ---
 title: otra prensa de primavera. para nichita.
-summary: «Muere solo quien se conoce a sí mismo, nace solo quien es testigo de sí mismo.» https://www.facebook.com/events/1615937561996420/
+summary: «Muere solo quien se conoce a sí mismo, nace solo quien es testigo de sí mismo.»
 ---
 «Muere solo quien se conoce a sí mismo,  
 

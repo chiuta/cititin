@@ -1,6 +1,6 @@
 ---
 title: još jedna proljetna preša. za Nichitu.
-summary: ”Umire samo onaj tko zna sebe, rađa se samo onaj tko je sam sebi svjedok.” https://www.facebook.com/events/1615937561996420/
+summary: ”Umire samo onaj tko zna sebe, rađa se samo onaj tko je sam sebi svjedok.”
 ---
 ”Umire samo onaj tko zna sebe,  
 

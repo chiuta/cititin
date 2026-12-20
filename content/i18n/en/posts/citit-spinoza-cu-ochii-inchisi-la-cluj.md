@@ -1,6 +1,6 @@
 ---
 title: Read Spinoza with eyes closed in Cluj.
-summary: https://www.facebook.com/events/1498938723761951/
+summary:
 ---
 ![poster Spinoza](/media/2015/10/afis-spinoza.jpg)
 

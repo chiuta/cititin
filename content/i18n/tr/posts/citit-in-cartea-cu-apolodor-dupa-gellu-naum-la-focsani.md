@@ -1,6 +1,6 @@
 ---
 title: Okundu Apolodor Kitabı. Gellu Naum'dan uyarlama, Focşani'de
-summary: En büyük okur yine Apolodor'dur. https://www.facebook.com/events/637498596352641/
+summary: En büyük okur yine Apolodor'dur.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

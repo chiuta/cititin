@@ -1,6 +1,6 @@
 ---
 title: Olvas Be Morrison az jászvásári Fringe Fesztiválon
-summary: az érzéki költészet estje, Olvas Be & Nappali Színház. Vasárnap, Jászvásáron. Kétszer, hogy mindenkihez eljusson 🙂 az esemény részletei: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: az érzéki költészet estje, Olvas Be & Nappali Színház. Vasárnap, Jászvásáron. Kétszer, hogy mindenkihez eljusson 🙂 az esemény részletei:
 ---
 ![Olvas Be Morrison a jászvásári Fringe Fesztiválon](/media/2013/06/morrison.jpg)
 

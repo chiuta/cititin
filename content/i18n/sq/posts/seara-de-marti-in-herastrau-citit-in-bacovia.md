@@ -1,6 +1,6 @@
 ---
 title: si ta shndërrosh një mbrëmje shiu të martë në një mbrëmje të bukur shiu të martë. Lexuar Në Bacovia
-summary: 9 prill, ora 19:30 detajet e eventit dhe programimet këtu: https://www.facebook.com/events/175223285964034/
+summary: 9 prill, ora 19:30 detajet e eventit dhe programimet këtu:
 ---
 ![mbrëmja e së martës në Herăstrău. Lexuar Në Bacovia](/media/2013/04/afis-bacovia-21.jpg)
 

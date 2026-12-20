@@ -1,6 +1,6 @@
 ---
 title: Oceán. Moře. Nádoba.
-summary: Voda v nádobě jiskří; voda v moři je temná. Malá pravda má slova, která jsou jasná; velká pravda má velké mlčení. https://www.facebook.com/events/726154127415285/
+summary: Voda v nádobě jiskří; voda v moři je temná. Malá pravda má slova, která jsou jasná; velká pravda má velké mlčení.
 ---
 ![Oceán. Moře. Nádoba.](/media/2014/03/tagore-final.jpg)
 

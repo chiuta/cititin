@@ -1,6 +1,6 @@
 ---
 title: Teatrul OM. Ručně vyrobeno v Rădăuți.
-summary: Mysl člověka je jeviště, na němž se všichni ostatní stávají herci, řekl nesmrtelný… Gambetta?! o lidské ruce a jeho vášni pro hand-made v sobotu v Rădăuți, pro ty, kdo jsou v okolí https://www.facebook.com/events/951996521533470/
+summary: Mysl člověka je jeviště, na němž se všichni ostatní stávají herci, řekl nesmrtelný… Gambetta?! o lidské ruce a jeho vášni pro hand-made v sobotu v Rădăuți, pro ty, kdo jsou v okolí
 ---
 ![plakát TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Lexuar Në Libri me Apolodor. sipas Gellu Naum në Fokshani
-summary: Lexuesi më i madh Është prapë Apolodor. https://www.facebook.com/events/637498596352641/
+summary: Lexuesi më i madh Është prapë Apolodor.
 ---
 ![afishja-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

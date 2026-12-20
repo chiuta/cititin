@@ -1,6 +1,6 @@
 ---
 title: 알케미아에서의 어둠 속의 시
-summary: 행사 상세 정보: http://www.facebook.com/events/156236027863394/
+summary: 행사 상세 정보:
 ---
 ![어둠 속의 시 알케미아에서](/media/2013/02/poeme-pe-intuneric.jpg)
 

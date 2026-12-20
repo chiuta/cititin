@@ -1,6 +1,6 @@
 ---
 title: Balada të gëzuara për qenie të vogla
-summary: Shijet nuk diskutohen, kultivohen:) Topârceanu në furrë! https://www.facebook.com/events/807290896051162/
+summary: Shijet nuk diskutohen, kultivohen:) Topârceanu në furrë!
 ---
 ![afishja-toparceanu-final](/media/2015/08/afis-toparceanu-final1.jpg)
 

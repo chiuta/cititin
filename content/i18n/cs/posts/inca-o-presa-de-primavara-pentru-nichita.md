@@ -1,6 +1,6 @@
 ---
 title: ještě jeden jarní lis. pro Nichitu.
-summary: „Umírá jen ten, kdo zná sám sebe, rodí se jen ten, kdo je sám sobě svědkem.“ https://www.facebook.com/events/1615937561996420/
+summary: „Umírá jen ten, kdo zná sám sebe, rodí se jen ten, kdo je sám sobě svědkem.“
 ---
 „Umírá jen ten, kdo zná sám sebe,  
 

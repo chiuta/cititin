@@ -1,6 +1,6 @@
 ---
 title: 大西洋から黒海までの愛。私たちの中の詩のために
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![大西洋から黒海までの愛。私たちの中の詩のために ](/media/2014/02/cover-2.jpg)
 

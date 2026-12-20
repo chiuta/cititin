@@ -1,6 +1,6 @@
 ---
 title: İngiliz tilinde laf etken dostlarımız ve Pessoa sevgenler içün hususiy sürpriz
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![Pessoa](/media/2015/09/pessoa-person.jpg)
 

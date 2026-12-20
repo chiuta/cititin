@@ -4,7 +4,7 @@ summary: - 沉浸式戏剧迷宫中的日志，经感官增强
 ---
 - 沉浸式戏剧迷宫中的日志，经感官增强
 
-“2007 年，我作为演员参加了 [安东内拉·奇里利亚诺](http://www.lislab.eu/chi-siamo/membri/antonella-cirigliano/) 为 ARCUB（布加勒斯特文化中心）导演的一部演出（[诱·引布加勒斯特](http://www.9am.ro/stiri-revista-presei/Social/72243/Se-Ducere-cu-intarziere.html)），那是我第一次体验迷宫戏剧，也是我最早接触的沉浸式演出之一。我喜欢观众在行进中体验演出——把它当作即时的现实，而不是一场投射的练习。1996 至 2000 年间，安东内拉·奇里利亚诺是恩里克·巴尔加斯的助手，并在他导演的作品“[神谕](https://www.youtube.com/watch?v=dpilv5NqqcY)”中担任演员。哥伦比亚人类学家、导演恩里克·巴尔加斯是感官戏剧的创始人，曾任 [感官剧场](https://web.archive.org/web/20231123123657/https://www.teatrodelossentidos.com/) 的总监。
+“2007 年，我作为演员参加了 [安东内拉·奇里利亚诺](https://web.archive.org/web/2/http://www.lislab.eu/chi-siamo/membri/antonella-cirigliano/) 为 ARCUB（布加勒斯特文化中心）导演的一部演出（[诱·引布加勒斯特](http://www.9am.ro/stiri-revista-presei/Social/72243/Se-Ducere-cu-intarziere.html)），那是我第一次体验迷宫戏剧，也是我最早接触的沉浸式演出之一。我喜欢观众在行进中体验演出——把它当作即时的现实，而不是一场投射的练习。1996 至 2000 年间，安东内拉·奇里利亚诺是恩里克·巴尔加斯的助手，并在他导演的作品“[神谕](https://www.youtube.com/watch?v=dpilv5NqqcY)”中担任演员。哥伦比亚人类学家、导演恩里克·巴尔加斯是感官戏剧的创始人，曾任 [感官剧场](https://web.archive.org/web/20231123123657/https://www.teatrodelossentidos.com/) 的总监。
 
 几个月后，我与 [卢奇安·布拉内亚](http://brinzoaicecugem.blogspot.com/p/cine.html) 及其协会一起，在一个联合项目中与加的夫的奇内芬剧团建立了合作关系，该剧团由 [伊万·布里奥克](http://www.iwanbrioc.com) 领导。伊万·布里奥克自称为*应用戏剧顾问*，他在接受奥古斯托·博阿尔的*被压迫者戏剧*技巧培训一段时间后结识了巴尔加斯。在他看来，感官迷宫戏剧是社区沟通的有用工具。
 

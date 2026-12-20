@@ -1,6 +1,6 @@
 ---
 title: lexojmë hapësirë
-summary: Hapësira personale, hapësira imagjinare, hapësira arkitekturore, hapësira boshe, hapësira poetike Capitol. Faleminderit Save or Cancel për mundësinë, detaje dhe rezervime (vende të kufizuara) këtu: https://www.facebook.com/events/1663490407312393/
+summary: Hapësira personale, hapësira imagjinare, hapësira arkitekturore, hapësira boshe, hapësira poetike Capitol. Faleminderit Save or Cancel për mundësinë, detaje dhe rezervime (vende të kufizuara) këtu:
 ---
 ![afishe kapitulli](/media/2016/09/afis-capitol.png)
 

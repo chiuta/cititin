@@ -1,6 +1,6 @@
 ---
 title: Читаем В знает, чего ты хочешь
-summary: Моррисон в темноте. В гостиной Театр гостиной. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts подробности события здесь: http://www.facebook.com/events/300248336770531/
+summary: Моррисон в темноте. В гостиной Театр гостиной. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts подробности события здесь:
 ---
 ![Читаем В знает, чего ты хочешь](/media/2013/03/morrison.jpg)
 

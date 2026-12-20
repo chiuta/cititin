@@ -1,6 +1,6 @@
 ---
 title: Workshop und Studie einer immersiven Aufführung
-summary: Es ist immersiv, wenn es dir am Wochenende 7 Stunden Binge und Handy abnimmt, dich aber die ganze folgende Woche frisch hält. Es ist immersiv, weil es dich in eine andere Geschichte versetzt. https://fb.me/e/699ge3uYJ
+summary: Es ist immersiv, wenn es dir am Wochenende 7 Stunden Binge und Handy abnimmt, dich aber die ganze folgende Woche frisch hält. Es ist immersiv, weil es dich in eine andere Geschichte versetzt.
 ---
 Es ist immersiv, wenn es dir am Wochenende 7 Stunden Binge und Handy abnimmt, dich aber die ganze folgende Woche frisch hält. Es ist immersiv, weil es dich in eine andere Geschichte versetzt.
 

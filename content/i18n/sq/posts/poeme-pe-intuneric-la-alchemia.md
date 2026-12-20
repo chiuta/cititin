@@ -1,6 +1,6 @@
 ---
 title: Poezi në errësirë te Alchemia
-summary: Detajet e eventit: http://www.facebook.com/events/156236027863394/
+summary: Detajet e eventit:
 ---
 ![Poema në errësirë në Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

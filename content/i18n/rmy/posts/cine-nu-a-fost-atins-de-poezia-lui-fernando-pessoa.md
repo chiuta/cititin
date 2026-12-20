@@ -1,6 +1,6 @@
 ---
 title: ko na sas ladino katar e poezija le Fernando Pessoaki …
-summary: … te avel te ladžas les amen 🙂 https://www.facebook.com/events/682562581794320/
+summary: … te avel te ladžas les amen 🙂
 ---
 ![ko na sas pipimo katar e poezija le Fernando Pessoaqi ...](/media/2014/02/pessoa-cover-nou.jpg)
 

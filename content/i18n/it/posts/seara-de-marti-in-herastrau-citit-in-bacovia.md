@@ -1,6 +1,6 @@
 ---
 title: come trasformare una piovosa sera di martedì in una bella piovosa sera di martedì. Letto In Bacovia
-summary: 9 aprile, ore 19:30 dettagli dell'evento e prenotazioni qui: https://www.facebook.com/events/175223285964034/
+summary: 9 aprile, ore 19:30 dettagli dell'evento e prenotazioni qui:
 ---
 ![la sera di martedì all'Herăstrău. Letto In Bacovia](/media/2013/04/afis-bacovia-21.jpg)
 

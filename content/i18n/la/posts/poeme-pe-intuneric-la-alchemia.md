@@ -1,6 +1,6 @@
 ---
 title: Poemata in tenebris apud Alchemia
-summary: Singula eventus: http://www.facebook.com/events/156236027863394/
+summary: Singula eventus:
 ---
 ![Poemata in tenebris apud Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

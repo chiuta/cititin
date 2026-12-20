@@ -1,6 +1,6 @@
 ---
 title: Lu Dans George Topârceanu (ballades plutôt joyeuses pour grands et petits)
-summary: https://www.facebook.com/events/1423440081293319/
+summary:
 ---
 ![affiche Topârceanu final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: thé eu et thé perdu
-summary: https://www.facebook.com/events/1036448089775563/
+summary:
 ---
 ![CITIT IN CE AI nouvelle version finale](/media/2016/07/citit-in-ce-ai-nou-versiune-finala.jpg)
 

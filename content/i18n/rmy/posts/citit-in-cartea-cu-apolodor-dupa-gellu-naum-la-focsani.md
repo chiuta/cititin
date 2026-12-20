@@ -1,6 +1,6 @@
 ---
 title: Ćitino Ande O Lil le Apolodoreha. pala o Gellu Naum ko Fokšani
-summary: O maj baro ćitiba Si sa o Apolodor. https://www.facebook.com/events/637498596352641/
+summary: O maj baro ćitiba Si sa o Apolodor.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

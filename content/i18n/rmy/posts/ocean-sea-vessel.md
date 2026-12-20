@@ -1,6 +1,6 @@
 ---
 title: Ocean. Derav. Kupa.
-summary: O paj ande kupa lašol; o paj ando derav si kalo. E cikni ćaćipe si lava so si sikavde; e bari ćaćipe si bari ćipo. https://www.facebook.com/events/726154127415285/
+summary: O paj ande kupa lašol; o paj ando derav si kalo. E cikni ćaćipe si lava so si sikavde; e bari ćaćipe si bari ćipo.
 ---
 ![Oceano. Derya. Vaso.](/media/2014/03/tagore-final.jpg)
 

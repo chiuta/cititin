@@ -1,6 +1,6 @@
 ---
 title: Alchemia'da qaranlıqta şiirler
-summary: Tedbirniñ tafsilâtı: http://www.facebook.com/events/156236027863394/
+summary: Tedbirniñ tafsilâtı:
 ---
 ![Alchemia'da qaranlıqta şiirler](/media/2013/02/poeme-pe-intuneric.jpg)
 

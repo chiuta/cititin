@@ -1,6 +1,6 @@
 ---
 title: cómo fue lo del teatro laberinto
-summary: (re)contado después de 10 años por un eterno adolescente. ¡Seguid el hilo, viene el museo del campesino y después el minotauro! De Focșani. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: (re)contado después de 10 años por un eterno adolescente. ¡Seguid el hilo, viene el museo del campesino y después el minotauro! De Focșani.
 ---
 (re)contado después de 10 años por un eterno adolescente. ¡Seguid el hilo, viene el museo del campesino y después el minotauro! De Focșani.
 

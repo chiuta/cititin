@@ -1,6 +1,6 @@
 ---
 title: Читано в Клужі: Нікіта.
-summary: у неділю в Клуж-Напока, у Piano Cazola. подробиці події тут: http://www.facebook.com/events/514805235238184/
+summary: у неділю в Клуж-Напока, у Piano Cazola. подробиці події тут:
 ---
 ![Читано в Клужі: Нікіта.](/media/2013/02/nichita-stanescu-4.jpg)
 

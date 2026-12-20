@@ -1,6 +1,6 @@
 ---
 title: Fuqia e Dashurisë
-summary: është si uji në dush. Presioni nuk është kurrë ai i dëshiruari dhe edhe pse “do ta marrësh gradualisht”, të shërben vetëm të ftohtë akull ose të vluar. Nesër nga ora 7:30 këtu https://www.facebook.com/events/498053424426309/
+summary: është si uji në dush. Presioni nuk është kurrë ai i dëshiruari dhe edhe pse “do ta marrësh gradualisht”, të shërben vetëm të ftohtë akull ose të vluar. Nesër nga ora 7:30 këtu
 ---
 është si uji në dush. Presioni nuk është kurrë ai i dëshiruari dhe edhe pse “do ta marrësh gradualisht”, të shërben vetëm të ftohtë akull ose të vluar.
 

@@ -1,6 +1,6 @@
 ---
 title: Atelieri le sensoriko-labirintoski teatroskoro thaj le sensorikane poezijakoro ko Cluj-Napoca
-summary: jekh katar e šansi te dikhas o sensoriko-labirintoski teatro thaj e sensorikani poetika. Jekh katar e šansi te ove kotor andar o Ćitino Ande 🙂 detalji pe o eveniment https://www.facebook.com/events/15294235
+summary: jekh katar e šansi te dikhas o sensoriko-labirintoski teatro thaj e sensorikani poetika. Jekh katar e šansi te ove kotor andar o Ćitino Ande 🙂 detalji pe o eveniment
 ---
 ![Atelijer e teatrosqo simturenqo-labirinto thaj e simturenqi poezija ando Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 

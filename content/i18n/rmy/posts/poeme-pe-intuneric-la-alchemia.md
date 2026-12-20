@@ -1,6 +1,6 @@
 ---
 title: Poezije ande kalipe ko Alchemia
-summary: Detalji e evenimentosqe: http://www.facebook.com/events/156236027863394/
+summary: Detalji e evenimentosqe:
 ---
 ![Poemi ando tamlo ko Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

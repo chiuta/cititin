@@ -1,6 +1,6 @@
 ---
 title: Speciala regalo por niaj angle parolantaj amikoj kaj ŝatantoj de Pessoa
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: «A pureza perfeita é possível se transformares a tua vida num verso de poesia escrito com um salpico de sangue.»
-summary: Poesia e nada mais. https://www.facebook.com/events/222704841268203
+summary: Poesia e nada mais.
 ---
 ![“Perfect purity is possible if you turn your life into a line of poetry written with a splash of blood.”](/media/2014/02/mishima-day-corect.jpg)
 

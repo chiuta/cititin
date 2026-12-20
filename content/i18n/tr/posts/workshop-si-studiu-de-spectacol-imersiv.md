@@ -1,6 +1,6 @@
 ---
 title: Sürükleyici oyun atölyesi ve çalışması
-summary: Hafta sonu dizi maratonundan ve telefondan 7 saatini alıyor ama sonraki hafta boyunca seni taze tutuyorsa sürükleyicidir. Seni başka bir hikâyenin içine soktuğu için sürükleyicidir. https://fb.me/e/699ge3uYJ
+summary: Hafta sonu dizi maratonundan ve telefondan 7 saatini alıyor ama sonraki hafta boyunca seni taze tutuyorsa sürükleyicidir. Seni başka bir hikâyenin içine soktuğu için sürükleyicidir.
 ---
 Hafta sonu dizi maratonundan ve telefondan 7 saatini alıyor ama sonraki hafta boyunca seni taze tutuyorsa sürükleyicidir. Seni başka bir hikâyenin içine soktuğu için sürükleyicidir.
 

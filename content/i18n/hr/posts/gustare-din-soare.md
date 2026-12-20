@@ -1,6 +1,6 @@
 ---
 title: Užina od sunca
-summary: Svako jutro u zoru u Vami Veche hranimo se prvom kriškom sunca i senzornom poezijom kod Șonija. Predstava kazališta i senzorne poezije. pojedinosti o događaju: https://www.facebook.com/even
+summary: Svako jutro u zoru u Vami Veche hranimo se prvom kriškom sunca i senzornom poezijom kod Șonija. Predstava kazališta i senzorne poezije. pojedinosti o događaju:
 ---
 ![Zalogaj sunca](/media/2013/07/afis-gustare-din-soare.jpg)
 

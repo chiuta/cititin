@@ -1,6 +1,6 @@
 ---
 title: adhuc una prelum verni. pro Nichita.
-summary: “Moritur solus qui se novit, nascitur solus qui sibi ipsi testis est.” https://www.facebook.com/events/1615937561996420/
+summary: “Moritur solus qui se novit, nascitur solus qui sibi ipsi testis est.”
 ---
 “Moritur solus qui se novit,  
 

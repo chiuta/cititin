@@ -1,6 +1,6 @@
 ---
 title: A small workshop. From the poetry of the present moment to sensory poetics.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![atelier](/media/2015/05/atelier.jpg)
 

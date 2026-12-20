@@ -1,6 +1,6 @@
 ---
 title: Okundu Nichita – Focşani'de duyusal piruetler
-summary: 6 yıl sonra labirent, Nichita'nın koluna girerek evi Focşani'ye dönüyor. Okundu Nichita, Focşani'deki Mr. Ghe. Pastia Ateneumu'nda, 6 Haziran Perşembe, 18:00'den itibaren Etkinlik ayrıntıları: https://www.facebook.com/even
+summary: 6 yıl sonra labirent, Nichita'nın koluna girerek evi Focşani'ye dönüyor. Okundu Nichita, Focşani'deki Mr. Ghe. Pastia Ateneumu'nda, 6 Haziran Perşembe, 18:00'den itibaren Etkinlik ayrıntıları:
 ---
 ![Okundu Nichita - Focşani'de duyusal piruetler](/media/2013/06/citit-c3aen-nichita-focsani-afis-21.jpg)
 

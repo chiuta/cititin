@@ -1,6 +1,6 @@
 ---
 title: Lexuar Në Morrison në Fringe Festival, Jashi
-summary: mbrëmje poezie shqisore Lexuar Në & Teatri i Dhomës së Ndenjes. E diel, në Jashi. Dy herë, që t’i arrijë të gjithëve 🙂 detaje të ngjarjes: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iunie/62487/
+summary: mbrëmje poezie shqisore Lexuar Në & Teatri i Dhomës së Ndenjes. E diel, në Jashi. Dy herë, që t’i arrijë të gjithëve 🙂 detaje të ngjarjes:
 ---
 ![Lexuar Në Morrison në Fringe Festival, Jashi](/media/2013/06/morrison.jpg)
 

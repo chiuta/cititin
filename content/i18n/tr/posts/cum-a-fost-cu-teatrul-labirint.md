@@ -1,6 +1,6 @@
 ---
 title: labirent tiyatrosu nasıl geçti
-summary: 10 yıl sonra sonsuz bir ergen tarafından (yeniden) anlatıldı. İpin ucunu bırakmayın, sırada Köylü Müzesi ve ardından minotor! Focşani'den. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: 10 yıl sonra sonsuz bir ergen tarafından (yeniden) anlatıldı. İpin ucunu bırakmayın, sırada Köylü Müzesi ve ardından minotor! Focşani'den.
 ---
 (Yeniden) anlatıldı 10 yıl sonra sonsuz bir ergen tarafından. İpin ucunu bırakmayın, sırada Köylü Müzesi ve ardından minotor! Focşani'den.
 

@@ -1,6 +1,6 @@
 ---
 title: čteme vás, kde bydlíme
-summary: čteme 16 lidí na okraji města ve čtvrtek od 20:00 a pak je pustíme na magistrálu IMGB–Pipera přímo od metra Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276135035048/
+summary: čteme 16 lidí na okraji města ve čtvrtek od 20:00 a pak je pustíme na magistrálu IMGB–Pipera přímo od metra Dimitrie Leonida. Should be fun for everyone
 ---
 ![citit in unde stam a4 finální](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 

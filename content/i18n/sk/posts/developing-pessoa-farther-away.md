@@ -1,6 +1,6 @@
 ---
 title: Rozvíjanie Pessoy (ďalej)
-summary: Milovať je večná nevinnosť, a jediná nevinnosť je nemyslieť… https://www.facebook.com/events/1462344170645584
+summary: Milovať je večná nevinnosť, a jediná nevinnosť je nemyslieť…
 ---
 ![Rozvíjanie Pessoy (ďalej)](/media/2014/02/pessoa-cover-2.jpg)
 

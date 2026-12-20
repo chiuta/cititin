@@ -1,6 +1,6 @@
 ---
 title: Poemas a oscuras en Alchemia
-summary: Detalles del evento: http://www.facebook.com/events/156236027863394/
+summary: Detalles del evento:
 ---
 ![Poemas a oscuras en Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

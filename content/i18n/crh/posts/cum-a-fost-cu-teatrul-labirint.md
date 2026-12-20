@@ -1,6 +1,6 @@
 ---
 title: labirint teatrı nasıl keçti
-summary: 10 yıldan soñ ebediy bir yaşösmir tarafından (yañıdan) aytılğan. İpte qalıñız, köylü muzeyi ve soñra minotaur keleler! Focșani’den. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: 10 yıldan soñ ebediy bir yaşösmir tarafından (yañıdan) aytılğan. İpte qalıñız, köylü muzeyi ve soñra minotaur keleler! Focșani’den.
 ---
 10 yıldan soñ ebediy bir yaşösmir tarafından (yañıdan) aytılğan. İpte qalıñız, köylü muzeyi ve soñra minotaur keleler! Focșani’den.
 

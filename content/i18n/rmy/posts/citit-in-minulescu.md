@@ -1,6 +1,6 @@
 ---
 title: Ćitino Ande Minulescu
-summary: 11 majo, Slatina. Dav e lenge lapčipen le reptilenge, dav e moren fosforescentno dikhipen, a le pharenge katar e dur, dikhipen le gorilenge, thaj le brazenge, pe e riga, bi-lačhe pozicije. Detalji: https://www.facebook.
+summary: 11 majo, Slatina. Dav e lenge lapčipen le reptilenge, dav e moren fosforescentno dikhipen, a le pharenge katar e dur, dikhipen le gorilenge, thaj le brazenge, pe e riga, bi-lačhe pozicije. Detalji:
 ---
 ![Ćitino Ande Minulescu](/media/2013/05/minulescu-slatina.jpg)
 

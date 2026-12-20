@@ -1,6 +1,6 @@
 ---
 title: Espinosa lido de olhos fechados em Cluj.
-summary: Beijada a Praça do Museu. https://www.facebook.com/events/1498938723761951/
+summary: Beijada a Praça do Museu.
 ---
 ![cartaz spinoza](/media/2015/10/afis-spinoza.jpg)
 

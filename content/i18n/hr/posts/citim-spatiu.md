@@ -1,6 +1,6 @@
 ---
 title: čitamo prostor
-summary: Osobni prostor, zamišljeni prostor, arhitektonski prostor, prazan prostor, poetski prostor Capitol. Zahvaljujemo Save or Cancel na prilici, pojedinosti i rezervacije (ograničen broj mjesta) ovdje: https://www.fac
+summary: Osobni prostor, zamišljeni prostor, arhitektonski prostor, prazan prostor, poetski prostor Capitol. Zahvaljujemo Save or Cancel na prilici, pojedinosti i rezervacije (ograničen broj mjesta) ovdje:
 ---
 ![plakat poglavlje](/media/2016/09/afis-capitol.png)
 

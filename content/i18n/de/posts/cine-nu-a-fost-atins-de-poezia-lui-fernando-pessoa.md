@@ -1,6 +1,6 @@
 ---
 title: wer von der Poesie Fernando Pessoas nicht berührt wurde …
-summary: … soll kommen, damit wir ihn berühren 🙂 https://www.facebook.com/events/682562581794320/
+summary: … soll kommen, damit wir ihn berühren 🙂
 ---
 ![wer wurde nicht von der Poesie Fernando Pessoas berührt ...](/media/2014/02/pessoa-cover-nou.jpg)
 

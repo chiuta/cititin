@@ -1,6 +1,6 @@
 ---
 title: Gvidlibro de la Inter-Galaksia Stopanto. Ĉe Peninsula/Félsziget Kluĵo-Napoko.
-summary: Pri respondoj al la finaj demandoj de la interna universo, pri la vivovojo tra ni kaj pri retrovo. Ĉio estas teatro. Senta. Labirinto. Detaloj pri la evento: https://www.facebook.com/events/212963128856468/
+summary: Pri respondoj al la finaj demandoj de la interna universo, pri la vivovojo tra ni kaj pri retrovo. Ĉio estas teatro. Senta. Labirinto. Detaloj pri la evento:
 ---
 ![Gvidlibro por la Inter-Galaksia Stopanto. Ĉe Peninsula/Félsziget Kluĵo-Napoko.](/media/2013/07/1-afic899-peninsula-crc.jpg)
 

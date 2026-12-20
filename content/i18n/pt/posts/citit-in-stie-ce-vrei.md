@@ -1,6 +1,6 @@
 ---
 title: Lido em sabe o que queres
-summary: Morrison às escuras. Na sala de estar do Teatro de Sala de Estar. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts detalhes do evento aqui: http://www.facebook.com/events/300248336770531/
+summary: Morrison às escuras. Na sala de estar do Teatro de Sala de Estar. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts detalhes do evento aqui:
 ---
 ![Lido em sabe o que queres](/media/2013/03/morrison.jpg)
 

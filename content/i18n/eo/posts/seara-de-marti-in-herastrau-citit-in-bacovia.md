@@ -1,6 +1,6 @@
 ---
 title: kiel transformi pluvan mardan vesperon en belan pluvan mardan vesperon. Legita En Bacovia
-summary: la 9-an de aprilo, 19:30 detaloj pri la evento kaj aliĝoj ĉi tie: https://www.facebook.com/events/175223285964034/
+summary: la 9-an de aprilo, 19:30 detaloj pri la evento kaj aliĝoj ĉi tie:
 ---
 ![mardvespero en Herăstrău. Legita En Bacovia](/media/2013/04/afis-bacovia-21.jpg)
 

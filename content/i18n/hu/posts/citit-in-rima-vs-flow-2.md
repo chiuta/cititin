@@ -1,6 +1,6 @@
 ---
 title: Olvas Be Rím vs. Flow 2
-summary: a gyárban. A kolozsvári egykori Láng gyár – hiphop líra unplugged 🙂 Az esemény részletei itt: http://www.facebook.com/events/158849910936944/ Fotó: Cristina Ropotan Photography: http://www.facebook.c
+summary: a gyárban. A kolozsvári egykori Láng gyár – hiphop líra unplugged 🙂 Az esemény részletei itt: http://www.facebook.com/events/158849910936944/ Fotó: Cristina Ropotan Photography:
 ---
 ![Olvas Be Rím vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 

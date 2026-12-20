@@ -1,6 +1,6 @@
 ---
 title: ni legas al vi kie ni estas
-summary: ni legas por 16 homoj ĉe la rando de la urbo ĵaŭdon ekde la 8-a kaj poste ni liberigas ilin laŭ la ĉefa linio IMGB-Pipera rekte de la metroo Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276
+summary: ni legas por 16 homoj ĉe la rando de la urbo ĵaŭdon ekde la 8-a kaj poste ni liberigas ilin laŭ la ĉefa linio IMGB-Pipera rekte de la metroo Dimitrie Leonida. Should be fun for everyone
 ---
 ![citit in unde stam a4 fina](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 

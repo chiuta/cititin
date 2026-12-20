@@ -1,6 +1,6 @@
 ---
 title: o jednostavnim stvarima (živi trenutak)
-summary: https://www.facebook.com/events/1588475821428053/
+summary:
 ---
 ![plakat ništa posebno blog](/media/2015/04/afis-nimic-special-blog2.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: “Savršena čistoća moguća je ako svoj život pretvoriš u stih napisan prskanjem krvi.”
-summary: Poezija i ništa više. https://www.facebook.com/events/222704841268203
+summary: Poezija i ništa više.
 ---
 ![“Savršena čistoća moguća je ako svoj život pretvoriš u stih napisan prskanjem krvi.” ](/media/2014/02/mishima-day-corect.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Olvas Be tudja, mit akarsz
-summary: Morrison sötétben. A Nappali Színház nappalijában. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts az esemény részletei itt: http://www.facebook.com/events/300248336770531/
+summary: Morrison sötétben. A Nappali Színház nappalijában. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts az esemény részletei itt:
 ---
 ![Olvas Be tudja, mit akarsz](/media/2013/03/morrison.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: 작은 워크숍. 현재 순간의 시에서 감각 시학으로.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![워크숍](/media/2015/05/atelier.jpg)
 

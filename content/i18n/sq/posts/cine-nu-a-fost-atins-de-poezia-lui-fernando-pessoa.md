@@ -1,6 +1,6 @@
 ---
 title: kush nuk është prekur nga poezia e Fernando Pessoa-s …
-summary: … të vijë ta prekim ne 🙂 https://www.facebook.com/events/682562581794320/
+summary: … të vijë ta prekim ne 🙂
 ---
 ![kush nuk është prekur nga poezia e Fernando Pessoas ...](/media/2014/02/pessoa-cover-nou.jpg)
 

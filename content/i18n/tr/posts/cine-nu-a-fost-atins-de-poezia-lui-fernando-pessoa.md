@@ -1,6 +1,6 @@
 ---
 title: Fernando Pessoa'nın şiirine dokunulmamış olan …
-summary: … gelsin, biz ona dokunalım 🙂 https://www.facebook.com/events/682562581794320/
+summary: … gelsin, biz ona dokunalım 🙂
 ---
 ![Fernando Pessoa'nın şiiri tarafından dokunulmamış kim var ...](/media/2014/02/pessoa-cover-nou.jpg)
 

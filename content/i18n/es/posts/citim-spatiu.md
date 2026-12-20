@@ -1,6 +1,6 @@
 ---
 title: leemos espacio
-summary: El espacio personal, el espacio imaginario, el espacio arquitectónico, el espacio vacío, el espacio poético Capitol. Gracias a Save or Cancel por la oportunidad; detalles y reservas (plazas limitadas) aquí: https://www.fac
+summary: El espacio personal, el espacio imaginario, el espacio arquitectónico, el espacio vacío, el espacio poético Capitol. Gracias a Save or Cancel por la oportunidad; detalles y reservas (plazas limitadas) aquí:
 ---
 ![cartel capítulo](/media/2016/09/afis-capitol.png)
 

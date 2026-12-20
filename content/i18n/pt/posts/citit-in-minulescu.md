@@ -1,6 +1,6 @@
 ---
 title: Lido em Minulescu
-summary: 11 de maio, Slatina. Dou aos rios graças de répteis, dou aos mares olhares fosforescentes, e às montanhas ao longe, aspetos de gorilas, e aos pinheiros, nas encostas, poses indecentes. Detalhes: https://www.facebook.
+summary: 11 de maio, Slatina. Dou aos rios graças de répteis, dou aos mares olhares fosforescentes, e às montanhas ao longe, aspetos de gorilas, e aos pinheiros, nas encostas, poses indecentes. Detalhes:
 ---
 ![Lido em Minulescu](/media/2013/05/minulescu-slatina.jpg)
 

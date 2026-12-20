@@ -1,6 +1,6 @@
 ---
 title: Olvas Be Japán költészet. A Japánkert mellett (obvious-lee:)
-summary: Fészkek lettek, a bokrokban poszátát hallani Olvas Be Japán költészet. Május 9. Este 7.30. Herăstrău park az esemény részletei https://www.facebook.com/events/187410098078491/
+summary: Fészkek lettek, a bokrokban poszátát hallani Olvas Be Japán költészet. Május 9. Este 7.30. Herăstrău park az esemény részletei
 ---
 ![Olvas Be Japán költészet. A Japánkert mellett (nyilvánvalóan :)](/media/2013/05/poezie-japonezc483.jpg)
 

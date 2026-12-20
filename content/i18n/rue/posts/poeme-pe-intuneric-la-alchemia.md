@@ -1,6 +1,6 @@
 ---
 title: Поемы в темноті в Алкемя
-summary: Подробности о події: http://www.facebook.com/events/156236027863394/
+summary: Подробности о події:
 ---
 ![Поемы в темнотї в Алхемія](/media/2013/02/poeme-pe-intuneric.jpg)
 

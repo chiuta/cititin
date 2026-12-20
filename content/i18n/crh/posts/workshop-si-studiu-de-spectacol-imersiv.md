@@ -1,6 +1,6 @@
 ---
 title: İmmersiv oyun atölyesi ve tedqiqatı
-summary: İmmersiv – afta soñu 7 saatıñnı binge ve telefon alğanda, amma kelgen bütün aftada seni taze tutqanda. İmmersiv – seni başqa bir hikâyege kirsetkeni içün. https://fb.me/e/699ge3uYJ
+summary: İmmersiv – afta soñu 7 saatıñnı binge ve telefon alğanda, amma kelgen bütün aftada seni taze tutqanda. İmmersiv – seni başqa bir hikâyege kirsetkeni içün.
 ---
 İmmersiv – afta soñu 7 saatıñnı binge ve telefon alğanda, amma kelgen bütün aftada seni taze tutqanda. İmmersiv – seni başqa bir hikâyege kirsetkeni içün.
 

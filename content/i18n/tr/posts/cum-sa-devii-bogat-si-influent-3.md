@@ -1,6 +1,6 @@
 ---
 title: Nasıl zengin ve nüfuzlu olunur? (3)
-summary: ”Öylece, oturarak… bağdaş kurup… ve her yöne duman üfleyerek.” https://www.facebook.com/events/1608146992736689/
+summary: ”Öylece, oturarak… bağdaş kurup… ve her yöne duman üfleyerek.”
 ---
 ![afiş senaryo 3 alternatif](/media/2015/03/afis-scenario-3-alternativ.jpg)
 

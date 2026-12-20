@@ -1,6 +1,6 @@
 ---
 title: Leído en (la serie nueva).
-summary: Empezamos la nueva serie de lecturas interiores en la galería ArtofLiving, en Georges Clemenceau nr. 2 https://www.facebook.com/events/188250091578066/
+summary: Empezamos la nueva serie de lecturas interiores en la galería ArtofLiving, en Georges Clemenceau nr. 2
 ---
 ![afis leído en 7.07 final xyz.jpg](/media/2016/07/afis-citit-in-7-07-final-xyz.jpg)
 

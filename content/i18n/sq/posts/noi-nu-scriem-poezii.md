@@ -1,6 +1,6 @@
 ---
 title: ne nuk shkruajmë poezi, lexojmë poezi veprimi (✨mircea cărtărescu)
-summary: Në çdo çast, diku në Univers, dikush nuk shkruan një poezi. Situata nuk mund të vazhdojë më kështu në Ateneu Popullor të Fokshanit, të premten mes orës 6 dhe 7:15 pasdite. https://www.facebook.com/events/1670342719
+summary: Në çdo çast, diku në Univers, dikush nuk shkruan një poezi. Situata nuk mund të vazhdojë më kështu në Ateneu Popullor të Fokshanit, të premten mes orës 6 dhe 7:15 pasdite.
 ---
 ![afishe citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 

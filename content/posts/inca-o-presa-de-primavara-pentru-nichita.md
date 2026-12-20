@@ -2,7 +2,7 @@
 title: încă o presă de primăvară. pentru nichita.
 date: 2015-05-17
 tags: Administrative
-summary: ”Moare numai cel care se știe pe sine, se naște numai cel care își este sieși martor.” https://www.facebook.com/events/1615937561996420/
+summary: ”Moare numai cel care se știe pe sine, se naște numai cel care își este sieși martor.”
 cover: /media/2015/05/nichita-afis-4.jpg
 source: https://cititin.wordpress.com/2015/05/17/inca-o-presa-de-primavara-pentru-nichita/
 draft: false

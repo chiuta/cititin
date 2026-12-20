@@ -1,6 +1,6 @@
 ---
 title: Dux Autostopistae Inner-Galactici. Ad Peninsula/Félsziget Cluj-Napoca.
-summary: De responsis ad quaestiones ultimas universi interioris, de itinere vitae per nos et de recuperatione sui. Omnia theatrum sunt. Sensoriale. Labyrinthus. Singula eventus: https://www.facebook.com/
+summary: De responsis ad quaestiones ultimas universi interioris, de itinere vitae per nos et de recuperatione sui. Omnia theatrum sunt. Sensoriale. Labyrinthus. Singula eventus:
 ---
 ![Dux Autostopistae Inter-Galactici. In Peninsula/Félsziget Napocae.](/media/2013/07/1-afic899-peninsula-crc.jpg)
 

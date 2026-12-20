@@ -1,6 +1,6 @@
 ---
 title: Błogosławieni naiwni…
-summary: … bo ich jest ta najpóźniejsza poezja, którą ci z zamkniętymi oczami chcą przeczytać jako pierwsi. Szczegóły wydarzenia: https://www.facebook.com/events/149110281944753/
+summary: … bo ich jest ta najpóźniejsza poezja, którą ci z zamkniętymi oczami chcą przeczytać jako pierwsi. Szczegóły wydarzenia:
 ---
 ![Błogosławieni naiwni ...](/media/2013/06/citit-in-iv-2.jpg)
 

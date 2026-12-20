@@ -1,6 +1,6 @@
 ---
 title: Čteno v ví, co chceš
-summary: Morrison ve tmě. V obývacím pokoji Teatrul de Sufragerie. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts podrobnosti o události zde: http://www.facebook.com/events/300248336770531/
+summary: Morrison ve tmě. V obývacím pokoji Teatrul de Sufragerie. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts podrobnosti o události zde:
 ---
 ![Čteno v ví, co chceš](/media/2013/03/morrison.jpg)
 

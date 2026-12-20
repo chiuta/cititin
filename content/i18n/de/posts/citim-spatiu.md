@@ -1,6 +1,6 @@
 ---
 title: wir lesen Raum
-summary: Der persönliche Raum, der imaginäre Raum, der architektonische Raum, der leere Raum, der poetische Raum Capitol. Danke an Save or Cancel für die Gelegenheit, Details und Reservierungen (begrenzte Plätze) hier: https://www.fac
+summary: Der persönliche Raum, der imaginäre Raum, der architektonische Raum, der leere Raum, der poetische Raum Capitol. Danke an Save or Cancel für die Gelegenheit, Details und Reservierungen (begrenzte Plätze) hier:
 ---
 ![Plakat Kapitel](/media/2016/09/afis-capitol.png)
 

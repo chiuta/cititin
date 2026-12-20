@@ -1,6 +1,6 @@
 ---
 title: Vidám balladák kis lényeknek
-summary: Az ízlésről nem vitatkozunk, hanem ápoljuk:) Topârceanu a sütőben! https://www.facebook.com/events/807290896051162/
+summary: Az ízlésről nem vitatkozunk, hanem ápoljuk:) Topârceanu a sütőben!
 ---
 ![Topârceanu-plakát](/media/2015/08/afis-toparceanu-final1.jpg)
 

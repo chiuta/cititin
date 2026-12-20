@@ -1,6 +1,6 @@
 ---
 title: Представяне на вътрешния театър в ЦКРМА Станфорд. Работилница + спектакъл
-summary: връзка към събитието тук: https://ccrma.stanford.edu/events/case-study-romanian-avant-garde-interdisciplinary-workshop-performance
+summary: връзка към събитието тук:
 ---
 връзка към събитието тук:
 

@@ -1,6 +1,6 @@
 ---
 title: Kiçkene mahlûqlar içün şen baladalar
-summary: Zevqler munaqaşa etilmey, terbiyelenip yetiştirile :) Topârceanu fırında! https://www.facebook.com/events/807290896051162/
+summary: Zevqler munaqaşa etilmey, terbiyelenip yetiştirile :) Topârceanu fırında!
 ---
 ![Topârceanu afişası](/media/2015/08/afis-toparceanu-final1.jpg)
 

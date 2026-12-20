@@ -1,6 +1,6 @@
 ---
 title: Ando Cluj-Napoca, ćitino ande e poezija e uličakiri.
-summary: detalji e evenimentosqe kathe: http://www.facebook.com/events/540497285982934/
+summary: detalji e evenimentosqe kathe:
 ---
 ![afisi 4](/media/2013/02/afis-4.jpg)
 

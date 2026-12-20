@@ -1,6 +1,6 @@
 ---
 title: Ballate allegre per piccoli esseri
-summary: I gusti non si discutono, si coltivano:) Topârceanu al forno! https://www.facebook.com/events/807290896051162/
+summary: I gusti non si discutono, si coltivano:) Topârceanu al forno!
 ---
 ![locandina-toparceanu-finale](/media/2015/08/afis-toparceanu-final1.jpg)
 

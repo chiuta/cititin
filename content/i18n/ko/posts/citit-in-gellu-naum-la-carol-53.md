@@ -1,6 +1,6 @@
 ---
 title: 속 읽기 옐루 나움, 카롤 53에서
-summary: 초현실주의적으로 읽기 시작합니다. 여기 행사 링크 http://www.facebook.com/events/450268438375195/
+summary: 초현실주의적으로 읽기 시작합니다. 여기 행사 링크
 ---
 ![속 읽기 카롤 53에서 옐루 나움](/media/2013/02/citit-in-naum.jpg)
 

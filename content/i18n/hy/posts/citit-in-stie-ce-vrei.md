@@ -1,6 +1,6 @@
 ---
 title: Կարդացված գիտի՝ ինչ ես ուզում
-summary: Մորրիսոն մթության մեջ։ Հյուրասենյակի թատրոնի հյուրասենյակում։ http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts միջոցառման մանրամասներն այստեղ՝ http://www.facebook.com/events/300248336770531/
+summary: Մորրիսոն մթության մեջ։ Հյուրասենյակի թատրոնի հյուրասենյակում։ http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts միջոցառման մանրամասներն այստեղ՝
 ---
 ![Կարդացված գիտի՝ ինչ ես ուզում](/media/2013/03/morrison.jpg)
 

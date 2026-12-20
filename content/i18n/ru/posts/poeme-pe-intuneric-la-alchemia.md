@@ -1,6 +1,6 @@
 ---
 title: Стихи в темноте в Алхемия
-summary: Подробности события: http://www.facebook.com/events/156236027863394/
+summary: Подробности события:
 ---
 ![Стихи в темноте в Алхемия](/media/2013/02/poeme-pe-intuneric.jpg)
 

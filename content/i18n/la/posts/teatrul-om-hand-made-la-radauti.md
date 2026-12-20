@@ -1,6 +1,6 @@
 ---
 title: Theatrum HOMO. Manu factum apud Radautios.
-summary: Mens hominis scaena est in qua omnes ceteri histriones fiunt, dixit immortalis…Gambetta?! de manu hominis et studio eius pro hand-made sabbato apud Radautios, pro iis qui in regione sunt https://www.face
+summary: Mens hominis scaena est in qua omnes ceteri histriones fiunt, dixit immortalis…Gambetta?! de manu hominis et studio eius pro hand-made sabbato apud Radautios, pro iis qui in regione sunt
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

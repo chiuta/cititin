@@ -1,6 +1,6 @@
 ---
 title: Óceán. Tenger. Edény.
-summary: Az edényben a víz csillog; a tengerben a víz sötét. A kis igazságnak világos szavai vannak; a nagy igazságnak nagy csendje. https://www.facebook.com/events/726154127415285/
+summary: Az edényben a víz csillog; a tengerben a víz sötét. A kis igazságnak világos szavai vannak; a nagy igazságnak nagy csendje.
 ---
 ![Óceán. Tenger. Edény.](/media/2014/03/tagore-final.jpg)
 

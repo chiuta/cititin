@@ -1,6 +1,6 @@
 ---
 title: Introducing inner theatre at CCRMA Stanford. Workshop + performance
-summary: o linko e evenimentosqo kathe: https://ccrma.stanford.edu/events/case-study-romanian-avant-garde-interdisciplinary-workshop-performance
+summary: o linko e evenimentosqo kathe:
 ---
 o linko e evenimentosqo kathe:
 

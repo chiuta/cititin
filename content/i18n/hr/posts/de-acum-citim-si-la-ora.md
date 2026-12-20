@@ -1,6 +1,6 @@
 ---
 title: Od sada čitamo i na satu
-summary: Čitano u Sat rumunjskoga, u Focșaniju, 6. svibnja u 12.30 Pedagoška gimnazija Spiru Haret u Focșaniju, na poziv Ion. Profesorica Carmen Ion. Pojedinosti o događaju: https://www.facebook.com/events/367659076669
+summary: Čitano u Sat rumunjskoga, u Focșaniju, 6. svibnja u 12.30 Pedagoška gimnazija Spiru Haret u Focșaniju, na poziv Ion. Profesorica Carmen Ion. Pojedinosti o događaju:
 ---
 ![Od sada čitamo i na satu](/media/2013/06/ora-de-romana-cover.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Διαβάζεται Σε ξέρει τι θέλεις
-summary: Ο Μόρισον στο σκοτάδι. Στο σαλόνι του Θέατρο του Σαλονιού. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts λεπτομέρειες εκδήλωσης εδώ: http://www.facebook.com/events/300248336770531/
+summary: Ο Μόρισον στο σκοτάδι. Στο σαλόνι του Θέατρο του Σαλονιού. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts λεπτομέρειες εκδήλωσης εδώ:
 ---
 ![Διαβάζεται Σε ξέρει τι θέλεις](/media/2013/03/morrison.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Čteno v Rým vs. Flow 2
-summary: v továrně. Bývalá továrna Flacăra v Kluži – hiphopová lyrika unplugged 🙂 Podrobnosti o události zde: http://www.facebook.com/events/158849910936944/ Foto Cristina Ropotan Photography: http://www.facebook.c
+summary: v továrně. Bývalá továrna Flacăra v Kluži – hiphopová lyrika unplugged 🙂 Podrobnosti o události zde: http://www.facebook.com/events/158849910936944/ Foto Cristina Ropotan Photography:
 ---
 ![Čteno v Rým vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 

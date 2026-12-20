@@ -1,6 +1,6 @@
 ---
 title: Czytane w Morrison na Fringe Festival, Jassy
-summary: wieczór poezji sensorycznej Czytane w & Teatr Salonowy. W niedzielę, w Jassach. Dwa razy, żeby dotarło do wszystkich 🙂 szczegóły wydarzenia: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: wieczór poezji sensorycznej Czytane w & Teatr Salonowy. W niedzielę, w Jassach. Dwa razy, żeby dotarło do wszystkich 🙂 szczegóły wydarzenia:
 ---
 ![Czytane w Morrison na Fringe Festival, Jassy](/media/2013/06/morrison.jpg)
 

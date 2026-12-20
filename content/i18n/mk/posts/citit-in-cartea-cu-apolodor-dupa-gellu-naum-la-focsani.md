@@ -1,6 +1,6 @@
 ---
 title: Читано во Книгата за Аполодор. според Гелу Наум во Фокшани
-summary: Најголемиот читател е пак Аполодор. https://www.facebook.com/events/637498596352641/
+summary: Најголемиот читател е пак Аполодор.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

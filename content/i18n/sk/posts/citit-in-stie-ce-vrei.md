@@ -1,6 +1,6 @@
 ---
 title: Čítané v vie, čo chceš
-summary: Morrison v tme. V obývačke Obývačkové divadlo. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts podrobnosti o udalosti tu: http://www.facebook.com/events/300248336770531/
+summary: Morrison v tme. V obývačke Obývačkové divadlo. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts podrobnosti o udalosti tu:
 ---
 ![Čítané v vie, čo chceš](/media/2013/03/morrison.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Veseli balade le cikne dživdinenge
-summary: E kamlja na-del-pe vorba, kultivisinen-pe:) O Topârceanu ko kuptoro! https://www.facebook.com/events/807290896051162/
+summary: E kamlja na-del-pe vorba, kultivisinen-pe:) O Topârceanu ko kuptoro!
 ---
 ![afis-toparceanu-final](/media/2015/08/afis-toparceanu-final1.jpg)
 

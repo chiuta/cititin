@@ -1,6 +1,6 @@
 ---
 title: mikro-festival. viđena glazba / neviđeno kazalište
-summary: https://www.facebook.com/events/108692546250456/
+summary:
 ---
 ![afis-se8tembr10-mic](/media/2016/08/afis-se8tembr10-mic.jpg)
 

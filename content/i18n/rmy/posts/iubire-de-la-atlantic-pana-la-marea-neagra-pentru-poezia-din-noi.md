@@ -1,6 +1,6 @@
 ---
 title: Kamipe katar o Atlantiko dži ko Kalo Derav. Vaš e poezija andar amende
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Kamipe katar o Atlantiko dži ko Kalo Derya. Vaš e poezija ande amende ](/media/2014/02/cover-2.jpg)
 

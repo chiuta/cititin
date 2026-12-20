@@ -1,6 +1,6 @@
 ---
 title: Мала радионица. Од поезије садашњег тренутка до сензорне поетике.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![радионица](/media/2015/05/atelier.jpg)
 

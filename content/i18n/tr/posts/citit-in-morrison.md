@@ -1,6 +1,6 @@
 ---
 title: Okundu Morrison
-summary: cumartesi, Oturma Odası Tiyatrosu'nda. Etkinliğin ayrıntıları burada: http://www.facebook.com/events/597133500300652/
+summary: cumartesi, Oturma Odası Tiyatrosu'nda. Etkinliğin ayrıntıları burada:
 ---
 ![Okundu Morrison](/media/2013/02/jim-morrison.jpg)
 

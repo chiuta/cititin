@@ -12,11 +12,11 @@ summary: 沉浸阅读是一个跨学科艺术实验室，由阿德里安·奇格
 
 **[se8tembr10](https://web.archive.org/web/20231210202632/https://arcub.ro/se8tembr10-microfestival-interdisciplinar-la-arcub/)**——由奥尔加·贝拉尔、[康斯坦丁·巴西卡](http://www.constantinbasica.com) 和阿德里安·奇格莱尼安创办的跨学科微型艺术节，口号为*看得见的音乐/看不见的戏剧*，由布加勒斯特 ARCUB（布加勒斯特文化中心）主办。*（**2016** 年——[亚历克斯·切奇莱](https://web.archive.org/web/20240422014046/http://www.alexchechile.com/)、[尼尔·奥洛赫伦](https://fracturedair.com/tag/neil-ologhlen/)/乔纳森·奥兰、康斯坦丁·巴西卡、[瓦伦蒂娜·基里察](https://web.archive.org/web/20210928130807/https://dilemaveche.ro/autor/val-chimic)、比安卡·奥阿纳、[瓦西里·米哈拉凯](http://posthum.ro)；**2017** 年——[傅晓](http://www.fuxiao.de)、[宇宙飞船](https://navaspatiala.bandcamp.com)、[阿布斯特劳姆](https://micleusanu.bandcamp.com/album/abstraum-2)、克里斯蒂娜·斯坦库、罗伯特·G·埃莱克什、[弗洛林·亚鲁](http://adevarul.ro/blogs/florin.iaru)、[克里斯·查菲](http://chrischafe.net)）*
 
-**感官迷宫戏剧***——一种沉浸式演出概念，由沉浸阅读的创始人和艾普西隆 III 协会提出，并适应了罗马尼亚的社会文化环境。（例如：“[迷失的孩子](https://www.youtube.com/watch?v=r9_Y0T4YLUs&t=1s)”——2008 年，布加勒斯特罗马尼亚农民博物馆；“[谁怕牛头怪](http://minotaurdefocsani.blogspot.ro/search?updated-max=2009-03-07T15:49:00%2B02:00&max-results=12&start=96&by-date=false)”——2009 年，福克沙尼市立剧院；“志愿者”——2011 年，比尔拉德工会文化之家；**“用海水画海”——2012 年，布加勒斯特赫拉斯特劳公园；**“门户”——2011 年，克卢日霍亚森林；“[当下时代的诗](https://crc-cluj.org/index.php/poezia-timpului-prezent-•-spectacol-de-teatru-senzorial-labirint/)”（当下时间的诗）——2013 年，克卢日村庄博物馆；“内银河系搭车客指南”（银河内搭车指南）——2013 年，费尔斯吉盖特；“迷宫，海”（迷宫，海）——2013 年，瓦马韦凯；“没有青春的青春”（青春，没有青春）——2013 年，斯拉蒂纳 E. 约内斯库文化中心）*
+**感官迷宫戏剧***——一种沉浸式演出概念，由沉浸阅读的创始人和艾普西隆 III 协会提出，并适应了罗马尼亚的社会文化环境。（例如：“[迷失的孩子](https://www.youtube.com/watch?v=r9_Y0T4YLUs&t=1s)”——2008 年，布加勒斯特罗马尼亚农民博物馆；“[谁怕牛头怪](http://minotaurdefocsani.blogspot.ro/search?updated-max=2009-03-07T15:49:00%2B02:00&max-results=12&start=96&by-date=false)”——2009 年，福克沙尼市立剧院；“志愿者”——2011 年，比尔拉德工会文化之家；**“用海水画海”——2012 年，布加勒斯特赫拉斯特劳公园；**“门户”——2011 年，克卢日霍亚森林；“[当下时代的诗](https://web.archive.org/web/2/https://crc-cluj.org/index.php/poezia-timpului-prezent-•-spectacol-de-teatru-senzorial-labirint/)”（当下时间的诗）——2013 年，克卢日村庄博物馆；“内银河系搭车客指南”（银河内搭车指南）——2013 年，费尔斯吉盖特；“迷宫，海”（迷宫，海）——2013 年，瓦马韦凯；“没有青春的青春”（青春，没有青春）——2013 年，斯拉蒂纳 E. 约内斯库文化中心）*
 
 **感官诗歌***——沉浸阅读的感官表演概念。围绕给定主题，为 35 名被蒙住双眼的观众进行的彻底即兴。这是实验室的标志性概念，由奥尔加·贝拉尔、米哈伊·巴卡兰和拉兹万·罗波坦合作创立，并在与塞萨尔·埃斯特雷利亚的合作中得以成形。（例如：沉浸阅读·盖卢·瑙姆、尼基塔、佩索阿、罗宾德拉纳特·泰戈尔、萨福、索雷斯库、时间与空间、斯宾诺莎、你怎么了，等等。）*
 
-**人之戏剧** ——*沉浸阅读的沉浸式纪实活动概念。活动由艺术家和专业人士组成的混合团队围绕给定主题创作，力求在巡游式体验中直接提供专业信息。（例如：“[石中过客](https://crc-cluj.org/index.php/990/)”——2013 年，克卢日村庄博物馆；“手”——2015 年，BAFI 拉道茨）*
+**人之戏剧** ——*沉浸阅读的沉浸式纪实活动概念。活动由艺术家和专业人士组成的混合团队围绕给定主题创作，力求在巡游式体验中直接提供专业信息。（例如：“[石中过客](https://web.archive.org/web/2/https://crc-cluj.org/index.php/990/)”——2013 年，克卢日村庄博物馆；“手”——2015 年，BAFI 拉道茨）*
 
 **面向儿童的沉浸式演出** ——“*沉浸阅读·课时…”（罗马尼亚语、物理、地理等课），“沉浸阅读·阿波洛多尔之书”——2015 年，福克沙尼市立剧院；“沉浸阅读·乔治·托帕尔切亚努”——2015 年，布加勒斯特艺术自我画廊；“*
 

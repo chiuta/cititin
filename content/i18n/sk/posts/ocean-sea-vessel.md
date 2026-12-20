@@ -1,6 +1,6 @@
 ---
 title: Oceán. More. Nádoba.
-summary: Voda v nádobe je iskrivá; voda v mori je tmavá. Malá pravda má slová, ktoré sú jasné; veľká pravda má veľké ticho. https://www.facebook.com/events/726154127415285/
+summary: Voda v nádobe je iskrivá; voda v mori je tmavá. Malá pravda má slová, ktoré sú jasné; veľká pravda má veľké ticho.
 ---
 ![Oceán. More. Nádoba.](/media/2014/03/tagore-final.jpg)
 

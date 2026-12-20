@@ -1,6 +1,6 @@
 ---
 title: Laboratorio di teatro sensoriale-labirinto e poesia sensoriale a Cluj-Napoca
-summary: una delle occasioni per esplorare il teatro sensoriale-labirinto e la poetica sensoriale. Una delle possibilità di diventare parte di Letto In 🙂 dettagli dell'evento https://www.facebook.com/events/152942358207186/
+summary: una delle occasioni per esplorare il teatro sensoriale-labirinto e la poetica sensoriale. Una delle possibilità di diventare parte di Letto In 🙂 dettagli dell'evento
 ---
 ![Laboratorio di teatro sensoriale-labirinto e poesia sensoriale a Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 

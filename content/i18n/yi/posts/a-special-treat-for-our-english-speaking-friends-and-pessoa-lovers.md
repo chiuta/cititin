@@ -1,6 +1,6 @@
 ---
 title: אַ ספּעציעלער גענוס פֿאַר אונדזערע ענגליש־רעדנדיקע פֿרײַנד און פּעסאָאַ־ליבהאָבער
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![פּעסאָאַ-person](/media/2015/09/pessoa-person.jpg)
 

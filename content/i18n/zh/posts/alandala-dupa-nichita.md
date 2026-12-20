@@ -1,6 +1,6 @@
 ---
 title: 胡乱瞎搞，仿尼基塔
-summary: 星期六7点“从我的脑海里消失吧！回到我的心里来！” https://www.facebook.com/events/774673355982902/
+summary: 星期六7点“从我的脑海里消失吧！回到我的心里来！”
 ---
 ![海报随便](/media/2015/05/afis-alandala.jpg)
 

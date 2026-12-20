@@ -1,6 +1,6 @@
 ---
 title: Kiçik atölye. Şimdiki andıñ şiirinden hissiy poetikağa.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![atölye](/media/2015/05/atelier.jpg)
 

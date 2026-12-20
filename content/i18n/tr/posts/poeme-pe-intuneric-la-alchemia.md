@@ -1,6 +1,6 @@
 ---
 title: Alchemia'da karanlıkta şiirler
-summary: Etkinlik ayrıntıları: http://www.facebook.com/events/156236027863394/
+summary: Etkinlik ayrıntıları:
 ---
 ![Karanlıkta şiirler, Alchemia'da](/media/2013/02/poeme-pe-intuneric.jpg)
 

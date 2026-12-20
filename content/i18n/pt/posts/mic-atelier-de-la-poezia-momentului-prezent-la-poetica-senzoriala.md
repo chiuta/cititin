@@ -1,6 +1,6 @@
 ---
 title: Pequena oficina. Da poesia do momento presente à poética sensorial.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![atelier](/media/2015/05/atelier.jpg)
 

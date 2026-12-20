@@ -1,6 +1,6 @@
 ---
 title: „Doskonała czystość jest możliwa, jeśli swoje życie zamienisz w wers poezji napisany bryzgiem krwi.”
-summary: Tylko poezja. https://www.facebook.com/events/222704841268203
+summary: Tylko poezja.
 ---
 ![„Doskonała czystość jest możliwa, jeśli zamienisz swoje życie w wers poezji napisany bryzgiem krwi.”](/media/2014/02/mishima-day-corect.jpg)
 

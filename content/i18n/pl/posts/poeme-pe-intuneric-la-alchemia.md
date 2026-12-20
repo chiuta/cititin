@@ -1,6 +1,6 @@
 ---
 title: Wiersze po ciemku w Alchemii
-summary: Szczegóły wydarzenia: http://www.facebook.com/events/156236027863394/
+summary: Szczegóły wydarzenia:
 ---
 ![Poematy po ciemku w Alchemii](/media/2013/02/poeme-pe-intuneric.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Leído en Nichita en Cluj
-summary: Espectáculo sensorial de poesía recitada, acariciada, aromatizada. Nichita Stănescu leído con los ojos cerrados, más allá de la forma de las palabras. Detalles del evento aquí: http://www.facebook.com/events/134755096695272
+summary: Espectáculo sensorial de poesía recitada, acariciada, aromatizada. Nichita Stănescu leído con los ojos cerrados, más allá de la forma de las palabras. Detalles del evento aquí:
 ---
 ![Leído en Nichita en Cluj](/media/2013/02/nichita-samsara.jpg)
 

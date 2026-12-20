@@ -1,6 +1,6 @@
 ---
 title: ニキタにならってアランダラ
-summary: 土曜日の7時 「私の心から消えた！私の胸に戻っておいで！」 https://www.facebook.com/events/774673355982902/
+summary: 土曜日の7時 「私の心から消えた！私の胸に戻っておいで！」
 ---
 ![ポスター でたらめ](/media/2015/05/afis-alandala.jpg)
 

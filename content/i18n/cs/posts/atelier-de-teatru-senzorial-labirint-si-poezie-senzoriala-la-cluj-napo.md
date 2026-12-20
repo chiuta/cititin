@@ -1,6 +1,6 @@
 ---
 title: Workshop smyslového divadla-labyrintu a smyslové poezie v Kluži-Napoce
-summary: jedna z příležitostí prozkoumat smyslové divadlo-labyrint a smyslovou poetiku. Jedna z šancí stát se součástí Čteno v 🙂 podrobnosti o události https://www.facebook.com/events/15294235
+summary: jedna z příležitostí prozkoumat smyslové divadlo-labyrint a smyslovou poetiku. Jedna z šancí stát se součástí Čteno v 🙂 podrobnosti o události
 ---
 ![Dílna smyslového divadla-labyrintu a smyslové poezie v Kluži-Napoce](/media/2013/04/anunt-atelier-4.jpg)
 

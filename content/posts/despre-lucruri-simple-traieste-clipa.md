@@ -2,7 +2,7 @@
 title: despre lucruri simple (trăieşte clipa)
 date: 2015-04-26
 tags: Administrative
-summary: https://www.facebook.com/events/1588475821428053/
+summary:
 cover: /media/2015/04/afis-nimic-special-blog2.jpg
 source: https://cititin.wordpress.com/2015/04/26/despre-lucruri-simple-traieste-clipa/
 draft: false

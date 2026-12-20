@@ -1,6 +1,6 @@
 ---
 title: Atlantikten Qara Denizge qadar sevgi. İçimizdeki şiir içün
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Atlantikten Qara Deñizge qadar sevgi. İçimizdeki şiir içün ](/media/2014/02/cover-2.jpg)
 

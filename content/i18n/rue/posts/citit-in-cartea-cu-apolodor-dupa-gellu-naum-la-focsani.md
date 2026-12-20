@@ -1,6 +1,6 @@
 ---
 title: Чітане В Книжка з Аполодор подля Джелу Наум у Фокшань
-summary: Найвекшый чітач є все Аполодор. https://www.facebook.com/events/637498596352641/
+summary: Найвекшый чітач є все Аполодор.
 ---
 ![афіша-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

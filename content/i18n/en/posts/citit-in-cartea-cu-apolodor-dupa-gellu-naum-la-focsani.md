@@ -1,6 +1,6 @@
 ---
 title: Read In The Book of Apolodor. after Gellu Naum in Focșani
-summary: https://www.facebook.com/events/637498596352641/
+summary:
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

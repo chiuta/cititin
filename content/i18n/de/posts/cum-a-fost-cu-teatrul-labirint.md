@@ -1,6 +1,6 @@
 ---
 title: wie es war mit dem Labyrinththeater
-summary: (neu) erzählt nach 10 Jahren von einem ewigen Jugendlichen. Bleibt am Faden, als Nächstes kommt das Bauernmuseum und dann der Minotaurus! Aus Fokschan. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: (neu) erzählt nach 10 Jahren von einem ewigen Jugendlichen. Bleibt am Faden, als Nächstes kommt das Bauernmuseum und dann der Minotaurus! Aus Fokschan.
 ---
 (neu) erzählt nach 10 Jahren von einem ewigen Jugendlichen. Bleibt am Faden, als Nächstes kommt das Bauernmuseum und dann der Minotaurus! Aus Fokschan.
 

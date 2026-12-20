@@ -1,6 +1,6 @@
 ---
 title: czytamy przestrzeń
-summary: Przestrzeń osobista, przestrzeń wyobrażona, przestrzeń architektoniczna, przestrzeń pusta, przestrzeń poetycka Capitol. Dziękujemy Save or Cancel za okazję, szczegóły i rezerwacje (liczba miejsc ograniczona) tutaj: https://www.fac
+summary: Przestrzeń osobista, przestrzeń wyobrażona, przestrzeń architektoniczna, przestrzeń pusta, przestrzeń poetycka Capitol. Dziękujemy Save or Cancel za okazję, szczegóły i rezerwacje (liczba miejsc ograniczona) tutaj:
 ---
 ![plakat rozdział](/media/2016/09/afis-capitol.png)
 

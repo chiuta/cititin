@@ -1,6 +1,6 @@
 ---
 title: Read In George Topârceanu (rather cheerful ballads for grown-ups and little ones)
-summary: https://www.facebook.com/events/1423440081293319/
+summary:
 ---
 ![poster toparceanu final 2](/media/2015/04/afis-toparceanu-final-2.jpg)
 

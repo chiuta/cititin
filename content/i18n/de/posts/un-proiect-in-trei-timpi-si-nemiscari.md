@@ -1,6 +1,6 @@
 ---
 title: ein Projekt in drei Zeiten und Regungslosigkeiten
-summary: Gemeinsam mit unseren auf dem Plakat genannten Partnern danken wir auch birdshapedtheatre sehr für Freundschaft und Unterstützung. So, wie der Frühling war, kündigt sich ein Herbst wie im Märchen an 🙂 https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/
+summary: Gemeinsam mit unseren auf dem Plakat genannten Partnern danken wir auch birdshapedtheatre sehr für Freundschaft und Unterstützung. So, wie der Frühling war, kündigt sich ein Herbst wie im Märchen an 🙂
 ---
 ![Plakat ERINNERUNGEN](/media/2015/06/afis-amintiri.jpg)
 

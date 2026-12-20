@@ -1,6 +1,6 @@
 ---
 title: Читано у Књизи о Аполодору. по Гелу Науму у Фокшани
-summary: Највећи читалац је опет Аполодор. https://www.facebook.com/events/637498596352641/
+summary: Највећи читалац је опет Аполодор.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

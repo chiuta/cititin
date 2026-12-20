@@ -1,6 +1,6 @@
 ---
 title: Xamaipe katar o kham
-summary: Sa e dimineci ko ušćipe e khamesqo ando Vama Veche xas e jekhto kotor khamesqo thaj simturenqi poezija ko Șoni. Predstava e teatrosqi thaj e simturenqi poezijakiri. detalji e evenimentosqe: https://www.facebook.com/even
+summary: Sa e dimineci ko ušćipe e khamesqo ando Vama Veche xas e jekhto kotor khamesqo thaj simturenqi poezija ko Șoni. Predstava e teatrosqi thaj e simturenqi poezijakiri. detalji e evenimentosqe:
 ---
 ![Xabe katar o kham](/media/2013/07/afis-gustare-din-soare.jpg)
 

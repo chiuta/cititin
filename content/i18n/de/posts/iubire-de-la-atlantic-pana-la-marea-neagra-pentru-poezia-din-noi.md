@@ -1,6 +1,6 @@
 ---
 title: Liebe vom Atlantik bis zum Schwarzen Meer. Für die Poesie in uns
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Liebe vom Atlantik bis zum Schwarzen Meer. Für die Poesie in uns](/media/2014/02/cover-2.jpg)
 

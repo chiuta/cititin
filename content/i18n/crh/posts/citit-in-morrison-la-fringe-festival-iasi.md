@@ -1,6 +1,6 @@
 ---
 title: Oqu İçinde Morrison Fringe Festival’de, Yaş
-summary: Oqu İçinde & Oturma Odası Tiyatrosı duyğu şiiri aqşamı. Bazar künü, Yaş’de. İki kere, hepsine yetişsin 🙂 tedbir tafsilâtı: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iunie/62487/
+summary: Oqu İçinde & Oturma Odası Tiyatrosı duyğu şiiri aqşamı. Bazar künü, Yaş’de. İki kere, hepsine yetişsin 🙂 tedbir tafsilâtı:
 ---
 ![Oqu İçinde Morrison Fringe Festivalinde, Iaşi](/media/2013/06/morrison.jpg)
 

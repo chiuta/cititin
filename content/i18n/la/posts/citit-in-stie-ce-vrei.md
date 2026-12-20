@@ -1,6 +1,6 @@
 ---
 title: Lectum In scit quid velis
-summary: Morrison in tenebris. In conclavi Theatri Conclavis. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts singula eventus hic: http://www.facebook.com/events/300248336770531/
+summary: Morrison in tenebris. In conclavi Theatri Conclavis. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts singula eventus hic:
 ---
 ![Lectum In scit quid velis](/media/2013/03/morrison.jpg)
 

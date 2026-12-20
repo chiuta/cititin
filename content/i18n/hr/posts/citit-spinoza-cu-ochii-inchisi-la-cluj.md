@@ -1,6 +1,6 @@
 ---
 title: Čitan Spinoza zatvorenih očiju u Cluju.
-summary: Poljubac Trg muzeja. https://www.facebook.com/events/1498938723761951/
+summary: Poljubac Trg muzeja.
 ---
 ![plakat spinoza](/media/2015/10/afis-spinoza.jpg)
 

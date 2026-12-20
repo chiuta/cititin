@@ -1,6 +1,6 @@
 ---
 title: ešte jeden jarný lis. pre Nichitu.
-summary: ”Zomiera len ten, kto pozná sám seba, rodí sa len ten, kto je sám sebe svedkom.” https://www.facebook.com/events/1615937561996420/
+summary: ”Zomiera len ten, kto pozná sám seba, rodí sa len ten, kto je sám sebe svedkom.”
 ---
 ”Zomiera len ten, kto pozná sám seba,  
 

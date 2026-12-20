@@ -1,6 +1,6 @@
 ---
 title: Një surprizë e veçantë për miqtë tanë anglishtfolës dhe dashuruesit e Pessoa-s
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)
 

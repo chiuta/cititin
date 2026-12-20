@@ -1,6 +1,6 @@
 ---
 title: Εισαγωγή στο εσωτερικό θέατρο στο CCRMA Στάνφορντ. Workshop + performance
-summary: ο σύνδεσμος της εκδήλωσης εδώ: https://ccrma.stanford.edu/events/case-study-romanian-avant-garde-interdisciplinary-workshop-performance
+summary: ο σύνδεσμος της εκδήλωσης εδώ:
 ---
 ο σύνδεσμος της εκδήλωσης εδώ:
 

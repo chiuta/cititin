@@ -1,6 +1,6 @@
 ---
 title: ancora un torchio di primavera. per nichita.
-summary: «Muore solo chi conosce se stesso, nasce solo chi è testimone di sé.» https://www.facebook.com/events/1615937561996420/
+summary: «Muore solo chi conosce se stesso, nasce solo chi è testimone di sé.»
 ---
 «Muore solo chi conosce se stesso,  
 

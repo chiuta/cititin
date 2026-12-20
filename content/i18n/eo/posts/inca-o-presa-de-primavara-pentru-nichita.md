@@ -1,6 +1,6 @@
 ---
 title: ankoraŭ unu printempa gazetaro. por nichita.
-summary: ”Mortas nur tiu, kiu konas sin mem, naskiĝas nur tiu, kiu estas al si mem atestanto.” https://www.facebook.com/events/1615937561996420/
+summary: ”Mortas nur tiu, kiu konas sin mem, naskiĝas nur tiu, kiu estas al si mem atestanto.”
 ---
 ”Mortas nur tiu, kiu konas sin mem,  
 

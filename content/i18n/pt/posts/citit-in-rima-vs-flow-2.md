@@ -1,6 +1,6 @@
 ---
 title: Lido em Rima vs. Flow 2
-summary: na fábrica. A antiga fábrica Flacăra de Cluj – lírica hip-hop unplugged 🙂 Detalhes do evento aqui: http://www.facebook.com/events/158849910936944/ Foto Cristina Ropotan Photography: http://www.facebook.c
+summary: na fábrica. A antiga fábrica Flacăra de Cluj – lírica hip-hop unplugged 🙂 Detalhes do evento aqui: http://www.facebook.com/events/158849910936944/ Foto Cristina Ropotan Photography:
 ---
 ![Lido em Rima vs. Flow 2](/media/2013/03/citit-in-rima-vs-flow1.jpg)
 

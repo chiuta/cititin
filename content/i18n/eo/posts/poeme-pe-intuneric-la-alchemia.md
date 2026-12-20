@@ -1,6 +1,6 @@
 ---
 title: Poemoj en mallumo ĉe Alchemia
-summary: Detaloj pri la evento: http://www.facebook.com/events/156236027863394/
+summary: Detaloj pri la evento:
 ---
 ![Poemoj en mallumo ĉe Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

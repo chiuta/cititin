@@ -1,6 +1,6 @@
 ---
 title: Čteno v Morrison na Fringe Festivalu, Jasy
-summary: večer smyslové poezie Čteno v & Teatrul de Sufragerie. V neděli v Jasy. Dvakrát, aby se dostalo ke všem 🙂 podrobnosti o události: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: večer smyslové poezie Čteno v & Teatrul de Sufragerie. V neděli v Jasy. Dvakrát, aby se dostalo ke všem 🙂 podrobnosti o události:
 ---
 ![Čteno v Morrison na Fringe Festivalu v Jasy](/media/2013/06/morrison.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: nosotros no escribimos poemas, leemos poemas de acción (✨mircea cărtărescu)
-summary: En cada momento, en algún lugar del Universo, alguien no escribe un poema. La situación no puede seguir así en el Ateneo Popular de Focșani, el viernes entre las 6 y las 7:15 pm. https://www.facebook.com/events/1670342719
+summary: En cada momento, en algún lugar del Universo, alguien no escribe un poema. La situación no puede seguir así en el Ateneo Popular de Focșani, el viernes entre las 6 y las 7:15 pm.
 ---
 ![cartel leído en Cărtărescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 

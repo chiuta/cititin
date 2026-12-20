@@ -1,6 +1,6 @@
 ---
 title: Чітане В знає, чого хочеш
-summary: Моррісон в темнотї. В салонї Театр Салону. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts детайлы подїї ту: http://www.facebook.com/events/300248336770531/
+summary: Моррісон в темнотї. В салонї Театр Салону. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts детайлы подїї ту:
 ---
 ![Чітане В знає, чого хочеш](/media/2013/03/morrison.jpg)
 

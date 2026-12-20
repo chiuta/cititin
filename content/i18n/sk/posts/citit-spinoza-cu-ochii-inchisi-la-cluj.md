@@ -1,6 +1,6 @@
 ---
 title: Citit Spinoza so zavretými očami v Cluji.
-summary: Bozk Námestiu Múzea. https://www.facebook.com/events/1498938723761951/
+summary: Bozk Námestiu Múzea.
 ---
 ![plagát Spinoza](/media/2015/10/afis-spinoza.jpg)
 

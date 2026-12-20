@@ -1,6 +1,6 @@
 ---
 title: Čítané v Kluž: Nichita.
-summary: v nedeľu v Cluji Napoca, v Piano Cazola. podrobnosti o udalosti tu: http://www.facebook.com/events/514805235238184/
+summary: v nedeľu v Cluji Napoca, v Piano Cazola. podrobnosti o udalosti tu:
 ---
 ![Čítané v Kluž: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Teatri NJERI. Bërë me dorë në Rădăuţi.
-summary: Mendja e njeriut është një skenë ku të gjithë të tjerët bëhen aktorë, ka thënë i pavdekshmi…Gambetta?! për dorën e njeriut dhe pasionin e tij për hand-made të shtunën në Rădăuţi, për kë ndodhet aty pranë https://www.face
+summary: Mendja e njeriut është një skenë ku të gjithë të tjerët bëhen aktorë, ka thënë i pavdekshmi…Gambetta?! për dorën e njeriut dhe pasionin e tij për hand-made të shtunën në Rădăuţi, për kë ndodhet aty pranë
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

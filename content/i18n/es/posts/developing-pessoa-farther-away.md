@@ -1,6 +1,6 @@
 ---
 title: Revelar a Pessoa (más lejos)
-summary: Amar es la inocencia eterna, y la única inocencia es no pensar… https://www.facebook.com/events/1462344170645584
+summary: Amar es la inocencia eterna, y la única inocencia es no pensar…
 ---
 ![Desarrollando a Pessoa (más lejos)](/media/2014/02/pessoa-cover-2.jpg)
 

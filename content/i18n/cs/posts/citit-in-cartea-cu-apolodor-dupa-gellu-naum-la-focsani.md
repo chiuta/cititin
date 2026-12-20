@@ -1,6 +1,6 @@
 ---
 title: Čteno v Kniha o Apolodorovi. podle Gella Nauma ve Fokšany
-summary: Největší čtenář je také Apolodor. https://www.facebook.com/events/637498596352641/
+summary: Největší čtenář je také Apolodor.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

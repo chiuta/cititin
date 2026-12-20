@@ -1,6 +1,6 @@
 ---
 title: “La purezza perfetta è possibile se trasformi la tua vita in un verso di poesia scritto con uno schizzo di sangue.”
-summary: Poesia e basta. https://www.facebook.com/events/222704841268203
+summary: Poesia e basta.
 ---
 ![«La purezza perfetta è possibile se trasformi la tua vita in un verso di poesia scritto con uno spruzzo di sangue.» ](/media/2014/02/mishima-day-corect.jpg)
 

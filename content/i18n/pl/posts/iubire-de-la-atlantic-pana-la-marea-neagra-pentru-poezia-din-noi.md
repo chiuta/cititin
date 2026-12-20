@@ -1,6 +1,6 @@
 ---
 title: Miłość od Atlantyku aż po Morze Czarne. Dla poezji w nas
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Miłość od Atlantyku do Morza Czarnego. Dla poezji w nas ](/media/2014/02/cover-2.jpg)
 

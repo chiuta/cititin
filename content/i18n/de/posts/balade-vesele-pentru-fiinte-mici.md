@@ -1,6 +1,6 @@
 ---
 title: Fröhliche Balladen für kleine Wesen
-summary: Über Geschmack lässt sich nicht streiten, man kultiviert ihn:) Topârceanu im Ofen! https://www.facebook.com/events/807290896051162/
+summary: Über Geschmack lässt sich nicht streiten, man kultiviert ihn:) Topârceanu im Ofen!
 ---
 ![Plakat-Toparceanu-final](/media/2015/08/afis-toparceanu-final1.jpg)
 

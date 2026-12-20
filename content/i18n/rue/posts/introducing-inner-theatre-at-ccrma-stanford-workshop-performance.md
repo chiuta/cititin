@@ -1,6 +1,6 @@
 ---
 title: Представліня внутрішнёго театру в CCRMA Стенфорд. Воркшоп + performance
-summary: одказ на подію тут: https://ccrma.stanford.edu/events/case-study-romanian-avant-garde-interdisciplinary-workshop-performance
+summary: одказ на подію тут:
 ---
 одказ на подію тут:
 

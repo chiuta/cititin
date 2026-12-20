@@ -1,6 +1,6 @@
 ---
 title: Moć ljubavi
-summary: kao voda pod tušem. Tlak nikad nije onaj koji želiš i iako “želiš ići postupno” poslužuje te samo ledeno hladnom ili vrelom. Sutra od 19:30 ovdje https://www.facebook.com/events/498053424426309/
+summary: kao voda pod tušem. Tlak nikad nije onaj koji želiš i iako “želiš ići postupno” poslužuje te samo ledeno hladnom ili vrelom. Sutra od 19:30 ovdje
 ---
 kao voda pod tušem. Tlak nikad nije onaj koji želiš i iako “želiš ići postupno” poslužuje te samo ledeno hladnom ili vrelom.
 

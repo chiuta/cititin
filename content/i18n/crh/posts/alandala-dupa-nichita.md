@@ -1,6 +1,6 @@
 ---
 title: alandala Nichita’dan soñ
-summary: cumaertesi saat 7’de ”aqılımdan çıqtıñ! yürekime qayt!” https://www.facebook.com/events/774673355982902/
+summary: cumaertesi saat 7’de ”aqılımdan çıqtıñ! yürekime qayt!”
 ---
 ![alandala afişası](/media/2015/05/afis-alandala.jpg)
 

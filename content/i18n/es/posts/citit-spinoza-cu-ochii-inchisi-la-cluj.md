@@ -1,6 +1,6 @@
 ---
 title: Leído Spinoza con los ojos cerrados en Cluj.
-summary: Besada en la Plaza del Museo. https://www.facebook.com/events/1498938723761951/
+summary: Besada en la Plaza del Museo.
 ---
 ![cartel Spinoza](/media/2015/10/afis-spinoza.jpg)
 

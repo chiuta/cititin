@@ -1,6 +1,6 @@
 ---
 title: size olduğumuz yerde okuyoruz
-summary: perşembe saat 20'de şehrin kenarında 16 kişiyi okuyoruz, sonra onları doğrudan Dimitrie Leonida metrosundan IMGB-Pipera ana hattına salıyoruz. Should be fun for everyone https://www.facebook.com/events/220276
+summary: perşembe saat 20'de şehrin kenarında 16 kişiyi okuyoruz, sonra onları doğrudan Dimitrie Leonida metrosundan IMGB-Pipera ana hattına salıyoruz. Should be fun for everyone
 ---
 ![citit in unde stam a4 final](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 

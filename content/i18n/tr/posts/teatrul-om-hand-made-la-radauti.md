@@ -1,6 +1,6 @@
 ---
 title: İNSAN Tiyatrosu. Radauti'de el yapımı.
-summary: İnsanın zihni, diğer herkesin oyuncu olduğu bir sahnedir, dedi ölümsüz… Gambetta?! insanın eli ve hand-made tutkusu üzerine cumartesi Radauti'de, bölgede olanlar için https://www.face
+summary: İnsanın zihni, diğer herkesin oyuncu olduğu bir sahnedir, dedi ölümsüz… Gambetta?! insanın eli ve hand-made tutkusu üzerine cumartesi Radauti'de, bölgede olanlar için
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

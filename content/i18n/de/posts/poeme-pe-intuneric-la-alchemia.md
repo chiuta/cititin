@@ -1,6 +1,6 @@
 ---
 title: Gedichte im Dunkeln bei Alchemia
-summary: Details zur Veranstaltung: http://www.facebook.com/events/156236027863394/
+summary: Details zur Veranstaltung:
 ---
 ![Gedichte im Dunkeln im Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

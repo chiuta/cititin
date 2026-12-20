@@ -1,6 +1,6 @@
 ---
 title: Čitano u Morrison
-summary: u subotu, u Kazalište dnevne sobe. Pojedinosti o događaju ovdje: http://www.facebook.com/events/597133500300652/
+summary: u subotu, u Kazalište dnevne sobe. Pojedinosti o događaju ovdje:
 ---
 ![Čitano u Morrison](/media/2013/02/jim-morrison.jpg)
 

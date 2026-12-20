@@ -4,7 +4,7 @@ summary: - イマーシブ・シアターの迷宮から、感覚で拡張され
 ---
 - イマーシブ・シアターの迷宮から、感覚で拡張された日誌
 
-「2007年、私は[アントネッラ・チリリャーノ](http://www.lislab.eu/chi-siamo/membri/antonella-cirigliano/)が演出し、ARCUB([ブカレスト誘惑](http://www.9am.ro/stiri-revista-presei/Social/72243/Se-Ducere-cu-intarziere.html))のために制作された公演に、俳優として参加しました。それは私にとって初めての迷宮シアターの体験であり、イマーシブ公演の最初期の体験の一つでした。観客が公演を動きの中で生きること、つまり投影の練習ではなく、目の前の現実として生きることが気に入りました。アントネッラ・チリリャーノは、1996年から2000年にかけてエンリケ・バルガスのアシスタントを務め、彼が演出した作品「[神託](https://www.youtube.com/watch?v=dpilv5NqqcY)」に女優として出演しました。コロンビア出身の人類学者であり演出家のエンリケ・バルガスは、感覚シアターの創始者で、[感覚の劇場(テアトロ・デ・ロス・センティードス)](https://web.archive.org/web/20231123123657/https://www.teatrodelossentidos.com/)の主宰者です。
+「2007年、私は[アントネッラ・チリリャーノ](https://web.archive.org/web/2/http://www.lislab.eu/chi-siamo/membri/antonella-cirigliano/)が演出し、ARCUB([ブカレスト誘惑](http://www.9am.ro/stiri-revista-presei/Social/72243/Se-Ducere-cu-intarziere.html))のために制作された公演に、俳優として参加しました。それは私にとって初めての迷宮シアターの体験であり、イマーシブ公演の最初期の体験の一つでした。観客が公演を動きの中で生きること、つまり投影の練習ではなく、目の前の現実として生きることが気に入りました。アントネッラ・チリリャーノは、1996年から2000年にかけてエンリケ・バルガスのアシスタントを務め、彼が演出した作品「[神託](https://www.youtube.com/watch?v=dpilv5NqqcY)」に女優として出演しました。コロンビア出身の人類学者であり演出家のエンリケ・バルガスは、感覚シアターの創始者で、[感覚の劇場(テアトロ・デ・ロス・センティードス)](https://web.archive.org/web/20231123123657/https://www.teatrodelossentidos.com/)の主宰者です。
 
 数か月後、[ルチアン・ブラネア](http://brinzoaicecugem.blogspot.com/p/cine.html)と彼の協会とともに、私は共同プロジェクトの枠内で、[イワン・ブリオク](http://www.iwanbrioc.com)が率いるカーディフのシネヴィン・シアターとパートナーシップを結びました。イワン・ブリオクは自らを*応用演劇コンサルタント*(応用演劇コンサルタント)と称し、アウグスト・ボアールの*被抑圧者の演劇*の技法で研修を受けた後にバルガスと出会いました。彼の考えでは、感覚迷宮シアターはコミュニティにおける有用なコミュニケーションの道具です。
 

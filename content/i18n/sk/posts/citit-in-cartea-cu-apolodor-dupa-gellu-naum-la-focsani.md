@@ -1,6 +1,6 @@
 ---
 title: Čítané v Kniha o Apolodorovi. podľa Gellua Nauma vo Focșani
-summary: Najväčší čitateľ je stále Apolodor. https://www.facebook.com/events/637498596352641/
+summary: Najväčší čitateľ je stále Apolodor.
 ---
 ![plagát-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Pjesme u mraku u Alchemiji
-summary: Pojedinosti o događaju: http://www.facebook.com/events/156236027863394/
+summary: Pojedinosti o događaju:
 ---
 ![Pjesme u mraku u Alchemiji](/media/2013/02/poeme-pe-intuneric.jpg)
 

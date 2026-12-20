@@ -1,6 +1,6 @@
 ---
 title: чай обретённый и чай потерянный
-summary: https://www.facebook.com/events/1036448089775563/
+summary:
 ---
 ![ЧИТАЕМ В: что такое ИИ, новая финальная версия](/media/2016/07/citit-in-ce-ai-nou-versiune-finala.jpg)
 

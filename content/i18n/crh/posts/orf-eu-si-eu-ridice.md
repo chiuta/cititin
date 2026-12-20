@@ -1,6 +1,6 @@
 ---
 title: orf eu ve eu ridice
-summary: orfeu ve euridice, suret ardınca qaçuv ve mündericege hasret aqqında hissiy performans. Apropo Tiyatrosında. https://m.facebook.com/events/903203933400531
+summary: orfeu ve euridice, suret ardınca qaçuv ve mündericege hasret aqqında hissiy performans. Apropo Tiyatrosında.
 ---
 orf**eu ve eu**ridice, suret ardınca qaçuv ve mündericege hasret aqqında hissiy performans. Apropo Tiyatrosında.
 

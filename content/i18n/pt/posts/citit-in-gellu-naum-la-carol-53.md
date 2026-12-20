@@ -1,6 +1,6 @@
 ---
 title: Lido em Gellu Naum na Carol 53
-summary: começamos a ler de forma surrealista. aqui o link do evento http://www.facebook.com/events/450268438375195/
+summary: começamos a ler de forma surrealista. aqui o link do evento
 ---
 ![Lido em Gellu Naum na Carol 53](/media/2013/02/citit-in-naum.jpg)
 

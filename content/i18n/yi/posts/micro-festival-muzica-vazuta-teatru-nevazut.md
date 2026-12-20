@@ -1,6 +1,6 @@
 ---
 title: מיקראָ־פֿעסטיװאַל. געזעענע מוזיק / אומזעעוודיקער טעאַטער
-summary: https://www.facebook.com/events/108692546250456/
+summary:
 ---
 ![פּלאַקאַט־se8tembr10־קלײן](/media/2016/08/afis-se8tembr10-mic.jpg)
 

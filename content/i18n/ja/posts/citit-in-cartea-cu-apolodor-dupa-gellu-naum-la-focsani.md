@@ -1,6 +1,6 @@
 ---
 title: 読み入り『アポロドールの本』――ジェッル・ナウムに倣って、フォクシャニで
-summary: いちばん偉大な読者は、やはりアポロドール。 https://www.facebook.com/events/637498596352641/
+summary: いちばん偉大な読者は、やはりアポロドール。
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Читано в Книга про Аполодор. за Геллу Наум у Фокшані
-summary: Найбільший читач — це знову Аполодор. https://www.facebook.com/events/637498596352641/
+summary: Найбільший читач — це знову Аполодор.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

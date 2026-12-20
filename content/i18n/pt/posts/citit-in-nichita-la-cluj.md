@@ -1,6 +1,6 @@
 ---
 title: Lido em Nichita em Cluj
-summary: Espetáculo sensorial de poesia recitada, acariciada, aromatizada. Nichita Stănescu lido de olhos fechados, para lá da forma das palavras. Detalhes do evento aqui: http://www.facebook.com/events/134755096695272
+summary: Espetáculo sensorial de poesia recitada, acariciada, aromatizada. Nichita Stănescu lido de olhos fechados, para lá da forma das palavras. Detalhes do evento aqui:
 ---
 ![Lido em Nichita em Cluj](/media/2013/02/nichita-samsara.jpg)
 

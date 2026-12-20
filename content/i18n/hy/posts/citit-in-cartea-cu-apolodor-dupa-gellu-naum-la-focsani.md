@@ -1,6 +1,6 @@
 ---
 title: Կարդացված Ապոլոդորի գիրքը։ ըստ Գելու Նաումի, Ֆոկշանիում
-summary: Ամենամեծ ընթերցողը դարձյալ Ապոլոդորն է։ https://www.facebook.com/events/637498596352641/
+summary: Ամենամեծ ընթերցողը դարձյալ Ապոլոդորն է։
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

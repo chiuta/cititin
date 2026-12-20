@@ -1,6 +1,6 @@
 ---
 title: Introducing inner theatre at CCRMA Stanford. Workshop + performance
-summary: דער לינק צום געשעעניש דאָ: https://ccrma.stanford.edu/events/case-study-romanian-avant-garde-interdisciplinary-workshop-performance
+summary: דער לינק צום געשעעניש דאָ:
 ---
 דער לינק צום געשעעניש דאָ:
 

@@ -1,6 +1,6 @@
 ---
 title: Czytane w Księga z Apolodorem. według Gellu Nauma w Fokszanach
-summary: Największy czytelnik To nadal Apolodor. https://www.facebook.com/events/637498596352641/
+summary: Największy czytelnik To nadal Apolodor.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

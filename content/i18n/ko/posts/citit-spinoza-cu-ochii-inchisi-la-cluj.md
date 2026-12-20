@@ -1,6 +1,6 @@
 ---
 title: 눈을 감고 읽는 스피노자, 클루지에서.
-summary: 박물관 광장에 입 맞춥니다. https://www.facebook.com/events/1498938723761951/
+summary: 박물관 광장에 입 맞춥니다.
 ---
 ![스피노자 포스터](/media/2015/10/afis-spinoza.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Love from the Atlantic to the Black Sea. For the poetry within us
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Love from the Atlantic to the Black Sea. For the poetry within us ](/media/2014/02/cover-2.jpg)
 

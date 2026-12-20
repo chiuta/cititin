@@ -1,6 +1,6 @@
 ---
 title: Zvláštní lahůdka pro naše anglicky mluvící přátele a milovníky Pessoy
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)
 

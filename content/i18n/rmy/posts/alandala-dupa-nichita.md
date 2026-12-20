@@ -1,6 +1,6 @@
 ---
 title: alandala pala Nichita
-summary: šombata ko 7 ”našlilan andar miri godi! boldeste ando mi ilo!” https://www.facebook.com/events/774673355982902/
+summary: šombata ko 7 ”našlilan andar miri godi! boldeste ando mi ilo!”
 ---
 ![afisi alandala](/media/2015/05/afis-alandala.jpg)
 

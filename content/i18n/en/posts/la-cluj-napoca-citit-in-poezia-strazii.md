@@ -1,6 +1,6 @@
 ---
 title: In Cluj-Napoca, read in the poetry of the street.
-summary: http://www.facebook.com/events/540497285982934/
+summary:
 ---
 ![poster 4](/media/2013/02/afis-4.jpg)
 

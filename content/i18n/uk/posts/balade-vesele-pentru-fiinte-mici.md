@@ -1,6 +1,6 @@
 ---
 title: Веселі балади для маленьких створінь
-summary: Про смаки не сперечаються, їх виховують:) Топирчану в печі! https://www.facebook.com/events/807290896051162/
+summary: Про смаки не сперечаються, їх виховують:) Топирчану в печі!
 ---
 ![afis-toparceanu-final](/media/2015/08/afis-toparceanu-final1.jpg)
 

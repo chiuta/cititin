@@ -1,6 +1,6 @@
 ---
 title: 小型工作坊。从当下时刻的诗到感官诗学。
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![工作坊](/media/2015/05/atelier.jpg)
 

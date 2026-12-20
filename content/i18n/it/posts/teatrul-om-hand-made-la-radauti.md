@@ -1,6 +1,6 @@
 ---
 title: Teatro UOMO. Fatto a mano a Rădăuţi.
-summary: La mente dell'uomo è una scena su cui tutti gli altri diventano attori, ha detto l'immortale…Gambetta?! sulla mano dell'uomo e la sua passione per l'hand-made sabato a Rădăuţi, per chi è in zona https://www.face
+summary: La mente dell'uomo è una scena su cui tutti gli altri diventano attori, ha detto l'immortale…Gambetta?! sulla mano dell'uomo e la sua passione per l'hand-made sabato a Rădăuţi, per chi è in zona
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

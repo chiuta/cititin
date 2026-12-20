@@ -1,6 +1,6 @@
 ---
 title: Érzéki labirintusszínházi és érzéki költészeti műhely Kolozsváron
-summary: az érzéki labirintusszínház és az érzéki poétika felfedezésének egyik lehetősége. Az egyik esély arra, hogy az Olvas Be részévé válj 🙂 az esemény részletei https://www.facebook.com/events/15294235
+summary: az érzéki labirintusszínház és az érzéki poétika felfedezésének egyik lehetősége. Az egyik esély arra, hogy az Olvas Be részévé válj 🙂 az esemény részletei
 ---
 ![Érzéki labirintus-színházi és érzéki költészeti műhely Kolozsváron](/media/2013/04/anunt-atelier-4.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Čitano u zna što želiš
-summary: Morrison u mraku. U dnevnoj sobi Kazalište dnevne sobe. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts pojedinosti o događaju ovdje: http://www.facebook.com/events/300248336770531/
+summary: Morrison u mraku. U dnevnoj sobi Kazalište dnevne sobe. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts pojedinosti o događaju ovdje:
 ---
 ![Čitano u zna što želiš](/media/2013/03/morrison.jpg)
 

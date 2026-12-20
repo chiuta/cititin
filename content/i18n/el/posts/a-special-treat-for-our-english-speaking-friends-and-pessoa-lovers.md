@@ -1,6 +1,6 @@
 ---
 title: Μια ξεχωριστή έκπληξη για τους αγγλόφωνους φίλους μας και τους λάτρεις του Πεσόα
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![πεσόα-person](/media/2015/09/pessoa-person.jpg)
 

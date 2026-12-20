@@ -1,6 +1,6 @@
 ---
 title: Oqu İçinde Gellu Naum Carol 53’te
-summary: sürrealist oqumağa başlaymız. tedbir bağlantısı mında http://www.facebook.com/events/450268438375195/
+summary: sürrealist oqumağa başlaymız. tedbir bağlantısı mında
 ---
 ![Oqu İçinde Gellu Naum Carol 53'te](/media/2013/02/citit-in-naum.jpg)
 

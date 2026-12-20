@@ -1,6 +1,6 @@
 ---
 title: como foi com o teatro labirinto
-summary: (re)contado passados 10 anos por um eterno adolescente. Fiquem no fio, segue-se o museu do camponês e depois o minotauro! De Focșani. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: (re)contado passados 10 anos por um eterno adolescente. Fiquem no fio, segue-se o museu do camponês e depois o minotauro! De Focșani.
 ---
 (re)contado passados 10 anos por um eterno adolescente. Fiquem no fio, segue-se o museu do camponês e depois o minotauro! De Focșani.
 

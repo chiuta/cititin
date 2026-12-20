@@ -1,6 +1,6 @@
 ---
 title: Das Theater MENSCH. Von Hand gemacht in Radautz.
-summary: Der Geist des Menschen ist eine Bühne, auf der alle anderen zu Schauspielern werden, sagte der unsterbliche … Gambetta?! Über die Hand des Menschen und seine Leidenschaft für Handgemachtes, am Samstag in Radautz, für alle, die in der Gegend sind https://www.facebook.com/events/951996521533470/
+summary: Der Geist des Menschen ist eine Bühne, auf der alle anderen zu Schauspielern werden, sagte der unsterbliche … Gambetta?! Über die Hand des Menschen und seine Leidenschaft für Handgemachtes, am Samstag in Radautz, für alle, die in der Gegend sind
 ---
 ![Plakat Theater Mensch Hand](/media/2015/09/afis-teatru-om-mana.jpg)
 

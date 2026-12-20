@@ -1,6 +1,6 @@
 ---
 title: összevissza Nichita nyomán
-summary: szombaton 7-kor ”tűnj el az elmémből! térj vissza a szívembe!” https://www.facebook.com/events/774673355982902/
+summary: szombaton 7-kor ”tűnj el az elmémből! térj vissza a szívembe!”
 ---
 ![összevissza plakát](/media/2015/05/afis-alandala.jpg)
 

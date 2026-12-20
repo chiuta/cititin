@@ -1,6 +1,6 @@
 ---
 title: Ein besonderer Leckerbissen für unsere englischsprachigen Freunde und Pessoa-Liebhaber
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)
 

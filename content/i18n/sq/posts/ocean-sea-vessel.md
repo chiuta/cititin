@@ -1,6 +1,6 @@
 ---
 title: Oqean. Det. Enë.
-summary: Uji në një enë shkëlqen; uji në det është i errët. E vërteta e vogël ka fjalë të qarta; e vërteta e madhe ka heshtje të madhe. https://www.facebook.com/events/726154127415285/
+summary: Uji në një enë shkëlqen; uji në det është i errët. E vërteta e vogël ka fjalë të qarta; e vërteta e madhe ka heshtje të madhe.
 ---
 ![Oqean. Det. Enë.](/media/2014/03/tagore-final.jpg)
 

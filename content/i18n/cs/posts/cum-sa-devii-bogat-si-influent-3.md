@@ -1,6 +1,6 @@
 ---
 title: Jak zbohatnout a mít vliv? (3)
-summary: „Prostě tak, sedět… se zkříženýma nohama… a vyfukovat kouř na všechny strany.“ https://www.facebook.com/events/1608146992736689/
+summary: „Prostě tak, sedět… se zkříženýma nohama… a vyfukovat kouř na všechny strany.“
 ---
 ![plakát scénář 3 alternativní](/media/2015/03/afis-scenario-3-alternativ.jpg)
 

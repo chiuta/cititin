@@ -1,6 +1,6 @@
 ---
 title: Oficina de teatro sensorial-labirinto e poesia sensorial em Cluj-Napoca
-summary: uma das oportunidades de explorar o teatro sensorial-labirinto e a poética sensorial. Uma das hipóteses de fazer parte do Lido em 🙂 detalhes do evento https://www.facebook.com/events/15294235
+summary: uma das oportunidades de explorar o teatro sensorial-labirinto e a poética sensorial. Uma das hipóteses de fazer parte do Lido em 🙂 detalhes do evento
 ---
 ![Oficina de teatro sensorial-labirinto e poesia sensorial em Cluj-Napoca](/media/2013/04/anunt-atelier-4.jpg)
 

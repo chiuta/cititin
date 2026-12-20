@@ -1,6 +1,6 @@
 ---
 title: Čitano u Knjiga o Apolodoru. prema Gellu Naumu u Focșaniju
-summary: Najveći čitatelj Opet je Apolodor. https://www.facebook.com/events/637498596352641/
+summary: Najveći čitatelj Opet je Apolodor.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

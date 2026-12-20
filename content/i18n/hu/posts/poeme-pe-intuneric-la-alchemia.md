@@ -1,6 +1,6 @@
 ---
 title: Sötétben írt költemények az Alchemiában
-summary: Az esemény részletei: http://www.facebook.com/events/156236027863394/
+summary: Az esemény részletei:
 ---
 ![Költemények a sötétben az Alchemiában](/media/2013/02/poeme-pe-intuneric.jpg)
 

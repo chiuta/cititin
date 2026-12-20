@@ -1,6 +1,6 @@
 ---
 title: 目を閉じて読むスピノザ、クルージュで。
-summary: ムゼウルイ広場 にキスを。 https://www.facebook.com/events/1498938723761951/
+summary: ムゼウルイ広場 にキスを。
 ---
 ![ポスター スピノザ](/media/2015/10/afis-spinoza.jpg)
 

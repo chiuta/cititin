@@ -1,6 +1,6 @@
 ---
 title: Citit Spinoza csukott szemmel Kolozsváron.
-summary: Puszi a Múzeum térnek. https://www.facebook.com/events/1498938723761951/
+summary: Puszi a Múzeum térnek.
 ---
 ![Spinoza plakát](/media/2015/10/afis-spinoza.jpg)
 

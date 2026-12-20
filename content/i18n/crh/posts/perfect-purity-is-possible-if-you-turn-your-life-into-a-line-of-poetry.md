@@ -1,6 +1,6 @@
 ---
 title: “Mukemmel saflıq mümkündir, eger hayatıñnı qan damlası menen yazılğan bir şiir mısraına çevirsediñ.”
-summary: Şiir ve başqa hiç bir şey. https://www.facebook.com/events/222704841268203
+summary: Şiir ve başqa hiç bir şey.
 ---
 ![“Mükemmel saflıq mümkündir, eger ömürüñni qan damlasınen yazılğan bir şiir satırına çevirsen.”](/media/2014/02/mishima-day-corect.jpg)
 

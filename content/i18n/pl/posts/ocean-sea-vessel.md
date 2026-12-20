@@ -1,6 +1,6 @@
 ---
 title: Ocean. Morze. Naczynie.
-summary: Woda w naczyniu jest błyszcząca; woda w morzu jest ciemna. Mała prawda ma słowa jasne; wielka prawda ma wielką ciszę. https://www.facebook.com/events/726154127415285/
+summary: Woda w naczyniu jest błyszcząca; woda w morzu jest ciemna. Mała prawda ma słowa jasne; wielka prawda ma wielką ciszę.
 ---
 ![Ocean. Morze. Naczynie.](/media/2014/03/tagore-final.jpg)
 

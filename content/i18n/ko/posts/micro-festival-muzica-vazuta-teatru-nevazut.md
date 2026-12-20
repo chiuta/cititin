@@ -1,6 +1,6 @@
 ---
 title: 마이크로 페스티벌. 보이는 음악 / 보이지 않는 연극
-summary: https://www.facebook.com/events/108692546250456/
+summary:
 ---
 ![afis-se8tembr10-mic](/media/2016/08/afis-se8tembr10-mic.jpg)
 

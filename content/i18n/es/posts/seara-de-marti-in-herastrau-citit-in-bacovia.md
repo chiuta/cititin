@@ -1,6 +1,6 @@
 ---
 title: cómo convertir una tarde lluviosa de martes en una hermosa tarde lluviosa de martes. Leído en Bacovia
-summary: 9 de abril, a las 19:30 detalles del evento y reservas aquí: https://www.facebook.com/events/175223285964034/
+summary: 9 de abril, a las 19:30 detalles del evento y reservas aquí:
 ---
 ![la tarde de martes en Herăstrău. Leído en Bacovia](/media/2013/04/afis-bacovia-21.jpg)
 

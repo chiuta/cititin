@@ -1,6 +1,6 @@
 ---
 title: Czytane w Minulescu
-summary: 11 maja, Slatina. Daję rzekom wdzięk gadów, Daję morzom spojrzenia fosforyzujące, A górom na horyzoncie – oblicza goryli, I jodłom na zboczach – pozy nieprzyzwoite. Szczegóły: https://www.facebook.
+summary: 11 maja, Slatina. Daję rzekom wdzięk gadów, Daję morzom spojrzenia fosforyzujące, A górom na horyzoncie – oblicza goryli, I jodłom na zboczach – pozy nieprzyzwoite. Szczegóły:
 ---
 ![Czytane w Minulescu](/media/2013/05/minulescu-slatina.jpg)
 

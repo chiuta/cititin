@@ -1,6 +1,6 @@
 ---
 title: akit nem érintett meg Fernando Pessoa költészete …
-summary: … jöjjön el, érintsük meg mi őt 🙂 https://www.facebook.com/events/682562581794320/
+summary: … jöjjön el, érintsük meg mi őt 🙂
 ---
 ![ki nem érintette meg Fernando Pessoa költészete ...](/media/2014/02/pessoa-cover-nou.jpg)
 

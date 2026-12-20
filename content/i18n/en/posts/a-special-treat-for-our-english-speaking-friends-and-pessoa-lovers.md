@@ -1,6 +1,6 @@
 ---
 title: A special treat for our English speaking friends and Pessoa lovers
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)
 

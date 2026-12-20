@@ -1,6 +1,6 @@
 ---
 title: hogyan változtass egy esős keddi estét egy szép esős keddi estévé. Olvas Be Bacovia
-summary: április 9., 19:30 az esemény részletei és időpontfoglalás itt: https://www.facebook.com/events/175223285964034/
+summary: április 9., 19:30 az esemény részletei és időpontfoglalás itt:
 ---
 ![keddi este a Herăstrăuban. Olvas Be Bacovia](/media/2013/04/afis-bacovia-21.jpg)
 

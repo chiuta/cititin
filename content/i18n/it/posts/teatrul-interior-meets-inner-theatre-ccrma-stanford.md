@@ -1,6 +1,6 @@
 ---
 title: Teatro interiore meets inner theatre @CCRMA Stanford
-summary: una performance con Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile e Adrian Ciglenean https://www.facebook.com/events/452561218414394
+summary: una performance con Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile e Adrian Ciglenean
 ---
 una performance con Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile e Adrian Ciglenean
 

@@ -1,6 +1,6 @@
 ---
 title: Spinoza mit geschlossenen Augen gelesen in Klausenburg.
-summary: Geküsst Museumsplatz. https://www.facebook.com/events/1498938723761951/
+summary: Geküsst Museumsplatz.
 ---
 ![Plakat Spinoza](/media/2015/10/afis-spinoza.jpg)
 

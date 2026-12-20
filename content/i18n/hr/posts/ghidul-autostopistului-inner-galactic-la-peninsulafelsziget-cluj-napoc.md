@@ -1,6 +1,6 @@
 ---
 title: Autostoperski vodič kroz Unutarnju galaksiju. Na Peninsula/Félsziget Cluj-Napoca.
-summary: O odgovorima na posljednja pitanja unutarnjeg svemira, o putu života kroz nas i o ponovnom pronalaženju. Sve je kazalište. Senzorno. Labirint. Pojedinosti o događaju: https://www.facebook.com/
+summary: O odgovorima na posljednja pitanja unutarnjeg svemira, o putu života kroz nas i o ponovnom pronalaženju. Sve je kazalište. Senzorno. Labirint. Pojedinosti o događaju:
 ---
 ![Autostoperski vodič kroz Inner-Galaksiju. Na Peninsula/Félsziget Cluj-Napoca.](/media/2013/07/1-afic899-peninsula-crc.jpg)
 

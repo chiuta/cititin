@@ -1,6 +1,6 @@
 ---
 title: Ćitino o Spinoza le phandle jakhenca ko Cluj.
-summary: Čumidam Pijaca le Muzeosqi. https://www.facebook.com/events/1498938723761951/
+summary: Čumidam Pijaca le Muzeosqi.
 ---
 ![afisi spinoza](/media/2015/10/afis-spinoza.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Atlantik'ten Karadeniz'e aşk. İçimizdeki şiir için
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Atlas Okyanusu'ndan Karadeniz'e aşk. İçimizdeki şiir için ](/media/2014/02/cover-2.jpg)
 

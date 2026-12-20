@@ -1,6 +1,6 @@
 ---
 title: Kazalište OM. Rađeno rukom u Rădăuțiju.
-summary: Čovjekov um je pozornica na kojoj svi ostali postaju glumci, rekao je besmrtni…Gambetta?! o čovjekovoj ruci i njegovoj strasti prema hand-madeu u subotu u Rădăuțiju, za one u blizini https://www.face
+summary: Čovjekov um je pozornica na kojoj svi ostali postaju glumci, rekao je besmrtni…Gambetta?! o čovjekovoj ruci i njegovoj strasti prema hand-madeu u subotu u Rădăuțiju, za one u blizini
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: alandala secundum Nichitam
-summary: sabbato hora VII ”e mente mea periisti! in cor meum redi!” https://www.facebook.com/events/774673355982902/
+summary: sabbato hora VII ”e mente mea periisti! in cor meum redi!”
 ---
 ![tabula temere](/media/2015/05/afis-alandala.jpg)
 

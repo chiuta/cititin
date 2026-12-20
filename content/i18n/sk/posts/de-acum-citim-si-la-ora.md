@@ -1,6 +1,6 @@
 ---
 title: Odteraz čítame aj na hodine
-summary: Čítané v Hodina rumunčiny, vo Focșani, 6. mája o 12:30 Pedagogické lýceum Spiru Haret vo Focșani, na pozvanie Ion. Učiteľka Carmen Ion. Podrobnosti o udalosti: https://www.facebook.com/events/367659076669
+summary: Čítané v Hodina rumunčiny, vo Focșani, 6. mája o 12:30 Pedagogické lýceum Spiru Haret vo Focșani, na pozvanie Ion. Učiteľka Carmen Ion. Podrobnosti o udalosti:
 ---
 ![Odteraz čítame aj na hodine](/media/2013/06/ora-de-romana-cover.jpg)
 

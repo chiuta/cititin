@@ -1,6 +1,6 @@
 ---
 title: kogo nie dotknęła poezja Fernanda Pessoi …
-summary: … niech przyjdzie, a my go dotkniemy 🙂 https://www.facebook.com/events/682562581794320/
+summary: … niech przyjdzie, a my go dotkniemy 🙂
 ---
 ![kto nie został dotknięty poezją Fernando Pessoi ...](/media/2014/02/pessoa-cover-nou.jpg)
 

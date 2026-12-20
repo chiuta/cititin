@@ -1,6 +1,6 @@
 ---
 title: Amo de Atlantiko ĝis la Nigra Maro. Por la poezio en ni
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Amo de Atlantiko ĝis la Nigra Maro. Por la poezio en ni ](/media/2014/02/cover-2.jpg)
 

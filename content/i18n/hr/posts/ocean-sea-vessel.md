@@ -1,6 +1,6 @@
 ---
 title: Ocean. More. Posuda.
-summary: Voda u posudi je svjetlucava; voda u moru je tamna. Mala istina ima jasne riječi; velika istina ima veliku šutnju. https://www.facebook.com/events/726154127415285/
+summary: Voda u posudi je svjetlucava; voda u moru je tamna. Mala istina ima jasne riječi; velika istina ima veliku šutnju.
 ---
 ![Ocean. More. Posuda.](/media/2014/03/tagore-final.jpg)
 

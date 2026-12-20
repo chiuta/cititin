@@ -1,6 +1,6 @@
 ---
 title: Punëtori e vogël. Nga poezia e çastit të tanishëm te poetika shqisore.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![punëtori](/media/2015/05/atelier.jpg)
 

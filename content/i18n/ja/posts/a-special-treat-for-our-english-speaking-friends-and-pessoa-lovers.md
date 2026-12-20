@@ -1,6 +1,6 @@
 ---
 title: 英語を話すお友達とペソア好きの皆さんへの特別なお楽しみ
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)
 

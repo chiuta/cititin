@@ -1,6 +1,6 @@
 ---
 title: Spinoza közler yumuq oqulğan Kolojvar’da.
-summary: Muzey Meydanı’nı öptik. https://www.facebook.com/events/1498938723761951/
+summary: Muzey Meydanı’nı öptik.
 ---
 ![spinoza afişası](/media/2015/10/afis-spinoza.jpg)
 

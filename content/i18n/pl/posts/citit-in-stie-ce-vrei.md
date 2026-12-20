@@ -1,6 +1,6 @@
 ---
 title: Czytane w wie, czego chcesz
-summary: Morrison po ciemku. W salonie Teatr Salonowy. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts szczegóły wydarzenia tutaj: http://www.facebook.com/events/300248336770531/
+summary: Morrison po ciemku. W salonie Teatr Salonowy. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts szczegóły wydarzenia tutaj:
 ---
 ![Czytane w wie, czego chcesz](/media/2013/03/morrison.jpg)
 

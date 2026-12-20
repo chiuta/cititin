@@ -1,6 +1,6 @@
 ---
 title: Małe warsztaty. Od poezji chwili obecnej do poetyki sensorycznej.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![warsztaty](/media/2015/05/atelier.jpg)
 

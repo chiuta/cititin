@@ -1,6 +1,6 @@
 ---
 title: Workshop für sinnliches Labyrinththeater und sinnliche Poesie in Klausenburg
-summary: eine der Gelegenheiten, das sinnliche Labyrinththeater und die sinnliche Poetik zu erkunden. Eine der Chancen, Teil von Gelesen In zu werden 🙂 Details zur Veranstaltung https://www.facebook.com/events/15294235
+summary: eine der Gelegenheiten, das sinnliche Labyrinththeater und die sinnliche Poetik zu erkunden. Eine der Chancen, Teil von Gelesen In zu werden 🙂 Details zur Veranstaltung
 ---
 ![Workshop für sensorisches Labyrinththeater und sensorische Poesie in Klausenburg](/media/2013/04/anunt-atelier-4.jpg)
 

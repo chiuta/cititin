@@ -1,6 +1,6 @@
 ---
 title: Workshop a štúdium imerzívneho spektákla
-summary: Je to imerzívne, keď ti zoberie 7 hodín z bingeovania a telefónu cez víkend, ale drží ťa sviežeho celý nasledujúci týždeň. Je to imerzívne, pretože ťa vtiahne do iného príbehu. https://fb.me/e/699ge3uYJ
+summary: Je to imerzívne, keď ti zoberie 7 hodín z bingeovania a telefónu cez víkend, ale drží ťa sviežeho celý nasledujúci týždeň. Je to imerzívne, pretože ťa vtiahne do iného príbehu.
 ---
 Je to imerzívne, keď ti zoberie 7 hodín z bingeovania a telefónu cez víkend, ale drží ťa sviežeho celý nasledujúci týždeň. Je to imerzívne, pretože ťa vtiahne do iného príbehu.
 

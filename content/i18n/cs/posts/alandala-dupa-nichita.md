@@ -1,6 +1,6 @@
 ---
 title: alandala podle Nichity
-summary: v sobotu v 7 „zmizel jsi z mé mysli! vrať se mi do srdce!“ https://www.facebook.com/events/774673355982902/
+summary: v sobotu v 7 „zmizel jsi z mé mysli! vrať se mi do srdce!“
 ---
 ![plakát alandala](/media/2015/05/afis-alandala.jpg)
 

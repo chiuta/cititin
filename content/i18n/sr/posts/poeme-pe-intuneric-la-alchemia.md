@@ -1,6 +1,6 @@
 ---
 title: Песме у мраку у Алкемија
-summary: Детаљи о догађају: http://www.facebook.com/events/156236027863394/
+summary: Детаљи о догађају:
 ---
 ![Песме у мраку у Алкемија](/media/2013/02/poeme-pe-intuneric.jpg)
 

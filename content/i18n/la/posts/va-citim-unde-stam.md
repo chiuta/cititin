@@ -1,6 +1,6 @@
 ---
 title: vos legimus ubi stamus
-summary: legimus XVI homines in margine urbis die Iovis ab hora VIII et deinde eos dimittimus in magistrale IMGB-Pipera directe a statione metro Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276
+summary: legimus XVI homines in margine urbis die Iovis ab hora VIII et deinde eos dimittimus in magistrale IMGB-Pipera directe a statione metro Dimitrie Leonida. Should be fun for everyone
 ---
 ![lectum in unde stam a4 finalis](/media/2016/08/citit-in-unde-stam-a4-final.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Gelesen In Das Buch mit Apolodor, nach Gellu Naum in Fokschan
-summary: Der größte Leser ist wiederum Apolodor. https://www.facebook.com/events/637498596352641/
+summary: Der größte Leser ist wiederum Apolodor.
 ---
 ![Plakat-gelesen in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

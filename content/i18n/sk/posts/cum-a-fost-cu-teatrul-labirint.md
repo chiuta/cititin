@@ -1,6 +1,6 @@
 ---
 title: ako to bolo s divadlom-labyrintom
-summary: (znovu)rozprávané po 10 rokoch večným dospievajúcim. Držte sa nite, nasleduje Múzeum roľníka a potom minotaurus! Z Focșani. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: (znovu)rozprávané po 10 rokoch večným dospievajúcim. Držte sa nite, nasleduje Múzeum roľníka a potom minotaurus! Z Focșani.
 ---
 (znovu)rozprávané po 10 rokoch večným dospievajúcim. Držte sa nite, nasleduje Múzeum roľníka a potom minotaurus! Z Focșani.
 

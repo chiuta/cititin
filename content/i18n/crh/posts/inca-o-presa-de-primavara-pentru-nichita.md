@@ -1,6 +1,6 @@
 ---
 title: bir daa baarlıq presı. Nichita içün.
-summary: ”Yalıñız kendini bilgen öle, yalıñız kendine şayat olğan doğa.” https://www.facebook.com/events/1615937561996420/
+summary: ”Yalıñız kendini bilgen öle, yalıñız kendine şayat olğan doğa.”
 ---
 ”Yalıñız kendini bilgen öle,  
 

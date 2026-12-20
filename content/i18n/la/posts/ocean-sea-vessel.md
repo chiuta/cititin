@@ -1,6 +1,6 @@
 ---
 title: Oceanus. Mare. Vas.
-summary: Aqua in vase fulget; aqua in mari obscura est. Parva veritas verba claras habet; magna veritas magnum silentium. https://www.facebook.com/events/726154127415285/
+summary: Aqua in vase fulget; aqua in mari obscura est. Parva veritas verba claras habet; magna veritas magnum silentium.
 ---
 ![Oceanus. Mare. Navis.](/media/2014/03/tagore-final.jpg)
 

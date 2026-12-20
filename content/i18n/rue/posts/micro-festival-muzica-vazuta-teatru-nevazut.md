@@ -1,6 +1,6 @@
 ---
 title: мікро-фестіваль. музика видна / театр невидный
-summary: https://www.facebook.com/events/108692546250456/
+summary:
 ---
 ![афіша se8tembr10 мале](/media/2016/08/afis-se8tembr10-mic.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Lido em Cluj: Nichita.
-summary: domingo em Cluj Napoca, no Piano Cazola. os detalhes do evento aqui: http://www.facebook.com/events/514805235238184/
+summary: domingo em Cluj Napoca, no Piano Cazola. os detalhes do evento aqui:
 ---
 ![Lido em Cluj: Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
 

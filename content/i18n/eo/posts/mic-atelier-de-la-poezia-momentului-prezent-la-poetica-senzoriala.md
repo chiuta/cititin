@@ -1,6 +1,6 @@
 ---
 title: Malgranda laborejo. De la poezio de la nuna momento al senta poetiko.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![atelier](/media/2015/05/atelier.jpg)
 

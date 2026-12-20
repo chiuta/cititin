@@ -1,6 +1,6 @@
 ---
 title: Olvas Be Az Apolodor-könyv. Gellu Naum nyomán Foksányban
-summary: A legnagyobb olvasó Még mindig Apolodor. https://www.facebook.com/events/637498596352641/
+summary: A legnagyobb olvasó Még mindig Apolodor.
 ---
 ![Olvas Be Apolodor-plakát](/media/2015/10/afis-citit-in-apolodor.jpg)
 

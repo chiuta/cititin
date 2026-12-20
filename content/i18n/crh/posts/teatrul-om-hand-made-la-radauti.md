@@ -1,6 +1,6 @@
 ---
 title: İNSAN Tiyatrosı. Radauți'de qol işi.
-summary: İnsan aqılı – diger er kes aktyor olğan bir sahnedir, dep aytqan ölmez…Gambetta?! insannıñ eli ve hand-made'ge olğan sevgisi aqqında cumartesi Radauți'de, o tarafta bulunğanlar içün https://www.face
+summary: İnsan aqılı – diger er kes aktyor olğan bir sahnedir, dep aytqan ölmez…Gambetta?! insannıñ eli ve hand-made'ge olğan sevgisi aqqında cumartesi Radauți'de, o tarafta bulunğanlar içün
 ---
 ![AFİŞ-İNSAN-TİYATROSI-QOL](/media/2015/09/afis-teatru-om-mana.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Kolozsváron, Olvas Be az utca költészetében.
-summary: az esemény részletei itt: http://www.facebook.com/events/540497285982934/
+summary: az esemény részletei itt:
 ---
 ![plakát 4](/media/2013/02/afis-4.jpg)
 

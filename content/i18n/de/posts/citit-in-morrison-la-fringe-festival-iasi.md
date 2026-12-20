@@ -1,6 +1,6 @@
 ---
 title: Gelesen In Morrison beim Fringe Festival, Jassy
-summary: Abend sinnlicher Poesie Gelesen In & Teatrul de Sufragerie. Sonntag, in Jassy. Zweimal, damit es alle erreicht 🙂 Details zur Veranstaltung: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: Abend sinnlicher Poesie Gelesen In & Teatrul de Sufragerie. Sonntag, in Jassy. Zweimal, damit es alle erreicht 🙂 Details zur Veranstaltung:
 ---
 ![Gelesen In Morrison beim Fringe Festival, Jassy](/media/2013/06/morrison.jpg)
 

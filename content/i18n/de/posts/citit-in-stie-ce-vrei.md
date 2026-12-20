@@ -1,6 +1,6 @@
 ---
 title: Gelesen In weiß, was du willst
-summary: Morrison im Dunkeln. Im Wohnzimmer des Teatrul de Sufragerie. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts Details zur Veranstaltung hier: http://www.facebook.com/events/300248336770531/
+summary: Morrison im Dunkeln. Im Wohnzimmer des Teatrul de Sufragerie. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts Details zur Veranstaltung hier:
 ---
 ![Gelesen In weiß, was du willst](/media/2013/03/morrison.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: quisquis a poesi Fernando Pessoa tactus non est …
-summary: … veniat, ut eum nos tangamus 🙂 https://www.facebook.com/events/682562581794320/
+summary: … veniat, ut eum nos tangamus 🙂
 ---
 ![quis non tactus est poesi Fernando Pessoa ...](/media/2014/02/pessoa-cover-nou.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Gözler kapalı Spinoza okuması, Cluj'da.
-summary: Müze Meydanı öpüldü. https://www.facebook.com/events/1498938723761951/
+summary: Müze Meydanı öpüldü.
 ---
 ![afiş spinoza](/media/2015/10/afis-spinoza.jpg)
 

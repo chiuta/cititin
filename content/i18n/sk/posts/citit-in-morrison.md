@@ -1,6 +1,6 @@
 ---
 title: Čítané v Morrison
-summary: v sobotu, v Obývačkové divadlo. Podrobnosti o udalosti tu: http://www.facebook.com/events/597133500300652/
+summary: v sobotu, v Obývačkové divadlo. Podrobnosti o udalosti tu:
 ---
 ![Čítané v Morrison](/media/2013/02/jim-morrison.jpg)
 

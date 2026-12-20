@@ -1,6 +1,6 @@
 ---
 title: ni legas spacon
-summary: La persona spaco, la imaga spaco, la arkitektura spaco, la malplena spaco, la poezia spaco Capitol. Dankon al Save or Cancel pro la okazo, detaloj kaj rezervoj (limigitaj lokoj) ĉi tie: https://www.fac
+summary: La persona spaco, la imaga spaco, la arkitektura spaco, la malplena spaco, la poezia spaco Capitol. Dankon al Save or Cancel pro la okazo, detaloj kaj rezervoj (limigitaj lokoj) ĉi tie:
 ---
 ![afiŝo ĉapitro](/media/2016/09/afis-capitol.png)
 

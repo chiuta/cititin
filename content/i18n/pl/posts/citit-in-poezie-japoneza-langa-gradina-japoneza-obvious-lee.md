@@ -1,6 +1,6 @@
 ---
 title: Czytane w Poezja Japońska. Obok Ogrodu Japońskiego (oczywiście :)
-summary: Gniazda uwite świstunki śpiewają w krzewach Czytane w Poezja Japońska. 9 maja. Godz. 7:30. Park Herastrau szczegóły wydarzenia https://www.facebook.com/events/187410098078491/
+summary: Gniazda uwite świstunki śpiewają w krzewach Czytane w Poezja Japońska. 9 maja. Godz. 7:30. Park Herastrau szczegóły wydarzenia
 ---
 ![Czytane w Poezja japońska. Obok Ogrodu Japońskiego (oczywiście :)](/media/2013/05/poezie-japonezc483.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: 从大西洋到黑海的爱。献给我们心中的诗
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![从大西洋到黑海的爱。献给我们内心的诗 ](/media/2014/02/cover-2.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Poèmes dans le noir à Alchemia
-summary: Détails de l’événement : http://www.facebook.com/events/156236027863394/
+summary: Détails de l’événement :
 ---
 ![Poèmes dans le noir à Alchemia](/media/2013/02/poeme-pe-intuneric.jpg)
 

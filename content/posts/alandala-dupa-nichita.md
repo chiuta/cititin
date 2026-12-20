@@ -2,7 +2,7 @@
 title: alandala după Nichita
 date: 2015-05-27
 tags: Administrative
-summary: sâmbătă la 7 ”pieri din mintea mea! revino-mi în inimă!” https://www.facebook.com/events/774673355982902/
+summary: sâmbătă la 7 ”pieri din mintea mea! revino-mi în inimă!”
 cover: /media/2015/05/afis-alandala.jpg
 source: https://cititin.wordpress.com/2015/05/27/alandala-dupa-nichita/
 draft: false

@@ -1,6 +1,6 @@
 ---
 title: 给讲英语的朋友和佩索阿爱好者的特别礼物
-summary: https://www.facebook.com/events/976443689065064/
+summary:
 ---
 ![pessoa-person](/media/2015/09/pessoa-person.jpg)
 

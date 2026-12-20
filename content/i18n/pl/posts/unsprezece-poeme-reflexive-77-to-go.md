@@ -1,6 +1,6 @@
 ---
 title: jedenaście wierszy refleksyjnych (77 to go…)
-summary: spektakl poezji sensorycznej w ramach projektu No.88 w ArtYourself Gallery https://www.facebook.com/events/1784308445128329/
+summary: spektakl poezji sensorycznej w ramach projektu No.88 w ArtYourself Gallery
 ---
 ![plakat czytane w reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Básně ve tmě v Alchemii
-summary: Podrobnosti o události: http://www.facebook.com/events/156236027863394/
+summary: Podrobnosti o události:
 ---
 ![Básně potmě v Alchemii](/media/2013/02/poeme-pe-intuneric.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: kiel estis kun la labirinta teatro
-summary: (re)rakontita post 10 jaroj de eterna adoleskulo. Restu ĉe la fadeno, sekvas la muzeo de la kamparano kaj poste minotaŭro! De Focșani. https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf
+summary: (re)rakontita post 10 jaroj de eterna adoleskulo. Restu ĉe la fadeno, sekvas la muzeo de la kamparano kaj poste minotaŭro! De Focșani.
 ---
 (re)rakontita post 10 jaroj de eterna adoleskulo. Restu ĉe la fadeno, sekvas la muzeo de la kamparano kaj poste minotaŭro! De Focșani.
 

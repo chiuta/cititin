@@ -1,6 +1,6 @@
 ---
 title: Читаем В Книга об Аполодоре. по Гелу Науму во Фокшани
-summary: Величайший читатель — всё тот же Аполодор. https://www.facebook.com/events/637498596352641/
+summary: Величайший читатель — всё тот же Аполодор.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 

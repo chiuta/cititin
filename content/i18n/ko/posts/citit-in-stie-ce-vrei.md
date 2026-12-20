@@ -1,6 +1,6 @@
 ---
 title: 속 읽기 당신이 원하는 걸 알아요
-summary: 어둠 속의 모리슨. 거실 극장의 거실에서. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts 행사 자세히 보기: http://www.facebook.com/events/300248336770531/
+summary: 어둠 속의 모리슨. 거실 극장의 거실에서. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts 행사 자세히 보기:
 ---
 ![속 읽기 네가 원하는 걸 알아](/media/2013/03/morrison.jpg)
 

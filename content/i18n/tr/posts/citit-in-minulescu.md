@@ -1,6 +1,6 @@
 ---
 title: Okundu Minulescu
-summary: 11 Mayıs, Slatina. Nehirlere sürüngen zarafeti veririm, denizlere fosforlu bakışlar, ufuktaki dağlara goril görünümleri, yamaçlardaki çamlara da ayıp duruşlar. Ayrıntılar: https://www.facebook.
+summary: 11 Mayıs, Slatina. Nehirlere sürüngen zarafeti veririm, denizlere fosforlu bakışlar, ufuktaki dağlara goril görünümleri, yamaçlardaki çamlara da ayıp duruşlar. Ayrıntılar:
 ---
 ![Okundu Minulescu](/media/2013/05/minulescu-slatina.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Lectum In Morrison apud Fringe Festival, Iassii
-summary: vespera poesis sensualis Lectum In & Theatrum Conclavis. Die Dominico, Iassii. Bis, ut ad omnes perveniat 🙂 singula eventus: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: vespera poesis sensualis Lectum In & Theatrum Conclavis. Die Dominico, Iassii. Bis, ut ad omnes perveniat 🙂 singula eventus:
 ---
 ![Lectum In Morrison in Fringe Festival, Iassii](/media/2013/06/morrison.jpg)
 

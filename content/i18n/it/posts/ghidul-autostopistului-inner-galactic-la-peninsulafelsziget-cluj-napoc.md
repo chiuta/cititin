@@ -1,6 +1,6 @@
 ---
 title: Guida Galattica per gli Autostoppisti Interiori. Al Peninsula/Félsziget Cluj-Napoca.
-summary: Sulle risposte alle domande ultime dell'universo interiore, sul cammino della vita in noi e sul ritrovarsi. Tutto è teatro. Sensoriale. Labirinto. Dettagli dell'evento: https://www.facebook.com/
+summary: Sulle risposte alle domande ultime dell'universo interiore, sul cammino della vita in noi e sul ritrovarsi. Tutto è teatro. Sensoriale. Labirinto. Dettagli dell'evento:
 ---
 ![Guida dell'autostoppista inter-galattico. Al Peninsula/Félsziget Cluj-Napoca.](/media/2013/07/1-afic899-peninsula-crc.jpg)
 

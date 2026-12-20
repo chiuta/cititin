@@ -2,7 +2,7 @@
 title: vă citim unde stăm
 date: 2016-08-11
 tags: Administrative
-summary: citim 16 oameni la marginea orașului joi de la 8 și apoi le dăm drumul pe magistrala IMGB-Pipera direct de la metrou Dimitrie Leonida. Should be fun for everyone https://www.facebook.com/events/220276
+summary: citim 16 oameni la marginea orașului joi de la 8 și apoi le dăm drumul pe magistrala IMGB-Pipera direct de la metrou Dimitrie Leonida. Should be fun for everyone
 cover: /media/2016/08/citit-in-unde-stam-a4-final.jpg
 source: https://cititin.wordpress.com/2016/08/11/va-citim-unde-stam/
 draft: false

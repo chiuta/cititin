@@ -1,6 +1,6 @@
 ---
 title: Legita En Minulescu
-summary: la 11-a de majo, Slatina. Mi donas al riveroj gracion de reptilioj, Mi donas al maroj fosforeskajn rigardojn, Kaj al la montoj en la horizonto, aspektojn de gorilo, Kaj al la abioj, sur la deklivoj, maldecajn pozojn. Detaloj: https://www.facebook.
+summary: la 11-a de majo, Slatina. Mi donas al riveroj gracion de reptilioj, Mi donas al maroj fosforeskajn rigardojn, Kaj al la montoj en la horizonto, aspektojn de gorilo, Kaj al la abioj, sur la deklivoj, maldecajn pozojn. Detaloj:
 ---
 ![Legita En Minulescu](/media/2013/05/minulescu-slatina.jpg)
 

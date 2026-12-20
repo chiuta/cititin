@@ -1,6 +1,6 @@
 ---
 title: Čitano u Morrison na Fringe Festivalu, Jaši
-summary: večer osjetilne poezije Čitano u & Kazalište dnevne sobe. U nedjelju, u Jašiju. Dvaput, da stigne do svih 🙂 pojedinosti o događaju: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: večer osjetilne poezije Čitano u & Kazalište dnevne sobe. U nedjelju, u Jašiju. Dvaput, da stigne do svih 🙂 pojedinosti o događaju:
 ---
 ![Čitano u Morrison na Fringe Festivalu, Jaši](/media/2013/06/morrison.jpg)
 

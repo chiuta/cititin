@@ -1,6 +1,6 @@
 ---
 title: El Poder del Amor
-summary: es como el agua de la ducha. La presión nunca es la deseada y aunque «quieras llevarlo con calma» solo te sirve agua helada o hirviendo. Mañana desde las 7:30 aquí https://www.facebook.com/events/498053424426309/
+summary: es como el agua de la ducha. La presión nunca es la deseada y aunque «quieras llevarlo con calma» solo te sirve agua helada o hirviendo. Mañana desde las 7:30 aquí
 ---
 es como el agua de la ducha. La presión nunca es la deseada y aunque «quieras llevarlo con calma» solo te sirve agua helada o hirviendo.
 

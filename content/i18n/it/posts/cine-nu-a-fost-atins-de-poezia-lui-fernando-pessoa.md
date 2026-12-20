@@ -1,6 +1,6 @@
 ---
 title: chi non è stato toccato dalla poesia di Fernando Pessoa …
-summary: … venga, che lo tocchiamo noi 🙂 https://www.facebook.com/events/682562581794320/
+summary: … venga, che lo tocchiamo noi 🙂
 ---
 ![chi non è stato toccato dalla poesia di Fernando Pessoa ...](/media/2014/02/pessoa-cover-nou.jpg)
 

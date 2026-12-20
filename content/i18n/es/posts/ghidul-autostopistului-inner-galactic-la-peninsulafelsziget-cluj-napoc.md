@@ -1,6 +1,6 @@
 ---
 title: Guía del Autoestopista Inner-Galáctico. En Peninsula/Félsziget Cluj-Napoca.
-summary: Sobre respuestas a las preguntas últimas del universo interior, sobre el camino de la vida a través de nosotros y sobre el reencuentro. Todo es teatro. Sensorial. Laberinto. Detalles del evento: https://www.facebook.com/
+summary: Sobre respuestas a las preguntas últimas del universo interior, sobre el camino de la vida a través de nosotros y sobre el reencuentro. Todo es teatro. Sensorial. Laberinto. Detalles del evento:
 ---
 ![La guía del autoestopista inner-galáctico. En Peninsula/Félsziget, Cluj-Napoca.](/media/2013/07/1-afic899-peninsula-crc.jpg)
 

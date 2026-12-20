@@ -1,6 +1,6 @@
 ---
 title: Čteno v Gellu Naum v Carol 53
-summary: začínáme číst surrealisticky. tady je odkaz na událost http://www.facebook.com/events/450268438375195/
+summary: začínáme číst surrealisticky. tady je odkaz na událost
 ---
 ![Čteno v Gellu Naum v Carol 53](/media/2013/02/citit-in-naum.jpg)
 

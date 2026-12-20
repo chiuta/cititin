@@ -1,6 +1,6 @@
 ---
 title: Amore dall'Atlantico fino al Mar Nero. Per la poesia che è in noi
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Amore dall'Atlantico al Mar Nero. Per la poesia che è in noi ](/media/2014/02/cover-2.jpg)
 

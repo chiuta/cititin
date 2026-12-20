@@ -1,6 +1,6 @@
 ---
 title: Ljubav od Atlantika do Crnog mora. Za poeziju u nama
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Ljubav od Atlantika do Crnog mora. Za poeziju u nama ](/media/2014/02/cover-2.jpg)
 

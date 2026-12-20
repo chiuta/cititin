@@ -1,6 +1,6 @@
 ---
 title: Amor do Atlântico ao Mar Negro. Pela poesia que há em nós
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Amor do Atlântico ao Mar Negro. Para a poesia que há em nós ](/media/2014/02/cover-2.jpg)
 

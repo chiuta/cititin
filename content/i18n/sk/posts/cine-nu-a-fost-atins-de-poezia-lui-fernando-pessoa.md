@@ -1,6 +1,6 @@
 ---
 title: kto sa nedotkol poézie Fernanda Pessou …
-summary: … nech príde, aby sme sa ho dotkli my 🙂 https://www.facebook.com/events/682562581794320/
+summary: … nech príde, aby sme sa ho dotkli my 🙂
 ---
 ![kto nebol dotknutý poéziou Fernanda Pessoa ...](/media/2014/02/pessoa-cover-nou.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Знакомство с внутренним театром в ККРМА Стэнфорда. Воркшоп + спектакль
-summary: ссылка на событие здесь: https://ccrma.stanford.edu/events/case-study-romanian-avant-garde-interdisciplinary-workshop-performance
+summary: ссылка на событие здесь:
 ---
 ссылка на событие здесь:
 

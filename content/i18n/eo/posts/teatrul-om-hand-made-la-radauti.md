@@ -1,6 +1,6 @@
 ---
 title: Teatro OM. Mane farita en Rădăuți.
-summary: La homa menso estas scenejo sur kiu ĉiuj aliaj fariĝas aktoroj, diris la senmortulo…Gambetta?! pri la homa mano kaj ĝia pasio por hand-made sabate en Rădăuți, por kiu estas en la regiono https://www.facebook.com/events/951996521533470/
+summary: La homa menso estas scenejo sur kiu ĉiuj aliaj fariĝas aktoroj, diris la senmortulo…Gambetta?! pri la homa mano kaj ĝia pasio por hand-made sabate en Rădăuți, por kiu estas en la regiono
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

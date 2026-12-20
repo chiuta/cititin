@@ -1,6 +1,6 @@
 ---
 title: Szerelem az Atlanti-óceántól a Fekete-tengerig. A bennünk élő költészetért
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Szerelem az Atlanti-óceántól a Fekete-tengerig. A bennünk élő költészetért ](/media/2014/02/cover-2.jpg)
 

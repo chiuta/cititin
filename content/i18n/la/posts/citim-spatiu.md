@@ -1,6 +1,6 @@
 ---
 title: legimus spatium
-summary: Spatium personale, spatium imaginarium, spatium architectonicum, spatium vacuum, spatium poeticum Capitol. Gratias agimus Save or Cancel pro occasione, singula et reservationes (loca limitata) hic: https://www.fac
+summary: Spatium personale, spatium imaginarium, spatium architectonicum, spatium vacuum, spatium poeticum Capitol. Gratias agimus Save or Cancel pro occasione, singula et reservationes (loca limitata) hic:
 ---
 ![tabula caput](/media/2016/09/afis-capitol.png)
 

@@ -1,6 +1,6 @@
 ---
 title: Láska od Atlantiku až po Čierne more. Pre poéziu v nás
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Láska od Atlantiku po Čierne more. Pre poéziu v nás ](/media/2014/02/cover-2.jpg)
 

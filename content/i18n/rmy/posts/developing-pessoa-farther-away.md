@@ -1,6 +1,6 @@
 ---
 title: Bararel o Pessoa (maj dur)
-summary: Te kames si e nevinovatipe baro, Thaj e jekh nevinovatipe si te na gindines… https://www.facebook.com/events/1462344170645584
+summary: Te kames si e nevinovatipe baro, Thaj e jekh nevinovatipe si te na gindines…
 ---
 ![Developing Pessoa (maj dur)](/media/2014/02/pessoa-cover-2.jpg)
 

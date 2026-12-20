@@ -1,6 +1,6 @@
 ---
 title: edhe një shtypëse pranvere. për nichitën.
-summary: ”Vdes vetëm ai që e njeh veten, lind vetëm ai që është dëshmitar i vetvetes.” https://www.facebook.com/events/1615937561996420/
+summary: ”Vdes vetëm ai që e njeh veten, lind vetëm ai që është dëshmitar i vetvetes.”
 ---
 ”Vdes vetëm ai që e njeh veten,  
 

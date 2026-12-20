@@ -2,7 +2,7 @@
 title: Citit În Morrison
 date: 2013-02-07
 tags: Administrative
-summary: sâmbătă, la Teatrul de Sufragerie. Detaliile evenimentului aici: http://www.facebook.com/events/597133500300652/
+summary: sâmbătă, la Teatrul de Sufragerie. Detaliile evenimentului aici:
 cover: /media/2013/02/jim-morrison.jpg
 source: https://cititin.wordpress.com/2013/02/07/citit-in-morrison/
 draft: false

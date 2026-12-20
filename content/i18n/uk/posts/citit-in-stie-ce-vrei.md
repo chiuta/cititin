@@ -1,6 +1,6 @@
 ---
 title: Читано в знає, чого ти хочеш
-summary: Моррісон у темряві. У вітальні Театр вітальні. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts подробиці події тут: http://www.facebook.com/events/300248336770531/
+summary: Моррісон у темряві. У вітальні Театр вітальні. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts подробиці події тут:
 ---
 ![Читано в знає, чого ти хочеш](/media/2013/03/morrison.jpg)
 

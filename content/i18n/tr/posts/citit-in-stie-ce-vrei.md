@@ -1,6 +1,6 @@
 ---
 title: Okundu ne istediğini biliyor
-summary: Karanlıkta Morrison. Oturma Odası Tiyatrosu'nun oturma odasında. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts etkinlik ayrıntıları burada: http://www.facebook.com/events/300248336770531/
+summary: Karanlıkta Morrison. Oturma Odası Tiyatrosu'nun oturma odasında. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts etkinlik ayrıntıları burada:
 ---
 ![Okundu ne istediğini bilir](/media/2013/03/morrison.jpg)
 

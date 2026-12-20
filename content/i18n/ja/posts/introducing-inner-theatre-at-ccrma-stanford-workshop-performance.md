@@ -1,6 +1,6 @@
 ---
 title: スタンフォードCCRMAでインナー・シアターを紹介。ワークショップ+パフォーマンス
-summary: イベントへのリンクはこちら: https://ccrma.stanford.edu/events/case-study-romanian-avant-garde-interdisciplinary-workshop-performance
+summary: イベントへのリンクはこちら:
 ---
 イベントへのリンクはこちら:
 

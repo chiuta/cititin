@@ -1,6 +1,6 @@
 ---
 title: orf eu y eu ridice
-summary: orfeo y eurídice, un performance sensorial sobre la huida tras la imagen y la nostalgia del contenido. En el Teatro Apropo. https://m.facebook.com/events/903203933400531
+summary: orfeo y eurídice, un performance sensorial sobre la huida tras la imagen y la nostalgia del contenido. En el Teatro Apropo.
 ---
 orf**eo y eu**rídice, un performance sensorial sobre la huida tras la imagen y la nostalgia del contenido. En el Teatro Apropo.
 

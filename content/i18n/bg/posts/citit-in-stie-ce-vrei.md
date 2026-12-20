@@ -1,6 +1,6 @@
 ---
 title: Четено в знае какво искаш
-summary: Морисън в тъмното. В хола на Театър на всекидневната. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts подробности за събитието тук: http://www.facebook.com/events/300248336770531/
+summary: Морисън в тъмното. В хола на Театър на всекидневната. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts подробности за събитието тук:
 ---
 ![Четено в знае какво искаш](/media/2013/03/morrison.jpg)
 

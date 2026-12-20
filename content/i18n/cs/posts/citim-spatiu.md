@@ -1,6 +1,6 @@
 ---
 title: čteme prostor
-summary: Osobní prostor, imaginární prostor, architektonický prostor, prázdný prostor, poetický prostor Capitol. Děkujeme Save or Cancel za příležitost, podrobnosti a rezervace (omezený počet míst) zde: https://www.fac
+summary: Osobní prostor, imaginární prostor, architektonický prostor, prázdný prostor, poetický prostor Capitol. Děkujeme Save or Cancel za příležitost, podrobnosti a rezervace (omezený počet míst) zde:
 ---
 ![plakát kapitola](/media/2016/09/afis-capitol.png)
 

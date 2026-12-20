@@ -1,6 +1,6 @@
 ---
 title: İç-Galaktik Otostopçu Rehberi. Peninsula/Félsziget Cluj-Napoca'da.
-summary: İç evrenin nihai sorularına verilen yanıtlar, içimizden geçen yaşam yolu ve yeniden buluşma üzerine. Her şey tiyatro. Duyusal. Labirent. Etkinlik ayrıntıları: https://www.facebook.com/
+summary: İç evrenin nihai sorularına verilen yanıtlar, içimizden geçen yaşam yolu ve yeniden buluşma üzerine. Her şey tiyatro. Duyusal. Labirent. Etkinlik ayrıntıları:
 ---
 ![İç-Galaktik Otostopçunun Rehberi. Cluj-Napoca'da Peninsula/Félsziget'te.](/media/2013/07/1-afic899-peninsula-crc.jpg)
 

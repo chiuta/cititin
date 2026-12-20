@@ -1,6 +1,6 @@
 ---
 title: kdo se nedotkl poezie Fernanda Pessoy …
-summary: … ať přijde, my se ho dotkneme 🙂 https://www.facebook.com/events/682562581794320/
+summary: … ať přijde, my se ho dotkneme 🙂
 ---
 ![kdo se nedotkl poezie Fernanda Pessoy ...](/media/2014/02/pessoa-cover-nou.jpg)
 

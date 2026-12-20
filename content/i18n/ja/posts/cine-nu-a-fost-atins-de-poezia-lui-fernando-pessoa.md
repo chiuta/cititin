@@ -1,6 +1,6 @@
 ---
 title: フェルナンド・ペソアの詩に触れたことのない人は…
-summary: …私たちが彼に触れに来ませんか 🙂 https://www.facebook.com/events/682562581794320/
+summary: …私たちが彼に触れに来ませんか 🙂
 ---
 ![フェルナンド・ペソアの詩に心を打たれなかった人がいるだろうか…](/media/2014/02/pessoa-cover-nou.jpg)
 

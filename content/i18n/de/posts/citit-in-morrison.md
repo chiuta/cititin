@@ -1,6 +1,6 @@
 ---
 title: Gelesen In Morrison
-summary: Samstag, im Teatrul de Sufragerie. Die Details zur Veranstaltung hier: http://www.facebook.com/events/597133500300652/
+summary: Samstag, im Teatrul de Sufragerie. Die Details zur Veranstaltung hier:
 ---
 ![Gelesen In Morrison](/media/2013/02/jim-morrison.jpg)
 

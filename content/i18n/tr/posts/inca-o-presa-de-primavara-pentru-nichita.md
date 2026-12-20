@@ -1,6 +1,6 @@
 ---
 title: bir bahar baskısı daha. Nichita için.
-summary: ”Yalnızca kendini bilen ölür, yalnızca kendine tanık olan doğar.” https://www.facebook.com/events/1615937561996420/
+summary: ”Yalnızca kendini bilen ölür, yalnızca kendine tanık olan doğar.”
 ---
 ”Yalnızca kendini bilen ölür,  
 

@@ -1,6 +1,6 @@
 ---
 title: tko nije bio dodirnut poezijom Fernanda Pessoe …
-summary: … neka dođe da ga mi dodirnemo 🙂 https://www.facebook.com/events/682562581794320/
+summary: … neka dođe da ga mi dodirnemo 🙂
 ---
 ![tko nije bio dotaknut poezijom Fernanda Pessoe ...](/media/2014/02/pessoa-cover-nou.jpg)
 

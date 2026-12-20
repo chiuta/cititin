@@ -1,6 +1,6 @@
 ---
 title: Lido em Morrison no Fringe Festival, Iasi
-summary: serão de poesia sensorial Lido em & Teatro de Sala de Estar. Domingo, em Iasi. Duas vezes, para chegar a toda a gente 🙂 detalhes do evento: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: serão de poesia sensorial Lido em & Teatro de Sala de Estar. Domingo, em Iasi. Duas vezes, para chegar a toda a gente 🙂 detalhes do evento:
 ---
 ![Lido em Morrison no Fringe Festival, Iasi](/media/2013/06/morrison.jpg)
 

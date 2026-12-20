@@ -1,6 +1,6 @@
 ---
 title: Workshop dhe studim i shfaqjes imersive
-summary: Është imersive kur të merr 7 orë nga binge-i dhe telefoni në fundjavë, por të mban fresk gjithë javën që vijon. Është imersive sepse të fut në një tjetër histori. https://fb.me/e/699ge3uYJ
+summary: Është imersive kur të merr 7 orë nga binge-i dhe telefoni në fundjavë, por të mban fresk gjithë javën që vijon. Është imersive sepse të fut në një tjetër histori.
 ---
 Është imersive kur të merr 7 orë nga binge-i dhe telefoni në fundjavë, por të mban fresk gjithë javën që vijon. Është imersive sepse të fut në një tjetër histori.
 

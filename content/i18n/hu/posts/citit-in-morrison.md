@@ -1,6 +1,6 @@
 ---
 title: Olvas Be Morrison
-summary: szombaton, a Nappali Színházban. Az esemény részletei itt: http://www.facebook.com/events/597133500300652/
+summary: szombaton, a Nappali Színházban. Az esemény részletei itt:
 ---
 ![Olvas Be Morrison](/media/2013/02/jim-morrison.jpg)
 

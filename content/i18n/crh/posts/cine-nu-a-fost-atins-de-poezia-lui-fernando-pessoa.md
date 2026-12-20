@@ -1,6 +1,6 @@
 ---
 title: Fernando Pessoa’nıñ şiiri tarafından toqunılmağan kim ise …
-summary: … kelsin, biz onı toqunayıq 🙂 https://www.facebook.com/events/682562581794320/
+summary: … kelsin, biz onı toqunayıq 🙂
 ---
 ![Fernando Pessoa şiirine tiymegen kim bar ...](/media/2014/02/pessoa-cover-nou.jpg)
 

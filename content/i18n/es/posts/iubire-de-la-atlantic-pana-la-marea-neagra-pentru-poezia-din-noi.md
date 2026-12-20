@@ -1,6 +1,6 @@
 ---
 title: Amor desde el Atlántico hasta el mar Negro. Por la poesía que hay en nosotros
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Amor del Atlántico al Mar Negro. Para la poesía que llevamos dentro](/media/2014/02/cover-2.jpg)
 

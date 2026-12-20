@@ -1,6 +1,6 @@
 ---
 title: Ozean. Meer. Gefäß.
-summary: Das Wasser im Gefäß glitzert; das Wasser im Meer ist dunkel. Die kleine Wahrheit hat klare Worte; die große Wahrheit hat großes Schweigen. https://www.facebook.com/events/726154127415285/
+summary: Das Wasser im Gefäß glitzert; das Wasser im Meer ist dunkel. Die kleine Wahrheit hat klare Worte; die große Wahrheit hat großes Schweigen.
 ---
 ![Ozean. Meer. Gefäß.](/media/2014/03/tagore-final.jpg)
 

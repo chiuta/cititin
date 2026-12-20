@@ -1,6 +1,6 @@
 ---
 title: Teatro OM. Hecho a mano en Rădăuţi.
-summary: La mente del hombre es un escenario en el que todos los demás se convierten en actores, dijo el inmortal…¡¿Gambetta?! sobre la mano del hombre y su pasión por lo hand-made el sábado en Rădăuţi, para quien ande por la zona https://www.face
+summary: La mente del hombre es un escenario en el que todos los demás se convierten en actores, dijo el inmortal…¡¿Gambetta?! sobre la mano del hombre y su pasión por lo hand-made el sábado en Rădăuţi, para quien ande por la zona
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

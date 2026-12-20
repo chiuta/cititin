@@ -1,6 +1,6 @@
 ---
 title: tè avuto e tè perduto
-summary: https://www.facebook.com/events/1036448089775563/
+summary:
 ---
 ![LETTO IN CE AI nuova versione finale](/media/2016/07/citit-in-ce-ai-nou-versiune-finala.jpg)
 

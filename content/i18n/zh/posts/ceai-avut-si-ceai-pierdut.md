@@ -1,6 +1,6 @@
 ---
 title: 得到的茶与失去的茶
-summary: https://www.facebook.com/events/1036448089775563/
+summary:
 ---
 ![沉浸阅读人工智能是什么最终新版本](/media/2016/07/citit-in-ce-ai-nou-versiune-finala.jpg)
 

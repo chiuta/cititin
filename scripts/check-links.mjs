@@ -9,7 +9,7 @@ const SKIP = ['facebook.com', 'fb.me', 'instagram.com', 'l.facebook.com', 'fb.co
 const limIdx = process.argv.indexOf('--limit'); const LIMIT = limIdx > 0 ? +process.argv[limIdx + 1] : Infinity;
 const urls = new Map();
 for (const dir of ['content/posts', 'content/pages']) for (const f of readdirSync(join(ROOT, dir)).filter(f => f.endsWith('.md'))) {
-  const t = readFileSync(join(ROOT, dir, f), 'utf8');
+  const t = readFileSync(join(ROOT, dir, f), 'utf8').replace(/^---[\s\S]*?\n---/, '').replace(/\[https?:\/\/[^\]]*\]/g, '[]');
   for (let u of t.match(/https?:\/\/[^\s)"'<>\]]+/g) || []) {
     u = u.replace(/[.,;:!?*_]+$/, '');
     const host = (() => { try { return new URL(u).hostname.toLowerCase(); } catch { return null; } })();

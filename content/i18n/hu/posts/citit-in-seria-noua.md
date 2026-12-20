@@ -1,6 +1,6 @@
 ---
 title: Olvas Be (új sorozat).
-summary: Elkezdjük a belső olvasatok új sorozatát az ArtofLiving galériában, a Georges Clemenceau utca 2. alatt https://www.facebook.com/events/188250091578066/
+summary: Elkezdjük a belső olvasatok új sorozatát az ArtofLiving galériában, a Georges Clemenceau utca 2. alatt
 ---
 ![afis citit in 7.07 final xyz.jpg](/media/2016/07/afis-citit-in-7-07-final-xyz.jpg)
 

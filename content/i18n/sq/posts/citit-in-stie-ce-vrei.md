@@ -1,6 +1,6 @@
 ---
 title: Lexuar Në e di çfarë dëshiron
-summary: Morrison në errësirë. Në sallonin e Teatri i Dhomës së Ndenjes (Teatrul de Sufragerie). http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts detaje të ngjarjes këtu: http://www.facebook.com/events/300248336770531/
+summary: Morrison në errësirë. Në sallonin e Teatri i Dhomës së Ndenjes (Teatrul de Sufragerie). http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts detaje të ngjarjes këtu:
 ---
 ![Lexuar Në di ç'do](/media/2013/03/morrison.jpg)
 

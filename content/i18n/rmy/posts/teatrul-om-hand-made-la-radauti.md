@@ -1,6 +1,6 @@
 ---
 title: Teatro MANUŠ. Ćerdo e vastenca ando Radauci.
-summary: O godi e manušesqo si jekh scena kaj sa e avere ginjon aktora, phendas o bimardo…Gambetta?! vaš o vast e manušesqo thaj leskiri kamipe vaš o hand-made sombata ando Radauci, vaš kon si pašes https://www.face
+summary: O godi e manušesqo si jekh scena kaj sa e avere ginjon aktora, phendas o bimardo…Gambetta?! vaš o vast e manušesqo thaj leskiri kamipe vaš o hand-made sombata ando Radauci, vaš kon si pašes
 ---
 ![AFIS-TEATRU-OM-MANA](/media/2015/09/afis-teatru-om-mana.jpg)
 

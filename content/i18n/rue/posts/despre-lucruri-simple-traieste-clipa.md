@@ -1,6 +1,6 @@
 ---
 title: про просты речі (жый хвилёв)
-summary: https://www.facebook.com/events/1588475821428053/
+summary:
 ---
 ![афіша нич особлїве блоґ](/media/2015/04/afis-nimic-special-blog2.jpg)
 

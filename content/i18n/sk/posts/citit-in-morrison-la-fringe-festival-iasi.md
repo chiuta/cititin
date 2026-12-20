@@ -1,6 +1,6 @@
 ---
 title: Čítané v Morrison na Fringe Festivale, Jasy
-summary: večer zmyslovej poézie Čítané v & Obývačkové divadlo. V nedeľu v Jasy. Dvakrát, aby sa dostalo ku všetkým 🙂 podrobnosti o udalosti: http://iasifun.ziaruldeiasi.ro/iasi-fringe-festival-14-19-iu
+summary: večer zmyslovej poézie Čítané v & Obývačkové divadlo. V nedeľu v Jasy. Dvakrát, aby sa dostalo ku všetkým 🙂 podrobnosti o udalosti:
 ---
 ![Čítané v Morrison na Fringe Festivale, Jasy](/media/2013/06/morrison.jpg)
 

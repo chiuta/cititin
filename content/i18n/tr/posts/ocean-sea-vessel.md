@@ -1,6 +1,6 @@
 ---
 title: Okyanus. Deniz. Kap.
-summary: Kaptaki su pırıl pırıldır; denizdeki su karanlık. Küçük gerçeğin sözleri açıktır; büyük gerçeğin büyük bir sessizliği vardır. https://www.facebook.com/events/726154127415285/
+summary: Kaptaki su pırıl pırıldır; denizdeki su karanlık. Küçük gerçeğin sözleri açıktır; büyük gerçeğin büyük bir sessizliği vardır.
 ---
 ![Okyanus. Deniz. Kap.](/media/2014/03/tagore-final.jpg)
 

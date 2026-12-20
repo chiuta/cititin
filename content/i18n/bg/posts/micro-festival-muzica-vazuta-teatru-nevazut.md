@@ -1,6 +1,6 @@
 ---
 title: микрофестивал. видяна музика / невиждан театър
-summary: https://www.facebook.com/events/108692546250456/
+summary:
 ---
 ![афиш se8tembr10 малък](/media/2016/08/afis-se8tembr10-mic.jpg)
 

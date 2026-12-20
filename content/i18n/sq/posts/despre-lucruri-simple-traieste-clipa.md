@@ -1,6 +1,6 @@
 ---
 title: për gjërat e thjeshta (jeto çastin)
-summary: https://www.facebook.com/events/1588475821428053/
+summary:
 ---
 ![afishe asgjë e veçantë blog](/media/2015/04/afis-nimic-special-blog2.jpg)
 

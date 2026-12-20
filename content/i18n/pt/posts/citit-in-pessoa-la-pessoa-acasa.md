@@ -1,6 +1,6 @@
 ---
 title: Citit In Pessoa. Em casa de Pessoa
-summary: Fecha os olhos. Lê! Agora também em português 🙂 Detalhes do evento: https://www.facebook.com/events/621944827839686/
+summary: Fecha os olhos. Lê! Agora também em português 🙂 Detalhes do evento:
 ---
 ![Citit In Pessoa. Em casa de Pessoa](/media/2013/08/pessoa-final-1.jpg)
 

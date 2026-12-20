@@ -1,6 +1,6 @@
 ---
 title: Oceano. Mare. Vaso.
-summary: L'acqua in un vaso è scintillante; l'acqua nel mare è scura. La piccola verità ha parole chiare; la grande verità ha un grande silenzio. https://www.facebook.com/events/726154127415285/
+summary: L'acqua in un vaso è scintillante; l'acqua nel mare è scura. La piccola verità ha parole chiare; la grande verità ha un grande silenzio.
 ---
 ![Oceano. Mare. Nave.](/media/2014/03/tagore-final.jpg)
 

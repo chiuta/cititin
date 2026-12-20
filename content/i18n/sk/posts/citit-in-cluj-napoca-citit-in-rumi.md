@@ -1,6 +1,6 @@
 ---
 title: Čítané v Kluž-Napoca. Čítané v Rumi.
-summary: Chuť počutej poézie. Zavri oči. Čítaj! Rezervácie na 0722.648.969 alebo správou na FB Kluž-Napoca. Samsara Tea House. ulica Emil Racoviță číslo 27. https://web.archive.org/web/20161220191511/http://samsara.ro:80/panorama/entrance/
+summary: Chuť počutej poézie. Zavri oči. Čítaj! Rezervácie na 0722.648.969 alebo správou na FB Kluž-Napoca. Samsara Tea House. ulica Emil Racoviță číslo 27.
 ---
 ![Obrázok](/media/2013/01/cluj-citit-in-rumi.jpg)
 

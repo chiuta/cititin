@@ -1,6 +1,6 @@
 ---
 title: Laborejo de senta labirinta teatro kaj senta poezio en Kluĵo-Napoko
-summary: unu el la ŝancoj esplori la sentan labirintan teatron kaj la sentan poetikon. Unu el la ŝancoj fariĝi parto de Legita En 🙂 detaloj pri la evento https://www.facebook.com/events/15294235
+summary: unu el la ŝancoj esplori la sentan labirintan teatron kaj la sentan poetikon. Unu el la ŝancoj fariĝi parto de Legita En 🙂 detaloj pri la evento
 ---
 ![Laborejo de senta labirinta teatro kaj senta poezio en Kluĵo-Napoko](/media/2013/04/anunt-atelier-4.jpg)
 

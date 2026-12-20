@@ -1,6 +1,6 @@
 ---
 title: n’importe comment, d’après Nichita
-summary: https://www.facebook.com/events/774673355982902/
+summary:
 ---
 ![affiche nâimporte quoi](/media/2015/05/afis-alandala.jpg)
 

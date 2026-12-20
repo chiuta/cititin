@@ -1,6 +1,6 @@
 ---
 title: elf reflexive Gedichte (77 to go…)
-summary: sensorische Poesie-Aufführung im Rahmen des Projekts No.88 in der ArtYourself Gallery https://www.facebook.com/events/1784308445128329/
+summary: sensorische Poesie-Aufführung im Rahmen des Projekts No.88 in der ArtYourself Gallery
 ---
 ![Plakat Gelesen In Reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Piccolo laboratorio. Dalla poesia del momento presente alla poetica sensoriale.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![atelier](/media/2015/05/atelier.jpg)
 

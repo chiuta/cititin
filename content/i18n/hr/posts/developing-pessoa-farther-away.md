@@ -1,6 +1,6 @@
 ---
 title: Razvijanje Pessoe (dalje)
-summary: Voljeti je vječna nevinost, a jedina nevinost je ne misliti… https://www.facebook.com/events/1462344170645584
+summary: Voljeti je vječna nevinost, a jedina nevinost je ne misliti…
 ---
 ![Razvijanje Pessoe (dalje)](/media/2014/02/pessoa-cover-2.jpg)
 

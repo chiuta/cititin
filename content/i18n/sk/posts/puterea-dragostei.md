@@ -1,6 +1,6 @@
 ---
 title: Sila lásky
-summary: je ako voda v sprche. Tlak nikdy nie je ten, aký chceš, a hoci „chceš to postupne“, naservíruje ti len ľadovú alebo vriacu. Zajtra od 19:30 tu https://www.facebook.com/events/498053424426309/
+summary: je ako voda v sprche. Tlak nikdy nie je ten, aký chceš, a hoci „chceš to postupne“, naservíruje ti len ľadovú alebo vriacu. Zajtra od 19:30 tu
 ---
 je ako voda v sprche. Tlak nikdy nie je ten, aký chceš, a hoci „chceš to postupne“, naservíruje ti len ľadovú alebo vriacu.
 

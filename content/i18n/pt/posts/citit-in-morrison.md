@@ -1,6 +1,6 @@
 ---
 title: Lido em Morrison
-summary: sábado, no Teatro de Sala de Estar. Os detalhes do evento aqui: http://www.facebook.com/events/597133500300652/
+summary: sábado, no Teatro de Sala de Estar. Os detalhes do evento aqui:
 ---
 ![Lido em Morrison](/media/2013/02/jim-morrison.jpg)
 

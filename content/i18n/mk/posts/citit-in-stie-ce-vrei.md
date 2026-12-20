@@ -1,6 +1,6 @@
 ---
 title: Читано во знае што сакаш
-summary: Морисон во темнина. Во дневната соба на Театарот во дневната соба. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts детали за настанот овде: http://www.facebook.com/events/300248336770531/
+summary: Морисон во темнина. Во дневната соба на Театарот во дневната соба. http://www.facebook.com/Teatruldesufragerie?ref=ts&fref=ts детали за настанот овде:
 ---
 ![Читано во знае што сакаш](/media/2013/03/morrison.jpg)
 

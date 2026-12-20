@@ -1,6 +1,6 @@
 ---
 title: 성찰 시 열한 편 (77편 남음…)
-summary: No.88 프로젝트의 일환으로 아트유어셀프 갤러리에서 열리는 감각 시 공연 https://www.facebook.com/events/1784308445128329/
+summary: No.88 프로젝트의 일환으로 아트유어셀프 갤러리에서 열리는 감각 시 공연
 ---
 ![속 읽기 재귀 3 포스터](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 

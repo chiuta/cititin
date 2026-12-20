@@ -1,6 +1,6 @@
 ---
 title: Pequeño taller. De la poesía del momento presente a la poética sensorial.
-summary: https://www.facebook.com/events/461122700721959/
+summary:
 ---
 ![atelier](/media/2015/05/atelier.jpg)
 

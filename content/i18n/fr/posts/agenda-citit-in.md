@@ -1,6 +1,6 @@
 ---
 title: L’agenda de Lu Dans
-summary: 28 mars – Lu Dans Iv le Naïf http://www.facebook.com/events/235673879911484/
+summary: 28 mars – Lu Dans Iv le Naïf
 ---
 L’agenda de Lu Dans :
 

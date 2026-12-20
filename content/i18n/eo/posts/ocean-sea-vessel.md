@@ -1,6 +1,6 @@
 ---
 title: Oceano. Maro. Vazo.
-summary: La akvo en vazo estas briletanta; la akvo en la maro estas malluma. La malgranda vero havas vortojn klarajn; la granda vero havas grandan silenton. https://www.facebook.com/events/726154127415285/
+summary: La akvo en vazo estas briletanta; la akvo en la maro estas malluma. La malgranda vero havas vortojn klarajn; la granda vero havas grandan silenton.
 ---
 ![Oceano. Maro. Ŝipo.](/media/2014/03/tagore-final.jpg)
 

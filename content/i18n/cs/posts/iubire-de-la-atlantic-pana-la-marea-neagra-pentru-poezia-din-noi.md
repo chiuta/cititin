@@ -1,6 +1,6 @@
 ---
 title: Láska od Atlantiku až po Černé moře. Pro poezii v nás
-summary: https://www.facebook.com/events/625050824211348
+summary:
 ---
 ![Láska od Atlantiku po Černé moře. Pro poezii v nás ](/media/2014/02/cover-2.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Вірші в темряві в Алхемія
-summary: Подробиці події: http://www.facebook.com/events/156236027863394/
+summary: Подробиці події:
 ---
 ![Вірші в темряві в Алхемія](/media/2013/02/poeme-pe-intuneric.jpg)
 

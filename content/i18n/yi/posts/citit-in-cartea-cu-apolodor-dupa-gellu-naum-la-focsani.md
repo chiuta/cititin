@@ -1,6 +1,6 @@
 ---
 title: געלייענט אין דאָס בוך מיט אַפּאָלאָדאָר. לויט געלו נאַום אין פֿאָקשאַני
-summary: דער גרעסטער לייענער איז אויך אַפּאָלאָדאָר. https://www.facebook.com/events/637498596352641/
+summary: דער גרעסטער לייענער איז אויך אַפּאָלאָדאָר.
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)
 
