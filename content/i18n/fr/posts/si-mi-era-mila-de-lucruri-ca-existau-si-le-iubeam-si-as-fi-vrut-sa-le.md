@@ -8,4 +8,4 @@ Lu Dans Nichita Stănescu, portrait performatif, augmenté sensoriellement – t
 
 [lien de l’événement](https://fb.me/e/xPwRvKJ9)
 
-![et j'avais pitié des choses parce qu'elles existaient, et je les aimais, et j'aurais voulu les protéger](/media/fb/127.jpg)
+![et jâavais pitié des choses parce quâelles existaient, et je les aimais, et jâaurais voulu les protéger](/media/fb/127.jpg)

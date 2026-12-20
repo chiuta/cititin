@@ -19,7 +19,7 @@ Rezervacije: [Rezerviraj mjesto](#/pagina/rezervari).
 
 ## Postaja Voyager I
 
-„Postaja Voyager I” naziv je pod kojim primamo publiku: poetski vas otimamo na jedan sat, nedjeljom, u Ulica Grigore Alexandrescu 14, Bukurešt. O postaji, njezinu programu i načinu rezervacije mjesta pročitajte na stranicama [Rezervacije](#/pagina/rezervari) i [Događaji](#/eticheta/eveniment).
+„Postaja Voyager I” naziv je pod kojim primamo publiku: poetski vas otimamo na jedan sat, nedjeljom, u Ulici Grigore Alexandrescu 14, Bukurešt. O postaji, njezinu programu i načinu rezervacije mjesta pročitajte na stranicama [Rezervacije](#/pagina/rezervari) i [Događaji](#/eticheta/eveniment).
 
 Videozapis je dostupan na rumunjskom, engleskom i francuskom, u 2D i 3D verziji.
 

@@ -1,10 +1,10 @@
 ---
 title: Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.
-summary: Prvý rumunský filmový scenár, ktorý Čítané v uviedol v rámci Macedonskiových nocí. „Príjemný, lákavý, nečakaný, zmyslový, symbolistický... bol filmový scenár odohraný naslepo v piatok večer…
+summary: Prvý rumunský filmový scenár, ktorý Čítané v uviedol v rámci Macedonskeho nocí. „Príjemný, lákavý, nečakaný, zmyslový, symbolistický... bol filmový scenár odohraný naslepo v piatok večer…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
 
-Prvý rumunský filmový scenár, ktorý Čítané v uviedol v rámci Macedonskiových nocí.
+Prvý rumunský filmový scenár, ktorý Čítané v uviedol v rámci Macedonskeho nocí.
 
 „Príjemný, lákavý, nečakaný, zmyslový, symbolistický... bol filmový scenár odohraný naslepo v piatok večer…
 
@@ -24,17 +24,17 @@ Do skorého videnia,
 
 Irina Macedonski
 
-P.S. Choďte aj na ďalšie predstavenia značky divadelného laboratória ´Čítané v´. Viac sa dozviete tu: [https://cititin.wordpress.com/](https://cititin.wordpress.com/)a tu: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)“
+P.S. Choďte aj na ďalšie predstavenia značky divadelného laboratória ´Čítané v´. Viac sa dozviete tu: [https://cititin.wordpress.com/](https://cititin.wordpress.com/) a tu: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)“
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/196.jpg)
+![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/196.jpg)
 
-![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/223.jpg)
+![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/223.jpg)
 
-![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/229.jpg)
+![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/229.jpg)
 
 
-![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/225.jpg)
+![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/225.jpg)
 
-![Ako sa stať bohatým a vplyvným. Scenár od Alexandru Macedonski.](/media/fb/226.jpg)
+![Ako zbohatnúť a získať vplyv. Scenár Alexandra Macedonskeho.](/media/fb/226.jpg)

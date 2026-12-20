@@ -1,8 +1,8 @@
 ---
 title: Facebook 相册
-summary: 来自 Facebook 页面 旅行者1号 • 沉浸阅读 • orb.ro 档案的图片，2012–2026。
+summary: 来自 Facebook 页面旅行者一号 • 沉浸阅读 • orb.ro 档案的图片，2012–2026。
 ---
-来自 Facebook 页面 旅行者1号 • 沉浸阅读 • orb.ro 档案的图片，2012–2026。
+来自 Facebook 页面旅行者一号 • 沉浸阅读 • orb.ro 档案的图片，2012–2026。
 
 ![Facebook 相册](/media/fb/020.png)
 

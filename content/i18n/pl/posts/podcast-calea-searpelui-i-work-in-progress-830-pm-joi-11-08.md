@@ -10,7 +10,7 @@ Znajdziecie nas online z podcastem na żywo z Drogą Węża Gellu Nauma i o niej
 
 A więc Droga Węża I (work in progress) od 20:30 do 21:30 tutaj:  
 
-tutaj [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+tutaj http://mixlr.com/cititîn
 
 ![podcast Droga Węża I (work in progress) – 20:30, czwartek 11.08](/media/fb/182.jpg)
 

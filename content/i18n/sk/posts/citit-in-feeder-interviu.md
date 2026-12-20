@@ -1,5 +1,5 @@
 ---
-title: čítame vo feeder rozhovor
+title: čítané v – rozhovor pre Feeder
 summary: „Pre mňa je priestor akousi kontrolou reality. Čím lepšie ho poznáš, tým je kooperatívnejší. To, čo najobjektívnejšie definuje priestor, je vzduch, ktorý obsahuje, a ako sa dá formovať. Pracovala som v mnohých nepohodlných priestoroch, ktoré sa mi teraz páčia
 ---
 **„Pre mňa je priestor akousi kontrolou reality. Čím lepšie ho poznáš, tým je kooperatívnejší. To, čo najobjektívnejšie definuje priestor, je vzduch, ktorý obsahuje, a ako sa dá formovať. Pracovala som v mnohých nepohodlných priestoroch, ktoré sa mi teraz páčia.“ Olga Berar**

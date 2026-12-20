@@ -188,7 +188,7 @@
     "Respirație": "Дихання",
     "Curcubeu": "Веселка",
     "Strălucire": "Сяйво",
-    "Vis (neclar pulsatoriu)": "Сон (пульсівне розмиття)",
+    "Vis (neclar pulsatoriu)": "Сон (пульсуюче розмиття)",
     "Căldură (aur și roșu)": "Тепло (золотий і червоний)",
     "Răcoare (albastru)": "Прохолода (синій)",
     "Sunet ambiental": "Фоновий звук",
@@ -271,7 +271,9 @@
     "Închide": "Закрити",
     "Caută limba…": "Шукати мову…",
     "Nicio limbă găsită": "Мову не знайдено",
-    "Testimoniale Omul Invizibil": "Свідчення: Невидимий чоловік",
-    "Testimoniale Omul Invizibil 2": "Свідчення: Невидимий чоловік 2"
+    "Testimoniale Omul Invizibil": "Відгуки: Невидимий чоловік",
+    "Testimoniale Omul Invizibil 2": "Відгуки: Невидимий чоловік 2",
+    "Voyager I": "Вояджер I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Машинний переклад (ШІ), ще не перевірений носіями мови. Оригінал тексту — румунською."
   }
 }

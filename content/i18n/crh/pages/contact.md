@@ -24,7 +24,7 @@ Yer ayırtmalar: [Yer ayırt](#/pagina/rezervari).
 
 Videoroliq romen, ingliz ve fransuz tillerinde, 2D ve 3D versiyalarında mevcuttır.
 
-### Rumınça
+### Romençe
 
 [▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 

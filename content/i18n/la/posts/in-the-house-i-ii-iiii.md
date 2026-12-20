@@ -1,12 +1,12 @@
 ---
 title: IN DOMO I, II, IIII
-summary: Series performativa die IX, X et XI Octobris, in vivo, domus virtualis in qua veri poetae, musici, compositores, histriones in culina Bucharestiae, Berolini et San Francisci inter se simul loquuntur
+summary: Series performativa die IX, X et XI Octobris, in vivo, domus virtualis in qua veri poetae, musici, compositores, histriones in culina Bucarestiae, Berolini et San Francisci inter se simul loquuntur
 ---
 - ![](/media/2020/10/9-octombrie-in-the-house.jpg)
 - ![](/media/2020/10/10-octombrie-in-the-house.jpg)
 - ![](/media/2020/10/11-octombrie-in-the-house.jpg)
 
-Series performativa die IX, X et XI Octobris, in vivo, domus virtualis in qua veri poetae, musici, compositores, histriones in culina Bucharestiae, Berolini et San Francisci inter se simul loquuntur, sed quodammodo efficiunt ne cubitos in mensa ponant in conclavi Stanfordiensi.
+Series performativa die IX, X et XI Octobris, in vivo, domus virtualis in qua veri poetae, musici, compositores, histriones in culina Bucarestiae, Berolini et San Francisci inter se simul loquuntur, sed quodammodo efficiunt ne cubitos in mensa ponant in conclavi Stanfordiensi.
 
 Origami in rete, speculum plicabile, matrioska eventus in Bucharest Fringe – Maratho Theatri Independentis.
 

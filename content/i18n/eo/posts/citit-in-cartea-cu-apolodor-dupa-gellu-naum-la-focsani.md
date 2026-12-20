@@ -1,5 +1,5 @@
 ---
-title: Legita En La Libro kun Apolodor. laŭ Gellu Naum en Focşani
+title: Legita En La Libro kun Apolodor. laŭ Gellu Naum en Focșani
 summary: La plej granda leganto Estas ankoraŭ Apolodor. https://www.facebook.com/events/637498596352641/
 ---
 ![afis-citit-in-apolodor](/media/2015/10/afis-citit-in-apolodor.jpg)

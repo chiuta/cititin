@@ -1,10 +1,10 @@
 ---
 title: Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.
-summary: Oqu İçinde tarafından Macedonski Gecelerı çerçivesinde oynalğan ilk Rumın film senariyi. “Hoş, cazip, beklenmegen, duyğulı, simvolist… cuma aqşamı körünmeden oynalğan film senariyi ola edi…
+summary: Oqu İçinde tarafından «Macedonski Geceleri» çerçivesinde oynalğan ilk Rumın film senariyi. “Hoş, cazip, beklenmegen, duyğulı, simvolist… cuma aqşamı körünmeden oynalğan film senariyi ola edi…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
 
-Oqu İçinde tarafından Macedonski Gecelerı çerçivesinde oynalğan ilk Rumın film senariyi.
+Oqu İçinde tarafından «Macedonski Geceleri» çerçivesinde oynalğan ilk Rumın film senariyi.
 
 “Hoş, cazip, beklenmegen, duyğulı, simvolist… cuma aqşamı körünmeden oynalğan film senariyi ola edi…
 
@@ -28,13 +28,13 @@ P.S. ´Oqu İçinde´ teatr laboratoriyasınıñ başqa temaşalarına da barı�
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/196.jpg)
+![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/196.jpg)
 
-![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/223.jpg)
+![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/223.jpg)
 
-![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/229.jpg)
+![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/229.jpg)
 
 
-![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/225.jpg)
+![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/225.jpg)
 
-![Zengin ve tesirli olmaq nasıl. Alexandru Macedonski'niñ senaryosı.](/media/fb/226.jpg)
+![Zengin ve tesirli nasıl olunır. Alexandru Macedonski’niñ senariyi.](/media/fb/226.jpg)

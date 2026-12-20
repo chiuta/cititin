@@ -405,3 +405,8 @@ nav#menu .langbtn::after{content:"›";order:4;font-size:1.3rem;opacity:.7}
 }
 .lg-list a b{overflow-wrap:normal;word-break:normal}
 @media(max-width:640px){.lg-list a{justify-content:flex-start}.lg-list a span{display:none}.lg-list a b{font-size:.95rem}}
+
+.mt-note{margin:0;padding:.55rem 1rem;text-align:center;font-size:.9rem;background:#2a2410;color:#ffe9a8;border-bottom:1px solid #6b5a1a}
+@media (prefers-color-scheme:light){.mt-note{background:#fff4cf;color:#4a3a00;border-color:#d9b84a}}
+
+.posters .pz{min-height:24px}

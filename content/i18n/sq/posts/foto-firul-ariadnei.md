@@ -1,10 +1,10 @@
 ---
 title: Foto-fija e Ariadnës
-summary: Para 15 vjetësh e kapnim Minotaurin për brirësh në Fokshani së bashku me 40 nxënës nga 3 liceve, 5 studentë nga UNATC dhe një studente robotike (si duket). As nuk e di më nëse u zgjuam nga ëndrra e teatrit labirint
+summary: Para 15 vjetësh e kapnim Minotaurin për brirësh në Fokshani së bashku me 40 nxënës nga 3 liceve, 5 studentë nga UNATC dhe një studente të robotikës (si duket). As nuk e di më nëse u zgjuam nga ëndrra e teatrit labirint
 ---
-Para 15 vjetësh e kapnim Minotaurin për brirësh në [Fokshani](http://minotaurdefocsani.blogspot.com) së bashku me 40 nxënës nga 3 liceve, 5 studentë nga UNATC dhe një studente robotike (si duket). As nuk e di më nëse u zgjuam nga ëndrra e teatrit labirint apo hymë në një të tillë. Ajo që e di me siguri është se bashkë me ata fëmijë nisi teatri imersiv në Rumani.
+Para 15 vjetësh e kapnim Minotaurin për brirësh në [Fokshani](http://minotaurdefocsani.blogspot.com) së bashku me 40 nxënës nga 3 liceve, 5 studentë nga UNATC dhe një studente të robotikës (si duket). As nuk e di më nëse u zgjuam nga ëndrra e teatrit labirint apo hymë në një të tillë. Ajo që e di me siguri është se bashkë me ata fëmijë nisi teatri imersiv në Rumani.
 
-Shumë kthesa dhe kënde më vonë u zgjuam (përsëri) me fijen e Ariadnës në gojë pikërisht në Bukuresht, në sektorin 2. E lidhëm në gishtin e vogël të 12 nxënësve nga 4 liceve dhe i lëmë të hynin në Bashki. Nicolae Burcă ndezi dritën që të mos aktivizohej blici dhe shikoni çfarë doli:
+Shumë kthesa dhe kënde më vonë u zgjuam (përsëri) me fijen e Ariadnës në gojë pikërisht në Bukuresht, në sektorin 2. E lidhëm në gishtin e vogël të 12 nxënësve nga 4 liceve dhe i lamë të hynin në Bashki. Nicolae Burcă ndezi dritën që të mos aktivizohej blici dhe shikoni çfarë doli:
 
 ![](/media/2022/11/img_7071.jpg)
 

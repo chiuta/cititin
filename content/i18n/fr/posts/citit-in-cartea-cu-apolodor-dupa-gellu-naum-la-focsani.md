@@ -10,9 +10,9 @@ C’est toujours Apolodor.
 
 [https://www.facebook.com/events/637498596352641/](https://www.facebook.com/events/637498596352641/)
 
-![Lu Dans Le Livre d'Apolodor, d'après Gellu Naum, à Focșani](/media/fb/012.jpg)
+![Lu Dans Le Livre dâApolodor, dâaprès Gellu Naum, à Focșani](/media/fb/012.jpg)
 
-![Lu Dans Le Livre d'Apolodor, d'après Gellu Naum, à Focșani](/media/fb/190.jpg)
+![Lu Dans Le Livre dâApolodor, dâaprès Gellu Naum, à Focșani](/media/fb/190.jpg)
 
 
-![Lu Dans Le Livre d'Apolodor, d'après Gellu Naum, à Focșani](/media/fb/011.jpg)
+![Lu Dans Le Livre dâApolodor, dâaprès Gellu Naum, à Focșani](/media/fb/011.jpg)

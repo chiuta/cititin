@@ -1,12 +1,12 @@
 ---
 title: Média
-summary: Ahoj, jsem Neviditelný muž, tohle je moje playlist z kanceláře. Give it a try.
+summary: Ahoj, jsem Neviditelný muž, tohle je můj playlist z kanceláře. Give it a try.
 ---
 ## Neviditelný muž
 
 ### Playlist
 
-Ahoj, jsem Neviditelný muž, tohle je moje playlist z kanceláře. Give it a try.
+Ahoj, jsem Neviditelný muž, tohle je můj playlist z kanceláře. Give it a try.
 
 [Poslechněte si playlist na Spotify](https://open.spotify.com/playlist/536ndjNFqUxgYbk9EdinKP)
 

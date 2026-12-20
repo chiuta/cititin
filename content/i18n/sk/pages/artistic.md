@@ -18,6 +18,6 @@ Súbežne som v roku 2011 založil v Bukurešti umelecké laboratórium neformá
 
 V roku 2016 laboratórium navrhlo koncept **vnútorného divadla/inner theatre**, sformulovaný spolu s Olgou Berar a predstavený v roku 2017 na workshope a dvoch predstaveniach na Stanford University, sprostredkovaných naším kolegom a priateľom, skladateľom Constantinom Basicom, a financovaných ICR New York. Emblematickými predstaveniami tohto obdobia sú „Bei Gellu Naum Gelessen“ v Literaturhaus Berlin na pozvanie ICR Berlin a „Pessoa“
 
-V rokoch 2020 – 2022, vychádzajúc zo série spoluprác s Divadlo Apropo a Radu Popescom, laboratórium doplnilo tím o performerov Luiza Ghindă, Valentina Chiriță, Alis Nină, Mara Țibuleac, Sabina Lisievici, Mihai Dulea, Ruxandra Rădulescu, Sidonia Doica, George Niculaide, Costin Zamfir. V roku 2023 sa začala nová séria týždenných prezentácií „Čítané v …“
+V rokoch 2020 – 2022, vychádzajúc zo série spoluprác s Teatrul Apropo a Radu Popescom, laboratórium doplnilo tím o performerov Luiza Ghindă, Valentina Chiriță, Alis Nină, Mara Țibuleac, Sabina Lisievici, Mihai Dulea, Ruxandra Rădulescu, Sidonia Doica, George Niculaide, Costin Zamfir. V roku 2023 sa začala nová séria týždenných prezentácií „Čítané v …“
 
 *Adrian Ciglenean, zakladateľ Čítané v*

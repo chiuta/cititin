@@ -1,5 +1,5 @@
 ---
-title: lu chez liliana maria ursu
+title: lu dans liliana maria ursu
 summary: L’absence devient objet. Un objet dur, aiguisé. Dangereux.
 ---
 L’absence devient objet. Un objet dur, aiguisé. Dangereux.

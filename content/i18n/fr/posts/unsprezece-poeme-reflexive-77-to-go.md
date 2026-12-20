@@ -4,7 +4,7 @@ summary: spectacle de poésie sensorielle dans le cadre du projet No.88 à ArtYo
 ---
 ![affiche Lu dans Reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-spectacle de poésie sensorielle dans le cadre du projet [No.88](http://bit.ly/1HYyZBE) à ArtYourself Gallery
+spectacle de poésie sensorielle dans le cadre du projet No.88 à ArtYourself Gallery
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

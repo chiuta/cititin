@@ -1,5 +1,5 @@
 ---
-title: Citit en pli bonaj sentoj
+title: Legita En pli bonaj sentoj
 summary: Poezia teatro. Blinda teatro. Subdronanta teatro.
 ---
 Poezia teatro. Blinda teatro. Subdronanta teatro.

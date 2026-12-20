@@ -32,7 +32,7 @@ summary: 클루지나포카! 속 읽기와 지역사회 자원센터가 11월 10
 >
 > 컨텍스트 지향 연극(맥락 지향 극장)에 관하여:
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >

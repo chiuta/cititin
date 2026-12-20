@@ -6,4 +6,4 @@ summary: Una cum sociis nostris in tabula nominatis, multum gratias agimus et bi
 
 Una cum sociis nostris in tabula nominatis, multum gratias agimus et birdshapedtheatre pro amicitia et auxilio. Ut ver nobis fuit, autumnus fabulosus nuntiatur 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

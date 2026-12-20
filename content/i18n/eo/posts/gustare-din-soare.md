@@ -1,12 +1,12 @@
 ---
 title: Manĝeto el suno
-summary: Ĉiumatene ĉe la sunleviĝo en Vama Veche ni nutriĝas per la unua tranĉaĵo de suno kaj senspertea poezio ĉe Șoni. Spektaklo de teatro kaj senspertea poezio. detaloj pri la evento: https://www.facebook.com/even
+summary: Ĉiumatene ĉe la sunleviĝo en Vama Veche ni nutriĝas per la unua tranĉaĵo de suno kaj senta poezio ĉe Șoni. Spektaklo de teatro kaj senta poezio. detaloj pri la evento: https://www.facebook.com/even
 ---
 ![Manĝeto de suno](/media/2013/07/afis-gustare-din-soare.jpg)
 
-Ĉiumatene ĉe la sunleviĝo en Vama Veche ni nutriĝas per la unua tranĉaĵo de suno kaj senspertea poezio ĉe Șoni.  
+Ĉiumatene ĉe la sunleviĝo en Vama Veche ni nutriĝas per la unua tranĉaĵo de suno kaj senta poezio ĉe Șoni.  
 
-Spektaklo de teatro kaj senspertea poezio.
+Spektaklo de teatro kaj senta poezio.
 
 detaloj pri la evento:
 

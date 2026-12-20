@@ -1,10 +1,10 @@
 ---
 title: çfarë kërkonte shfaqja poetike, e shtuar shqisërisht, në Hanin e Manucit?
-summary: U kryqëzuam para Nichitës dhe hymë. Jo në han vetë dhe as në tarracën e oborrit të brendshëm, por në rrugë, në Bistro. Kaluam nën të gjitha tavolinat me temjanicën e poezisë, thirrëm engjëjt dhe në fund bëmë pomelnikun e gjithë familjes, “humbjen e ndjenjave përmes njohjes”. U bëftë mirë, na është marrë malli për shërbesën e radhës të së dielës me Nichitën.
+summary: U kryqëzuam para Nichitës dhe hymë. Jo në han vetë dhe as në tarracën e oborrit të brendshëm, por në rrugë, në Bistro. Kaluam nën të gjitha tavolinat me temjanicën e poezisë, thirrëm engjëjt dhe në fund bëmë pomelnikun e gjithë familjes, “humbjen e vetëdijes përmes njohjes”. U bëftë mirë, na është marrë malli për shërbesën e radhës të së dielës me Nichitën.
 ---
 ![](/media/2023/06/0.-cover-fb-citit-in-nichita-stanescu.png)
 
-U kryqëzuam para Nichitës dhe hymë. Jo në han vetë dhe as në tarracën e oborrit të brendshëm, por në rrugë, në Bistro. Kaluam nën të gjitha tavolinat me temjanicën e poezisë, thirrëm engjëjt dhe në fund bëmë pomelnikun e gjithë familjes, “humbjen e ndjenjave përmes njohjes”. U bëftë mirë, na është marrë malli për shërbesën e radhës të së dielës me Nichitën.
+U kryqëzuam para Nichitës dhe hymë. Jo në han vetë dhe as në tarracën e oborrit të brendshëm, por në rrugë, në Bistro. Kaluam nën të gjitha tavolinat me temjanicën e poezisë, thirrëm engjëjt dhe në fund bëmë pomelnikun e gjithë familjes, “humbjen e vetëdijes përmes njohjes”. U bëftë mirë, na është marrë malli për shërbesën e radhës të së dielës me Nichitën.
 
 > “Sepse im atë dhe sepse nëna ime,  
 > sepse motra ime më e madhe dhe sepse motra ime më e vogël,  

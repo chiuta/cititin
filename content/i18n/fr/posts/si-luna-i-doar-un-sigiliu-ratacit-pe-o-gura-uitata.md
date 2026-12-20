@@ -8,4 +8,4 @@ summary: Ne t’étonne pas. Contrairement à ma main, mon cœur n’a pas de ri
 
 [Lien de l’événement](https://facebook.com/events/s/citit-in-liliana-maria-ursu/233371862436945/)
 
-![et la lune n'est qu'un sceau égaré / sur une bouche oubliée](/media/fb/126.jpg)
+![et la lune nâest quâun sceau égaré / sur une bouche oubliée](/media/fb/126.jpg)

@@ -28,13 +28,13 @@ P.S. Allez aussi voir d’autres spectacles du laboratoire de théâtre ´Lu Dan
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Comment devenir riche et influent. Scénario d'Alexandru Macedonski.](/media/fb/196.jpg)
+![Comment devenir riche et influent. Scénario d’Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Comment devenir riche et influent. Scénario d'Alexandru Macedonski.](/media/fb/223.jpg)
+![Comment devenir riche et influent. Scénario d’Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Comment devenir riche et influent. Scénario d'Alexandru Macedonski.](/media/fb/229.jpg)
+![Comment devenir riche et influent. Scénario d’Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Comment devenir riche et influent. Scénario d'Alexandru Macedonski.](/media/fb/225.jpg)
+![Comment devenir riche et influent. Scénario d’Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Comment devenir riche et influent. Scénario d'Alexandru Macedonski.](/media/fb/226.jpg)
+![Comment devenir riche et influent. Scénario d’Alexandru Macedonski.](/media/fb/226.jpg)

@@ -1,8 +1,8 @@
 ---
 title: amikor olvasunk (be), a költők verseket írnak nekünk
-summary: A Olvas Be Iv, a naiv előadáshoz van: • Eddig soha nem olvasott költészet • 4 előadó, 35 szék és egy költő (maga Iv) 💫 az esemény linkje
+summary: Az Olvas Be Iv, a naiv előadáshoz van: • Eddig soha nem olvasott költészet • 4 előadó, 35 szék és egy költő (maga Iv) 💫 az esemény linkje
 ---
-A Olvas Be Iv, a naiv előadáshoz van:
+Az Olvas Be Iv, a naiv előadáshoz van:
 
 • Eddig soha nem olvasott költészet
 

@@ -10,7 +10,7 @@ Encontram-nos online num podcast em direto com e sobre O Caminho da Serpente, de
 
 Assim, O Caminho da Serpente I (work in progress) das 20:30 às 21:30 aqui:  
 
-aqui [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+aqui http://mixlr.com/cititîn
 
 ![podcast O Caminho da Serpente I (work in progress) – 20:30, quinta-feira 11.08](/media/fb/182.jpg)
 

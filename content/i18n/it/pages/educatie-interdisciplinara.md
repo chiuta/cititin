@@ -12,7 +12,7 @@ summary: Il nostro amico, la lumaca Costel, non si trova più. Preoccupati, gli 
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Leggiamo in qualsiasi cosa: poeti, poetesse, racconti di fantascienza e libri per bambini. Ma soprattutto Leggiamo In Topârceanu perché “solo un piccolo cincio, sulla cima di un faggio nano, se ne sta a penne arruffate e, facendo il offeso: Che c'è? Niente. È passato l'Accelerato…”*
+*Leggiamo in qualsiasi cosa: poeti, poetesse, racconti di fantascienza e libri per bambini. Ma soprattutto Leggiamo In Topârceanu perché “solo un piccolo cincio, sulla cima di un faggio nano, se ne sta a penne arruffate e, facendo l'offeso: Che c'è? Niente. È passato l'Accelerato…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

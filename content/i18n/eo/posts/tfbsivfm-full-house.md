@@ -1,12 +1,12 @@
 ---
 title: TFBșiVFM plena salono
-summary: La morgaŭa prezento, la 2-an de julio, de la mergema spektaklo Juneco sen Maljuneco kaj Vivo sen Morto okazas kun fermita salono. Ni dankas ARCUB pro la inkludo de la spektaklo en la pilota programo
+summary: La morgaŭa prezento, la 2-an de julio, de la mergiĝa spektaklo Juneco sen Maljuneco kaj Vivo sen Morto okazas kun fermita salono. Ni dankas ARCUB pro la inkludo de la spektaklo en la pilota programo
 ---
-La morgaŭa prezento, la 2-an de julio, de la mergema spektaklo Juneco sen Maljuneco kaj Vivo sen Morto okazas kun fermita salono.
+La morgaŭa prezento, la 2-an de julio, de la mergiĝa spektaklo Juneco sen Maljuneco kaj Vivo sen Morto okazas kun fermita salono.
 
 Ni dankas ARCUB pro la inkludo de la spektaklo en la pilota programo #BucurestiReImaginat – Burse de Idei pentru Proiecte Culturale kaj niajn partnerojn pro la subteno: Entertix, 5ensi, Ares & Tetra Sistems Guard, FEPER S.A., Pipera Business Tower, FIX&PLAY Service GSM, Globalworth, Pineal Healthcare
 
-TFBșiVFM estas serio de mergemaj spektakloj pri emblemaj lokoj kaj homoj de la urba medio. La unua epizodo, Victoriei/Pipera, estas produktita de Legita En por la Teatro Apropo.
+TFBșiVFM estas serio de mergiĝaj spektakloj pri emblemaj lokoj kaj homoj de la urba medio. La unua epizodo, Victoriei/Pipera, estas produktita de Legita En por la Teatro Apropo.
 
 [https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/](https://facebook.com/events/s/tinerete-fara-batranete-si-via/578959913610646/)
 

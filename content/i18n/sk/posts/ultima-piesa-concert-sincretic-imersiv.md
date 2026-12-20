@@ -1,12 +1,12 @@
 ---
-title: Posledná skladba – synkretický pohlcujúci koncert
-summary: Synkretický pohlcujúci koncert v MINA – Múzeu nového pohlcujúceho umenia, Bukurešť.
+title: Posledná skladba – synkretický imerzívny koncert
+summary: Synkretický imerzívny koncert v MINA – Múzeu nového imerzívneho umenia, Bukurešť.
 ---
-Synkretický pohlcujúci koncert v MINA – Múzeu nového pohlcujúceho umenia, Bukurešť.
+Synkretický imerzívny koncert v MINA – Múzeu nového imerzívneho umenia, Bukurešť.
 
 **Kedy:** 18. septembra 2025
 
-**Kde:** MINA – Múzeum nového pohlcujúceho umenia, Bukurešť
+**Kde:** MINA – Múzeum nového imerzívneho umenia, Bukurešť
 
 ![Posledná skladba – synkretický imerzívny koncert](/media/fb/001.png)
 

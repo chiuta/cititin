@@ -1,12 +1,12 @@
 ---
 title: 7. mája, nedeľa dobrovoľného zaslepenia
-summary: od 17:30 v unteatru radikálne-intuitívne prechádzame poet(h)ickým vesmírom Gellua Nauma. so zavretými očami, samozrejme, vidno oveľa viac. Udalosť na FB 👈 👁️ 👉 Vstupenky
+summary: od 17:30 v unteatru radikálne-intuitívne prechádzame po(h)etickým vesmírom Gellua Nauma. so zavretými očami, samozrejme, vidieť oveľa lepšie. Udalosť na FB 👈 👁️ 👉 Vstupenky
 ---
-od 17:30 v unteatru radikálne-intuitívne prechádzame poet(h)ickým vesmírom Gellua Nauma.
+od 17:30 v unteatru radikálne-intuitívne prechádzame po(h)etickým vesmírom Gellua Nauma.
 
 ![](/media/2023/05/citit-in-gellu-naum-fb.png)
 
-so zavretými očami, samozrejme, vidno oveľa viac.
+so zavretými očami, samozrejme, vidieť oveľa lepšie.
 
 [Udalosť na FB](https://facebook.com/events/s/citit-in-gellu-naum/545161061122064/)
 

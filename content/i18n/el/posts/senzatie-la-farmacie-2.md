@@ -31,7 +31,7 @@ summary: Κλουζ-Ναπόκα! Το Διαβάζεται Σε και το Κ�
 >
 > Για το Θέατρο Προσανατολισμένο στο Πλαίσιο:
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 > **adiciglenean** · 2012-11-06
 >
 > Για τον εκπαιδευτή:

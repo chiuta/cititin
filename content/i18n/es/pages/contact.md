@@ -23,19 +23,19 @@ Reservas: [Reserva una plaza](#/pagina/rezervari).
 
 El vídeo está disponible en rumano, inglés y francés, en versiones 2D y 3D.
 
-### Rumano
+### Română
 
 [▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 
 [▶ Voyager – Mesagerii spre stele (3D SBS, 6 min)](https://videos.trom.tf/w/05ebf20d-1728-4664-90fb-00c617bc6967)
 
-### Inglés
+### English
 
 [▶ Voyager – Messengers to the Stars (2D, 6 min)](https://videos.trom.tf/w/4ae25da6-ce4c-48d1-8649-3454df24dd73)
 
 [▶ Voyager – Messengers to the Stars (3D SBS, 6 min)](https://videos.trom.tf/w/e0ce8783-f53e-4e4f-b808-3baeafd96ab1)
 
-### Francés
+### Français
 
 [▶ Voyager – Messagers vers les étoiles (2D, 6 min)](https://videos.trom.tf/w/09b2e612-5ba6-49a7-bd12-0ad332f05355)
 

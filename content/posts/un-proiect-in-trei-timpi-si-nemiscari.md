@@ -11,4 +11,4 @@ draft: false
 
 Împreună cu partenerii noştri menţionaţi pe afiş, mulţumim mult şi birdshapedtheatre pentru prietenie şi susţinere. După cum ne-a fost primăvara, se anunţă o toamnă ca-n poveşti 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

@@ -1,0 +1,33 @@
+name: Linkuri moarte
+on:
+  schedule:
+    - cron: '23 5 1 * *'   # lunar
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  links:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: latest
+      - id: chk
+        run: |
+          set +e
+          node scripts/check-links.mjs | tee report.txt
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+      - name: Deschide sau actualizează issue-ul
+        if: steps.chk.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          body="Raport generat automat ($(date -u +%F)); rulare: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"$'\n\n```\n'"$(head -c 60000 report.txt)"$'\n```'
+          n=$(gh issue list --state open --search 'in:title "Linkuri moarte"' --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue edit "$n" --body "$body"; else gh issue create --title 'Linkuri moarte' --body "$body"; fi
+      - name: Eșuează dacă există linkuri moarte
+        if: steps.chk.outputs.code != '0'
+        run: exit 1

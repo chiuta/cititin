@@ -1,5 +1,5 @@
 ---
-title: Dobrý den, našli jsme vás. Gellu Naum
+title: Dobře. Našli jsme vás. Gellu Naum
 summary: Nevizuální poetické představení laboratoře Čteno v.
 ---
 Nevizuální poetické představení laboratoře Čteno v.

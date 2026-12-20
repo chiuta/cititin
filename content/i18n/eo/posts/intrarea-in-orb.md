@@ -1,14 +1,14 @@
 ---
 title: la enirejo en la blindon
-summary: antaŭ preskaŭ 20 jaroj ni reinventis kun fermitaj okuloj la mergan teatron kaj komencis legi poezie en ĉio, kio moviĝas. en la tempo kiam teatro kun okulŝalo ne ekzistis kaj ni senkonscie disvolvis senspertajn-labirintajn vojojn tra muzeoj kaj lernejoj
+summary: antaŭ preskaŭ 20 jaroj ni reinventis kun fermitaj okuloj la mergiĝan teatron kaj komencis legi poezie en ĉio, kio moviĝas. en la tempo kiam teatro kun okulŝaloj ne ekzistis kaj ni senkonscie disvolvis sentajn labirintajn vojojn tra muzeoj kaj lernejoj
 ---
 ![](/media/2025/03/0.-test-omul-invizibil-2.jpg)
 
 ![](/media/2025/03/0.-invitatie-omul-invizibil-03.12-ep.1.jpg)
 
-antaŭ preskaŭ 20 jaroj ni reinventis kun fermitaj okuloj la mergan teatron kaj komencis legi poezie en ĉio, kio moviĝas.
+antaŭ preskaŭ 20 jaroj ni reinventis kun fermitaj okuloj la mergiĝan teatron kaj komencis legi poezie en ĉio, kio moviĝas.
 
-en la tempo kiam teatro kun okulŝalo ne ekzistis kaj ni senkonscie disvolvis senspertajn-labirintajn vojojn tra muzeoj kaj lernejoj
+en la tempo kiam teatro kun okulŝaloj ne ekzistis kaj ni senkonscie disvolvis sentajn labirintajn vojojn tra muzeoj kaj lernejoj
 
 ni aŭdis pri “libervola blindeco” kaj ni verdiĝis pro honto kiel limakoj en salato
 

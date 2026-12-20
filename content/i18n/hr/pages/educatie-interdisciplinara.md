@@ -5,7 +5,7 @@ source: https://cititin.wordpress.com/citit-in-jr/
 ---
 ![](/media/2016/04/afis-costel.jpg)
 
-*Našeg prijatelja, puža Costela, nigdje nema. Zabrinuti prijatelji traže pomoć sve djece koja mogu dati naznake. Zadnji put viđen je u vlastitoj kući. Najprije će svima koji žele istražiti slučaj biti održana kratka obuka o zajednici puževa. Zatim će biti smanjeni kako bi mogli ući izravno u pužev kućicu. Odatle slijedi niz neviđenih iznenađenja. Senzorno-labirintska kazališna predstava za djecu i roditelje.*
+*Našeg prijatelja, puža Costela, nigdje nema. Zabrinuti prijatelji traže pomoć sve djece koja mogu dati naznake. Zadnji put viđen je u vlastitoj kući. Najprije će svima koji žele istražiti slučaj biti održana kratka obuka o zajednici puževa. Zatim će biti smanjeni kako bi mogli ući izravno u pužju kućicu. Odatle slijedi niz neviđenih iznenađenja. Senzorno-labirintska kazališna predstava za djecu i roditelje.*
 
 ![](/media/2015/10/afis-citit-in-apolodor.jpg)
 

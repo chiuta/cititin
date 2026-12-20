@@ -1,5 +1,5 @@
 ---
-title: yağmurlı salı akşamını güzel yağmurlı salı akşamına nasıl çevirmek kerek. Oqu İçinde Bacovia
+title: yağmurlı salı aqşamını güzel yağmurlı salı aqşamına nasıl çevirmek kerek. Oqu İçinde Bacovia
 summary: 9 aprel, saat 19:30 tedbirniñ tafsilâtı ve yazılmalar bu yerde: https://www.facebook.com/events/175223285964034/
 ---
 ![Herăstrău'de Salı aqşamı. Oqu İçinde Bacovia](/media/2013/04/afis-bacovia-21.jpg)

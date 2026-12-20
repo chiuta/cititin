@@ -6,4 +6,4 @@ summary: Разом з нашими партнерами, зазначеними
 
 Разом з нашими партнерами, зазначеними на афіші, щиро дякуємо також birdshapedtheatre за дружбу й підтримку. Яка була в нас весна, така, схоже, буде й казкова осінь 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

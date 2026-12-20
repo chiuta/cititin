@@ -1,5 +1,5 @@
 ---
-title: citit en liliana ursu
+title: Legita En liliana ursu
 summary: Spektaklo de laboratoria teatro laŭ grotovska stilo, de po(h)eta teatro en la spirito de Naum kaj de radioteatro en la senco, ke vi venas kun la promenanta aparato kaj ni konektas vin al la poezio. Sur la strato Caro
 ---
 ![](/media/2024/10/1.-jpeg-citit-in-liliana-ursu.jpg)

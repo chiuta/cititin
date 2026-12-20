@@ -50,7 +50,7 @@
     "Automată": "Automatique",
     "Urmează setările dispozitivului (luminos/întunecat, contrast)": "Suit les réglages de l’appareil (clair/sombre, contraste)",
     "Luminoasă": "Claire",
-    "Fundal cald, text închis": "Fond chaud, texte foncé",
+    "Fundal cald, text închis": "Fond chaud, texte sombre",
     "Întunecată": "Sombre",
     "Albastru-noapte, accente cyan și violet": "Bleu nuit, accents cyan et violet",
     "Eclipsă": "Éclipse",
@@ -271,7 +271,9 @@
     "Închide": "Fermer",
     "Caută limba…": "Chercher une langue…",
     "Nicio limbă găsită": "Aucune langue trouvée",
-    "Testimoniale Omul Invizibil": "Témoignages : L'Homme invisible",
-    "Testimoniale Omul Invizibil 2": "Témoignages : L'Homme invisible 2"
+    "Testimoniale Omul Invizibil": "Témoignages : L’Homme invisible",
+    "Testimoniale Omul Invizibil 2": "Témoignages : L’Homme invisible 2",
+    "Voyager I": "Voyager I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Traduction automatique (IA), pas encore relue par des locuteurs natifs. Le texte original est en roumain."
   }
 }

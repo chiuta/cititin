@@ -76,7 +76,7 @@
     "Spațiul dintre rânduri:": "Satır aralığı:",
     "Font": "Yazı tipi",
     "Implicit (sistem)": "Varsayılan (sistem)",
-    "Cu serife": "Tırnaklı (serif)",
+    "Cu serife": "Serifli",
     "Foarte clar (Verdana)": "Çok net (Verdana)",
     "Monospațiat": "Eş aralıklı",
     "Fără animații și mișcare": "Animasyon ve hareket yok",
@@ -121,7 +121,7 @@
     "Cod QR al articolului": "Makalenin QR kodu",
     "Afiș cu cod QR (tipărire)": "QR kodlu afiş (yazdır)",
     "Adresa originală": "Özgün adres",
-    "Articole vecine": "Komşu makaleler",
+    "Articole vecine": "Önceki ve sonraki makaleler",
     "Mai vechi": "Daha eski",
     "Mai nou": "Daha yeni",
     "{0} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.": "{0} görsel, mevcut en yüksek çözünürlükte. Büyütmek için tıklayın; “Özgün” tam dosyayı açar.",
@@ -272,6 +272,8 @@
     "Caută limba…": "Dil ara…",
     "Nicio limbă găsită": "Dil bulunamadı",
     "Testimoniale Omul Invizibil": "Tanıklıklar: Görünmez Adam",
-    "Testimoniale Omul Invizibil 2": "Tanıklıklar: Görünmez Adam 2"
+    "Testimoniale Omul Invizibil 2": "Tanıklıklar: Görünmez Adam 2",
+    "Voyager I": "Voyager 1",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Makine (yapay zekâ) çevirisi, henüz ana dili konuşanlar tarafından gözden geçirilmedi. Özgün metin Rumencedir."
   }
 }

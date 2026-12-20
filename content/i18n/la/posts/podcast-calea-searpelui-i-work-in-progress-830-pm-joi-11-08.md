@@ -10,7 +10,7 @@ Nos invenietis in rete cum podcasto vivo cum et de Via Serpentis a Gellu Naum.
 
 Itaque Via Serpentis I (work in progress) ab hora VIII:30 ad IX:30 hic:  
 
-hic [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+hic http://mixlr.com/cititîn
 
 ![podcast Via Serpentis I (opus in progressu) – hora 20:30, Iovis 11.08](/media/fb/182.jpg)
 

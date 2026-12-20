@@ -1,5 +1,5 @@
 ---
-title: Come diventare ricchi e influenti. Scenario di Alexandru Macedonski.
+title: Come diventare ricchi e influenti. Sceneggiatura di Alexandru Macedonski.
 summary: La prima sceneggiatura di film romeno interpretata da Letto In nell'ambito delle Notti Macedonskiane. “Piacevole, allettante, inaspettata, sensoriale, simbolista… è stata la sceneggiatura di film recitata alla cieca venerdì sera…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)

@@ -78,7 +78,7 @@
     "Implicit (sistem)": "Zadani (sustavski)",
     "Cu serife": "S serifima",
     "Foarte clar (Verdana)": "Vrlo jasan (Verdana)",
-    "Monospațiat": "Neproporcionalan",
+    "Monospațiat": "Jednake širine znakova",
     "Fără animații și mișcare": "Bez animacija i kretanja",
     "Fără imagini de fundal (fractali)": "Bez pozadinskih slika (fraktali)",
     "Resetează tot": "Poništi sve",
@@ -181,7 +181,7 @@
     "Foarte clar (Verdana, implicit)": "Vrlo jasan (Verdana, zadano)",
     "Micșorează": "Smanji",
     "Mărește": "Povećaj",
-    "Dimensiune inițială": "Izvorna veličina",
+    "Dimensiune inițială": "Početna veličina",
     "Efecte speciale": "Posebni efekti",
     "Fără efect": "Bez efekta",
     "Plimbare lentă (Ken Burns)": "Spora šetnja (Ken Burns)",
@@ -272,6 +272,8 @@
     "Caută limba…": "Traži jezik…",
     "Nicio limbă găsită": "Jezik nije pronađen",
     "Testimoniale Omul Invizibil": "Svjedočanstva: Nevidljivi čovjek",
-    "Testimoniale Omul Invizibil 2": "Svjedočanstva: Nevidljivi čovjek 2"
+    "Testimoniale Omul Invizibil 2": "Svjedočanstva: Nevidljivi čovjek 2",
+    "Voyager I": "Voyager I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Strojni prijevod (AI), još nije pregledan od izvornih govornika. Izvorni tekst je na rumunjskom."
   }
 }

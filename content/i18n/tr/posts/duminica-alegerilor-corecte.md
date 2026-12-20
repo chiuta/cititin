@@ -1,5 +1,5 @@
 ---
-title: doğru seçimlerin pazarı
+title: doğru seçimlerin pazar günü
 summary: Diğerlerinin aksine, pazar akşamı çıkış anketlerini beklerken huzurla uyuklayabilirsin, çünkü doğru seçimi yaptığını biliyorsun. Yurttaşlık görevini muhtemelen gün içinde yerine getirdin. Rahatça oturuyorsun
 ---
 Diğerlerinin aksine, pazar akşamı çıkış anketlerini beklerken huzurla uyuklayabilirsin, çünkü doğru seçimi yaptığını biliyorsun.  

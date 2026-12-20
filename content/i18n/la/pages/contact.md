@@ -12,7 +12,7 @@ summary: telephonum / SMS, epistula electronica, WhatsApp, inscriptio, nuntii et
 
 **Nuntii:** ut nuntiis stationis et programmatis novitatibus subscribas, mitte nuntium cum verbis „mă abonez”.
 
-**Adiuva stationem:** stationem donationibus onerare potes vel te ipsum ad capulum invitare ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
+**Adiuva stationem:** stationem donationibus onerare potes vel te ipsum ad coffeam invitare ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
 
 Reservationes: [Locum reserva](#/pagina/rezervari).
 

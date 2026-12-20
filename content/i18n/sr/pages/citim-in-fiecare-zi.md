@@ -1,8 +1,8 @@
 ---
 title: 👀
-summary: фотографисао Николае Бурка у АртИоурселф Галлери 2016
+summary: фотографисао Николае Бурка у ArtYourself Gallery 2016
 ---
-фотографисао [Николае Бурка](http://www.ginphoto.ro) у АртИоурселф Галлери 2016
+фотографисао [Николае Бурка](http://www.ginphoto.ro) у ArtYourself Gallery 2016
 
 ![3](/media/2018/02/3.jpg)
 

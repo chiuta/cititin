@@ -286,7 +286,7 @@
     "niciunul (tot codul vine de pe acest domeniu)": "ոչ մեկը (ամբողջ կոդը գալիս է այս դոմենից)",
     "{0} (imagini de rezervă)": "{0} (պահեստային պատկերներ)",
     "Măsuri de securitate aplicate": "Կիրառված անվտանգության միջոցներ",
-    "CSP prin meta: surse limitate la acest domeniu; YouTube (nocookie), PeerTube și OpenStreetMap doar în cadre, la cerere": "CSP՝ meta-ի միջոցով. աղբյուրները սահմանափակված են այս դոմենով. Իոուտուբե (nocookie), PeerTube և OpenStreetMap՝ միայն շրջանակներում, ըստ պահանջի",
+    "CSP prin meta: surse limitate la acest domeniu; YouTube (nocookie), PeerTube și OpenStreetMap doar în cadre, la cerere": "CSP՝ meta-ի միջոցով. աղբյուրները սահմանափակված են այս դոմենով. YouTube (nocookie), PeerTube և OpenStreetMap՝ միայն շրջանակներում, ըստ պահանջի",
     "Fără cookie-uri, fără urmărire, fără scripturi terțe": "Առանց քուքիների, առանց հետևման, առանց երրորդ կողմի սկրիպտների",
     "object-src dezactivat; base-uri și form-action limitate la acest domeniu": "object-src-ն անջատված է. base-uri և form-action՝ սահմանափակված այս դոմենով",
     "Politică de referrer: strict-origin-when-cross-origin": "Referrer քաղաքականություն՝ strict-origin-when-cross-origin",
@@ -297,6 +297,8 @@
     "Caută limba…": "Որոնել լեզու…",
     "Nicio limbă găsită": "Լեզու չի գտնվել",
     "Testimoniale Omul Invizibil": "Վկայություններ․ Անտեսանելի մարդը",
-    "Testimoniale Omul Invizibil 2": "Վկայություններ․ Անտեսանելի մարդը 2"
+    "Testimoniale Omul Invizibil 2": "Վկայություններ․ Անտեսանելի մարդը 2",
+    "Voyager I": "Voyager I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Մեքենայական (AI) թարգմանություն, դեռ չստուգված մայրենի խոսողների կողմից։ Բնօրինակ տեքստը ռումիներեն է։"
   }
 }

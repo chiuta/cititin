@@ -1,10 +1,10 @@
 ---
 title: Agenda de Leído en
-summary: Agenda de Leído en: 28 de marzo – Leído en Iv el Ingenuo http://www.facebook.com/events/235673879911484/ 30 de marzo – Leído en Goga http://www.facebook.com/events/488236034564431/ 2 de abril – Leído en Nichita
+summary: Agenda de Leído en: 28 de marzo – Leído en Iv cel Naiv http://www.facebook.com/events/235673879911484/ 30 de marzo – Leído en Goga http://www.facebook.com/events/488236034564431/ 2 de abril – Leído en Nichita
 ---
 Agenda de Leído en:  
 
-28 de marzo – Leído en Iv el Ingenuo [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 de marzo – Leído en Iv cel Naiv [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
 30 de marzo – Leído en Goga  
 

@@ -8,7 +8,7 @@ A slatinai Radu Greceanu Nemzeti Kollégium tanárának és jó barátunknak, Vi
 
 Érzéki színház és költészet a IX-B osztály román óráján. Következik a Rajz, és titokban már alig várjuk a Kémiát 🙂
 
-A koncepciót a Olvas Be valósítja meg az A-maze Me egyesülettel együttműködésben
+A koncepciót az Olvas Be valósítja meg az A-maze Me egyesülettel együttműködésben
 
 Az esemény részletei:  
 

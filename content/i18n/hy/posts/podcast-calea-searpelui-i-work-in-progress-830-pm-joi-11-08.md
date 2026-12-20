@@ -10,7 +10,7 @@ summary: Այս երեկո Կարդացվածը դառնում է Լսված։ �
 
 Այսպիսով՝ Շարպելու ճանապարհ I (work in progress) ժամը 8:30-ից 9:30-ը այստեղ.  
 
-այստեղ [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+այստեղ http://mixlr.com/cititîn
 
 ![podcast Շարպելու ճանապարհ I (work in progress) – երեկոյան ժամը 8:30, հինգշաբթի 11.08](/media/fb/182.jpg)
 

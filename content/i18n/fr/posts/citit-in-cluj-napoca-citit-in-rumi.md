@@ -1,5 +1,5 @@
 ---
-title: Lu À Cluj-Napoca. Lu Dans Rumi.
+title: Lu Dans Cluj-Napoca. Lu Dans Rumi.
 summary: Le goût de la poésie entendue. Ferme les yeux. Lis ! Réservations au 0722.648.969 ou par message FB
 ---
 ![Imagine](/media/2013/01/cluj-citit-in-rumi.jpg)

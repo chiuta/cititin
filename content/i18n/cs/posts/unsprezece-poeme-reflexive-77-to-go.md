@@ -4,7 +4,7 @@ summary: představení smyslové poezie v rámci projektu No.88 v ArtYourself Ga
 ---
 ![plakát citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-představení smyslové poezie v rámci projektu [No.88](http://bit.ly/1HYyZBE) v ArtYourself Gallery
+představení smyslové poezie v rámci projektu No.88 v ArtYourself Gallery
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

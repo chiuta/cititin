@@ -14,4 +14,4 @@ Agenda Gelesen In:
 
 6. April – Morrison (im Teatrul de Sufragerie, Bestätigung steht noch aus)  
 
-Im Mai – Premiere des sinnlichen Labyrinth-Theaters „Onkel Wanja“
+Im Mai – Premiere des sinnlichen Labyrinththeaters „Onkel Wanja“

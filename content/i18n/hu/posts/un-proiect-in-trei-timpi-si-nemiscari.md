@@ -6,4 +6,4 @@ summary: A plakáton említett partnereinkkel együtt nagyon köszönjük a bird
 
 A plakáton említett partnereinkkel együtt nagyon köszönjük a birdshapedtheatre-nek a barátságot és a támogatást. Ahogy a tavasz volt, mesébe illő őszt ígér 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

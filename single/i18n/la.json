@@ -146,8 +146,8 @@
     "Cod QR al articolului": "Nota QR commentarii",
     "Afiș cu cod QR (tipărire)": "Tabula cum nota QR (impressio)",
     "Adresa originală": "Inscriptio originalis",
-    "Articole vecine": "Commentarii vicini",
-    "Mai vechi": "Vetustior",
+    "Articole vecine": "Commentarii propinqui",
+    "Mai vechi": "Antiquior",
     "Mai nou": "Recentior",
     "{0} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.": "{0} imagines, in summa resolutione praesto. Preme ut augeas; “Originale” totum fasciculum aperit.",
     "Mărește imaginea: {0}": "Auge imaginem: {0}",
@@ -172,8 +172,8 @@
     "Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.": "Sine crustulis, sine statisticis, sine investigatione; thematis electio in navigatro tuo tantum manet.",
     "Susține site-ul": "Adiuva situm",
     "Sari la conținut": "Transili ad contenta",
-    "Meniu": "Index",
-    "Meniu: deschide sau închide meniul principal": "Index: aperi vel claude indicem principalem",
+    "Meniu": "Menu",
+    "Meniu: deschide sau închide meniul principal": "Menu: aperi vel claude menu principale",
     "Principal": "Principalis",
     "Aspect": "Species",
     "Imagine mărită": "Imago aucta",
@@ -293,10 +293,12 @@
     "Videoclipurile externe se încarcă doar după clic; la deschiderea paginii nu se contactează terți": "Pelliculae externae post pressionem tantum onerantur; aperta pagina nulli alieni appellantur",
     "Scripturile inline sunt permise doar prin hash SHA-256 (fără „unsafe-inline” pentru scripturi)": "Scripta inserta per hash SHA-256 tantum permittuntur (sine “unsafe-inline” pro scriptis)",
     "Construit la {0} · {1} articole, {2} pagini.": "Aedificatum die {0} · {1} commentarii, {2} paginae.",
-    "Închide": "Claudere",
+    "Închide": "Claude",
     "Caută limba…": "Quaere linguam…",
     "Nicio limbă găsită": "Nulla lingua inventa",
     "Testimoniale Omul Invizibil": "Testimonia: Homo Invisibilis",
-    "Testimoniale Omul Invizibil 2": "Testimonia: Homo Invisibilis 2"
+    "Testimoniale Omul Invizibil 2": "Testimonia: Homo Invisibilis 2",
+    "Voyager I": "Voyager I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Translatio machinalis (AI), nondum a loquentibus nativis recognita. Textus originalis Romanice scriptus est."
   }
 }

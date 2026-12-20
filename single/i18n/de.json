@@ -149,7 +149,7 @@
     "Sari la conținut": "Zum Inhalt springen",
     "Meniu": "Menü",
     "Meniu: deschide sau închide meniul principal": "Menü: Hauptmenü öffnen oder schließen",
-    "Principal": "Haupt",
+    "Principal": "Hauptnavigation",
     "Aspect": "Darstellung",
     "Imagine mărită": "Vergrößertes Bild",
     "Închide imaginea": "Bild schließen",
@@ -271,7 +271,9 @@
     "Închide": "Schließen",
     "Caută limba…": "Sprache suchen…",
     "Nicio limbă găsită": "Keine Sprache gefunden",
-    "Testimoniale Omul Invizibil": "Zeugnisse: Der unsichtbare Mensch",
-    "Testimoniale Omul Invizibil 2": "Zeugnisse: Der unsichtbare Mensch 2"
+    "Testimoniale Omul Invizibil": "Erfahrungsberichte: Der unsichtbare Mensch",
+    "Testimoniale Omul Invizibil 2": "Erfahrungsberichte: Der unsichtbare Mensch 2",
+    "Voyager I": "Voyager 1",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Maschinelle Übersetzung (KI), noch nicht von Muttersprachlern überprüft. Der Originaltext ist auf Rumänisch."
   }
 }

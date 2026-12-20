@@ -10,7 +10,7 @@ Najdete nás online v živém podcastu s Gellu Naumem a o jeho Cesta hada.
 
 Takže Cesta hada I (work in progress) od 20:30 do 21:30 zde:  
 
-zde [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+zde http://mixlr.com/cititîn
 
 ![podcast Cesta hada I (work in progress) – 20:30, čtvrtek 11.08](/media/fb/182.jpg)
 

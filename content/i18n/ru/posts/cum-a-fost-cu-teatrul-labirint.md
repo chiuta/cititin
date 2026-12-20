@@ -4,7 +4,7 @@ summary: (пере)рассказано спустя 10 лет вечным по
 ---
 (пере)рассказано спустя 10 лет вечным подростком. Держитесь за нить, далее музей крестьянина, а затем минотавр! Из Фокшани.
 
-[https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
+[https://goo.gl/S1vkUf](https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf)
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 

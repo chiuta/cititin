@@ -1,5 +1,5 @@
 ---
-title: citit în rozhovor pro Feeder
+title: čteno v – rozhovor pro Feeder
 summary: „Pro mě je prostor jakýsi test reality. Čím lépe ho poznáš, tím je vstřícnější. To, co prostor nejobjektivněji definuje, je vzduch, který obsahuje, a to, jak se dá modelovat. Pracovala jsem v mnoha nepohodlných prostorech, které se mi teď líbí.“ Olga Berar
 ---
 **„Pro mě je prostor jakýsi test reality. Čím lépe ho poznáš, tím je vstřícnější. To, co prostor nejobjektivněji definuje, je vzduch, který obsahuje, a to, jak se dá modelovat. Pracovala jsem v mnoha nepohodlných prostorech, které se mi teď líbí.“ Olga Berar**

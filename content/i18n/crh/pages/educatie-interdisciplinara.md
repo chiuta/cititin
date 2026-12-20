@@ -17,7 +17,7 @@ source: https://cititin.wordpress.com/citit-in-jr/
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 
-*Belki «er neste oquymız» degenimizde şaqa yaptığımızğa inandıñız. Evet, romen, fransuz, kimya, resim dersleri de dahil… Biz ERŞEYDE oquymız.*
+*Belki «er neste oquymız» degenimizde şaqa yapqanımızğa inandıñız. Evet, romen, fransuz, kimya, resim dersleri de dahil… Biz ERŞEYDE oquymız.*
 
 ![](/media/2018/11/logo-citit-in-jr-copy.png)
 

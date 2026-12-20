@@ -4,9 +4,9 @@ summary: « L’endroit le plus romantique pour un rendez-vous avec M. Eminescu 
 ---
 « L’endroit le plus romantique pour un rendez-vous avec M. Eminescu », avec tout notre amour du papier, des objets et de l’espace poétique. Un Eminescu presque neuf, réinitialisé à Fabrik, pour la Journée de la culture nationale.
 
-**Quand:** 18 janvier 2025, 18 h 30
+**Quand :** 18 janvier 2025, 18 h 30
 
-**Où:** Fabrik, 3 rue Ceremușului, Bucarest
+**Où :** Fabrik, 3 rue Ceremușului, Bucarest
 
 ![Lu Dans Mihai Eminescu @ Fabrik](/media/fb/070.jpg)
 

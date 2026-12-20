@@ -1,5 +1,5 @@
 ---
-title: Citit En tempo kaj spaco (1)
+title: Legita En tempo kaj spaco (1)
 summary: “Vivu, vi diras, en la nuno; vivu nur en la nuno. Sed mi ne volas la nunon, mi volas la realon; mi volas ekzistantajn aferojn, ne la tempon, kiu mezuras la aferojn. Kio estas la nuno? Ĝi estas io relativa al la pasinteco kaj la estonteco…
 ---
 ![afis-citit-in-timp-si-spatiu](/media/2014/10/afis-citit-in-timp-si-spatiu.jpg)

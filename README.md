@@ -50,3 +50,12 @@ node scripts/build-single.mjs      # regenerează index.html din content/
 Fundalurile fractale: `single/fractals/` (randor în C `fractals.c`, `render.sh`, `export.py`). Codurile QR folosesc `vendor/qrcode.js` (qrcode-generator, MIT, Kazuhiko Arase).
 
 Varianta multi-pagină veche (`node build.mjs` → `dist/`) rămâne doar ca alternativă; publicarea folosește `node scripts/build-single.mjs --site dist`.
+
+## Verificări automate
+
+- **Traduceri** (`scripts/i18n-check-all.mjs`): pentru fiecare limbă din `single/i18n/*.json` verifică interfața, paginile și articolele (imagini, linkuri, jetoane, HTML identice cu originalul românesc).
+- **Securitate** (`scripts/verify-security.mjs dist`): verifică site-ul generat.
+- **Scurgeri românești** (`scripts/check-no-ro-leak.mjs dist`): eșuează dacă paginile din alte limbi conțin texte de interfață în română.
+- **Linkuri moarte** (`scripts/check-links.mjs`, workflow lunar `links.yml`): verifică linkurile externe din articole și pagini; la 404/410/DNS eșuat deschide sau actualizează issue-ul „Linkuri moarte”. Facebook/Instagram sunt ignorate.
+
+Toate rulează în `pages.yml` înainte de publicare (în afară de linkuri); un eșec oprește publicarea.

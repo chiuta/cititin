@@ -1,5 +1,5 @@
 ---
-title: Bem-vindos. Encontrei-vos Sorin Gherguț
+title: Ainda bem. Encontrei-vos Sorin Gherguț
 summary: Espetáculo de teatro poético não visual.
 ---
 Espetáculo de teatro poético não visual.
@@ -10,7 +10,7 @@ Espetáculo de teatro poético não visual.
 
 Reservas e detalhes (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bem-vindos. Encontrei-vos Sorin Gherguț](/media/fb/021.jpg)
+![Ainda bem. Encontrei-vos Sorin Gherguț](/media/fb/021.jpg)
 
 
-![Bem-vindos. Encontrei-vos Sorin Gherguț](/media/fb/002.jpg)
+![Ainda bem. Encontrei-vos Sorin Gherguț](/media/fb/002.jpg)

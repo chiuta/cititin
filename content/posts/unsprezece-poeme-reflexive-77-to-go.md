@@ -9,7 +9,7 @@ draft: false
 ---
 ![afis citit in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-spectacol de poezie senzorială în cadrul proectului [No.88](http://bit.ly/1HYyZBE) la ArtYourself Gallery
+spectacol de poezie senzorială în cadrul proectului No.88 la ArtYourself Gallery
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

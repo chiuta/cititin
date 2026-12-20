@@ -1,16 +1,16 @@
 ---
 title: Կարդացված օրակարգ
-summary: Կարդացված օրակարգ՝ մարտի 28 – Կարդացված Իվ Միամիտը http://www.facebook.com/events/235673879911484/ մարտի 30 – Կարդացված Գոգա http://www.facebook.com/events/488236034564431/ ապրիլի 2 – Կարդացված Նիկիտա
+summary: Կարդացված օրակարգ՝ մարտի 28 – Կարդացված Իվչել Նաիվը http://www.facebook.com/events/235673879911484/ մարտի 30 – Կարդացված Գոգա http://www.facebook.com/events/488236034564431/ ապրիլի 2 – Կարդացված Նիչիտա
 ---
 Կարդացված օրակարգ՝  
 
-մարտի 28 – Կարդացված Իվ Միամիտը [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+մարտի 28 – Կարդացված Իվչել Նաիվը [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
 մարտի 30 – Կարդացված Գոգա  
 
 [http://www.facebook.com/events/488236034564431/](http://www.facebook.com/events/488236034564431/)  
 
-ապրիլի 2 – Կարդացված Նիկիտա http://www.facebook.com/events/633530923340821/  
+ապրիլի 2 – Կարդացված Նիչիտա http://www.facebook.com/events/633530923340821/  
 
 ապրիլի 6 – Մորրիսոն (Հյուրասենյակի թատրոնում, հաստատման ընթացքում)  
 

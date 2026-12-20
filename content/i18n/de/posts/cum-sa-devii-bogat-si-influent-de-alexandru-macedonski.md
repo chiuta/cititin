@@ -1,5 +1,5 @@
 ---
-title: Wie wird man reich und einflussreich. Scenario von Alexandru Macedonski.
+title: Wie man reich und einflussreich wird. Drehbuch von Alexandru Macedonski.
 summary: Das erste rumänische Filmdrehbuch, aufgeführt von Gelesen In im Rahmen der Macedonski-Nächte. „Angenehm, verlockend, unerwartet, sinnlich, symbolistisch … war das Filmdrehbuch, das am Freitagabend im Unsichtbaren gespielt wurde…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
@@ -28,13 +28,13 @@ P.S. Besucht auch die anderen Aufführungen aus dem Hause des Theaterlabors ´Ge
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/196.jpg)
+![Wie man reich und einflussreich wird. Drehbuch von Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/223.jpg)
+![Wie man reich und einflussreich wird. Drehbuch von Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/229.jpg)
+![Wie man reich und einflussreich wird. Drehbuch von Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/225.jpg)
+![Wie man reich und einflussreich wird. Drehbuch von Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Wie man reich und einflussreich wird. Szenario von Alexandru Macedonski.](/media/fb/226.jpg)
+![Wie man reich und einflussreich wird. Drehbuch von Alexandru Macedonski.](/media/fb/226.jpg)

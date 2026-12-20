@@ -20,9 +20,14 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: latest
-      - run: |
-          node scripts/build-single.mjs --site dist
-          node scripts/verify-security.mjs dist
+      - name: Verifică traducerile (toate limbile)
+        run: node scripts/i18n-check-all.mjs
+      - name: Construiește
+        run: node scripts/build-single.mjs --site dist
+      - name: Verifică securitatea
+        run: node scripts/verify-security.mjs dist
+      - name: Verifică scurgeri de text românesc în alte limbi
+        run: node scripts/check-no-ro-leak.mjs dist
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: dist

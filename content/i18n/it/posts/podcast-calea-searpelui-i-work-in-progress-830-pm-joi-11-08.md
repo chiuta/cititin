@@ -10,7 +10,7 @@ Ci trovate online con un podcast live con e su Via del Serpe di Gellu Naum.
 
 Dunque, Via del Serpe I (work in progress) dalle 20:30 alle 21:30 qui:  
 
-qui [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+qui http://mixlr.com/cititîn
 
 ![podcast Via del Serpe I (work in progress) – 8:30 pm, giovedì 11.08](/media/fb/182.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: Olvas Be Rím vs. Flow Slatinán
-summary: Vasárnap, június 16-án 6 órakor – érzéki színházi és költészeti előadás. Hiphop líra (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) . Érzékileg előadja a Olvas Be, a slatinai diákok és Victor Iacobescu tanár rendkívüli közreműködésével.
+summary: Vasárnap, június 16-án 6 órakor – érzéki színházi és költészeti előadás. Hiphop líra (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) . Érzékileg előadja az Olvas Be, a slatinai diákok és Victor Iacobescu tanár rendkívüli közreműködésével.
 ---
 ![Olvas Be Rím vs. Flow Szlatinán](/media/2013/06/rima-vs-flow-slatina.jpg)
 
@@ -8,7 +8,7 @@ Vasárnap, június 16-án 6 órakor – érzéki színházi és költészeti el�
 
 Hiphop líra (Norzeatic, Chimie, Haarpcord, Bean, Aforic, Bitză, Nimeni Altu’) .  
 
-Érzékileg előadja a Olvas Be, a slatinai diákok és Victor Iacobescu tanár rendkívüli közreműködésével.
+Érzékileg előadja az Olvas Be, a slatinai diákok és Victor Iacobescu tanár rendkívüli közreműködésével.
 
 Az esemény részletei:  
 

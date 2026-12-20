@@ -6,4 +6,4 @@ summary: Вместе с нашими партнёрами, указанными
 
 Вместе с нашими партнёрами, указанными на афише, большое спасибо и «Бёрдшейпд-театр» за дружбу и поддержку. Какой была у нас весна, такой, говорят, будет сказочная осень 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

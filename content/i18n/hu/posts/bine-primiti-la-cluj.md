@@ -1,7 +1,7 @@
 ---
 title: Üdvözöljük Kolozsváron
-summary: Üdvözöljük Kolozsváron a Olvas Be Rumiról, cikk az 5. oldalon
+summary: Üdvözöljük Kolozsváron az Olvas Be Rumiról, cikk az 5. oldalon
 ---
 [Üdvözöljük Kolozsváron](http://www.transilvanialive.ro/sites/default/files/no222_trreporter.pdf)
 
-a Olvas Be Rumiról, cikk az 5. oldalon
+az Olvas Be Rumiról, cikk az 5. oldalon

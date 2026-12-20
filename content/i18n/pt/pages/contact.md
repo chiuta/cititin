@@ -19,7 +19,7 @@ Reservas: [Reservar um lugar](#/pagina/rezervari).
 
 ## Estação Voyager I
 
-«Estação Voyager I» é o nome sob o qual recebemos o nosso público: raptamos-te poeticamente durante uma hora, aos domingos, na Strada Grigore Alexandrescu 14, em Bucareste. Sobre a estação, o seu programa e como reservar um lugar, encontras informação nas páginas [Reservas](#/pagina/rezervari) e [Eventos](#/eticheta/eveniment).
+«Estação Voyager I» é o nome sob o qual recebemos o nosso público: raptamo-lo poeticamente durante uma hora, aos domingos, na Strada Grigore Alexandrescu 14, em Bucareste. Sobre a estação, o seu programa e como reservar um lugar, encontra informação nas páginas [Reservas](#/pagina/rezervari) e [Eventos](#/eticheta/eveniment).
 
 O vídeo está disponível em romeno, inglês e francês, nas versões 2D e 3D.
 

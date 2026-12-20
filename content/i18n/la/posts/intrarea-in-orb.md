@@ -8,7 +8,7 @@ summary: abhinc fere XX annos oculis clausis theatrum immersivum reinveniebamus 
 
 abhinc fere XX annos oculis clausis theatrum immersivum reinveniebamus et poesim legere in omni quod movetur incipiebamus.
 
-tempore quo theatrum cum fasciis oculorum non exstabat et imprudentes itinera sensoria-labyrinthica per museas et scholas texebamus
+tempore quo theatrum cum fasciis oculorum non exstabat et imprudentes itinera sensualia-labyrinthica per museas et scholas texebamus
 
 de “caecitate voluntaria” audiebamus et prae pudore viridescebamus ut cochleae lactucae
 

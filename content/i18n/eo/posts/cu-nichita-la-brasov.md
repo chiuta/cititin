@@ -1,5 +1,5 @@
 ---
-title: kun Nichita en Brasovo
+title: kun Nichita en Brașovo
 summary: en la bela lounge de la tehejo Open Heart ni blovas en la flugilojn de la poezieco. Oni ne vidas. Nodo 14 – Ĉe ŝi oni ne vidas, ĉar ŝi estas timema, kaj kovras sin per sia propra rigardo, – kaj kaŝas sin. – Nek
 ---
 ![](/media/2015/08/img_3415.jpg)

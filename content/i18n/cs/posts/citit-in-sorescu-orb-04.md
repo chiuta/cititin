@@ -1,5 +1,5 @@
 ---
-title: citit în sorescu – orb 04
+title: čteno v sorescu – orb 04
 summary: Performance poetického divadla v prostoru orb, orb 04 z cyklu letních prezentací. Vstup volný v rámci 35 míst, na základě rezervace.
 ---
 Performance poetického divadla v prostoru orb, orb 04 z cyklu letních prezentací. Vstup volný v rámci 35 míst, na základě rezervace.

@@ -237,7 +237,7 @@
     "Închide cronometrul": "Mbyll kronometrin",
     "Lectură audio": "Lexim audio",
     "Ascultă": "Dëgjo",
-    "Pauză": "Pushim",
+    "Pauză": "Pauzë",
     "Paragraful anterior": "Paragrafi i mëparshëm",
     "Paragraful următor": "Paragrafi tjetër",
     "Oprește lectura": "Ndalo leximin",
@@ -297,6 +297,8 @@
     "Caută limba…": "Kërko gjuhën…",
     "Nicio limbă găsită": "Nuk u gjet asnjë gjuhë",
     "Testimoniale Omul Invizibil": "Dëshmi: Njeriu i padukshëm",
-    "Testimoniale Omul Invizibil 2": "Dëshmi: Njeriu i padukshëm 2"
+    "Testimoniale Omul Invizibil 2": "Dëshmi: Njeriu i padukshëm 2",
+    "Voyager I": "Voyager I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Përkthim automatik (AI), ende i pashqyrtuar nga folës amtarë. Teksti origjinal është në rumanisht."
   }
 }

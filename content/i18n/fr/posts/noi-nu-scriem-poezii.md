@@ -8,6 +8,6 @@ summary: À chaque instant, quelque part dans l’Univers, quelqu’un n’écri
 
 [https://www.facebook.com/events/1670342719909620/](https://www.facebook.com/events/1670342719909620/?ref=3&ref_newsfeed_story_type=regular&action_history=null&source=3&source_newsfeed_story_type=regular)
 
-![nous n'écrivons pas de poèmes, nous lisons des poèmes d'action (✨mircea cărtărescu)](/media/fb/128.jpg)
+![nous n'écrivons pas de poèmes, nous lisons des poèmes dâaction (✨mircea cărtărescu)](/media/fb/128.jpg)
 
-![nous n'écrivons pas de poèmes, nous lisons des poèmes d'action (✨mircea cărtărescu)](/media/fb/187.jpg)
+![nous n'écrivons pas de poèmes, nous lisons des poèmes dâaction (✨mircea cărtărescu)](/media/fb/187.jpg)

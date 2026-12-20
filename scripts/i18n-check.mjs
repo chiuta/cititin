@@ -34,7 +34,11 @@ if (part === 'ui') {
   const kind = part === 'pages' ? 'pages' : 'posts';
   let files;
   if (kind === 'pages') files = (await (await import('node:fs/promises')).readdir(join(ROOT, 'content/pages'))).filter(f => f.endsWith('.md'));
-  else files = (await readFile(join(ROOT, `tmp-i18n/${part}.txt`), 'utf8')).split('\n').filter(Boolean);
+  else if (existsSync(join(ROOT, `tmp-i18n/${part}.txt`))) files = (await readFile(join(ROOT, `tmp-i18n/${part}.txt`), 'utf8')).split('\n').filter(Boolean);
+  else { // tmp-i18n/ nu e în depozit: împarte articolele în două jumătăți, sortate
+    const all = (await (await import('node:fs/promises')).readdir(join(ROOT, 'content/posts'))).filter(f => f.endsWith('.md')).sort();
+    const h = Math.ceil(all.length / 2); files = part === 'posts-1' ? all.slice(0, h) : all.slice(h);
+  }
   for (const f of files) {
     const o = join(ROOT, 'content', kind, f), t = join(ROOT, 'content/i18n', lang, kind, f);
     if (!existsSync(t)) { errs.push('lipsește ' + f); continue; }

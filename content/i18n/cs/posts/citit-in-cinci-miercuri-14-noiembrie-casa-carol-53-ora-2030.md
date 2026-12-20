@@ -1,5 +1,5 @@
 ---
-title: citit în cinci – v pondělí 19. listopadu, Casa Carol 53, ve 21:00
+title: čteno v pěti – v pondělí 19. listopadu, Casa Carol 53, ve 21:00
 summary: Tři herci, housle, Nichita Stănescu. Ty jen zavři oči a čti. Ne navenek, ale uvnitř sebe. Tentokrát vás prosíme o rezervaci na 0722.748.668 nebo na cititin@gmail.com
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)

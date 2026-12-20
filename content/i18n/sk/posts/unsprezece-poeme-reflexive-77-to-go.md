@@ -4,7 +4,7 @@ summary: predstavenie senzorickej poézie v rámci projektu No.88 v ArtYourself 
 ---
 ![plagát Čítané v reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-predstavenie senzorickej poézie v rámci projektu [No.88](http://bit.ly/1HYyZBE) v ArtYourself Gallery
+predstavenie senzorickej poézie v rámci projektu No.88 v ArtYourself Gallery
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

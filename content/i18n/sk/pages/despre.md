@@ -24,11 +24,11 @@ orb.ro je jedinečná značka na trhu kultúrnych podujatí, založená na viac 
 
 ## Neviditeľný človek
 
-Neviditeľný človek je seriál imerzívneho divadla, ktorý približuje ľudí a emblematické miesta bukureštských štvrtí. Inšpirovaný rovnomennými románmi H. G. Wellsa a Ralpha Ellisona, seriál voľne skúma podoby neviditeľnosti, od spoločenskej diskriminácie až po rôzne formy sebasabotáže. Epizóda 1 – „Prehľadanie“ bola predstavením pre publikum vyplývajúcim z workshopu „Neviditeľný herec“ (november 2024, Kultur 21, Cotroceni).
+Neviditeľný človek je seriál imerzívneho divadla, ktorý približuje ľudí a emblematické miesta bukureštských štvrtí. Inšpirovaný rovnomennými románmi H. G. Wellsa a Ralpha Ellisona, seriál voľne skúma podoby neviditeľnosti, od spoločenskej diskriminácie až po rôzne formy sebasabotáže. Epizóda 1 – „Prehľadanie“ bola verejnou ukážkou workshopu „Neviditeľný herec“ (november 2024, Kultur 21, Cotroceni).
 
 ## Stanica Voyager I
 
-ulica Grigore Alexandrescu 14, Bukurešť. Rezervácie: teatruimersiv@gmail.com alebo WhatsApp 0721 831 160.
+Ulica Grigore Alexandrescu 14, Bukurešť. Rezervácie: teatruimersiv@gmail.com alebo WhatsApp 0721 831 160.
 
 ## Partneri a spolupráce
 

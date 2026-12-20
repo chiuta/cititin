@@ -1,8 +1,8 @@
 ---
 title: Dominica Caeci – theatrum po(h)eticum
-summary: Dominicae Caeci obviam sabbato vespere nos parabimus et dominica post meridiem celebramus, in Curtea Space Gallery. «Oculos claudite, legite.»
+summary: Dominicae Caeci obviam sabbato vespere nos paramus et dominica post meridiem celebramus, in Curtea Space Gallery. «Oculos claudite, legite.»
 ---
-Dominicae Caeci obviam sabbato vespere nos parabimus et dominica post meridiem celebramus, in Curtea Space Gallery. «Oculos claudite, legite.»
+Dominicae Caeci obviam sabbato vespere nos paramus et dominica post meridiem celebramus, in Curtea Space Gallery. «Oculos claudite, legite.»
 
 **Quando:** XVI Maii MMXXVI, hora XIX:30, et XVII Maii MMXXVI, hora XVII:30
 

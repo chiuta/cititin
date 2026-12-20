@@ -32,13 +32,13 @@ summary: Клуж-Напока! Чітане В і Центр ресурсів �
 >
 > О театрі, орієнтованім на контекст (Контекстно орієнтованый театр):
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >
 > О тренерови:
 > 
-> Адріан Ціґленян є членом компанії сензоріального театру-лабіринту Чітане В (https://cititin.wordpress.com/)
+> Адрян Чіґленян є членом компанії сензоріального театру-лабіринту Чітане В (https://cititin.wordpress.com/)
 > 
 > і є ініціатором руху сензоріального театру-лабіринту в Румуні.
 > 

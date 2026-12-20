@@ -1,6 +1,6 @@
 ---
 title: Foto-nić Ariadny
-summary: 15 lat temu chwytaliśmy byka za rogi, czyli Minotaura, w Fokszanach, razem z 40 uczniami z 3 liceów, 5 studentami z UNATC i studentką robotyki (chyba). Już nawet nie wiem, czy obudziliśmy się ze snu o teatrze-labiryncie, czy w jeden z nich weszliśmy.
+summary: 15 lat temu chwytaliśmy Minotaura za rogi w Fokszanach, razem z 40 uczniami z 3 liceów, 5 studentami z UNATC i studentką robotyki (chyba). Już nawet nie wiem, czy obudziliśmy się ze snu o teatrze-labiryncie, czy w jeden z nich weszliśmy.
 ---
 15 lat temu chwytaliśmy Minotaura za rogi w [Fokszanach](http://minotaurdefocsani.blogspot.com), razem z 40 uczniami z 3 liceów, 5 studentami z UNATC i studentką robotyki (chyba). Już nawet nie wiem, czy obudziliśmy się ze snu o teatrze-labiryncie, czy w jeden z nich weszliśmy. Wiem na pewno, że wraz z tymi dziećmi zaczął się w Rumunii teatr imersyjny.
 

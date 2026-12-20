@@ -1,10 +1,10 @@
 ---
 title: kion serĉis la poezia spektaklo, sente plifortigita, ĉe la Gastejo de Manuc?
-summary: Ni signis nin pro Nichita kaj eniris. Ne en la gastejon mem, nek sur la terason de la interna korto, sed ĉe la strato, ĉe la Bistro. Ni trairis sub ĉiuj tabloj kun la incensilo de la poezio, ni vokis la anĝelojn
+summary: Ni krucsignis nin antaŭ Nichita kaj eniris. Ne en la gastejon mem, nek sur la terason de la interna korto, sed ĉe la strato, ĉe la Bistro. Ni trairis sub ĉiuj tabloj kun la incensilo de la poezio, ni vokis la anĝelojn
 ---
 ![](/media/2023/06/0.-cover-fb-citit-in-nichita-stanescu.png)
 
-Ni signis nin pro Nichita kaj eniris. Ne en la gastejon mem, nek sur la terason de la interna korto, sed ĉe la strato, ĉe la Bistro. Ni trairis sub ĉiuj tabloj kun la incensilo de la poezio, ni vokis la anĝelojn kaj fine ni faris la memorlibron de la tuta familio, „perdon de konscio per konado”. Bonvolu ĝui, jam ekmankas al ni la venonta dimanĉa diservo kun Nichita.
+Ni krucsignis nin antaŭ Nichita kaj eniris. Ne en la gastejon mem, nek sur la terason de la interna korto, sed ĉe la strato, ĉe la Bistro. Ni trairis sub ĉiuj tabloj kun la incensilo de la poezio, ni vokis la anĝelojn kaj fine ni faris la memorlisto de la tuta familio, „perdon de konscio per konado”. Estu al ni bonfarto, jam ekmankas al ni la venonta dimanĉa diservo kun Nichita.
 
 > “Ĉar mia patro kaj ĉar mia patrino,  
 > ĉar mia pli aĝa fratino kaj ĉar mia pli juna fratino,  
@@ -29,17 +29,17 @@ Ni signis nin pro Nichita kaj eniris. Ne en la gastejon mem, nek sur la terason 
 
 [ligilo al la evento](https://www.facebook.com/events/6009887935803396)
 
-![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/100.jpg)
+![kion serĉis la poezia, sente plifortigita spektaklo ĉe la Gastejo de Manuc?](/media/fb/100.jpg)
 
-![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/125.jpg)
+![kion serĉis la poezia, sente plifortigita spektaklo ĉe la Gastejo de Manuc?](/media/fb/125.jpg)
 
-![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/146.jpg)
+![kion serĉis la poezia, sente plifortigita spektaklo ĉe la Gastejo de Manuc?](/media/fb/146.jpg)
 
-![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/163.jpg)
+![kion serĉis la poezia, sente plifortigita spektaklo ĉe la Gastejo de Manuc?](/media/fb/163.jpg)
 
 
-![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/102.jpg)
+![kion serĉis la poezia, sente plifortigita spektaklo ĉe la Gastejo de Manuc?](/media/fb/102.jpg)
 
-![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/124.jpg)
+![kion serĉis la poezia, sente plifortigita spektaklo ĉe la Gastejo de Manuc?](/media/fb/124.jpg)
 
-![kion serĉis la poezia, sense pliigita spektaklo en la Gastejo de Manuc?](/media/fb/144.jpg)
+![kion serĉis la poezia, sente plifortigita spektaklo ĉe la Gastejo de Manuc?](/media/fb/144.jpg)

@@ -1,5 +1,5 @@
 ---
-title: citit în liliana ursu
+title: lectum in liliana ursu
 summary: Spectaculum theatri-laboratorii in stilo Grotowskiano, theatri po(h)etici in spiritu Naumiano et theatri radiophonici eo sensu, quod tu cum apparatu ambulante venis et nos te ad poesim coniungimus. In via Carol Davila nr. 21
 ---
 ![](/media/2024/10/1.-jpeg-citit-in-liliana-ursu.jpg)

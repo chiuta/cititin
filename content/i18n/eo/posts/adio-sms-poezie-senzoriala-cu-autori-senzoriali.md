@@ -2,7 +2,7 @@
 title: Adiaŭ, SMS! Senta poezio kun sentaj aŭtoroj
 summary: Mardon, la 25-an de junio, Iv la naiva legas sin mem. Envolvita en sako, pakita en birdon, Iv parolos kaj tuŝos. Ĉi tie mi ĉesas kun la metaforoj. Iv venas! Detaloj: https://www.facebook.com/events/1930
 ---
-![Adiaŭ SMS! Sensa poezio kun sensaj aŭtoroj](/media/2013/06/citit-in-iv-vlaicu.jpg)
+![Adiaŭ SMS! Senta poezio kun sentaj aŭtoroj](/media/2013/06/citit-in-iv-vlaicu.jpg)
 
 Mardon, la 25-an de junio, Iv la naiva legas sin mem. Envolvita en sako, pakita en birdon, Iv parolos kaj tuŝos. Ĉi tie mi ĉesas kun la metaforoj. Iv venas!
 

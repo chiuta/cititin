@@ -6,4 +6,4 @@ summary: Afişte zikir etilgen şeriklerimiz ile beraber, dostluq ve destek iç�
 
 Afişte zikir etilgen şeriklerimiz ile beraber, dostluq ve destek içün birdshapedtheatre'ge de çoq teşekkür etemiz. Bahar bizge nasıl olğan olsa, masal kibi bir küz kele 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

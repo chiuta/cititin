@@ -1,5 +1,5 @@
 ---
-title: Citit en gellu naum
+title: Legita En gellu naum
 summary: Ni kaptas Olga Berar je la violono kaj vizitas en sonĝo sinjoron Gellu.
 ---
 Ni kaptas Olga Berar je la violono kaj vizitas en sonĝo sinjoron Gellu.

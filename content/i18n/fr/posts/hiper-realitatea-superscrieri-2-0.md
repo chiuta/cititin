@@ -12,4 +12,4 @@ Détails et réservations au lien :
 
 [https://m.facebook.com/events/2256705711273634](https://m.facebook.com/events/2256705711273634)
 
-![l'hyper-réalité superécritures 2.0](/media/fb/162.jpg)
+![lâhyper-réalité superécritures 2.0](/media/fb/162.jpg)

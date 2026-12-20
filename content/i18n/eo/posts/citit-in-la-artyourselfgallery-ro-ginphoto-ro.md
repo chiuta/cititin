@@ -1,5 +1,5 @@
 ---
-title: citit en ĉe artyourselfgallery.ro + ginphoto.ro
+title: Legita En ĉe artyourselfgallery.ro + ginphoto.ro
 summary: 
 ---
 ![](/media/2015/08/dsc8179.jpg)

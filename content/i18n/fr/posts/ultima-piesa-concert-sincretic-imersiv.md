@@ -4,9 +4,9 @@ summary: Concert syncrétique immersif au MINA – Musée de l’art immersif no
 ---
 Concert syncrétique immersif au MINA – Musée de l’art immersif nouveau, Bucarest.
 
-**Quand:** 18 septembre 2025
+**Quand :** 18 septembre 2025
 
-**Où:** MINA – Musée de l’art immersif nouveau, Bucarest
+**Où :** MINA – Musée de l’art immersif nouveau, Bucarest
 
 ![Le dernier morceau – concert syncrétique immersif](/media/fb/001.png)
 

@@ -1,10 +1,10 @@
 ---
 title: “Lasu min iri muta inter vi, renkonti vin kun fermitaj okuloj.”
-summary: spektaklo de senspertea poezio Legita En Lucian Blaga. En la Kaĝo (La Colivie)! https://www.facebook.com/events/1546049528757067/ Jen mia domo. Trans ĝi suno kaj ĝardeno kun abeloj. Vi pasas laŭ la vojo, rigardas tra la kradoj de l' pordego
+summary: spektaklo de senta poezio Legita En Lucian Blaga. En la Kaĝo (La Colivie)! https://www.facebook.com/events/1546049528757067/ Jen mia domo. Trans ĝi suno kaj ĝardeno kun abeloj. Vi pasas laŭ la vojo, rigardas tra la kradoj de l' pordego
 ---
 ![afiŝo blaga](/media/2015/04/afis-blaga.jpg)
 
-spektaklo de senspertea poezio Legita En Lucian Blaga. En la Kaĝo (La Colivie)!
+spektaklo de senta poezio Legita En Lucian Blaga. En la Kaĝo (La Colivie)!
 
 [https://www.facebook.com/events/1546049528757067/](https://www.facebook.com/events/1546049528757067/)
 

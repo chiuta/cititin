@@ -1,8 +1,8 @@
 ---
 title: Biela noc galérií – Dobre. Našli sme vás. Zmluvné podmienky.
-summary: Pohlcujúci po(h)etický divadelný performance, o ktorom budete rozprávať a nebudú vám veriť. Zmluvné podmienky pre poetické akcie a pohlcujúce gestá. Nelámte si hlavu a kliknite rovno na zastávke, bude to dobré. Našli sme vás, ha!
+summary: Imerzívny po(h)etický divadelný performance, o ktorom budete rozprávať a nebudú vám veriť. Zmluvné podmienky pre poetické akcie a imerzívne gestá. Nelámte si hlavu a kliknite rovno na zastávke, bude to dobré. Našli sme vás, ha!
 ---
-Pohlcujúci po(h)etický divadelný performance, o ktorom budete rozprávať a nebudú vám veriť. Zmluvné podmienky pre poetické akcie a pohlcujúce gestá. Nelámte si hlavu a kliknite rovno na zastávke, bude to dobré. Našli sme vás, ha!
+Imerzívny po(h)etický divadelný performance, o ktorom budete rozprávať a nebudú vám veriť. Zmluvné podmienky pre poetické akcie a imerzívne gestá. Nelámte si hlavu a kliknite rovno na zastávke, bude to dobré. Našli sme vás, ha!
 
 **Kedy:** 2. a 4. októbra 2026
 

@@ -2,7 +2,7 @@
 title: nos poesias non scribimus, poesias actionis legimus (✨mircea cărtărescu)
 summary: Omni momento, alicubi in Universo, aliquis poesin non scribit. Res sic diutius pergere non potest in Athenaeo Populari urbis Focsaniae, die Veneris inter horam VI et VII:15 p.m. https://www.facebook.com/events/1670342719
 ---
-![tabula citit in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
+![tabula lectum in cartarescu 3](/media/2016/02/afis-citit-in-cartarescu-3.jpg)
 
 Omni momento, alicubi in Universo, aliquis poesin non scribit. Res sic diutius pergere non potest in Athenaeo Populari urbis Focsaniae, die Veneris inter horam VI et VII:15 p.m.  
 

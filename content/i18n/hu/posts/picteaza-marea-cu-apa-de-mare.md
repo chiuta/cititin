@@ -1,8 +1,8 @@
 ---
 title: “Fesd meg a tengert tengervízzel”
-summary: ez a címe következő érzékszervi-labirintus színházi előadásunknak a „Olvas Be” név alatt.
+summary: ez a címe következő érzékszervi-labirintus színházi előadásunknak az „Olvas Be” név alatt.
 ---
-ez a címe következő érzékszervi-labirintus színházi előadásunknak a „Olvas Be” név alatt.
+ez a címe következő érzékszervi-labirintus színházi előadásunknak az „Olvas Be” név alatt.
 
 Tehát „Fesd meg a tengert tengervízzel” a Herăstrău parkban augusztus 10-én, 11-én és 12-én 🙂
 

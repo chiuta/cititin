@@ -1,10 +1,10 @@
 ---
 title: Agenda Letto In
-summary: Agenda Letto In: 28 marzo – Letto In Iv il Naïf http://www.facebook.com/events/235673879911484/ 30 marzo – Letto In Goga http://www.facebook.com/events/488236034564431/ 2 aprile – Letto In Nichita
+summary: Agenda Letto In: 28 marzo – Letto In Iv cel Naiv http://www.facebook.com/events/235673879911484/ 30 marzo – Letto In Goga http://www.facebook.com/events/488236034564431/ 2 aprile – Letto In Nichita
 ---
 Agenda Letto In:  
 
-28 marzo – Letto In Iv il Naïf [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
+28 marzo – Letto In Iv cel Naiv [http://www.facebook.com/events/235673879911484/](http://www.facebook.com/events/235673879911484/)  
 
 30 marzo – Letto In Goga  
 

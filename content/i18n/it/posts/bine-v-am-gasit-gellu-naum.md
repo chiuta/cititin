@@ -1,5 +1,5 @@
 ---
-title: Bene. Vi abbiamo trovati Gellu Naum
+title: Ben trovati Gellu Naum
 summary: Spettacolo poetico non visivo del laboratorio Letto In.
 ---
 Spettacolo poetico non visivo del laboratorio Letto In.

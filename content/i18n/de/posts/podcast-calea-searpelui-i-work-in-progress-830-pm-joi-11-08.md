@@ -10,7 +10,7 @@ Sie finden uns online mit einem Live-Podcast mit und über Der Schlangenweg von 
 
 Also Der Schlangenweg I (work in progress) von 20:30 bis 21:30 hier:  
 
-hier [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+hier http://mixlr.com/cititîn
 
 ![Podcast Der Schlangenweg I (work in progress) – 20:30 Uhr, Donnerstag 11.08](/media/fb/182.jpg)
 

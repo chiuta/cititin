@@ -1,12 +1,12 @@
 ---
 title: Ultima fabula – concentus syncreticus immersivus
-summary: Concentus syncreticus immersivus in MINA – Museo Artis Novae Immersivae, Bucharestiae.
+summary: Concentus syncreticus immersivus in MINA – Museo Artis Novae Immersivae, Bucarestiae.
 ---
-Concentus syncreticus immersivus in MINA – Museo Artis Novae Immersivae, Bucharestiae.
+Concentus syncreticus immersivus in MINA – Museo Artis Novae Immersivae, Bucarestiae.
 
 **Quando:** XVIII Septembris MMXXV
 
-**Ubi:** MINA – Museum Artis Novae Immersivae, Bucharestiae
+**Ubi:** MINA – Museum Artis Novae Immersivae, Bucarestiae
 
 ![Ultimum carmen – concentus syncreticus immersivus](/media/fb/001.png)
 

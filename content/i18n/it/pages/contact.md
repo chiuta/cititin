@@ -10,7 +10,7 @@ summary: telefono / SMS, e-mail, WhatsApp, indirizzo, newsletter e donazioni.
 
 **Indirizzo:** Strada Grigore Alexandrescu 14, Bucarest, Settore 1, 010622 ([mappa](#/pagina/rezervari))
 
-**Newsletter:** per iscriverti alla newsletter della stazione e agli aggiornamenti del programma, invia un messaggio con il testo «mi iscrivo» («mi iscrivo»).
+**Newsletter:** per iscriverti alla newsletter della stazione e agli aggiornamenti del programma, invia un messaggio con il testo «mi iscrivo».
 
 **Sostieni la stazione:** puoi caricare la stazione con delle donazioni o autoinvitarti a un caffè ([Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)).
 

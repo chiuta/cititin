@@ -17,7 +17,7 @@ Nous avons fait le signe de croix devant Nichita et nous sommes entrés. Pas dan
 > parce que tous s’étaient levés de leur sommeil  
 > et cela se voyait,  
 > parce que tous avaient ces visages tout juste sortis du sommeil  
-> şi aceasta se vedea,  
+> et cela se voyait,  
 > on voyait qu’ils étaient venus pour moi,  
 > là, dans la maison où j’étais né  
 > depuis quelques décennies seulement,  

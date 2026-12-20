@@ -2,7 +2,7 @@
 title: Ariadné fonala fotókon
 summary: Tizenöt évvel ezelőtt Foksányban szarvánál ragadtuk a Minótauroszt 3 líceum 40 diákjával, 5 UNATC-s hallgatóval és egy robotikát tanuló lánnyal (úgy rémlik).
 ---
-Tizenöt évvel ezelőtt Foksányban ([Foksány](http://minotaurdefocsani.blogspot.com)) szarvánál ragadtuk a Minótauroszt 3 líceum 40 diákjával, 5 UNATC-s hallgatóval és egy robotikát tanuló lánnyal (úgy rémlik). Már azt sem tudom, hogy felébredtünk-e a labirintusszínház álmából, vagy beleléptünk egy újabba. Azt viszont biztosan tudom, hogy azokkal a gyerekekkel kezdődött el Romániában az immerzív színház.
+Tizenöt évvel ezelőtt [Foksányban](http://minotaurdefocsani.blogspot.com) szarvánál ragadtuk a Minótauroszt 3 líceum 40 diákjával, 5 UNATC-s hallgatóval és egy robotikát tanuló lánnyal (úgy rémlik). Már azt sem tudom, hogy felébredtünk-e a labirintusszínház álmából, vagy beleléptünk egy újabba. Azt viszont biztosan tudom, hogy azokkal a gyerekekkel kezdődött el Romániában az immerzív színház.
 
 Sok kanyar és szög után (ismét) Ariadné fonalával a szánkban találtuk magunkat Bukarestben, a 2. kerületben. Ráakasztottuk 4 líceum 12 diákjának kisujjára, és elengedtük őket a Polgármesteri Hivatalba. Nicolae Burcă felkapcsolta a villanyt, hogy ne induljon be a vaku, és lássátok, mi sült ki belőle:
 

@@ -8,11 +8,11 @@ summary: Náš priateľ slimák Costel sa nedá nájsť. Znepokojení priatelia 
 
 ![](/media/2015/10/afis-citit-in-apolodor.jpg)
 
-*Každý počul o Apolodorovi, malom tenoristovi z Labradoru. No len málokto s ním skutočne precestoval loďou do Mississippi alebo do Sahary. Toto predstavenie je jedinečnou príležitosťou pre deti pocítiť na vlastnej koži slaný oceánsky vzduch, počuť afrického slona z metra a ovoňať dunajskú lubovníku. Jediná podmienka: zavrieť oči a dobre otvoriť nozdry a uši. Umyté ruky sú výhodou.*
+*Každý počul o Apolodorovi, malom tenoristovi z Labradoru. No len málokto s ním skutočne plával na lodi do Mississippi alebo do Sahary. Toto predstavenie je jedinečnou príležitosťou pre deti pocítiť na vlastnej koži slaný oceánsky vzduch, počuť afrického slona z metra a ovoňať dunajskú lubovníku. Jediná podmienka: zavrieť oči a dobre otvoriť nozdry a uši. Umyté ruky sú výhodou.*
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Čítame v čomkoľvek: básnici, poetky, vedecko-fantastické poviedky a knihy pre deti. Najmä však Čítané v Topârceanu, lebo „iba mláďa sýkorky na vrchole trpasličieho buka sedí s rozcuchaným perím a robí sa urazené: Čo sa deje? Nič. Prešiel Rýchlik…“*
+*Čítame v čomkoľvek: básnici, poetky, vedecko-fantastické poviedky a knihy pre deti. Najmä však Čítané v Topârceanu, lebo „iba mláďa sýkorky na vrchole trpasličieho buka sedí s rozcuchaným perím a robí sa urazené: Čo sa deje? Nič. Prešiel rýchlik…“*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

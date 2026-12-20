@@ -1,10 +1,10 @@
 ---
 title: Sar te ove barvalo thaj uči-zoralo. Scenario katar o Alexandru Macedonski.
-summary: O peršo romanikano filmoskoro scenario interpretisardo katar o Ćitino Ande ando Macedonskiane Rata. “Lašo, kamlo, na-ažukerdo, sensoriko, simbolisticano… sas o filmoskoro scenario khelto bi-dikhlo petko seri…
+summary: O peršo rumunikano filmoskoro scenario interpretisardo katar o Ćitino Ande ando Macedonskiane Rata. “Lašo, kamlo, na-ažukerdo, sensoriko, simbolisticano… sas o filmoskoro scenario khelto bi-dikhlo petko seri…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
 
-O peršo romanikano filmoskoro scenario interpretisardo katar o Ćitino Ande ando Macedonskiane Rata.
+O peršo rumunikano filmoskoro scenario interpretisardo katar o Ćitino Ande ando Macedonskiane Rata.
 
 “Lašo, kamlo, na-ažukerdo, sensoriko, simbolisticano… sas o filmoskoro scenario khelto bi-dikhlo petko seri…
 
@@ -28,13 +28,13 @@ P.S. Džan thaj ko aver spektakola le laboratoriumoski le teatroski ´Ćitino An
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Sar te ovesa barvalo thaj zoralo. Scenario le Alexandru Macedonski.](/media/fb/196.jpg)
+![Sar te ove barvalo thaj uči-zoralo. Scenario le Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Sar te ovesa barvalo thaj zoralo. Scenario le Alexandru Macedonski.](/media/fb/223.jpg)
+![Sar te ove barvalo thaj uči-zoralo. Scenario le Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Sar te ovesa barvalo thaj zoralo. Scenario le Alexandru Macedonski.](/media/fb/229.jpg)
+![Sar te ove barvalo thaj uči-zoralo. Scenario le Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Sar te ovesa barvalo thaj zoralo. Scenario le Alexandru Macedonski.](/media/fb/225.jpg)
+![Sar te ove barvalo thaj uči-zoralo. Scenario le Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Sar te ovesa barvalo thaj zoralo. Scenario le Alexandru Macedonski.](/media/fb/226.jpg)
+![Sar te ove barvalo thaj uči-zoralo. Scenario le Alexandru Macedonski.](/media/fb/226.jpg)

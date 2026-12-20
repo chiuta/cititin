@@ -1,5 +1,5 @@
 ---
-title: citit în entrevista feeder
+title: lido em – entrevista feeder
 summary: «Para mim, o espaço é uma espécie de reality check. Quanto melhor o conheces, mais cooperante ele é. O que acaba por definir de forma mais objetiva um espaço é o ar que ele contém e a maneira de o modelar. Trabalhei em muitos espaços desconfortáveis de que agora gosto.» Olga Berar
 ---
 **«Para mim, o espaço é uma espécie de reality check. Quanto melhor o conheces, mais cooperante ele é. O que acaba por definir de forma mais objetiva um espaço é o ar que ele contém e a maneira de o modelar. Trabalhei em muitos espaços desconfortáveis de que agora gosto.» Olga Berar**

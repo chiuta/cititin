@@ -4,7 +4,7 @@ summary: クルージュ=ナポカ!読み入りとコミュニティ・リソー
 ---
 ![画像](/media/2012/11/pharmacy-mic1.jpg)
 
-クルージュ=ナポカ!読み入りとコミュニティ・リソース・センター(コミュニティ・リソース・センター)が、トランシルヴァニア国立歴史博物館の支援のもと、11月10日から18日まで薬局博物館で**感覚的迷宮演劇の入門ワークショップ**を開催します。
+クルージュ=ナポカ!読み入りとコミュニティ・リソース・センターが、トランシルヴァニア国立歴史博物館の支援のもと、11月10日から18日まで薬局博物館で**感覚的迷宮演劇の入門ワークショップ**を開催します。
 
 参加費: 80 RON。申し込み・詳細はラウラ 0744.185.949、メール: lauraalicu@yahoo.com
 
@@ -32,7 +32,7 @@ summary: クルージュ=ナポカ!読み入りとコミュニティ・リソー
 >
 > コンテクスト指向演劇について:
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >

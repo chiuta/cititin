@@ -1,5 +1,5 @@
 ---
-title: citit în eminescu
+title: čteno v eminescu
 summary: cititîn 2023, nová série smyslových brunchů, noví lidé, stejný Eminescu. Pusa 15. ledna, pusa Večernice.
 ---
 cititîn 2023, nová série smyslových brunchů, noví lidé, stejný Eminescu. Pusa 15. ledna, pusa Večernice.

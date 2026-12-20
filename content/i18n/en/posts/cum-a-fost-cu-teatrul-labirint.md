@@ -4,7 +4,7 @@ summary: (re)told after 10 years by an eternal adolescent. Stay on the line, the
 ---
 (re)told after 10 years by an eternal adolescent. Stay on the line, the Peasant Museum is next and then the minotaur! From Focșani.
 
-[https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
+[https://goo.gl/S1vkUf](https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf)
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 

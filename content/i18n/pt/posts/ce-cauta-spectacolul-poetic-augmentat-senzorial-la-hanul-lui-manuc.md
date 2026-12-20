@@ -1,10 +1,10 @@
 ---
-title: o que fazia o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?
-summary: Benzemo-nos a Nichita e entrámos. Não na estalagem propriamente dita, nem no terraço do pátio interior, mas à rua, no Bistro. Passámos por baixo de todas as mesas com o turíbulo da poesia, chamámos pelos anjos
+title: o que procurava o espetáculo poético, aumentado sensorialmente, no Hanul lui Manuc?
+summary: Fizemos o sinal da cruz diante de Nichita e entrámos. Não na estalagem propriamente dita, nem no terraço do pátio interior, mas à rua, no Bistro. Passámos por baixo de todas as mesas com o turíbulo da poesia, chamámos pelos anjos
 ---
 ![](/media/2023/06/0.-cover-fb-citit-in-nichita-stanescu.png)
 
-Benzemo-nos a Nichita e entrámos. Não na estalagem propriamente dita, nem no terraço do pátio interior, mas à rua, no Bistro. Passámos por baixo de todas as mesas com o turíbulo da poesia, chamámos pelos anjos e, para terminar, fizemos o pomelnic de toda a família, a «perda dos sentidos pelo conhecimento». Que nos faça bem; já sentimos saudades do próximo ofício dominical com Nichita.
+Fizemos o sinal da cruz diante de Nichita e entrámos. Não na estalagem propriamente dita, nem no terraço do pátio interior, mas à rua, no Bistro. Passámos por baixo de todas as mesas com o turíbulo da poesia, chamámos pelos anjos e, para terminar, fizemos o memorial de toda a família, a «perda da consciência pelo conhecimento». Que nos faça bem; já sentimos saudades do próximo ofício dominical com Nichita.
 
 > «Porque o meu pai e porque a minha mãe,  
 > porque a minha irmã mais velha e porque a minha irmã mais nova,  

@@ -2,9 +2,9 @@
 title: Rezervácie
 summary: Rezervujte si miesto v stanici Voyager I: program, adresa a mapa.
 ---
-![Uvítací program stanice Voyager I](/media/orb/voyager11nov26.jpg)
+![Privítací program stanice Voyager I](/media/orb/voyager11nov26.jpg)
 
-## Uvítací program stanice Voyager I
+## Privítací program stanice Voyager I
 
 > **[ulica Grigore Alexandrescu 14, Bukurešť](https://maps.app.goo.gl/LP9DrL561wJSvMaz6)**
 >

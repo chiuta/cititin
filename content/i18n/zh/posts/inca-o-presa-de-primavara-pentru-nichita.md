@@ -1,5 +1,5 @@
 ---
-title: 又一台春天的压榨机。献给 尼基塔。
+title: 又一台春天的压榨机。献给尼基塔。
 summary: “只有认识自己的人才会死去，只有成为自己见证者的人才会诞生。” https://www.facebook.com/events/1615937561996420/
 ---
 “只有认识自己的人才会死去，  
@@ -10,4 +10,4 @@ summary: “只有认识自己的人才会死去，只有成为自己见证者�
 
 [https://www.facebook.com/events/1615937561996420/](https://www.facebook.com/events/1615937561996420/?ref=3&ref_newsfeed_story_type=regular&source=3&source_newsfeed_story_type=regular)
 
-![尼基塔 海报 4](/media/2015/05/nichita-afis-4.jpg)
+![尼基塔海报 4](/media/2015/05/nichita-afis-4.jpg)

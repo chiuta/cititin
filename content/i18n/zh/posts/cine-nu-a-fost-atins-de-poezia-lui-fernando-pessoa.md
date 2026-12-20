@@ -1,10 +1,10 @@
 ---
-title: 谁还没有被 费尔南多·佩索阿 的诗触动过……
-summary: ……那就来吧,让我们来触动他 🙂 https://www.facebook.com/events/682562581794320/
+title: 谁还没有被费尔南多·佩索阿的诗触动过……
+summary: ……那就来吧，让我们来触动他 🙂 https://www.facebook.com/events/682562581794320/
 ---
 ![谁没有被费尔南多·佩索阿的诗触动过……](/media/2014/02/pessoa-cover-nou.jpg)
 
-……那就来吧,让我们来触动他 🙂  
+……那就来吧，让我们来触动他 🙂  
 
 [https://www.facebook.com/events/682562581794320/](https://www.facebook.com/events/682562581794320/)
 

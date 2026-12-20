@@ -26,7 +26,7 @@
     "model": "модел",
     "ianuarie": "јануар",
     "eveniment": "догађај",
-    "dianei patru": "дианеи патру",
+    "dianei patru": "дијанеј патру",
     "cluj-napoca": "клуж-напока",
     "cluj": "клуж",
     "carol 53": "карол 53",
@@ -272,6 +272,8 @@
     "Caută limba…": "Тражи језик…",
     "Nicio limbă găsită": "Језик није пронађен",
     "Testimoniale Omul Invizibil": "Сведочанства: Невидљиви човек",
-    "Testimoniale Omul Invizibil 2": "Сведочанства: Невидљиви човек 2"
+    "Testimoniale Omul Invizibil 2": "Сведочанства: Невидљиви човек 2",
+    "Voyager I": "Voyager I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Аутоматски превод (вештачка интелигенција), који још нису прегледали изворни говорници. Оригинални текст је на румунском."
   }
 }

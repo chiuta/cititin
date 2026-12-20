@@ -10,7 +10,7 @@ Commentarii tabularii veteris, in cititin.wordpress.com editi, integri cum imagi
 
 ## Quomodo hic situs factus sit
 
-Situs staticus, sine crustulis et sine investigatione, in GitHub Pages hospitatus. Commentarii novi in tabula administrationis locali scribuntur et uno bullo publicantur.
+Situs staticus, sine crustulis et sine investigatione, in GitHub Pages hospitatus. Commentarii novi in tabula administrationis locali scribuntur et una bulla publicantur.
 
 Contactus: [alexio@trom.tf](mailto:alexio@trom.tf).
 
@@ -18,7 +18,7 @@ Contactus: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 orb.ro est nomen singulare in foro eventuum culturalium, innixum experientia plus quam quindecim annorum investigationis et productionis spectaculi immersivi officinae artisticae interdisciplinaris Lectum In. Sive de spectaculis theatralibus agitur, sive de libris edendis, sive de chartulis visitationis immersivis pro nominibus mercatoriis, orb.ro assidue experientiam poetici in theatro et poësin in actione quaerit. Nota eventuum nostrorum est conciliatio perceptionum sensualium rei verae ultra larvas realitatis.
 
-> „Ernesto Sábato et Gellu Naum caecitatem tractant ut facultatem in subconscientiam penetrandi, sed subconscientiam aliter quam Iungius theoreticam. Caecitas Gellu Naum una fit ex viis alchemicis quae hominem ab obscuritate «lavant».” — Dana Pârvan-Jenaru ([lege plura](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
+> „Ernesto Sábato et Gellu Naum caecitatem tractant ut facultatem in subconscientiam penetrandi, sed subconscientiam aliter quam ab Iungio theoretice expositam. Caecitas Gellu Naum una fit ex viis alchemicis quae hominem ab obscuritate «lavant».” — Dana Pârvan-Jenaru ([lege plura](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 
 > “Mundum credo ut bellidem, quia eum video. Sed de eo non cogito, quia cogitare est non intellegere. Mundus non factus est ut de eo cogitemus (cogitare est oculos non sanos habere) sed ut eum aspiciamus et cum eo consentiamus. […] Amare est innocentia aeterna, et sola innocentia est non cogitare.” — Fernando Pessoa
 

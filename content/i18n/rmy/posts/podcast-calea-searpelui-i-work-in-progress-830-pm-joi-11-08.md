@@ -10,7 +10,7 @@ Arakhen amen online jekh live podcast e vaš e O Drom le Sapesqo le Gellu Naum.
 
 Avka, O Drom le Sapesqo I (work in progress) katar e 8:30 dži e 9:30 kathe:  
 
-kathe [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+kathe http://mixlr.com/cititîn
 
 ![podcast O Drom le Sapesqo I (butji ando phiripe) – 8:30 pm, čojbari 11.08](/media/fb/182.jpg)
 

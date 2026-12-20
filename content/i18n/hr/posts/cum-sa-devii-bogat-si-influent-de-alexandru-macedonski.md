@@ -1,14 +1,14 @@
 ---
 title: Kako postati bogat i utjecajan. Scenario Alexandrua Macedonskog.
-summary: Prvi rumunjski filmski scenarij koji je Čitano u izveo u sklopu Macedonskijanskih noći. “Ugodan, primamljiv, neočekivan, osjetilan, simbolistički… bio je filmski scenarij odigran naslijepo u petak navečer…
+summary: Prvi rumunjski filmski scenarij koji je Čitano u izveo u sklopu Macedonskijevih noći. “Ugodan, primamljiv, neočekivan, osjetilan, simbolistički… bio je filmski scenarij odigran naslijepo u petak navečer…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
 
-Prvi rumunjski filmski scenarij koji je Čitano u izveo u sklopu Macedonskijanskih noći.
+Prvi rumunjski filmski scenarij koji je Čitano u izveo u sklopu Macedonskijevih noći.
 
 “Ugodan, primamljiv, neočekivan, osjetilan, simbolistički… bio je filmski scenarij odigran naslijepo u petak navečer…
 
-Bila je Listopadska noć i mi smo… [Čitano u](https://www.facebook.com/CititIn) filmski scenarij koji je napisao Macedonski, ´Kako postati bogat i utjecajan´, izložen kao preddarivanje publici, stotinu godina nakon što je napisan. Posredstvom osjetilnog kazališta i uz potporu glumaca otkrili smo kako bi taj scenarij izgledao da je ikad snimljen. Povezanih očiju, 20 gledatelja ponovno je složilo scenarij na ekranu mašte i tako je svatko mogao pratiti čitanje i osjetilne učinke koje su glumci stvorili posve neintruzivnim metodama.
+Bila je listopadska noć i mi smo… [Čitano u](https://www.facebook.com/CititIn) filmski scenarij koji je napisao Macedonski, ´Kako postati bogat i utjecajan´, predstavljen publici u predpremijeri, stotinu godina nakon što je napisan. Posredstvom osjetilnog kazališta i uz potporu glumaca otkrili smo kako bi taj scenarij izgledao da je ikad snimljen. Povezanih očiju, 20 gledatelja ponovno je složilo scenarij na ekranu mašte i tako je svatko mogao pratiti čitanje i osjetilne učinke koje su glumci stvorili posve neintruzivnim metodama.
 
 Granično kazalište, kazališni laboratorij ´Čitano u´ dokazao je plastičnost tekstova koje je napisao [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski). Njegova se književnost lako može interdisciplinarno preobraziti zahvaljujući sadržaju rečenica bogatih značenjima, doživljajima, simbolima.
 
@@ -28,13 +28,13 @@ P.S. Idite i na druge predstave s oznakom kazališnog laboratorija ´Čitano u´
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/196.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandrua Macedonskog.](/media/fb/196.jpg)
 
-![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/223.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandrua Macedonskog.](/media/fb/223.jpg)
 
-![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/229.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandrua Macedonskog.](/media/fb/229.jpg)
 
 
-![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/225.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandrua Macedonskog.](/media/fb/225.jpg)
 
-![Kako postati bogat i utjecajan. Scenarij Alexandru Macedonski.](/media/fb/226.jpg)
+![Kako postati bogat i utjecajan. Scenarij Alexandrua Macedonskog.](/media/fb/226.jpg)

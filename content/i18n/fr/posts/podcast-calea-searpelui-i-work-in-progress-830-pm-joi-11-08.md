@@ -10,7 +10,7 @@ Retrouvez-nous en ligne avec un podcast en direct avec et sur La Voie du Serpent
 
 Donc, La Voie du Serpent I (work in progress) de 20 h 30 à 21 h 30 ici :
 
-ici [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+ici http://mixlr.com/cititîn
 
 ![podcast La Voie du Serpent I (work in progress) – 20 h 30, jeudi 11.08](/media/fb/182.jpg)
 

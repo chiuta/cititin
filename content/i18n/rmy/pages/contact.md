@@ -21,9 +21,9 @@ Rezervacie: [Rezervir jekh than](#/pagina/rezervari).
 
 „Stacija Voyager I” si o nav pale savo primas amare manušen: čoras tut poetikones jekh ora, k-e kurke, ki Ulica Grigore Alexandrescu 14, Bukurešti. Pal e stacija, la programa thaj sar te rezervires jekh than arakhes ko paginy [Rezervacie](#/pagina/rezervari) thaj [Evenimentura](#/eticheta/eveniment).
 
-O video si ande romani, engleziki thaj franciziki chib, ande versie 2D thaj 3D.
+O video si ando rumunikano, engleziki thaj franciziki chib, ande versie 2D thaj 3D.
 
-### Romanikani
+### Rumunikani
 
 [▶ Voyager – Mesagerii spre stele (2D, 6 min)](https://videos.trom.tf/w/5b367a30-0fa9-4b61-a670-a8419326276c)
 

@@ -1,5 +1,5 @@
 ---
-title: Dobrý den, našli jsme vás – Uvítací program stanice Voyager I
+title: Dobře, že jsme vás našli – Uvítací program stanice Voyager I
 summary: Ahoj, člověče, hello, bienvenue! Na hodinu v neděli tě poeticky unášíme na stanici Voyager I. Pro odběr newsletteru stanice a aktualizací programu pošlete zprávu s textem „mă abonez“. Pro optimální provoz můžeš stanici dobít dary nebo se pozvat na kávu.
 ---
 Ahoj, člověče, hello, bienvenue! Na hodinu v neděli tě poeticky unášíme na stanici Voyager I. Pro odběr newsletteru stanice a aktualizací programu pošlete zprávu s textem „mă abonez“. Pro optimální provoz můžeš stanici dobít dary nebo se pozvat na kávu.

@@ -28,13 +28,13 @@ P.S. Ite etiam ad alia spectacula laboratorii theatri ´Lectum In´. Plura cogno
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Quomodo dives et potens fias. Scaenarium Alexandri Macedonski.](/media/fb/196.jpg)
+![Quomodo dives et potens fias. Scenario ab Alexandro Macedonski.](/media/fb/196.jpg)
 
-![Quomodo dives et potens fias. Scaenarium Alexandri Macedonski.](/media/fb/223.jpg)
+![Quomodo dives et potens fias. Scenario ab Alexandro Macedonski.](/media/fb/223.jpg)
 
-![Quomodo dives et potens fias. Scaenarium Alexandri Macedonski.](/media/fb/229.jpg)
+![Quomodo dives et potens fias. Scenario ab Alexandro Macedonski.](/media/fb/229.jpg)
 
 
-![Quomodo dives et potens fias. Scaenarium Alexandri Macedonski.](/media/fb/225.jpg)
+![Quomodo dives et potens fias. Scenario ab Alexandro Macedonski.](/media/fb/225.jpg)
 
-![Quomodo dives et potens fias. Scaenarium Alexandri Macedonski.](/media/fb/226.jpg)
+![Quomodo dives et potens fias. Scenario ab Alexandro Macedonski.](/media/fb/226.jpg)

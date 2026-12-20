@@ -1,5 +1,5 @@
 ---
-title: citit în liliana maria ursu
+title: lectum in liliana maria ursu
 summary: Absentia fit obiectum. Obiectum durum, acutum. Periculosum. Nomen non habet, neque odorem. Identificari non potest et tamen, tu quoque nimis bene scis, in cubiculo relinquit umbram tenuem, quae cum vespera crescit.
 ---
 Absentia fit obiectum. Obiectum durum, acutum. Periculosum.

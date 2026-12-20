@@ -1,10 +1,10 @@
 ---
 title: Je Suis BenTereZ
-summary: Pohlcujúca vernisáž (2. októbra, Biela noc galérií; kurátor: Cristian Cojanu; hostia: Radu Carp, Alexandru Ranga), súčasné plesy „JE SUIS BenTereZ & Friends“ a pohlcujúca finisáž.
+summary: Imerzívna vernisáž (2. októbra, Biela noc galérií; kurátor: Cristian Cojanu; hostia: Radu Carp, Alexandru Ranga), súčasné plesy „JE SUIS BenTereZ & Friends“ a imerzívna finisáž.
 ---
-Pohlcujúca vernisáž (2. októbra, Biela noc galérií; kurátor: Cristian Cojanu; hostia: Radu Carp, Alexandru Ranga), súčasné plesy „JE SUIS BenTereZ & Friends“ a pohlcujúca finisáž.
+Imerzívna vernisáž (2. októbra, Biela noc galérií; kurátor: Cristian Cojanu; hostia: Radu Carp, Alexandru Ranga), súčasné plesy „JE SUIS BenTereZ & Friends“ a imerzívna finisáž.
 
-**Kedy:** 10., 17. a 24. októbra 2026, 21:00–02:00 (súčasný ples); 24. októbra, 21:00 – pohlcujúca finisáž
+**Kedy:** 10., 17. a 24. októbra 2026, 21:00–02:00 (súčasný ples); 24. októbra, 21:00 – imerzívna finisáž
 
 **Kde:** ulica Grigore Alexandrescu 14, Bukurešť
 

@@ -1,10 +1,10 @@
 ---
 title: Szenzáció a Gyógyszertárban!
-summary: Kolozsvár! A Olvas Be és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával bevezető érzékszervi-labirintus színházi műhelyt szervez.
+summary: Kolozsvár! Az Olvas Be és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával bevezető érzékszervi-labirintus színházi műhelyt szervez.
 ---
 ![Kép](/media/2012/11/pharmacy-mic1.jpg)
 
-Kolozsvár! A Olvas Be és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával **bevezető érzékszervi-labirintus színházi műhelyt** szervez.
+Kolozsvár! Az Olvas Be és a Közösségi Erőforrás Központ november 10–18. között a Gyógyszertörténeti Múzeumban, az Erdélyi Történeti Nemzeti Múzeum támogatásával **bevezető érzékszervi-labirintus színházi műhelyt** szervez.
 
 részvételi díj: 80 RON. Jelentkezés és részletek Lauránál: 0744.185.949 és e-mail: lauraalicu@yahoo.com
 
@@ -32,13 +32,13 @@ az oktatóról és a módszerről lásd lent, a hozzászólásokban.
 >
 > A Kontextusorientált Színházról:
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >
 > Az oktatóról:
 > 
-> Adrian Ciglenean a Olvas Be érzékszervi-labirintus színtársulat tagja (https://cititin.wordpress.com/)
+> Adrian Ciglenean az Olvas Be érzékszervi-labirintus színtársulat tagja (https://cititin.wordpress.com/)
 > 
 > és a romániai érzékszervi-labirintus színházi mozgalom kezdeményezője.
 > 

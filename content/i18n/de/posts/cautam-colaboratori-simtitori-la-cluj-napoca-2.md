@@ -1,10 +1,10 @@
 ---
 title: Wir suchen fühlende Mitwirkende in Klausenburg
-summary: Wenn du mit uns zusammen ein sinnliches Labyrinth-Theaterstück schaffen möchtest, ist hier eine gute Gelegenheit: 20.–26. MAI, im Rahmen der Zilele Klausenburgului: Aufbau und Darstellung eines sinnlichen Parcours
+summary: Wenn du mit uns zusammen ein sinnliches Labyrinththeaterstück schaffen möchtest, ist hier eine gute Gelegenheit: 20.–26. MAI, im Rahmen der Zilele Klausenburgului: Aufbau und Darstellung eines sinnlichen Parcours
 ---
 ![Wir suchen fühlende Mitwirkende in Klausenburg](/media/2013/05/flyer-13.jpg)
 
-Wenn du mit uns zusammen ein sinnliches Labyrinth-Theaterstück schaffen möchtest, ist hier eine gute Gelegenheit:  
+Wenn du mit uns zusammen ein sinnliches Labyrinththeaterstück schaffen möchtest, ist hier eine gute Gelegenheit:  
 
 20.–26. MAI, im Rahmen der Zilele Klausenburgului:  
 

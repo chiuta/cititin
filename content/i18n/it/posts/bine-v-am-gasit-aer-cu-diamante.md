@@ -1,5 +1,5 @@
 ---
-title: Bene. Vi abbiamo trovati ARIA CON DIAMANTI
+title: Ben trovati ARIA CON DIAMANTI
 summary: Spettacolo poetico non visivo del laboratorio Letto In.
 ---
 Spettacolo poetico non visivo del laboratorio Letto In.

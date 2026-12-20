@@ -12,7 +12,7 @@ summary: Arkadaşımız salyangoz Costel bir türlü bulunamıyor. Endişeli ark
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Her şeyin içinde okuruz: şairler, kadın şairler, bilimkurgu öyküleri ve çocuk kitapları. Ama en çok Topârceanu'nun içinde okuruz (Citim În Topârceanu), çünkü “bodur bir kayın dalında yalnızca bir ardıç kuşu yavrusu, tüyleri kabarık, küsmüş gibi yaparak: Ne olacak? Bir şey yok. Ekspres geçti…”*
+*Her şeyin içinde okuruz: şairler, kadın şairler, bilimkurgu öyküleri ve çocuk kitapları. Ama en çok Topârceanu'nun içinde okuruz (Citim În Topârceanu), çünkü “bodur bir kayın dalında yalnızca bir baştankara yavrusu, tüyleri kabarık, küsmüş gibi yaparak: Ne olacak? Bir şey yok. Ekspres geçti…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

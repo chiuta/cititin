@@ -1,12 +1,12 @@
 ---
 title: vstup do orbu
-summary: pred takmer 20 rokmi sme so zavretými očami znovu vymýšľali pohlcujúce divadlo a pustili sa do poetického čítania všetkého, čo sa hýbe. v časoch, keď divadlo s šatkami cez oči neexistovalo a my sme nevedomky odvíjali senzoricko-labyrintové trasy
+summary: pred takmer 20 rokmi sme so zavretými očami znovu vymýšľali imerzívne divadlo a pustili sa do poetického čítania všetkého, čo sa hýbe. v časoch, keď divadlo s šatkami cez oči neexistovalo a my sme nevedomky odvíjali senzoricko-labyrintové trasy
 ---
 ![](/media/2025/03/0.-test-omul-invizibil-2.jpg)
 
 ![](/media/2025/03/0.-invitatie-omul-invizibil-03.12-ep.1.jpg)
 
-pred takmer 20 rokmi sme so zavretými očami znovu vymýšľali pohlcujúce divadlo a pustili sa do poetického čítania všetkého, čo sa hýbe.
+pred takmer 20 rokmi sme so zavretými očami znovu vymýšľali imerzívne divadlo a pustili sa do poetického čítania všetkého, čo sa hýbe.
 
 v časoch, keď divadlo s šatkami cez oči neexistovalo a my sme nevedomky odvíjali senzoricko-labyrintové trasy múzeami a školami
 

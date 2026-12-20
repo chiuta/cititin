@@ -121,7 +121,7 @@
     "Cod QR al articolului": "QR kód článku",
     "Afiș cu cod QR (tipărire)": "Plagát s QR kódom (tlač)",
     "Adresa originală": "Pôvodná adresa",
-    "Articole vecine": "Súvisiace články",
+    "Articole vecine": "Susedné články",
     "Mai vechi": "Staršie",
     "Mai nou": "Novšie",
     "{0} imagini, la rezoluția maximă disponibilă. Click pentru mărire; „Original” deschide fișierul întreg.": "{0} obrázkov v najvyššom dostupnom rozlíšení. Kliknutím zväčšíte; „Originál“ otvorí celý súbor.",
@@ -272,6 +272,8 @@
     "Caută limba…": "Hľadať jazyk…",
     "Nicio limbă găsită": "Jazyk sa nenašiel",
     "Testimoniale Omul Invizibil": "Svedectvá: Neviditeľný človek",
-    "Testimoniale Omul Invizibil 2": "Svedectvá: Neviditeľný človek 2"
+    "Testimoniale Omul Invizibil 2": "Svedectvá: Neviditeľný človek 2",
+    "Voyager I": "Voyager 1",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Automatický preklad (AI), zatiaľ nekontrolovaný rodenými hovoriacimi. Pôvodný text je v rumunčine."
   }
 }

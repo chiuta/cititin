@@ -10,7 +10,7 @@ Vi trovas nin interrete per viva podkasto kun kaj pri La Vojo de la Serpento de 
 
 Do, La Vojo de la Serpento I (work in progress) de 20:30 ĝis 21:30 ĉi tie:  
 
-ĉi tie [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+ĉi tie http://mixlr.com/cititîn
 
 ![podkasto La Vojo de la Serpento I (laboro en progreso) – 20:30, ĵaŭdo 11.08](/media/fb/182.jpg)
 

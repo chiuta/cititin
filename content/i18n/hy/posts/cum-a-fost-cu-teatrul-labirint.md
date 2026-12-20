@@ -4,7 +4,7 @@ summary: (վերա)պատմված 10 տարի անց հավերժ դեռահաս
 ---
 (վերա)պատմված 10 տարի անց հավերժ դեռահասի կողմից։ Մնացեք թելի վրա, առջևում է Գյուղացու թանգարանը, ապա՝ մինոտավրը։ Ֆոկշանիից։
 
-[https://goo.gl/S1vkUf](https://goo.gl/S1vkUf)
+[https://goo.gl/S1vkUf](https://web.archive.org/web/20250314090817/https://goo.gl/s1vKuf)
 
 ![](/media/2018/11/labirint-portugalia.jpg)
 

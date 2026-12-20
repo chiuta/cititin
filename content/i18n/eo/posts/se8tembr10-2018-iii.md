@@ -6,7 +6,7 @@ la tria eldono de la mikro-festivalo de vidata muziko / nevidata teatro
 
 Olga Berar • Constantin Basica • Julie Herndon • John Ivers • Emil Pleșca • Legita En • Radu Nițescu • Miruna Vlada • Svetlana Cârstean • ARCUB • CCRMA
 
-kuracado: Latin Pizza
+manĝprovizo: Latin Pizza
 
 presado: Popești Print
 

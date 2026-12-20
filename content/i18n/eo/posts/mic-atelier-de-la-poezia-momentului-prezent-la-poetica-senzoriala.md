@@ -1,22 +1,22 @@
 ---
-title: Malgranda laborejo. De la poezio de la nuna momento al senspertea poetiko.
+title: Malgranda laborejo. De la poezio de la nuna momento al senta poetiko.
 summary: https://www.facebook.com/events/461122700721959/
 ---
 ![atelier](/media/2015/05/atelier.jpg)
 
 [https://www.facebook.com/events/461122700721959/](https://www.facebook.com/events/461122700721959/)
 
-![Eta laborejo. De la poezio de la nuna momento al sensa poetiko.](/media/fb/078.jpg)
+![Eta laborejo. De la poezio de la nuna momento al senta poetiko.](/media/fb/078.jpg)
 
-![Eta laborejo. De la poezio de la nuna momento al sensa poetiko.](/media/fb/173.jpg)
+![Eta laborejo. De la poezio de la nuna momento al senta poetiko.](/media/fb/173.jpg)
 
-![Eta laborejo. De la poezio de la nuna momento al sensa poetiko.](/media/fb/222.jpg)
+![Eta laborejo. De la poezio de la nuna momento al senta poetiko.](/media/fb/222.jpg)
 
-![Eta laborejo. De la poezio de la nuna momento al sensa poetiko.](/media/fb/318.jpg)
+![Eta laborejo. De la poezio de la nuna momento al senta poetiko.](/media/fb/318.jpg)
 
 
-![Eta laborejo. De la poezio de la nuna momento al sensa poetiko.](/media/fb/077.jpg)
+![Eta laborejo. De la poezio de la nuna momento al senta poetiko.](/media/fb/077.jpg)
 
-![Eta laborejo. De la poezio de la nuna momento al sensa poetiko.](/media/fb/224.jpg)
+![Eta laborejo. De la poezio de la nuna momento al senta poetiko.](/media/fb/224.jpg)
 
-![Eta laborejo. De la poezio de la nuna momento al sensa poetiko.](/media/fb/316.jpg)
+![Eta laborejo. De la poezio de la nuna momento al senta poetiko.](/media/fb/316.jpg)

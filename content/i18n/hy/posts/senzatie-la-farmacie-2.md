@@ -32,7 +32,7 @@ summary: Կլուժ-Նապոկա։ Կարդացվածը և Համայնքի ռե
 >
 > Համատեքստ-կողմնորոշված թատրոնի մասին.
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >

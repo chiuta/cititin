@@ -8,9 +8,9 @@ summary: на 1 юнія зме ся дитинили, скілько ся да�
 
 ![](/media/2023/06/cover-fb-toparceanu.png)
 
-[лінк до події Топырчяну 1](https://www.facebook.com/events/1310989612841999)
+[одказ на подію Топырчяну 1](https://www.facebook.com/events/1310989612841999)
 
-[лінк до події Топырчяну 2](https://www.facebook.com/events/520864873442754)
+[одказ на подію Топырчяну 2](https://www.facebook.com/events/520864873442754)
 
 ![Топирчану двараз, про мале і велике дітвы](/media/fb/025.jpg)
 

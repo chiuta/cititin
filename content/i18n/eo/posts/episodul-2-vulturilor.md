@@ -10,6 +10,6 @@ post unu semajno da vintro Bukareŝto eliras el sub neĝamasoj kun la nevidebla 
 
 la neĝo, kiu tute surprizis lin, malkaŝis la vojon intense trairitan inter la domo ĉe la numero 39, la kafejo Mabo kaj la oficejo-konstruaĵo ĉe la numero 12 – kie li estis vidita lastfoje antaŭ sia plena malapero el la videbleco.
 
-vendrede la 7-an kaj dimanĉe la 9-an de marto ni malfermas mergan portalon, en kiu preskaŭ ĉio eblas: renkonti vizaĝo kontraŭ vizaĝo, ekkompreni ke, ne kredi al si.
+vendrede la 7-an kaj dimanĉe la 9-an de marto ni malfermas mergiĝan portalon, en kiu preskaŭ ĉio eblas: renkonti vizaĝo kontraŭ vizaĝo, ekkompreni ke, ne kredi al si.
 
 Rezervoj ĉe [orb.ro](http://orb.ro)

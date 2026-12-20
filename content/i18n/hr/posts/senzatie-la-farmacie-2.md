@@ -24,7 +24,7 @@ vidi dolje, u komentarima, pojedinosti o treneru i metodi.
 >
 > O osjetilno-labirintskom kazalištu:
 > 
-> metodologija participativnog kazališta s snažnim osjetilnim obilježjem. Za razliku od psihološkog ili etičkog diskursa, dramaturgija osjetilno-labirintskog kazališta odvija se više na razini arhetipskih slika i osjetilne poetike.
+> metodologija participativnog kazališta sa snažnim osjetilnim obilježjem. Za razliku od psihološkog ili etičkog diskursa, dramaturgija osjetilno-labirintskog kazališta odvija se više na razini arhetipskih slika i osjetilne poetike.
 > 
 > Igre koje ponovno aktiviraju emocije i neinhibiranu kreativnost unutarnjeg djeteta, u tandemu s inovativnom teorijom o ulozi participativnog kazališta u kontekstu suvremenog društva.
 
@@ -32,7 +32,7 @@ vidi dolje, u komentarima, pojedinosti o treneru i metodi.
 >
 > O kazalištu usmjerenom na kontekst (Context-Oriented Theatre):
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >

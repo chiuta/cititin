@@ -1,5 +1,5 @@
 ---
-title: citit în apud artyourselfgallery.ro + ginphoto.ro
+title: lectum in apud artyourselfgallery.ro + ginphoto.ro
 summary: 
 ---
 ![](/media/2015/08/dsc8179.jpg)

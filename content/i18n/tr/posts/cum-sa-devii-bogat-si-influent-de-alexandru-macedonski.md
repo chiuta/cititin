@@ -10,7 +10,7 @@ Okundu'nun Macedonski Geceleri kapsamında yorumladığı ilk Rumen film senaryo
 
 Ekim Gecesi'ydi ve biz… [Okundu](https://www.facebook.com/CititIn) olarak Macedonski'nin yazdığı, yazılışından 100 yıl sonra izleyicilere ilk kez sunulan ´Nasıl zengin ve nüfuzlu olunur´ film senaryosunu okuduk. Duyusal tiyatro aracılığıyla ve oyuncuların desteğiyle, bu senaryo hiç çekilmiş olsaydı nasıl görünürdü, onu keşfettik. Gözleri bağlı 20 izleyici, senaryoyu hayal ekranında yeniden kurdu ve böylece herkes, oyuncuların mutlak biçimde müdahalesiz yöntemlerle yarattığı okumayı ve duyusal etkileri takip edebildi.
 
-Sınır tiyatrosu olan ´Okundu tiyatro laboratuvarı, [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski)'nin yazdığı metinlerin esnekliğini kanıtladı. Edebiyatı, anlam, yaşantı ve sembollerle zengin cümlelerinin içeriği sayesinde disiplinlerarası olarak kolayca dönüşebilir.
+Sınır tiyatrosu olan ´Okundu´ tiyatro laboratuvarı, [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski)'nin yazdığı metinlerin esnekliğini kanıtladı. Edebiyatı, anlam, yaşantı ve sembollerle zengin cümlelerinin içeriği sayesinde disiplinlerarası olarak kolayca dönüşebilir.
 
 ´Hayatımda böyle bir şey yaşamadım´ dedim ben, dediler bu tür bir tiyatroyla ilk kez karşılaşan izleyiciler. Bu gösterinin başarısı oyunculara borçludur: [Adrian Ciglenean](https://www.facebook.com/adrian.ciglenean), [Ruxandra Coman](https://www.facebook.com/ruxandra.coman.18), Răzvan Ropotan ve bu metnin içinde çok iyi akort edilmiş anlam dolu kemanıyla [Olga Berar](https://www.facebook.com/olga.berar). Bu çılgınlığa inandıkları, bu çılgınlığı Romanya'da birkaç yıldır yaptıkları, herkese birçok meydan okuma getiren eski bir metnin 2B sınırlarını aşmak için heyecanlı oldukları için kendilerine çok teşekkür ederim.
 
@@ -24,7 +24,7 @@ Yakında görüşmek üzere,
 
 Irina Macedonski
 
-Not: ´Okundu tiyatro laboratuvarının diğer gösterilerine de gidin. Daha fazlasını buradan öğrenin: [https://cititin.wordpress.com/](https://cititin.wordpress.com/) ve burada: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)”
+Not: ´Okundu´ tiyatro laboratuvarının diğer gösterilerine de gidin. Daha fazlasını buradan öğrenin: [https://cititin.wordpress.com/](https://cititin.wordpress.com/) ve burada: [https://www.facebook.com/CititIn](https://www.facebook.com/CititIn)”
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 

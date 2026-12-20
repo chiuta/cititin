@@ -1,8 +1,8 @@
 ---
-title: Lu À Cluj : Nichita.
+title: Lu Dans Cluj : Nichita.
 summary: dimanche à Cluj Napoca, au Piano Cazola.
 ---
-![Lu À Cluj : Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
+![Lu Dans Cluj : Nichita.](/media/2013/02/nichita-stanescu-4.jpg)
 
 dimanche à Cluj Napoca, au Piano Cazola.
 

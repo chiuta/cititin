@@ -16,7 +16,7 @@ El taller incluye elementos teóricos y prácticos, ejercicios y metodología. E
 
 teléfono 0744.185.949 – Laura/ correo electrónico [mailto:lauraalicu@yahoo.com](mailto:lauraalicu@yahoo.com)
 
-vean más abajo, en los comentarios, detalles sobre el formador y el método.
+mira más abajo, en los comentarios, detalles sobre el formador y el método.
 
 ## Comentarios
 
@@ -32,7 +32,7 @@ vean más abajo, en los comentarios, detalles sobre el formador y el método.
 >
 > Sobre el Teatro Orientado al Contexto (Context-Oriented Theatre):
 > 
-> http://www.iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
+> https://web.archive.org/web/20130925023654/http://iwanbrioc.com/index.php?option=com_content&view=article&id=39&Itemid=9
 
 > **adiciglenean** · 2012-11-06
 >

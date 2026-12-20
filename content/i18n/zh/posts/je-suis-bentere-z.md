@@ -11,13 +11,21 @@ summary: 沉浸式开幕展（10月2日，画廊白夜；策展人：克里斯�
 预约与详情（WhatsApp）：0721 831 160 · teatruimersiv@gmail.com
 
 ![我是本特雷兹](/media/fb/026.jpg)
+
 ![我是本特雷兹](/media/fb/029.jpg)
+
 ![我是本特雷兹](/media/fb/036.jpg)
 
 ![我是本特雷兹](/media/fb/005.png)
+
 ![我是本特雷兹](/media/fb/027.jpg)
+
 ![我是本特雷兹](/media/fb/030.jpg)
+
 ![我是本特雷兹](/media/fb/035.jpg)
+
 ![我是本特雷兹](/media/fb/037.jpg)
+
 ![我是本特雷兹](/media/fb/038.jpg)
+
 ![我是本特雷兹](/media/fb/039.png)

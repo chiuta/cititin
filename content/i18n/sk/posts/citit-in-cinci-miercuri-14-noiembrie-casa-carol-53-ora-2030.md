@@ -1,5 +1,5 @@
 ---
-title: čítame v piatich – pondelok 19. novembra, Casa Carol 53, 21:00
+title: čítané v piatich – pondelok 19. novembra, Casa Carol 53, 21:00
 summary: Traja herci, husle, Nichita Stănescu. Ty len zatvor oči a čítaj. Nie navonok, ale vnútri seba. Tentoraz vás prosíme o rezerváciu na 0722.748.668 alebo na cititin@gmail.com
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)

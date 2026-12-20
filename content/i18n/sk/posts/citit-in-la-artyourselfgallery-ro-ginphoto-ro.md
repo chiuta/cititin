@@ -1,5 +1,5 @@
 ---
-title: čítame v artyourselfgallery.ro + ginphoto.ro
+title: čítané v artyourselfgallery.ro + ginphoto.ro
 summary: 
 ---
 ![](/media/2015/08/dsc8179.jpg)

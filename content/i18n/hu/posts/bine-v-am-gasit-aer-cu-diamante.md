@@ -1,8 +1,8 @@
 ---
 title: Jó, hogy rátok találtam AER CU DIAMANTE
-summary: A Olvas Be laboratórium nem vizuális költői előadása.
+summary: Az Olvas Be laboratórium nem vizuális költői előadása.
 ---
-A Olvas Be laboratórium nem vizuális költői előadása.
+Az Olvas Be laboratórium nem vizuális költői előadása.
 
 **Mikor:** 2026. október 25., 17:00
 

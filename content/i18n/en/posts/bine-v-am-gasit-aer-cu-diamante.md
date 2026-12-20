@@ -1,5 +1,5 @@
 ---
-title: Well. We Found You AIR WITH DIAMONDS
+title: Glad to Find You. AIR WITH DIAMONDS
 summary: A non-visual poetic performance by the Read In laboratory.
 ---
 A non-visual poetic performance by the Read In laboratory.

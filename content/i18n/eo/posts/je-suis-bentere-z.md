@@ -1,10 +1,10 @@
 ---
 title: Je Suis BenTereZ
-summary: Mergema vernisaĝo (la 2-an de oktobro, Blanka Nokto de la Galerioj; kuratoro: Cristian Cojanu; invititoj: Radu Carp, Alexandru Ranga), nuntempaj baloj „JE SUIS BenTereZ & Friends” kaj mergema finiĝo.
+summary: Mergiĝa vernisaĝo (la 2-an de oktobro, Blanka Nokto de la Galerioj; kuratoro: Cristian Cojanu; invititoj: Radu Carp, Alexandru Ranga), nuntempaj baloj „JE SUIS BenTereZ & Friends” kaj mergiĝa finiĝo.
 ---
-Mergema vernisaĝo (la 2-an de oktobro, Blanka Nokto de la Galerioj; kuratoro: Cristian Cojanu; invititoj: Radu Carp, Alexandru Ranga), nuntempaj baloj „JE SUIS BenTereZ & Friends” kaj mergema finiĝo.
+Mergiĝa vernisaĝo (la 2-an de oktobro, Blanka Nokto de la Galerioj; kuratoro: Cristian Cojanu; invititoj: Radu Carp, Alexandru Ranga), nuntempaj baloj „JE SUIS BenTereZ & Friends” kaj mergiĝa finiĝo.
 
-**Kiam:** la 10-an, 17-an kaj 24-an de oktobro 2026, 21:00–02:00 (nuntempa balo); la 24-an de oktobro, 21:00 – mergema finiĝo
+**Kiam:** la 10-an, 17-an kaj 24-an de oktobro 2026, 21:00–02:00 (nuntempa balo); la 24-an de oktobro, 21:00 – mergiĝa finiĝo
 
 **Kie:** Strato Grigore Alexandrescu 14, Bukareŝto
 

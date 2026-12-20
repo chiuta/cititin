@@ -12,4 +12,4 @@ summary: Недостаток стає предметом. Твердый, ос�
 
 ![](/media/2023/02/1.-citit-in-fb-liliana-maria-ursu.jpg)
 
-[одкликач на подїю](https://fb.me/e/26I2jIONi)
+[одказ на подію](https://fb.me/e/26I2jIONi)

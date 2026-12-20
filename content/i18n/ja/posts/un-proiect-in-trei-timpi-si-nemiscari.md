@@ -6,4 +6,4 @@ summary: ポスターに記載のパートナーの皆さまと、友情と支�
 
 ポスターに記載のパートナーの皆さまと、友情と支援をくださったbirdshapedtheatreに心から感謝します。この春のとおり、おとぎ話のような秋になりそうです 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

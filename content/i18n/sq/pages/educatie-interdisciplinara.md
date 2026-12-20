@@ -9,11 +9,11 @@ source: https://cititin.wordpress.com/citit-in-jr/
 
 ![](/media/2015/10/afis-citit-in-apolodor.jpg)
 
-*Të gjithë kanë dëgjuar për Apolodorin, tenorin e vogël nga Labradori. Por pak janë ata që kanë udhëtuar vërtet me të në anije, drejt Misisipit ose shkretëtirës së Saharasë. Kjo shfaqje është një mundësi e veçantë për fëmijët që ta ndiejnë mbi lëkurë ajrin e kripur të oqeanit, të dëgjojnë një elefant afrikan një metër larg dhe të nuhasin livistikë të Danubit. Kushti i vetëm: të mbyllin sytë dhe t'i hapin mirë hundët e veshët. Duart e pastruara janë një avantazh.*
+*Të gjithë kanë dëgjuar për Apolodorin, tenorin e vogël nga Labradori. Por pak janë ata që kanë udhëtuar vërtet me të në anije, drejt Misisipit ose shkretëtirës së Saharasë. Kjo shfaqje është një mundësi e veçantë për fëmijët që ta ndiejnë mbi lëkurë ajrin e kripur të oqeanit, të dëgjojnë një elefant afrikan një metër larg dhe të nuhasin livistikë të Danubit. Kushti i vetëm: të mbyllin sytë dhe t'i hapin mirë hundët e veshët. Duart e lara janë një avantazh.*
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Lexojmë në çdo gjë: poetë, poete, tregime shkencore-fantastike dhe libra për fëmijë. Por mbi të gjitha Citim În Topârceanu, sepse “vetëm një zog i vogël cikërrimë, në majë të një ahu xhuxh, rri me puplat e shkurtuara dhe duke u bërë i fyer: Ç'ka? S'ka asgjë. Ka kaluar Shpejti…”*
+*Lexojmë në çdo gjë: poetë, poete, tregime shkencore-fantastike dhe libra për fëmijë. Por mbi të gjitha Lexojmë Në Topârceanu, sepse “vetëm një zog i vogël cikërrimë, në majë të një ahu xhuxh, rri me puplat e shkurtuara dhe duke u bërë i fyer: Ç'ka? S'ka asgjë. Ka kaluar Ekspresi…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

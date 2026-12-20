@@ -4,7 +4,7 @@ summary: predstava senzorne poezije u sklopu projekta No.88 u ArtYourself Galler
 ---
 ![plakat Čitano u reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-predstava senzorne poezije u sklopu projekta [No.88](http://bit.ly/1HYyZBE) u ArtYourself Gallery
+predstava senzorne poezije u sklopu projekta No.88 u ArtYourself Gallery
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

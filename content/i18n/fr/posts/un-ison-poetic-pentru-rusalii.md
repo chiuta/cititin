@@ -4,9 +4,9 @@ summary: Spectacle poétique à Curtea Space Gallery, à la veille de la Pentec�
 ---
 Spectacle poétique à Curtea Space Gallery, à la veille de la Pentecôte.
 
-**Quand:** 30 mai 2026
+**Quand :** 30 mai 2026
 
-**Où:** Curtea Space Gallery, Bucarest
+**Où :** Curtea Space Gallery, Bucarest
 
 ![un ison poétique (pour la Pentecôte)](/media/fb/042.jpg)
 

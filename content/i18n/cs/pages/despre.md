@@ -1,6 +1,6 @@
 ---
 title: O ORB
-summary: ORB shromažďuje na jednom místě články blogu Čteno v — transdisciplinární laboratoře akční poezie s imerzivními poetickými událostmi, při nichž publikum čte a naslouchá se zavřenýma očima.
+summary: O Čteno v, laboratoři akční poezie, a o tomto webu.
 ---
 **ORB** shromažďuje na jednom místě články blogu **Čteno v** — transdisciplinární laboratoře akční poezie s imerzivními poetickými událostmi, při nichž publikum čte a naslouchá se zavřenýma očima.
 

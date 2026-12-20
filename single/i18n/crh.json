@@ -77,7 +77,7 @@
     "Luminoasă": "Yaruq",
     "Fundal cald, text închis": "Issı fon, qoyu metin",
     "Întunecată": "Qaranğı",
-    "Albastru-noapte, accente cyan și violet": "Gece mavisi, açıq mavi ve menevşe vurğular",
+    "Albastru-noapte, accente cyan și violet": "Keçe mavisi, açıq mavi ve menevşe vurğular",
     "Eclipsă": "Tutulma",
     "Negru cu accente aurii": "Qara, altın vurğularnen",
     "Animată": "Canlı",
@@ -248,8 +248,8 @@
     "Lectura nu a putut porni. Încearcă altă voce.": "Oquv başlanamadı. Başqa ses sınap baqıñ.",
     "Deschide pe {0}": "{0} üzerinde aç",
     "Videoclipul se încarcă de pe {0} doar la click.": "Videoroliq {0} saytından faqat tıqlağanda yüklene.",
-    "Testimoniale": "Pikirler",
-    "Toate testimonialele →": "Bütün pikirler →",
+    "Testimoniale": "Şayatlıqlar",
+    "Toate testimonialele →": "Bütün şayatlıqlar →",
     "Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.": "Bu cihazda {0} tili içün ses yoq; eñ yaqını qullanıla: {1}.",
     "Indicatorii de performanță și de securitate ai acestui site: măsurători făcute la construire și verificări făcute chiar acum, în browserul tău.": "Bu saytnıñ performans ve emniyet köstergiçleri: qurulğanda yapılğan ölçümler ve şimdi, brauzeriñizde yapılğan teşkerüvler.",
     "Scoruri Lighthouse": "Lighthouse puanları",
@@ -288,7 +288,7 @@
     "Măsuri de securitate aplicate": "Tatbiq etilgen emniyet tedbirleri",
     "CSP prin meta: surse limitate la acest domeniu; YouTube (nocookie), PeerTube și OpenStreetMap doar în cadre, la cerere": "Meta ile CSP: menbalar bu domen ile sıñırlı; YouTube (nocookie), PeerTube ve OpenStreetMap faqat çerçivelerde, talap boyunca",
     "Fără cookie-uri, fără urmărire, fără scripturi terțe": "Cookie yoq, közetüv yoq, üçünci taraf skriptleri yoq",
-    "object-src dezactivat; base-uri și form-action limitate la acest domeniu": "object-src ağızlanğan; base-uri ve form-action bu domen ile sıñırlı",
+    "object-src dezactivat; base-uri și form-action limitate la acest domeniu": "object-src toqtatılğan; base-uri ve form-action bu domen ile sıñırlı",
     "Politică de referrer: strict-origin-when-cross-origin": "Referrer siyaseti: strict-origin-when-cross-origin",
     "Videoclipurile externe se încarcă doar după clic; la deschiderea paginii nu se contactează terți": "Haricy videorolikler faqat tıqlağandan soñ yüklene; saife açılğanda üçünci taraflarğa müracaat etilmey",
     "Scripturile inline sunt permise doar prin hash SHA-256 (fără „unsafe-inline” pentru scripturi)": "Satır içi skriptlerge faqat SHA-256 hash ile izin berile (skriptler içün «unsafe-inline» yoq)",
@@ -297,6 +297,8 @@
     "Caută limba…": "Til qıdır…",
     "Nicio limbă găsită": "Til tapılmadı",
     "Testimoniale Omul Invizibil": "Şayatlıqlar: Körünmegen Adam",
-    "Testimoniale Omul Invizibil 2": "Şayatlıqlar: Körünmegen Adam 2"
+    "Testimoniale Omul Invizibil 2": "Şayatlıqlar: Körünmegen Adam 2",
+    "Voyager I": "Voyager I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "Maşina (YZ) tercimesi, ana tilinde oquvcılar tarafından deñiştirilmegen. Asıl metin Romen tilindedir."
   }
 }

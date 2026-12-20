@@ -1,5 +1,5 @@
 ---
-title: Inner theatre meets inner theatre @CCRMA Stanford
+title: Teatrul Interior meets inner theatre @CCRMA Stanford
 summary: a performance with Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile and Adrian Ciglenean
 ---
 a performance with Olga Berar, Constantin Basica, Lee Todd Lacks, Alex Chechile and Adrian Ciglenean

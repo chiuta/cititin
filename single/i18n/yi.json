@@ -1,7 +1,7 @@
 {
   "name": "ייִדיש",
   "tagline": "אַקציע־פּאָעזיע · טראַנסדיסציפּלינאַרע לאַבאָראַטאָריע · אימערסיווער טעאַטער",
-  "description": "ORB — געלייענט אין: אַקציע־פּאָעזיע, אַ טראַנסדיסציפּלינאַרע לאַבאָראַטאָריע, אימערסיווער טעאַטער און פּאָעטישע געשעענישן מיט פֿאַרמאַכטע אויגן. אַן אַרכיוו פֿון אַרטיקלען, אַפֿישן און QR־קאָודן, אָן קיכעלעך.",
+  "description": "ORB — געלייענט אין: אַקציע־פּאָעזיע, אַ טראַנסדיסציפּלינאַרע לאַבאָראַטאָריע, אימערסיווער טעאַטער און פּאָעטישע געשעענישן מיט פֿאַרמאַכטע אויגן. אַן אַרכיוו פֿון אַרטיקלען, אַפֿישן און QR־קאָדן, אָן קיכעלעך.",
   "footer": {
     "despre": "וועגן",
     "artistic": "קינסטלערישס",
@@ -123,7 +123,7 @@
     "Citește articolele": "לייענען די אַרטיקלען",
     "Despre laborator": "וועגן דער לאַבאָראַטאָריע",
     "articole": "אַרטיקלען",
-    "etichete": "טעגן",
+    "etichete": "טאַגס",
     "cookie-uri": "קיכעלעך",
     "Ultimele articole": "די לעצטע אַרטיקלען",
     "Toate articolele →": "אַלע אַרטיקלען ←",
@@ -138,8 +138,8 @@
     "Caută în articole": "זוכן אין די אַרטיקלען",
     "Caută în articole…": "זוכן אין די אַרטיקלען…",
     "Arată mai multe": "ווײַזן מער",
-    "Etichete": "טעגן",
-    "← Etichete": "→ טעגן",
+    "Etichete": "טאַגס",
+    "← Etichete": "→ טאַגס",
     "← Articole": "→ אַרטיקלען",
     "{0} min de citit": "{0} מינוט לייענען",
     "Cuprins": "אינהאַלט",
@@ -180,7 +180,7 @@
     "Închide imaginea": "פֿאַרמאַכן דאָס בילד",
     "ORB — Citit În": "ORB — געלייענט אין",
     "Citit În": "געלייענט אין",
-    "Etichetă": "טעג",
+    "Etichetă": "טאַג",
     "Pagina nu a fost găsită": "זײַט נישט געפֿונען",
     "1 rezultat": "1 רעזולטאַט",
     "{0} rezultate": "{0} רעזולטאַטן",
@@ -189,8 +189,8 @@
     "Videoclip": "ווידעאָ",
     "Imaginea anterioară": "פֿריִערדיקס בילד",
     "Imaginea următoare": "קומענדיקס בילד",
-    "Pornește prezentarea automată": "אָנהייבן דעם אויטאָמאַטישן פּרעזענטאַציע",
-    "Oprește prezentarea automată": "אָפּשטעלן דעם אויטאָמאַטישן פּרעזענטאַציע",
+    "Pornește prezentarea automată": "אָנהייבן די אויטאָמאַטישע פּרעזענטאַציע",
+    "Oprește prezentarea automată": "אָפּשטעלן די אויטאָמאַטישע פּרעזענטאַציע",
     "{0} din {1}": "{0} פֿון {1}",
     "Toate evenimentele →": "אַלע געשעענישן ←",
     "← Evenimente": "→ געשעענישן",
@@ -293,10 +293,12 @@
     "Videoclipurile externe se încarcă doar după clic; la deschiderea paginii nu se contactează terți": "אויסערלעכע ווידעאָס לאָדן זיך נאָר נאָך אַ קליק; בײַם עפֿענען די זײַט קאָנטאַקטירט מען קיין דריטע נישט",
     "Scripturile inline sunt permise doar prin hash SHA-256 (fără „unsafe-inline” pentru scripturi)": "אינליין־סקריפּטן זענען דערלויבט נאָר דורך SHA-256־האַש (אָן „unsafe-inline“ פֿאַר סקריפּטן)",
     "Construit la {0} · {1} articole, {2} pagini.": "געבויט דעם {0} · {1} אַרטיקלען, {2} זײַטן.",
-    "Închide": "שליסן",
+    "Închide": "פֿאַרמאַכן",
     "Caută limba…": "זוכן אַ שפּראַך…",
     "Nicio limbă găsită": "קיין שפּראַך נישט געפֿונען",
     "Testimoniale Omul Invizibil": "עדות: דער אומזעעוודיקער מענטש",
-    "Testimoniale Omul Invizibil 2": "עדות: דער אומזעעוודיקער מענטש 2"
+    "Testimoniale Omul Invizibil 2": "עדות: דער אומזעעוודיקער מענטש 2",
+    "Voyager I": "װױאַדזשער I",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "מאַשינעלע (AI) איבערזעצונג, נאָך נישט איבערגעקוקט דורך געבוירענע רעדנער. דער אָריגינעלער טעקסט איז אויף רומעניש."
   }
 }

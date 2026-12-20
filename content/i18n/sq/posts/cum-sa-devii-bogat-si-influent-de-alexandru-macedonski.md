@@ -8,7 +8,7 @@ Skenari i parë filmik rumun i interpretuar nga Lexuar Në në kuadër të Netë
 
 “I këndshëm, joshës, i papritur, shqisor, simbolist… ishte skenari filmik i luajtur në të padukshme të premten në mbrëmje…
 
-Ishte Nata e Tetorit dhe ne… [Lexuar Në](https://www.facebook.com/CititIn) skenarin filmik të shkruar nga Macedonski, ´Si të bëhesh i pasur dhe me ndikim´, i ekspozuar paraprakisht para publikut, 100 vjet pas shkrimit të tij. Përmes teatrit shqisor dhe me mbështetjen e aktorëve zbuluam si do të dukej ky skenar po të ishte xhiruar ndonjëherë. Me sy të lidhur, 20 shikuesit e rikompozuan skenarin në ekranin e imagjinatës dhe kështu secili mundi të ndiqte leximin dhe efektet shqisore të krijuara nga aktorët, me metoda absolutisht jo-ndërhyrëse.
+Ishte Nata e Tetorit dhe ne… [Lexuam Në](https://www.facebook.com/CititIn) skenarin filmik të shkruar nga Macedonski, ´Si të bëhesh i pasur dhe me ndikim´, i ekspozuar paraprakisht para publikut, 100 vjet pas shkrimit të tij. Përmes teatrit shqisor dhe me mbështetjen e aktorëve zbuluam si do të dukej ky skenar po të ishte xhiruar ndonjëherë. Me sy të lidhur, 20 shikuesit e rikompozuan skenarin në ekranin e imagjinatës dhe kështu secili mundi të ndiqte leximin dhe efektet shqisore të krijuara nga aktorët, me metoda absolutisht jo-ndërhyrëse.
 
 Një teatër kufitar, laboratori i teatrit ´Lexuar Në´ vërtetoi plasticitetin e teksteve të shkruara nga [Alexandru Macedonski](https://www.facebook.com/alexandru.macedonski). Letërsia e tij mund të shndërrohet lehtësisht ndërdisiplinarisht falë përmbajtjes së fjalive të pasura me kuptime, përjetime, simbole.
 

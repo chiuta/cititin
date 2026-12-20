@@ -10,7 +10,7 @@ Nos encontrarán en línea con un podcast en directo con y sobre El Camino de la
 
 Así pues, El Camino de la Serpiente I (work in progress) de 8:30 a 9:30 aquí:  
 
-aquí [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+aquí http://mixlr.com/cititîn
 
 ![podcast El Camino de la Serpiente I (work in progress) – 8:30 pm, jueves 11.08](/media/fb/182.jpg)
 

@@ -1,5 +1,5 @@
 ---
-title: citit në pesë – e hënë, 19 nëntor, Casa Carol 53, ora 21:00
+title: lexuar në pesë – e hënë, 19 nëntor, Casa Carol 53, ora 21:00
 summary: Tre aktorë, një violinë, Nichita Stănescu. Ti vetëm mbyll sytë dhe lexo. Jo jashtë, por brenda vetes. Këtë herë, ju lutemi bëni një rezervim në 0722.748.668 ose në cititin@gmail.com sepse vendet janë të kufizuara në 30. Faleminderit për mirëkuptimin që treguan 12 njerëzit që vonuan të mërkurën dhe nuk mundën të hynin.
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)

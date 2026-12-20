@@ -1,14 +1,12 @@
 ---
-title: єщі єден пресс веснярьскый. про Нічіту.
+title: єщі єден пресс веснярьскый. про Нікіту.
 summary: ”Умирає лем тот, хто ся знає, народжує ся лем тот, хто є сам собі свідком.” https://www.facebook.com/events/1615937561996420/
 ---
 ”Умирає лем тот, хто ся знає,  
 
-народжує ся лем тот,  
+народжує ся лем тот, хто є  
 
-хто є сам собі  
-
-свідком.”  
+сам собі свідком.”  
 
 [https://www.facebook.com/events/1615937561996420/](https://www.facebook.com/events/1615937561996420/?ref=3&ref_newsfeed_story_type=regular&source=3&source_newsfeed_story_type=regular)
 

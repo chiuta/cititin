@@ -1,5 +1,5 @@
 ---
-title: citit în pessoa – orb 03
+title: lectum in pessoa – orb 03
 summary: Spectaculum theatri poetici in spatio orb, orb 03 ex cyclo praesentationum aestivarum.
 ---
 Spectaculum theatri poetici in spatio orb, orb 03 ex cyclo praesentationum aestivarum.

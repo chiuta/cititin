@@ -1,8 +1,8 @@
 ---
 title: Körniñ Pazarı – po(h)etik tiyatro
-summary: Körniñ Pazarını qarşılamaq içün cumartesi akşamı azırlanamız ve pazar ögleden soñ Curtea Space Gallery'de bayram yapamız. «Közlerińizni yumuñız, okuñız.»
+summary: Körniñ Pazarını qarşılamaq içün cumartesi aqşamı azırlanamız ve pazar ögleden soñ Curtea Space Gallery'de bayram yapamız. «Közlerińizni yumuñız, okuñız.»
 ---
-Körniñ Pazarını qarşılamaq içün cumartesi akşamı azırlanamız ve pazar ögleden soñ Curtea Space Gallery'de bayram yapamız. «Közlerińizni yumuñız, okuñız.»
+Körniñ Pazarını qarşılamaq içün cumartesi aqşamı azırlanamız ve pazar ögleden soñ Curtea Space Gallery'de bayram yapamız. «Közlerińizni yumuñız, okuñız.»
 
 **Vaqıt:** 2026 senesi 16 mayıs, 19:30 ve 2026 senesi 17 mayıs, 17:30
 

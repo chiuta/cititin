@@ -1,5 +1,5 @@
 ---
-title: Bene. Vi abbiamo trovati Nina Cassian
+title: Ben trovati Nina Cassian
 summary: Spettacolo poetico non visivo del laboratorio Letto In.
 ---
 Spettacolo poetico non visivo del laboratorio Letto In.
@@ -10,4 +10,4 @@ Spettacolo poetico non visivo del laboratorio Letto In.
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bene. Vi abbiamo trovati Nina Cassian](/media/fb/151.jpg)
+![Ben trovati Nina Cassian](/media/fb/151.jpg)

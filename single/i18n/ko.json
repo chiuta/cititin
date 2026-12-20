@@ -174,7 +174,7 @@
     "Deschide în Google Maps": "Google 지도에서 열기",
     "Deschide în OpenStreetMap": "OpenStreetMap에서 열기",
     "Rezervă un loc": "좌석 예약",
-    "Harta stației Voyager I": "보이저 I 스테이션 지도",
+    "Harta stației Voyager I": "보이저 1호 스테이션 지도",
     "Rezervări": "예약",
     "Imagini": "이미지",
     "Fontul sistemului": "시스템 글꼴",
@@ -272,6 +272,8 @@
     "Caută limba…": "언어 검색…",
     "Nicio limbă găsită": "일치하는 언어가 없습니다",
     "Testimoniale Omul Invizibil": "증언: 보이지 않는 사람",
-    "Testimoniale Omul Invizibil 2": "증언: 보이지 않는 사람 2"
+    "Testimoniale Omul Invizibil 2": "증언: 보이지 않는 사람 2",
+    "Voyager I": "보이저 1호",
+    "Traducere automată (AI), încă nerevizuită de vorbitori nativi. Textul original este în română.": "기계(AI) 번역이며 아직 원어민의 검수를 거치지 않았습니다. 원문은 루마니아어입니다."
   }
 }

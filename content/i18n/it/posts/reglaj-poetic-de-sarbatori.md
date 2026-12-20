@@ -1,5 +1,5 @@
 ---
-title: Bene. Vi abbiamo trovati. Messa a punto poetica per le feste
+title: Ben trovati. Messa a punto poetica per le feste
 summary: Spettacolo di teatro non visivo con Adina Iftime, Olga Berar e Adrian Ciglenean. «Perché anche quest'anno non abbiate paura delle feste, vi mettiamo a punto noi. Massaggio – scrub, passaggio – svolta, miraggio – viaggio. Sempre poetico.»
 ---
 Spettacolo di teatro non visivo con Adina Iftime, Olga Berar e Adrian Ciglenean. «Perché anche quest'anno non abbiate paura delle feste, vi mettiamo a punto noi. Massaggio – scrub, passaggio – svolta, miraggio – viaggio. Sempre poetico.»
@@ -10,4 +10,4 @@ Spettacolo di teatro non visivo con Adina Iftime, Olga Berar e Adrian Ciglenean.
 
 Prenotazioni e dettagli (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Bene. Vi abbiamo trovati Regolazione poetica delle feste](/media/fb/010.jpg)
+![Ben trovati Regolazione poetica delle feste](/media/fb/010.jpg)

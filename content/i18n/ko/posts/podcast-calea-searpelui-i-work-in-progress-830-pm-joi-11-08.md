@@ -10,7 +10,7 @@ summary: 오늘 저녁 속 읽기는 «들려 읽기»(속 듣기)가 됩니다.
 
 «뱀의 길» I (작업 중) 8:30부터 9:30까지 여기에서:  
 
-여기 [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+여기 http://mixlr.com/cititîn
 
 ![칼레아 셔르펄루이 팟캐스트 I (제작 중) – 8월 11일 목요일 저녁 8시 30분](/media/fb/182.jpg)
 

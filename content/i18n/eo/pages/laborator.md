@@ -4,7 +4,7 @@ summary: Legita En estas transdisciplina arta laboratorio fondita en 2011 de Adr
 ---
 **Legita En** estas transdisciplina arta laboratorio fondita en la jaro 2011 de [Adrian Ciglenean](https://cititin.wordpress.com/wp-content/uploads/2012/07/adrian-ciglenean-resume-2016.pdf) (aktoro / artistic coach) kaj Răzvan Ropotan (aktoro, instruisto). La agado de la laboratorio, kaj kiel *laborrenkontiĝo* kaj kiel *prezento*, dediĉiĝas al la studo de la senta poetiko. La konceptoj de spektaklo kaj evento **Legita En** havas mergiĝan karakteron, celante personajn spertojn, en kiuj la bildo kaj la enhavo feliĉe reunuiĝas.
 
-Nuntempe la laboratorio aktivas en Bukareŝto, kunordigata de Adrian Ciglenean kaj [Olga Berar](https://www.youtube.com/watch?v=SDiRhAu6PC4). La kopioj fonditaj en 2012 en Cluj (Legita En Cluj) kaj en 2013 en Porto ([Quadro Negro](https://www.facebook.com/Quadro-negro-548877868519704/)) troviĝas en provizora paŭzo.
+Nuntempe la laboratorio aktivas en Bukareŝto, kunordigata de Adrian Ciglenean kaj [Olga Berar](https://www.youtube.com/watch?v=SDiRhAu6PC4). La filioj fonditaj en 2012 en Cluj (Legita En Cluj) kaj en 2013 en Porto ([Quadro Negro](https://www.facebook.com/Quadro-negro-548877868519704/)) troviĝas en provizora paŭzo.
 
 Per **senta poetiko** ni komprenas *la plifortigitan esprimon, en la prezenta ago, de emocioj kaj ideoj per la uzo de sentaj impulsoj en certa stilo kaj ritmo*.
 

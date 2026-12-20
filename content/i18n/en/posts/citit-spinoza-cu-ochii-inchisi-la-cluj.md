@@ -1,5 +1,5 @@
 ---
-title: Citit Spinoza with eyes closed in Cluj.
+title: Read Spinoza with eyes closed in Cluj.
 summary: https://www.facebook.com/events/1498938723761951/
 ---
 ![poster Spinoza](/media/2015/10/afis-spinoza.jpg)
@@ -8,9 +8,9 @@ Kissed Museum Square.
 
 [https://www.facebook.com/events/1498938723761951/](https://www.facebook.com/events/1498938723761951/)
 
-![Citit Spinoza with eyes closed in Cluj.](/media/fb/110.jpg)
+![Read Spinoza with eyes closed in Cluj.](/media/fb/110.jpg)
 
-![Citit Spinoza with eyes closed in Cluj.](/media/fb/195.jpg)
+![Read Spinoza with eyes closed in Cluj.](/media/fb/195.jpg)
 
 
-![Citit Spinoza with eyes closed in Cluj.](/media/fb/197.jpg)
+![Read Spinoza with eyes closed in Cluj.](/media/fb/197.jpg)

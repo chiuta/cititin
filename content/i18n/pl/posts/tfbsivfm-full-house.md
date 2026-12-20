@@ -1,5 +1,5 @@
 ---
-title: TFBiVFM full house
+title: TFBsiVFM full house
 summary: Jutrzejsze przedstawienie, 2 lipca, imersyjnego spektaklu Młodość bez Starości i Życie bez Śmierci odbywa się przy wyprzedanej sali. Dziękujemy ARCUB za włączenie spektaklu do programu pilotażowego #BucurestiReImaginat
 ---
 Jutrzejsze przedstawienie, 2 lipca, imersyjnego spektaklu Młodość bez Starości i Życie bez Śmierci odbywa się przy wyprzedanej sali.

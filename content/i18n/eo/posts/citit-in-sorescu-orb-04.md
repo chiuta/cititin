@@ -1,5 +1,5 @@
 ---
-title: citit en sorescu – orb 04
+title: Legita En sorescu – orb 04
 summary: Performance de poezia teatro en la spaco orb, orb 04 el la ciklo de somerprezentoj. Libera eniro ĝis 35 lokoj, kun rezervo.
 ---
 Performance de poezia teatro en la spaco orb, orb 04 el la ciklo de somerprezentoj. Libera eniro ĝis 35 lokoj, kun rezervo.

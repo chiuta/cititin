@@ -16,7 +16,7 @@ Kontakto: [alexio@trom.tf](mailto:alexio@trom.tf).
 
 ## Pri orb.ro
 
-orb.ro estas unika marko en la merkato de kulturaj eventoj, bazita sur la sperto de pli ol 15 jaroj da esplorado kaj produktado de mergiĝa spektaklo de la interdisciplina arta laboratorio Legita En. Ĉu temas pri teatraj spektakloj, libro-lanĉoj aŭ mergiĝaj vizitkartoj por komercaj markoj, orb.ro konstante serĉas la sperton de la poezia en la teatro kaj la poezion en ago. La ŝlosilo de niaj eventoj estas la repaciĝo de la sentaj perceptoj de la reala preter la maskoj de la realeco.
+orb.ro estas unika marko en la merkato de kulturaj eventoj, bazita sur la sperto de pli ol 15 jaroj da esplorado kaj produktado de mergiĝa spektaklo de la interdisciplina arta laboratorio Legita En. Ĉu temas pri teatraj spektakloj, libro-lanĉoj aŭ mergiĝaj vizitkartoj por komercaj markoj, orb.ro konstante serĉas la sperton de la poezia en la teatro kaj la poezion en ago. La emblemo de niaj eventoj estas la repaciĝo de la sentaj perceptoj de la reala preter la maskoj de la realeco.
 
 > „Ernesto Sábato kaj Gellu Naum aliras la blindecon kiel eblecon penetri en la subkonscion, tamen alian subkonscion ol tiu teoriigita de Jung. La blindeco fariĝas por Gellu Naum unu el la alĥemiaj vojoj, kiuj «lavas» la homon de la mallumo.” — Dana Pârvan-Jenaru ([legu pli](https://matcaliterara.ro/prima-saptamana-din-restul-vietii-mele/))
 

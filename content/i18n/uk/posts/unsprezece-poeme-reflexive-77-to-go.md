@@ -4,7 +4,7 @@ summary: вистава сенсорної поезії в рамках проє
 ---
 ![афіша читано в рефлексивні 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-вистава сенсорної поезії в рамках проєкту [№88](http://bit.ly/1HYyZBE) в Галерея ArtYourself
+вистава сенсорної поезії в рамках проєкту №88 в Галерея ArtYourself
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

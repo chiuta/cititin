@@ -1,5 +1,5 @@
 ---
-title: Citit în sensus meliores
+title: Lectum In sensus meliores
 summary: Theatrum poeticum. Theatrum caecum. Theatrum submersivum.
 ---
 Theatrum poeticum. Theatrum caecum. Theatrum submersivum.
@@ -8,4 +8,4 @@ Theatrum poeticum. Theatrum caecum. Theatrum submersivum.
 
 **Ubi:** Via Louis Blanc nr. 10, Bucarestiae
 
-![Citit în sensus meliores](/media/fb/255.jpg)
+![Lectum In sensus meliores](/media/fb/255.jpg)

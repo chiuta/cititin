@@ -1,5 +1,5 @@
 ---
-title: čítame v nina cassian
+title: čítané v nina cassian
 summary: „Boli sme fanatikmi Mallarmého (…). Boli sme avantgardisti v umení, ako toľkí iní okolo nás, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, ďalší z iných krajov, Tristan Tzara, Éluard, Breton, Jarry, uchvacovali nás obrazy z *Minotaure*, Kandinskij, básne Majakovského a všetky formy inovácií.“
 ---
 „Boli sme fanatikmi Mallarmého (…). Boli sme avantgardisti v umení, ako toľkí iní okolo nás, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, ďalší z iných krajov, Tristan Tzara, Éluard, Breton, Jarry, uchvacovali nás obrazy z *Minotaure*, Kandinskij, básne Majakovského a všetky formy inovácií.“

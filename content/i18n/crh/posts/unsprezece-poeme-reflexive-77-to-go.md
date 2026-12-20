@@ -4,7 +4,7 @@ summary: ArtYourself Gallery'de No.88 layihası çerçivesinde hissiy şiir oyun
 ---
 ![Oqu İçinde reflexive 3 afişası](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-ArtYourself Gallery'de [No.88](http://bit.ly/1HYyZBE) layihası çerçivesinde hissiy şiir oyunı
+ArtYourself Gallery'de No.88 layihası çerçivesinde hissiy şiir oyunı
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

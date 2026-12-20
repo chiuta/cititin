@@ -1,5 +1,5 @@
 ---
-title: Bem-vindos. Encontrei-vos Gellu Naum
+title: Ainda bem. Encontrei-vos Gellu Naum
 summary: Espetáculo poético não visual do laboratório Lido em.
 ---
 Espetáculo poético não visual do laboratório Lido em.

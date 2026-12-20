@@ -4,7 +4,7 @@ summary: sensorische Poesie-Aufführung im Rahmen des Projekts No.88 in der ArtY
 ---
 ![Plakat Gelesen In Reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-sensorische Poesie-Aufführung im Rahmen des Projekts [No.88](http://bit.ly/1HYyZBE) in der ArtYourself Gallery
+sensorische Poesie-Aufführung im Rahmen des Projekts No.88 in der ArtYourself Gallery
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

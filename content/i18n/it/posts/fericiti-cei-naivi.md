@@ -1,5 +1,5 @@
 ---
-title: Beati i naïf …
+title: Beati gli ingenui …
 summary: … perché loro è la poesia ultima che quelli con gli occhi chiusi vogliono leggere per prima. Dettagli dell'evento: https://www.facebook.com/events/149110281944753/ Grazie, Vali Petridean, per il diritto di usare
 ---
 ![Beati i naïf ...](/media/2013/06/citit-in-iv-2.jpg)

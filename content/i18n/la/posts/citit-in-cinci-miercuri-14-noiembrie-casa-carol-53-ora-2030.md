@@ -14,9 +14,9 @@ Scilicet donationes accipimus !
 
 🙂
 
-![citit în cinci – lunae, 19 Novembris, Casa Carol 53, hora 21:00](/media/fb/019.jpg)
+![lectum in cinci – lunae, 19 Novembris, Casa Carol 53, hora 21:00](/media/fb/019.jpg)
 
-![citit în cinci – lunae, 19 Novembris, Casa Carol 53, hora 21:00](/media/fb/324.jpg)
+![lectum in cinci – lunae, 19 Novembris, Casa Carol 53, hora 21:00](/media/fb/324.jpg)
 
 
-![citit în cinci – lunae, 19 Novembris, Casa Carol 53, hora 21:00](/media/fb/325.jpg)
+![lectum in cinci – lunae, 19 Novembris, Casa Carol 53, hora 21:00](/media/fb/325.jpg)

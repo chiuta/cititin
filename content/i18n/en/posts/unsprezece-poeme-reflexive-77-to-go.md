@@ -4,7 +4,7 @@ summary: a sensory poetry performance within the project No.88 at ArtYourself Ga
 ---
 ![poster read in reflexive 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-a sensory poetry performance within the project [No.88](http://bit.ly/1HYyZBE) at ArtYourself Gallery
+a sensory poetry performance within the project No.88 at ArtYourself Gallery
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

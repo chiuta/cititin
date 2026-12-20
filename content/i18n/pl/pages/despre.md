@@ -24,7 +24,7 @@ orb.ro to unikatowa marka na rynku wydarzeń kulturalnych, oparta na doświadcze
 
 ## Niewidzialny Człowiek
 
-Niewidzialny Człowiek to serial teatru immersyjnego, przedstawiający emblematyczne osoby i miejsca bukareszteńskich dzielnic. Zainspirowany powieściami o tym samym tytule H.G. Wellsa i Ralpha Ellisona, serial swobodnie podejmuje różne oblicza niewidzialności, od dyskryminacji społecznej po rozmaite formy autosabotażu. Odcinek 1 – „Rozpoznanie” był pokazem z udziałem publiczności warsztatu „Niewidzialny Aktor” (listopad 2024, Kultur 21, Cotroceni).
+Niewidzialny Człowiek to serial teatru immersyjnego, przedstawiający emblematyczne osoby i miejsca bukareszteńskich dzielnic. Zainspirowany powieściami o tym samym tytule H.G. Wellsa i Ralpha Ellisona, serial swobodnie podejmuje różne oblicza niewidzialności, od dyskryminacji społecznej po rozmaite formy autosabotażu. Odcinek 1 – „Cotrocirea” był pokazem z udziałem publiczności warsztatu „Niewidzialny Aktor” (listopad 2024, Kultur 21, Cotroceni).
 
 ## Stacja Voyager I
 

@@ -1,10 +1,10 @@
 ---
 title: 十一首反思诗（还剩77首……）
-summary: 感官诗歌演出，属于 艺术自我画廊 的 No.88 项目 https://www.facebook.com/events/1784308445128329/ “我打开窗，成为世界的一部分，刚从淋浴下出来，身体完好无损”
+summary: 感官诗歌演出，属于艺术自我画廊的 No.88 项目 https://www.facebook.com/events/1784308445128329/ “我打开窗，成为世界的一部分，刚从淋浴下出来，身体完好无损”
 ---
-![海报 沉浸阅读 反身 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
+![海报沉浸阅读反身 3](/media/2015/03/afis-citit-in-reflexive-3.jpg)
 
-感官诗歌演出，属于 艺术自我画廊 的 [No.88](http://bit.ly/1HYyZBE) 项目
+感官诗歌演出，属于艺术自我画廊的 No.88 项目
 
 [https://www.facebook.com/events/1784308445128329/](https://www.facebook.com/events/1784308445128329/)
 

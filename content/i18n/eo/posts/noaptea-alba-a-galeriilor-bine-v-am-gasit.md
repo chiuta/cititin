@@ -1,8 +1,8 @@
 ---
 title: Blanka Nokto de la Galerioj – Bone. Ni trovis vin. Kondiĉoj kaj reguloj.
-summary: Mergema po(h)ezia teatra performanco pri kiu vi rakontos kaj oni ne kredos al vi. Kondiĉoj kaj reguloj por poeziaj agoj kaj mergemaj gestoj. Ne ĝenu vian kapon kaj alklaku rekte en la haltejo, ĉio estos bone. Ni trovis vin!
+summary: Mergiĝa po(h)ezia teatra performanco pri kiu vi rakontos kaj oni ne kredos al vi. Kondiĉoj kaj reguloj por poeziaj agoj kaj mergiĝaj gestoj. Ne ĝenu vian kapon kaj alklaku rekte en la haltejo, ĉio estos bone. Ni trovis vin!
 ---
-Mergema po(h)ezia teatra performanco pri kiu vi rakontos kaj oni ne kredos al vi. Kondiĉoj kaj reguloj por poeziaj agoj kaj mergemaj gestoj. Ne ĝenu vian kapon kaj alklaku rekte en la haltejo, ĉio estos bone. Ni trovis viiin!
+Mergiĝa po(h)ezia teatra performanco pri kiu vi rakontos kaj oni ne kredos al vi. Kondiĉoj kaj reguloj por poeziaj agoj kaj mergiĝaj gestoj. Ne ĝenu vian kapon kaj alklaku rekte en la haltejo, ĉio estos bone. Ni trovis viiin!
 
 **Kiam:** la 2-an kaj 4-an de oktobro 2026
 

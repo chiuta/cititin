@@ -1,5 +1,5 @@
 ---
-title: Bem-vindos. Encontrei-vos AER CU DIAMANTE
+title: Ainda bem. Encontrei-vos AER CU DIAMANTE
 summary: Espetáculo poético não visual do laboratório Lido em.
 ---
 Espetáculo poético não visual do laboratório Lido em.

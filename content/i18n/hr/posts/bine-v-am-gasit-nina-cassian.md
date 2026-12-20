@@ -1,5 +1,5 @@
 ---
-title: Dobro. Našli smo vas Nina Cassian
+title: Dobro. Pronašli smo vas, Nina Cassian
 summary: Nevizualna poetska predstava laboratorija Čitano u.
 ---
 Nevizualna poetska predstava laboratorija Čitano u.
@@ -10,4 +10,4 @@ Nevizualna poetska predstava laboratorija Čitano u.
 
 Rezervacije i pojedinosti (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Dobro. Našli smo vas Nina Cassian](/media/fb/151.jpg)
+![Dobro. Pronašli smo vas, Nina Cassian](/media/fb/151.jpg)

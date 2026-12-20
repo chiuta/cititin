@@ -1,8 +1,8 @@
 ---
 title: Ordinare, antaŭ la spektaklo ni ne disdonas flugfoliojn…
-summary: …sed kiam ni faras tion, ni faras ĝin kore. En Brasovo, pro amo al Nichita. Dankon, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
+summary: …sed kiam ni faras tion, ni faras ĝin kore. En Brașovo, pro amo al Nichita. Dankon, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 ---
-…sed kiam ni faras tion, ni faras ĝin kore. En Brasovo, pro amo al Nichita.
+…sed kiam ni faras tion, ni faras ĝin kore. En Brașovo, pro amo al Nichita.
 
 Dan[kon, Laura Lara, Ana-Maria Grădinariu & Eglė Miške
 

@@ -1,5 +1,5 @@
 ---
-title: citit en kvin – lundon, la 19-an de novembro, Casa Carol 53, je la 21:00
+title: Legita En kvin – lundon, la 19-an de novembro, Casa Carol 53, je la 21:00
 summary: Tri aktoroj, unu violono, Nichita Stănescu. Vi nur fermu la okulojn kaj legu. Ne ekstere, sed ene de vi. Ĉi-foje, bonvolu fari rezervon ĉe 0722.748.668 aŭ ĉe cititin@gmail.com ĉar la lokoj estas limigitaj
 ---
 ![](/media/2012/11/afis-poeme-2.jpg)
@@ -14,9 +14,9 @@ Kompreneble ni akceptas donacojn !
 
 🙂
 
-![citit în kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/019.jpg)
+![Legita En kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/019.jpg)
 
-![citit în kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/324.jpg)
+![Legita En kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/324.jpg)
 
 
-![citit în kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/325.jpg)
+![Legita En kvin – lundo, 19 novembro, Casa Carol 53, horo 21:00](/media/fb/325.jpg)

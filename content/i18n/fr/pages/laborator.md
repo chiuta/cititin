@@ -4,7 +4,7 @@ summary: Lu Dans est un laboratoire artistique transdisciplinaire fondé en 2011
 ---
 **Lu Dans** est un laboratoire artistique transdisciplinaire fondé en 2011 par [Adrian Ciglenean](https://cititin.wordpress.com/wp-content/uploads/2012/07/adrian-ciglenean-resume-2016.pdf) (acteur / artistic coach) et Răzvan Ropotan (acteur, instituteur). L’activité du laboratoire, tant sous forme d’*atelier* que de *présentation*, est consacrée à l’étude de la poétique sensorielle. Les concepts de spectacle et d’événement **Lu Dans** ont un caractère immersif et visent des expériences personnelles où l’image et le contenu se recomposent heureusement.
 
-Actuellement, le laboratoire est actif à Bucarest, coordonné par Adrian Ciglenean et [Olga Berar](https://www.youtube.com/watch?v=SDiRhAu6PC4). Les répliques fondées en 2012 à Cluj (Lu À Cluj) et en 2013 à Porto ([Quadro Negro](https://www.facebook.com/Quadro-negro-548877868519704/)) sont en pause temporaire.
+Actuellement, le laboratoire est actif à Bucarest, coordonné par Adrian Ciglenean et [Olga Berar](https://www.youtube.com/watch?v=SDiRhAu6PC4). Les répliques fondées en 2012 à Cluj (Lu Dans Cluj) et en 2013 à Porto ([Quadro Negro](https://www.facebook.com/Quadro-negro-548877868519704/)) sont en pause temporaire.
 
 Par **poétique sensorielle**, nous entendons *l’expression, intensifiée dans l’acte performatif, des émotions et des idées par l’usage d’impulsions sensorielles dans un certain style et rythme*.
 

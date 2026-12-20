@@ -2,7 +2,7 @@
 title: Foto-niť Ariadny
 summary: Pred 15 rokmi sme vo Focșani chytili Minotaura za rohy spolu so 40 žiakmi z 3 gymnázií, 5 študentmi z UNATC a jednou študentkou robotiky (zdá sa). Už ani neviem, či sme sa prebudili zo sna o labyrintovom divadle, alebo sme do jedného vošli.
 ---
-Pred 15 rokmi sme vo [Focșani](http://minotaurdefocsani.blogspot.com) chytili Minotaura za rohy spolu so 40 žiakmi z 3 gymnázií, 5 študentmi z UNATC a jednou študentkou robotiky (zdá sa). Už ani neviem, či sme sa prebudili zo sna o labyrintovom divadle, alebo sme do jedného vošli. Viem iba s istotou, že práve s tými deťmi sa v Rumunsku začalo pohlcujúce divadlo.
+Pred 15 rokmi sme vo [Focșani](http://minotaurdefocsani.blogspot.com) chytili Minotaura za rohy spolu so 40 žiakmi z 3 gymnázií, 5 študentmi z UNATC a jednou študentkou robotiky (zdá sa). Už ani neviem, či sme sa prebudili zo sna o labyrintovom divadle, alebo sme do jedného vošli. Viem iba s istotou, že práve s tými deťmi sa v Rumunsku začalo imerzívne divadlo.
 
 Po mnohých zákrutách a uhloch sme sa (opäť) prebudili s niťou Ariadny v ústach práve v Bukurešti, v sektore 2. Zavesili sme ju na malíček 12 žiakom zo 4 gymnázií a pustili ich do radnice. Nicolae Burcă rozsvietil svetlo, aby sa nespustil blesk, a pozrite, čo z toho vyšlo:
 

@@ -1,5 +1,5 @@
 ---
-title: Cómo volverse rico e influyente. Scenario de Alexandru Macedonski.
+title: Cómo volverse rico e influyente. Guion de Alexandru Macedonski.
 summary: El primer guion de cine rumano interpretado por Leído en en el marco de las Noches Macedonskianas. “Agradable, seductor, inesperado, sensorial, simbolista… fue el guion de cine representado a ciegas el viernes por la noche…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)

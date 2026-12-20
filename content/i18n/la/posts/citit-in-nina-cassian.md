@@ -1,5 +1,5 @@
 ---
-title: citit în nina cassian
+title: lectum in nina cassian
 summary: “Fanatici Mallarmé eramus (…). In arte avantgardistae eramus, sicut tot alii circa nos, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, alii aliunde, Tristan Tzara, Éluard, Breton, Jarry, imagines ex *Minotaure*, Kandinsky, poemata Maiakovski et omnes formae innovationum nos delectabant.”
 ---
 “Fanatici Mallarmé eramus (…). In arte avantgardistae eramus, sicut tot alii circa nos, Sașa Pană, Geo Bogza, Gheorghe Dinu (Stephane Roll), C. Nisipeanu, Gellu Naum, alii aliunde, Tristan Tzara, Éluard, Breton, Jarry, imagines ex *Minotaure*, Kandinsky, poemata Maiakovski et omnes formae innovationum nos delectabant.”

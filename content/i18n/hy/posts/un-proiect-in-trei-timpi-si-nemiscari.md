@@ -6,4 +6,4 @@ summary: Մեր գործընկերների հետ, որոնք նշված են պ
 
 Մեր գործընկերների հետ, որոնք նշված են պաստառի վրա, շատ շնորհակալ ենք նաև birdshapedtheatre-ին բարեկամության և աջակցության համար։ Ինչպիսին եղավ մեր գարունը, այդպիսին էլ կլինի հեքիաթային աշուն 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

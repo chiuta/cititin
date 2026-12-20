@@ -1,5 +1,5 @@
 ---
-title: citit în sorescu – orb 04
+title: lectum in sorescu – orb 04
 summary: Spectaculum theatri poetici in spatio orb, orb 04 ex cyclo praesentationum aestivarum. Aditus liber intra XXXV loca, ex reservatione.
 ---
 Spectaculum theatri poetici in spatio orb, orb 04 ex cyclo praesentationum aestivarum. Aditus liber intra XXXV loca, ex reservatione.

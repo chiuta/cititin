@@ -10,7 +10,7 @@ Nađite nas online s podcastom uživo sa Zmijskim putom Gellua Nauma i o njemu.
 
 Dakle, Zmijski put I (work in progress) od 20:30 do 21:30 ovdje:  
 
-ovdje [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+ovdje http://mixlr.com/cititîn
 
 ![podcast Zmijski put I (work in progress) – 20:30, četvrtak 11.08.](/media/fb/182.jpg)
 

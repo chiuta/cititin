@@ -1,5 +1,5 @@
 ---
-title: Well. We Found You Gellu Naum
+title: Glad to Find You. Gellu Naum
 summary: A non-visual poetic performance by the Read In laboratory.
 ---
 A non-visual poetic performance by the Read In laboratory.

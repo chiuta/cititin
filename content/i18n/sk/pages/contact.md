@@ -19,7 +19,7 @@ Rezervácie: [Rezervovať miesto](#/pagina/rezervari).
 
 ## Stanica Voyager I
 
-„Stanica Voyager I“ je názov, pod ktorým prijímame svoje publikum: poeticky vás uneseme na hodinu, v nedeľu, na ulica Grigore Alexandrescu 14 v Bukurešti. O stanici, jej programe a o tom, ako si rezervovať miesto, sa dozviete na stránkach [Rezervácie](#/pagina/rezervari) a [Udalosti](#/eticheta/eveniment).
+„Stanica Voyager I“ je názov, pod ktorým prijímame svoje publikum: poeticky vás uneseme na hodinu, v nedeľu, na ulici Grigore Alexandrescu 14 v Bukurešti. O stanici, jej programe a o tom, ako si rezervovať miesto, sa dozviete na stránkach [Rezervácie](#/pagina/rezervari) a [Udalosti](#/eticheta/eveniment).
 
 Video je dostupné v rumunčine, angličtine a francúzštine, vo verziách 2D a 3D.
 

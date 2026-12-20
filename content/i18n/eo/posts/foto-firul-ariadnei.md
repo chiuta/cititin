@@ -1,10 +1,10 @@
 ---
 title: Foto-fadeno de Ariadne
-summary: Antaŭ 15 jaroj ni prenis la Minotaŭron je la kornoj en Focșani kune kun 40 lernantoj el 3 gimnazioj, 5 studentoj de UNATC kaj unu studentino de Robotiko (ŝajne). Mi eĉ ne plu scias, ĉu ni vekiĝis el la sonĝo pri labirinta teatro aŭ eniris unu. Kion mi certe scias estas, ke kun tiuj infanoj komenciĝis la mergan teatron en Rumanio.
+summary: Antaŭ 15 jaroj ni prenis la Minotaŭron je la kornoj en Focșani kune kun 40 lernantoj el 3 gimnazioj, 5 studentoj de UNATC kaj unu studentino de Robotiko (ŝajne). Mi eĉ ne plu scias, ĉu ni vekiĝis el la sonĝo pri labirinta teatro aŭ eniris unu. Kion mi certe scias estas, ke kun tiuj infanoj komenciĝis la mergiĝan teatron en Rumanio.
 ---
-Antaŭ 15 jaroj ni prenis la Minotaŭron je la kornoj en [Focșani](http://minotaurdefocsani.blogspot.com) kune kun 40 lernantoj el 3 gimnazioj, 5 studentoj de UNATC kaj unu studentino de Robotiko (ŝajne). Mi eĉ ne plu scias, ĉu ni vekiĝis el la sonĝo pri labirinta teatro aŭ eniris unu. Kion mi certe scias estas, ke kun tiuj infanoj komenciĝis la merga teatro en Rumanio.
+Antaŭ 15 jaroj ni prenis la Minotaŭron je la kornoj en [Focșani](http://minotaurdefocsani.blogspot.com) kune kun 40 lernantoj el 3 gimnazioj, 5 studentoj de UNATC kaj unu studentino de Robotiko (ŝajne). Mi eĉ ne plu scias, ĉu ni vekiĝis el la sonĝo pri labirinta teatro aŭ eniris unu. Kion mi certe scias estas, ke kun tiuj infanoj komenciĝis la mergiĝa teatro en Rumanio.
 
-Post multaj turnoj kaj anguloj ni vekiĝis (denove) kun la fadeno de Ariadne en la buŝo ĝuste en Bukareŝto, en la sektoro 2. Ni ligis ĝin al la malgranda fingro de 12 lernantoj el 4 gimnazioj kaj enlasis ilin en la Urbodomon. Nicolae Burcă ŝaltis la lumon, por ke la fulmo ne ekfunkciu, kaj jen kio rezultis:
+Post multaj turnoj kaj anguloj ni vekiĝis (denove) kun la fadeno de Ariadne en la buŝo ĝuste en Bukareŝto, en la sektoro 2. Ni ligis ĝin al la malgranda fingro de 12 lernantoj el 4 gimnazioj kaj enlasis ilin en la Urbodomon. Nicolae Burcă ŝaltis la lumon, por ke la fulmlampo ne ekbrilu, kaj jen kio rezultis:
 
 ![](/media/2022/11/img_7071.jpg)
 

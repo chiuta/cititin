@@ -10,7 +10,7 @@ summary: Απόψε το Διαβάζεται Σε γίνεται Ακούγετ
 
 Λοιπόν, Καλέα Σεαρπελούι I (work in progress) από τις 8:30 έως τις 9:30 εδώ:  
 
-εδώ [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+εδώ http://mixlr.com/cititîn
 
 ![podcast Καλέα Σεαρπελούι I (σε εξέλιξη) – 8:30 μ.μ., Πέμπτη 11.08](/media/fb/182.jpg)
 

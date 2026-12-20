@@ -10,7 +10,7 @@ Bizi Gellu Naum'un Yılan Yolu hakkında ve onunla ilgili canlı bir podcast ile
 
 Yani Yılan Yolu I (work in progress) 20:30'dan 21:30'a kadar burada:  
 
-burada [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+burada http://mixlr.com/cititîn
 
 ![podcast Yılan Yolu I (devam eden çalışma) – akşam 8:30, perşembe 11.08](/media/fb/182.jpg)
 

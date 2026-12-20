@@ -1,10 +1,10 @@
 ---
 title: Educação interdisciplinar
-summary: O nosso amigo, o caracol Costel, não aparece. Preocupados, os amigos pedem a ajuda de todas as crianças que possam dar pistas. Foi visto pela última vez em sua casa. Primeiro, todos os que quiserem
+summary: O nosso amigo, o caracol Costel, não aparece. Preocupados, os amigos pedem a ajuda de todas as crianças que possam dar pistas. Foi visto pela última vez na sua própria casa. Primeiro, todos os que quiserem
 ---
 ![](/media/2016/04/afis-costel.jpg)
 
-*O nosso amigo, o caracol Costel, não aparece. Preocupados, os amigos pedem a ajuda de todas as crianças que possam dar pistas. Foi visto pela última vez em sua casa. Primeiro, todos os que quiserem investigar o caso receberão uma breve formação sobre a comunidade dos caracóis. Depois serão encolhidos para poderem entrar diretamente na concha do caracol. A partir daí segue-se uma série de surpresas nunca vistas. Um espetáculo de teatro sensorial-labirinto para crianças e pais.*
+*O nosso amigo, o caracol Costel, não aparece. Preocupados, os amigos pedem a ajuda de todas as crianças que possam dar pistas. Foi visto pela última vez na sua própria casa. Primeiro, todos os que quiserem investigar o caso receberão uma breve formação sobre a comunidade dos caracóis. Depois serão encolhidos para poderem entrar diretamente na concha do caracol. A partir daí segue-se uma série de surpresas nunca vistas. Um espetáculo de teatro sensorial-labirinto para crianças e pais.*
 
 ![](/media/2015/10/afis-citit-in-apolodor.jpg)
 
@@ -12,7 +12,7 @@ summary: O nosso amigo, o caracol Costel, não aparece. Preocupados, os amigos p
 
 ![](/media/2015/08/afis-toparceanu-final1.jpg)
 
-*Lemos em qualquer coisa: poetas, poetisas, contos de ficção científica e livros para crianças. Mas sobretudo Lemos Em Topârceanu, porque “só um pintassilgo, no cimo de uma faia anã, está de penas eriçadas e, fazendo-se de zangado: Que será? Não é nada. Passou o Rápido…”*
+*Lemos em qualquer coisa: poetas, poetisas, contos de ficção científica e livros para crianças. Mas sobretudo Lemos Em Topârceanu, porque “só um pequeno chapim, no cimo de uma faia anã, está de penas eriçadas e, fazendo-se de zangado: Que será? Não é nada. Passou o Rápido…”*
 
 ![](/media/2013/06/citit-in-ora-de-romana-slatina.jpg)
 

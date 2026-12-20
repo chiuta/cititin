@@ -1,5 +1,5 @@
 ---
-title: Dobrý den, našli jsme vás. VZDUCH S DIAMANTY
+title: Dobře. Našli jsme vás. VZDUCH S DIAMANTY
 summary: Nevizuální poetické představení laboratoře Čteno v.
 ---
 Nevizuální poetické představení laboratoře Čteno v.

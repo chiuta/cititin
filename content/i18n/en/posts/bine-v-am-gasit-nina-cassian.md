@@ -1,5 +1,5 @@
 ---
-title: Well. We Found You Nina Cassian
+title: Glad to Find You. Nina Cassian
 summary: A non-visual poetic performance by the Read In laboratory.
 ---
 A non-visual poetic performance by the Read In laboratory.
@@ -10,4 +10,4 @@ A non-visual poetic performance by the Read In laboratory.
 
 Bookings and details (WhatsApp): 0721 831 160 · teatruimersiv@gmail.com
 
-![Well. We Found You Nina Cassian](/media/fb/151.jpg)
+![Glad to Find You. Nina Cassian](/media/fb/151.jpg)

@@ -6,4 +6,4 @@ summary: Μαζί με τους συνεργάτες μας που αναφέρ�
 
 Μαζί με τους συνεργάτες μας που αναφέρονται στην αφίσα, ευχαριστούμε πολύ και το birdshapedtheatre για τη φιλία και τη στήριξη. Όπως ήταν η άνοιξη για εμάς, προαναγγέλλεται ένα φθινόπωρο σαν παραμύθι 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

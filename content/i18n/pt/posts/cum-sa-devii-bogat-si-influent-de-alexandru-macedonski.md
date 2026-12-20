@@ -1,5 +1,5 @@
 ---
-title: Como ficar rico e influente. Scenario de Alexandru Macedonski.
+title: Como ficar rico e influente. Argumento de Alexandru Macedonski.
 summary: O primeiro argumento de filme romeno interpretado pelo Lido em no âmbito das Noites Macedonskianas. «Agradável, sedutor, inesperado, sensorial, simbolista… foi o argumento de filme encenado às cegas na sexta-feira à noite…
 ---
 ![Macedonski Scenario](/media/2014/10/macedonski-scenario.jpg)
@@ -28,13 +28,13 @@ P.S. Vão também a outros espetáculos da marca do laboratório de teatro ´Lid
 
 ht[tps://www.facebook.com/events/808328699187847](https://www.facebook.com/events/808328699187847)
 
-![Como ficar rico e influente. Cenário de Alexandru Macedonski.](/media/fb/196.jpg)
+![Como ficar rico e influente. Argumento de Alexandru Macedonski.](/media/fb/196.jpg)
 
-![Como ficar rico e influente. Cenário de Alexandru Macedonski.](/media/fb/223.jpg)
+![Como ficar rico e influente. Argumento de Alexandru Macedonski.](/media/fb/223.jpg)
 
-![Como ficar rico e influente. Cenário de Alexandru Macedonski.](/media/fb/229.jpg)
+![Como ficar rico e influente. Argumento de Alexandru Macedonski.](/media/fb/229.jpg)
 
 
-![Como ficar rico e influente. Cenário de Alexandru Macedonski.](/media/fb/225.jpg)
+![Como ficar rico e influente. Argumento de Alexandru Macedonski.](/media/fb/225.jpg)
 
-![Como ficar rico e influente. Cenário de Alexandru Macedonski.](/media/fb/226.jpg)
+![Como ficar rico e influente. Argumento de Alexandru Macedonski.](/media/fb/226.jpg)

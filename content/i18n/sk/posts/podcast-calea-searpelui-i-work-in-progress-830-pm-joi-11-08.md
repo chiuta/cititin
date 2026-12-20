@@ -10,7 +10,7 @@ Nájdete nás online s podcastom naživo s Hadia cesta od Gellu Nauma a o nej.
 
 Takže, Hadia cesta I (work in progress) od 20:30 do 21:30 tu:  
 
-tu [http://mixlr.com/cititîn](http://mixlr.com/citit%C3%AEn)
+tu http://mixlr.com/cititîn
 
 ![podcast Hadia cesta I (work in progress) – 20:30, štvrtok 11.08](/media/fb/182.jpg)
 

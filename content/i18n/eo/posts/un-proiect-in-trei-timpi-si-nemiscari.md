@@ -6,4 +6,4 @@ summary: Kune kun niaj partneroj menciitaj sur la afiŝo, ni multe dankas ankaŭ
 
 Kune kun niaj partneroj menciitaj sur la afiŝo, ni multe dankas ankaŭ birdshapedtheatre pro la amikeco kaj subteno. Laŭ tio, kiel estis nia printempo, anoncas sin aŭtuno kvazaŭ el rakonto 🙂
 
-[http://www.birdshapedtheatre.com](http://www.birdshapedtheatre.com)
+[http://www.birdshapedtheatre.com](https://web.archive.org/web/20250713081856/https://www.birdshapedtheatre.com/)

@@ -77,7 +77,8 @@ async function loadAll(dir, lang) {
   }
   return out;
 }
-const SITE_NAME = 'ORB — Citit În';
+const SITE_NAME_RO = 'ORB — Citit În';
+const MT = new Set(['rmy', 'crh', 'rue', 'yi', 'eo', 'la']);
 const e = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 const URL_ = (site.singleUrl || site.url).replace(/\/$/, '');
@@ -103,6 +104,7 @@ const allUrls = []; // pentru sitemap: {lang, path, lastmod}
 
 for (const lang of LANGS) {
   const I = I18N[lang], ST = I ? I.stub : STR_RO, base = BASE[lang];
+  const SITE_NAME = (I && I.ui['ORB — Citit În']) || SITE_NAME_RO, BRAND = (I && I.ui['Citit În']) || 'Citit În';
   const posts = (await loadAll('content/posts', lang)).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
     .map(({ meta, body, slug, rl, tk }) => ({
       s: slug, k: tk, t: meta.title || slug, d: meta.date || now.toISOString().slice(0, 10), g: meta.tags || [],
@@ -127,7 +129,7 @@ for (const lang of LANGS) {
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
       ...(lazy ? { bodies: base + '/bodies.json' } : {}),
-      lang, loc: ST.loc, ...(ST.names ? { names: ST.names } : {}), base, ogdir: ogDir(lang), langs: langLinks(), eventTag: 'eveniment'
+      lang, mt: MT.has(lang), loc: ST.loc, ...(ST.names ? { names: ST.names } : {}), base, ogdir: ogDir(lang), langs: langLinks(), eventTag: 'eveniment'
     },
     T: I ? I.ui : {},
     posts: lazy ? posts.map(p => ({ ...p, h: '', x: '' })) : posts, pages: lazy ? pages.map(p => ({ ...p, h: '' })) : pages, IM: im, dims: lazy ? {} : dims, OG: posts.filter(ogOk).map(p => p.s)
@@ -135,7 +137,7 @@ for (const lang of LANGS) {
   const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
   const up = lang === 'ro' || !SITE_DIR ? '' : '../';
   let bgCss = '';
-  for (const n of bgNames) bgCss += SITE_DIR ? `.bgi-${n}{--bgi:url("${up}bg/${n}.webp")}\n` : `.bgi-${n}{--bgi:url("data:image/webp;base64,${bgB64[n]}")}\n`;
+  for (const n of bgNames) bgCss += SITE_DIR ? `.bgi-${n}{--bgi:url("${up}fx/${n}.webp")}\n` : `.bgi-${n}{--bgi:url("data:image/webp;base64,${bgB64[n]}")}\n`;
   const css = minCss(css0) + '\n' + bgCss;
   const desc = data.cfg.description;
   const alts = (path) => LANGS.map(c => `<link rel="alternate" hreflang="${c}" href="${URL_}${BASE[c]}${path}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${URL_}${path}">`;
@@ -159,15 +161,16 @@ ${SITE_DIR && altPath !== null ? alts(altPath) + '\n' : ''}<link rel="alternate"
 <meta name="twitter:description" content="${e(desc)}">
 <meta name="twitter:image" content="${e(image)}">
 ${extra}`;
-  const indexMeta = '' + `<link rel="icon" href="${up}icon-48.png" type="image/png" sizes="48x48">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
+  const indexMeta = '' + `<link rel="icon" href="${up}icon-48.png" type="image/png" sizes="48x48">\n${SITE_DIR ? `<link rel="manifest" href="${lang === 'ro' ? '/' : ''}manifest.webmanifest">\n` : ''}<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
     title: SITE_NAME, desc, url: URL_ + base + '/', image: DEFAULT_IMG, altPath: '/',
-    extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: lang, description: desc, publisher: { '@type': 'Organization', name: 'Citit În', url: 'https://cititin.wordpress.com' } })
+    extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: lang, description: desc, publisher: { '@type': 'Organization', name: BRAND, url: 'https://cititin.wordpress.com' } })
   });
   const noscript = `<noscript><div class="noscript-box"><h1>${e(SITE_NAME)}</h1><p>${e(ST.noscript)}</p>
 <ul>${posts.map(p => `<li><a href="articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
 <p>${e(ST.pages)}: ${pages.map(p => `<a href="pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
   const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"${RTL.has(lang) ? ' dir="rtl"' : ''}`)
     .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
+    .replace('<title>ORB — Citit În</title>', () => `<title>${e(SITE_NAME)}</title>`)
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), seal(html));
@@ -189,12 +192,12 @@ ${extra}`;
     const article = kind === 'articol';
     const extra = (article ? [`<meta property="article:published_time" content="${date}">`, ...tags.map(t => `<meta property="article:tag" content="${e(t)}">`)].join('\n') : '') +
       ld(article ? { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title, description: desc, datePublished: date, image: [image], inLanguage: lang, keywords: tags.join(', '),
-        author: { '@type': 'Person', name: site.author }, publisher: { '@type': 'Organization', name: 'Citit În' }, mainEntityOfPage: url }
+        author: { '@type': 'Person', name: site.author }, publisher: { '@type': 'Organization', name: BRAND }, mainEntityOfPage: url }
         : { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, url, inLanguage: lang });
     return `<!doctype html>
 <html lang="${lang}"${RTL.has(lang) ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · ORB</title>
-<link rel="icon" href="${root}icon-48.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png"><link rel="manifest" href="${root}manifest.webmanifest">
+<link rel="icon" href="${root}icon-48.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png"><link rel="manifest" href="${lang === 'ro' ? root : root + lang + '/'}manifest.webmanifest">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path })}
 <script>addEventListener('error',function(v){var t=v.target;if(t&&(t.tagName==='IMG'||t.tagName==='AUDIO')&&t.dataset.fb&&!t.dataset.d){t.dataset.d=1;t.src=t.dataset.fb}},true);location.replace('../../#/${kind}/${slug}')</script>
 <style>${STUB_CSS}</style></head><body>
@@ -205,30 +208,48 @@ ${fixHtml(body)}</article>
 <footer class="m">${e(ST.foot)}</footer></body></html>`;
   }
   const cardOf = p => ogOk(p) ? `${process.env.OG_BASE || URL_ + '/og'}/${ogDir(lang)}${p.s}.jpg` : DEFAULT_IMG;
-  for (const p of posts) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.t, desc: p.u || p.t, image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
+  // titluri/descrieri unice în aceeași limbă (SEO): sumar gol/generic → început de text; titlu duplicat → adaugă data
+  const plain = h => h.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+  const clip = (t, n = 155) => t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, '') + '…';
+  const dCount = {}, tCount = {};
+  for (const p of posts) { dCount[p.u] = (dCount[p.u] || 0) + 1; tCount[p.t] = (tCount[p.t] || 0) + 1; }
+  const seenD = new Set(), seenT = new Set();
+  for (const p of posts) {
+    let d = p.u && p.u.length >= 25 && dCount[p.u] === 1 ? p.u : clip(plain(p.h)) || p.u || p.t;
+    if (seenD.has(d) || d.length < 25) d = clip(`${p.t} — ${plain(p.h)}`);
+    if (seenD.has(d)) d = `${d} (${p.d})`;
+    seenD.add(d); p.sd = d;
+    let t = p.t; if (tCount[t] > 1 || seenT.has(t)) t = `${t} (${p.d})`;
+    if (seenT.has(t)) t = `${t} [${p.s}]`;
+    seenT.add(t); p.st = t;
+  }
+  for (const p of posts) await put(`${base.slice(1)}/articol/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'articol', slug: p.s, title: p.st, desc: p.sd, image: cardOf(p), date: p.d, tags: p.g, body: p.h }));
   for (const p of pages) await put(`${base.slice(1)}/pagina/${p.s}/index.html`.replace(/^\//, ''), stub({ kind: 'pagina', slug: p.s, title: p.t, desc: `${p.t} — ${SITE_NAME}`, image: DEFAULT_IMG, date: '', tags: [], body: p.h }));
   allUrls.push({ lang, path: '/' }, ...pages.map(p => ({ lang, path: `/pagina/${p.s}/` })), ...posts.map(p => ({ lang, path: `/articol/${p.s}/`, lastmod: p.d })));
   await put(`${base.slice(1)}/rss.xml`.replace(/^\//, ''), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${e(SITE_NAME)}</title><link>${URL_}${base}/</link><description>${e(ST.rss)}</description><language>${lang}</language><atom:link href="${URL_}${base}/rss.xml" rel="self" type="application/rss+xml"/>\n${posts.slice(0, 30).map(p => `<item><title>${e(p.t)}</title><link>${URL_}${base}/articol/${p.s}/</link><guid>${URL_}${base}/articol/${p.s}/</guid><pubDate>${new Date(p.d).toUTCString()}</pubDate><description>${e(p.u)}</description>${p.g.map(t => `<category>${e(t)}</category>`).join('')}</item>`).join('\n')}\n</channel></rss>\n`);
+  if (lang !== 'ro') await put(`${base.slice(1)}/manifest.webmanifest`, JSON.stringify({ name: SITE_NAME, short_name: 'ORB', description: desc, lang, dir: RTL.has(lang) ? 'rtl' : 'ltr', start_url: `${base}/`, scope: `${base}/`, id: `${base}/`, display: 'browser', background_color: '#06060f', theme_color: '#06060f', icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }] }, null, 1));
   SUM.posts += posts.length; SUM.pages += pages.length;
 }
 if (!SITE_DIR) process.exit(0);
 
 const urlEl = u => `<url><loc>${e(URL_ + BASE[u.lang] + u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}${LANGS.map(c => `<xhtml:link rel="alternate" hreflang="${c}" href="${e(URL_ + BASE[c] + u.path)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${e(URL_ + u.path)}"/></url>`;
-await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${allUrls.map(urlEl).join('\n')}\n</urlset>\n`);
+for (const l of LANGS) await put(`sitemap-${l}.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${allUrls.filter(u => u.lang === l).map(urlEl).join('\n')}\n</urlset>\n`);
+await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${LANGS.map(l => `<sitemap><loc>${URL_}/sitemap-${l}.xml</loc></sitemap>`).join('\n')}\n</sitemapindex>\n`);
 await put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${URL_}/sitemap.xml\n`);
-await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pagina nu a fost găsită · ORB</title><style>${STUB_CSS}</style><main><h1>404</h1><p>Pagina căutată nu există. <a href="/">Înapoi la ${e(SITE_NAME)}</a>.</p><p lang="en">Page not found. <a href="/en/">Back to ${e(SITE_NAME)}</a>.</p><p lang="fr">Page introuvable. <a href="/fr/">Retour à ${e(SITE_NAME)}</a>.</p></main>`);
+await put('404.html', `<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Pagina nu a fost găsită · ORB</title><style>${STUB_CSS}</style><main><h1>404</h1><p id="m">Pagina nu a fost găsită.</p><p><a id="h" href="/">Înapoi la prima pagină</a> · <span id="b">${e(SITE_NAME_RO)}</span></p></main><script>(function(){var B=${JSON.stringify(Object.fromEntries(LANGS.filter(l => I18N[l]).map(l => [l, I18N[l].ui['ORB — Citit În']]))).replace(/</g, '\\u003c')};var T={"ro":["Pagina nu a fost găsită","Înapoi la prima pagină"],"en":["Page not found","Back to the home page"],"fr":["Page introuvable","Retour à la page d’accueil"],"it":["Pagina non trovata","Torna alla pagina iniziale"],"es":["Página no encontrada","Volver a la página de inicio"],"pt":["Página não encontrada","Voltar à página inicial"],"de":["Seite nicht gefunden","Zurück zur Startseite"],"hu":["Az oldal nem található","Vissza a kezdőlapra"],"uk":["Сторінку не знайдено","Повернутися на головну"],"ru":["Страница не найдена","Вернуться на главную"],"bg":["Страницата не е намерена","Обратно към началната страница"],"sr":["Страница није пронађена","Назад на почетну страницу"],"mk":["Страницата не е пронајдена","Назад кон почетната страница"],"pl":["Nie znaleziono strony","Wróć na stronę główną"],"cs":["Stránka nebyla nalezena","Zpět na úvodní stránku"],"sk":["Stránka sa nenašla","Späť na úvodnú stránku"],"hr":["Stranica nije pronađena","Natrag na početnu stranicu"],"sq":["Faqja nuk u gjet","Kthehu te faqja kryesore"],"el":["Η σελίδα δεν βρέθηκε","Επιστροφή στην αρχική σελίδα"],"hy":["Էջը չի գտնվել","Վերադառնալ գլխավոր էջ"],"tr":["Sayfa bulunamadı","Ana sayfaya dön"],"crh":["Saife tapılmadı","Baş saifege qayt"],"rmy":["O puri na arakhlo","Boldin ko ighrali puri"],"rue":["Сторінку не найдено","Вернути ся на головну"],"yi":["דער בלאַט איז נישט געפֿונען","צוריק צו דער הויפּט־בלאַט"],"eo":["Paĝo ne trovita","Reen al la ĉefpaĝo"],"la":["Pagina non inventa","Ad paginam principalem redi"],"ja":["ページが見つかりません","トップページに戻る"],"ko":["페이지를 찾을 수 없습니다","홈 페이지로 돌아가기"],"zh":["找不到页面","返回首页"]};var s=location.pathname.split('/')[1]||'',c=T[s]?s:null;if(!c){var n=(navigator.language||'').toLowerCase().split('-')[0];c=T[n]?n:'ro'}var d=document,m=d.getElementById('m'),h=d.getElementById('h');m.textContent=T[c][0];h.textContent=T[c][1];h.href=c==='ro'?'/':'/'+c+'/';d.documentElement.lang=c;d.title=T[c][0]+' · ORB';var bb=d.getElementById('b');if(bb&&B[c])bb.textContent=B[c];if(c==='yi'){d.documentElement.dir='rtl'}})()</script>`);
 await put('.nojekyll', '');
-await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
-for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
+await mkdir(join(SITE_DIR, 'fx'), { recursive: true });
+for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'fx', n + '.webp'));
 await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
 await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
 await cp(join(ROOT, 'single/icon-192.png'), join(SITE_DIR, 'icon-192.png'));
 await put('manifest.webmanifest', JSON.stringify({ name: site.title, short_name: 'ORB', description: site.description, lang: 'ro', dir: 'ltr', start_url: '/', scope: '/', id: '/', display: 'browser', background_color: '#06060f', theme_color: '#06060f', icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }] }, null, 1));
 await cp(join(ROOT, 'single/icon-48.png'), join(SITE_DIR, 'icon-48.png'));
+await cp(join(ROOT, 'single/icon-48.png'), join(SITE_DIR, 'favicon.ico'));
 for (const [n, buf] of sgFiles) await writeFile(join(SITE_DIR, n), buf);
 await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'CNAME'), join(SITE_DIR, 'CNAME')); } catch { }
 try { await cp(join(ROOT, '.well-known'), join(SITE_DIR, '.well-known'), { recursive: true }); await writeFile(join(SITE_DIR, '.nojekyll'), ''); } catch { }
-console.log(`Site complet în ${SITE_DIR}: ${SUM.posts + SUM.pages} pagini-ghid (3 limbi), sitemap.xml, rss.xml ×3, robots.txt, 404.html`);
+console.log(`Site complet în ${SITE_DIR}: ${SUM.posts + SUM.pages} pagini-ghid (${LANGS.length} limbi), sitemap.xml, rss.xml ×${LANGS.length}, robots.txt, 404.html`);
